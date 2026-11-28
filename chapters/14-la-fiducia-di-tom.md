@@ -16,7 +16,7 @@ Non si fermò. Il cacciavite fece mezzo giro in più del necessario sulla vite d
 
 *"Ciao Tom, ti scrivo per scusarmi. La mia risposta dell'altro giorno era più brusca del necessario. A questo indirizzo non scrive nessuno da anni e mi hai colta alla sprovvista. Ho riletto la tua mail con più calma e credo di aver frainteso il motivo per cui mi hai scritto. Se posso aiutarti, lo faccio volentieri, e qualsiasi cosa potrò dirti te la dirò. Però ho bisogno di qualche indizio in più per capire di cosa stiamo parlando. Di che apparecchio si trattava? Che guasto aveva? E sai se poi è tornato al cliente? Grazie, e scusami ancora. Emma"*
 
-Due giorni prima ne aveva ricevuta un'altra, dallo stesso indirizzo. Era arrivata a fine turno. Tom l'aveva letta con il cappuccio della felpa già tirato su, in piedi, ed era rimasto così finché il corridoio non si era svuotato.
+Due giorni prima ne aveva ricevuta un'altra, dallo stesso indirizzo. Era arrivata a fine turno. Tom l'aveva letta con il cappuccio della felpa già tirato su, in piedi. Era rimasto così finché il corridoio non si era svuotato.
 
 *"Buongiorno Tom. Nessun dispositivo, compresi quelli con IA integrata, registra indirizzi di posta nei propri log di sistema. Se ha domande su un televisore, la invito a formularle per quello che sono. Cordiali saluti, Emma."*
 
@@ -105,3 +105,4 @@ Quella sera aprì il quaderno per scrivere la giornata. Gli apparecchi erano sta
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
 | Feedback di un ascoltatore del podcast: narrazione tirata per le lunghe (analisi del ritmo 2026-11-28) | pacing / style (R6, R9, R12) | integrated (v3.1) | Da 2.093 a 1.654 parole. Ridotti cosa dire e cosa no (il registro non viene rispiegato per la terza volta), cosa resta fuori, la pausa pranzo con la regola dell'ora di invio (mezza riga), il pomeriggio del tostapane. Restano l'aspirapolvere (riparazione vera), gli apparecchi della mattina ripresi nel cap. 16, la ferita della stanza singola e il metodo di Tom con Emma (autore). |
+| Controllo regole meccaniche (2026-11-28) | style (R1, R7, ", e", tic) | integrated | 1 correzioni: ", e" in narrazione, due punti a metà frase, tic e ripetizioni di "dodici anni" (autore). |
