@@ -23,7 +23,7 @@ Pete non rispose. Nella trascrizione del meeting di Tom c'era una riga che aveva
 
 «Ti ho mai detto che le scarpe erano inglesi?» chiese Walter.
 
-Glielo diceva da tre anni, una volta a settimana, e le scarpe ogni volta diventavano più care, mentre le polpette restavano sempre polpette. Mentre Walter raccontava della macchia di sugo, Pete tagliò la cotoletta a quadratini regolari e guardò la porta.
+Glielo diceva da tre anni, una volta a settimana. Le scarpe ogni volta diventavano più care, mentre le polpette restavano sempre polpette. Mentre Walter raccontava della macchia di sugo, Pete tagliò la cotoletta a quadratini regolari e guardò la porta.
 
 Alle dodici e quaranta la mensa si riempì di colpo, ma nessuno aveva i capelli rossi.
 
@@ -31,11 +31,11 @@ Tom entrò alle dodici e quarantadue.
 
 In dodici anni non aveva mai messo piede in mensa, perché da quando aveva compiuto quarantun anni a pranzo non mangiava. Rimase sulla porta qualche secondo, dentro un rumore di piatti e di persone che parlavano tutte insieme, poi vide la macchina del caffè e ci andò dritto.
 
-Il caffè costava zero crediti, che in Meridian era il prezzo delle cose a cui non si teneva. Tom lo prese lungo, per farlo durare, e si girò verso la sala a cercare una testa rossa. In fondo, di fronte alla macchina, con le spalle al muro, c'era un uomo enorme in completo nero e camicia bianca, con gli occhiali da sole nel taschino e un piatto di cotoletta tagliata a quadratini. Tom l'aveva visto di persona tre volte in dodici anni, ma Pete non era il tipo di uomo che si confonde con un altro.
+Il caffè costava zero crediti, che in Meridian era il prezzo delle cose a cui non si teneva. Tom lo prese lungo, per farlo durare, poi si girò verso la sala a cercare una testa rossa. In fondo, di fronte alla macchina, con le spalle al muro, c'era un uomo enorme in completo nero e camicia bianca, con gli occhiali da sole nel taschino e un piatto di cotoletta tagliata a quadratini. Tom l'aveva visto di persona tre volte, ma Pete non era il tipo di uomo che si confonde con un altro.
 
-Tom capì subito. Il caffè in mensa l'aveva detto lui, con la voce del verbale, senza pensare che Pete avrebbe letto la trascrizione. Si diede dello stupido in silenzio, per la seconda volta in tre giorni. Poi si sedette lo stesso, a un tavolo vicino alla vetrata, da dove poteva vedere sia la porta sia la macchina del caffè, e si guardò il polso. Erano le dodici e quarantaquattro.
+Tom capì subito. Il caffè in mensa l'aveva detto lui, con la voce del verbale, senza pensare che Pete avrebbe letto la trascrizione. Si diede dello stupido in silenzio, per la seconda volta in tre giorni. Poi si sedette lo stesso, a un tavolo vicino alla vetrata, da dove poteva vedere sia la porta sia la macchina del caffè. Si guardò il polso. Erano le dodici e quarantaquattro.
 
-A ogni persona che entrava alzava gli occhi e li riabbassava. Una volta passò una testa ramata e il cuore gli fece una cosa che non gli faceva da anni, finché la testa non si girò e non era lei. Si guardò il polso di nuovo, le dodici e cinquantuno. Pensò che non avevano fissato un'ora né un giorno, perché lui aveva parlato per la trascrizione e non per lei, e che una donna che non fa meeting in presenza non attraversa un'azienda di ventimila persone per un caffè gratis.
+A ogni persona che entrava alzava gli occhi e li riabbassava. Una volta passò una testa ramata e il cuore gli fece una cosa che non gli faceva da anni, finché la testa non si girò e non era lei. Si guardò il polso di nuovo, le dodici e cinquantuno. Pensò che non avevano fissato un'ora né un giorno, perché lui aveva parlato per la trascrizione e non per lei. Pensò anche che una donna che non fa meeting in presenza non attraversa un'azienda di ventimila persone per un caffè gratis.
 
 Dall'altra parte della sala Pete aveva smesso di mangiare. Il nerd beveva il caffè a sorsi piccoli, guardava la porta, si guardava il polso. Pete conosceva quel gesto perché l'aveva fatto, al liceo, davanti al cinema, l'unica volta in cui una ragazza gli aveva detto di sì e poi non era venuta. Ritrovarlo in un nerd gli diede un fastidio preciso.
 
@@ -51,9 +51,9 @@ Walter lo guardò come guardava le polpette e tornò al pesce.
 
 All'una e mezza la mensa cominciò a svuotarsi e il caffè di Tom era finito da mezz'ora. Tom buttò il bicchierino nel contenitore della plastica, si guardò il polso un'ultima volta e uscì senza guardare verso il fondo della sala.
 
-Pete restò seduto con la cotoletta fredda. Un uomo che aspetta da solo per quasi un'ora era un uomo che aveva un appuntamento, e un uomo a cui l'altra parte non si presenta prima o poi ne fissa un altro. In Meridian non poteva più vederlo, perché il nerd aveva imparato dove guardavano le telecamere. Fuori da Meridian, invece, nessuno aveva mai pensato di dire a un supervisore dove non potesse guardare.
+Pete restò seduto con la cotoletta fredda. Un uomo che aspetta da solo per quasi un'ora era un uomo che aveva un appuntamento. Un uomo a cui l'altra parte non si presenta prima o poi ne fissa un altro. In Meridian non poteva più vederlo, perché il nerd aveva imparato dove guardavano le telecamere. Fuori da Meridian, invece, nessuno aveva mai pensato di dire a un supervisore dove non potesse guardare.
 
-Alle cinque Tom timbrò, salutò il nastro, che non rispose, e andò alla fermata dell'autobus sul viale, di fronte al parcheggio dei dipendenti, perché la macchina l'aveva venduta anni prima. Stava leggendo l'orario quando una berlina nera uscì dal parcheggio e gli passò davanti più piano di quanto servisse. Al volante c'era un uomo in completo nero con gli occhiali da sole, anche se il sole era già dietro i capannoni. La berlina girò a destra, verso la città, e sparì.
+Alle cinque Tom timbrò, salutò il nastro, che non rispose, poi andò alla fermata dell'autobus sul viale, di fronte al parcheggio dei dipendenti, perché la macchina l'aveva venduta anni prima. Stava leggendo l'orario quando una berlina nera uscì dal parcheggio e gli passò davanti più piano di quanto servisse. Al volante c'era un uomo in completo nero con gli occhiali da sole, anche se il sole era già dietro i capannoni. La berlina girò a destra, verso la città, poi sparì.
 
 Tom salì sull'autobus, si sedette in fondo e si disse che Pete alle cinque tornava a casa come tutti, che la strada era una sola e che un supervisore che guida piano è un supervisore che rispetta il codice della strada. Se lo disse due volte, perché alla prima non ci aveva creduto.
 
@@ -63,11 +63,11 @@ L'eWatch gli vibrò al polso. *Fuori orario. Ricordati di staccare.* Pete lo gir
 
 Alle sei meno dieci l'autobus si fermò all'angolo e Tom scese, con le spalle un po' in avanti come gli uomini alti che non vogliono occupare spazio. Non guardò le macchine parcheggiate. Aprì il portone con la crepa e dopo un minuto al terzo piano si accese una finestra. Pete scivolò giù sul sedile, quanto può scivolare un uomo della sua stazza, cioè di pochi centimetri.
 
-Tom posò lo zaino e fece quello che faceva ogni sera prima di qualunque altra cosa, prima del frigorifero e del giradischi. Aprì il forum del progetto, e scorse i messaggi nuovi con la giacca ancora addosso. Ce n'era uno di un iscritto nuovo, con un nome di una lettera sola. Lo lesse in piedi, poi lo rilesse seduto. Alla terza volta spense il computer, cambiò la felpa grigia con un maglione scuro, e riscese le scale a due a due, come non faceva da anni.
+Tom posò lo zaino e fece quello che faceva ogni sera prima di qualunque altra cosa, prima del frigorifero e del giradischi. Aprì il forum del progetto e scorse i messaggi nuovi con la giacca ancora addosso. Ce n'era uno di un iscritto nuovo, con un nome di una lettera sola. Lo lesse in piedi, poi lo rilesse seduto. Alla terza volta spense il computer, cambiò la felpa grigia con un maglione scuro e riscese le scale a due a due, come non faceva da anni.
 
 Pete lo vide uscire dal portone dieci minuti dopo essere entrato, senza zaino, con il maglione scuro e le mani in tasca, a passo veloce. Contò fino a dieci, come gli avevano insegnato in un corso di formazione sulla gestione della rabbia che non c'entrava niente, poi scese dalla macchina e lo seguì a piedi, a una distanza che gli sembrò professionale.
 
-Tom si era fermato un attimo sul portone a guardare la strada, perché la berlina nera della fermata gli era rimasta in testa. Non vide niente, e camminando fece il conto, come per un guasto. Fuori da Meridian Pete non poteva fermarlo né sanzionarlo, e l'unica infrazione certa, a quell'ora, era quella di un supervisore che lavorava fuori orario per pedinare un sottoposto. Non si voltò più.
+Tom si era fermato un attimo sul portone a guardare la strada, perché la berlina nera della fermata gli era rimasta in testa. Non vide niente. Camminando fece il conto, come per un guasto. Fuori da Meridian Pete non poteva fermarlo né sanzionarlo, mentre l'unica infrazione certa, a quell'ora, era quella di un supervisore che lavorava fuori orario per pedinare un sottoposto. Non si voltò più.
 
 Intanto ripassava il messaggio a memoria, come ripassava i numeri di serie degli apparecchi che lo avevano colpito.
 
@@ -79,7 +79,7 @@ All'angolo c'era il bazar. Tom ci era passato davanti centinaia di volte senza e
 
 Pete si fermò sul marciapiede di fronte, dietro un furgone, a guardare la porta chiudersi. Il nerd era riscappato di casa per un alimentari, a passo veloce, con il maglione buono. Prima o poi, pensò, da un alimentari si deve uscire.
 
-Aspettò. Entrarono due ragazzi con lo zaino e non li vide uscire, ma due ragazzi con lo zaino non erano affar suo. L'eWatch gli vibrò di nuovo, per complimentarsi dei diecimila passi, che lui non ricordava di aver fatto. Alle sette e mezza Pete aveva freddo, perché la giacca d'ordinanza era fatta per stare seduti in open space e non dietro un furgone, e sopra la vetrina si era accesa, rossa, la scritta BAZAR.
+Aspettò. Entrarono due ragazzi con lo zaino e non li vide uscire, ma due ragazzi con lo zaino non erano affar suo. L'eWatch gli vibrò di nuovo, per complimentarsi dei diecimila passi, che lui non ricordava di aver fatto. Alle sette e mezza Pete aveva freddo, perché la giacca d'ordinanza era fatta per stare seduti in open space e non dietro un furgone. Sopra la vetrina si era accesa, rossa, la scritta BAZAR.
 
 Alle otto Tom non era ancora uscito.
 
@@ -101,3 +101,4 @@ Pete tornò dietro il furgone e restò lì. Per un supervisore, un dipendente ch
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
 | Feedback di un ascoltatore del podcast: narrazione troppo tirata per le lunghe, descrizioni che "sanno di IA" | pacing / style (R3, R6) | integrated (v1.3) | Taglio di circa un quarto: code esplicative, similitudini decorative, elenchi ridondanti, frasi che ripetono l'azione. Fatti, battute e richiami ai capitoli successivi invariati (autore). |
+| Controllo regole meccaniche (2026-11-28) | style (R1, R7, ", e", tic) | integrated | 13 correzioni: ", e" in narrazione, due punti a metà frase, tic e ripetizioni di "dodici anni" (autore). |
