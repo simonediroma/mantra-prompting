@@ -6,23 +6,23 @@ status: complete
 revised: 2026-11-28
 ---
 
-Il mattino dopo si alzò un'ora prima del solito, perché quello che aveva in mente richiedeva tempo e l'unico posto da cui sapesse ancora prenderne era il sonno. In cucina, con il computer sul tavolo e il caffè che si raffreddava accanto senza che lo toccasse, caricò l'intero video su Hive Moderation, l'unico tra i servizi di rilevamento IA più noti che accettasse un video intero. Sperava che gli dicesse con quale modello fosse stato generato, oltre a confermargli quello che ormai considerava un fatto acquisito.
+Il mattino dopo si alzò un'ora prima del solito, perché quello che aveva in mente richiedeva tempo e l'unico posto da cui sapesse ancora prenderne era il sonno. In cucina, con il computer sul tavolo e il caffè che si raffreddava accanto senza che lo toccasse, caricò il video su Hive Moderation, l'unico tra i servizi di rilevamento IA più noti che accettasse un video intero. Sperava che gli dicesse con quale modello fosse stato generato, oltre a confermargli quello che ormai considerava un fatto acquisito.
 
 Non lo confermò. Il verdetto arrivò in pochi secondi. Contenuto reale, nessuna evidenza di generazione artificiale.
 
 Il piede a sei dita non era un'allucinazione. Il problema, si disse, doveva essere nello strumento, non nel video.
 
-Serviva isolare la variabile giusta. Aprì un documento vuoto e trascrisse, parola per parola, tutto quello che la ragazza diceva nel video. Ne uscì un documento lungo quanto i quindici minuti del video stesso. Iniziava così:
+Serviva isolare la variabile giusta. Aprì un documento vuoto e trascrisse, parola per parola, tutto quello che la ragazza diceva nel video. Ne uscì un testo lungo quanto i quindici minuti del video stesso. Iniziava così:
 
 *"Ciao, sono qui per darti la routine che ha cambiato la mia vita e può cambiare anche la tua. Se vuoi il massimo risultato, guardami a velocità doppia. Fidati, funziona meglio! Bastano quindici minuti al giorno, sette e mezzo a velocità doppia. Il corpo non mente mai: vedrai i risultati già dalla prima settimana."*
 
-Incollò il documento per intero in tre servizi fatti per il testo, Undetectable AI, ZeroGPT e lo stesso Hive. Due su tre si sbilanciarono. Probabilità alta di generazione artificiale, diceva uno; molto probabile, diceva l'altro, con la cautela di chi non vuole finire in tribunale. Il terzo restava sul reale, ma di poco. A Tom bastava. Nessuno dei tre, però, seppe dirgli con quale modello fosse stato generato. Restituirono solo un generico "origine non determinabile", una formula asettica, come quella con cui certi referti evitano di scrivere la parola che tutti aspettano.
+Incollò il testo per intero in tre servizi fatti per il testo, Undetectable AI, ZeroGPT e lo stesso Hive. Due su tre si sbilanciarono. Probabilità alta di generazione artificiale, diceva uno; molto probabile, diceva l'altro, con la cautela di chi non vuole finire in tribunale. Il terzo restava sul reale, ma di poco. A Tom bastava. Nessuno dei tre, però, seppe dirgli con quale modello fosse stato generato. Restituirono solo un generico "origine non determinabile", una formula asettica, come quella con cui certi referti evitano di scrivere la parola che tutti aspettano.
 
-Uscì di casa con il solito quarto d'ora di anticipo. Per tutto il turno portò quelle due parole, origine non determinabile, in testa come un sassolino nella scarpa, ripetendosela in mente ogni volta che un test diagnostico gli lasciava trenta secondi liberi.
+Uscì di casa con il solito quarto d'ora di anticipo. Per tutto il turno portò quelle due parole, origine non determinabile, in testa come un sassolino nella scarpa, ripetendosele in mente ogni volta che un test diagnostico gli lasciava trenta secondi liberi.
 
 Gli restava un'ultima carta, l'archivio interno di Meridian. Non aveva alcun motivo reale per pensare che l'archivio, nato per catalogare i contenuti prodotti dall'azienda stessa, potesse dirgli qualcosa su un video trovato su YouTube, ma tentare non gli costava nulla.
 
-Aspettò l'ultima ora di turno, quando il corridoio fuori dal suo laboratorio si svuotava e i colleghi iniziavano a pensare più al cambio turno che a bussare a una porta chiusa. La porta era già chiusa a doppia mandata, *clac clac*, come sempre. Il neon sopra il banco era rimasto l'unico acceso in quell'ala. Aprì il tool aziendale di catalogazione degli artefatti. L'accesso l'avevano ricevuto tutti i Meridians un paio d'anni prima, quando l'azienda, spaventata dai deepfake, aveva deciso di etichettare ogni contenuto prodotto dai propri modelli con il modello, la data, il reparto e un contatto, indicizzato parola per parola. I modelli più vecchi, mai aggiornati, lasciavano solo un sì senza nome. In azienda lo chiamavano trasparenza, ma serviva soprattutto a trovare in fretta un autore interno da dare in pasto ai leoni, se mai fosse scoppiato uno scandalo.
+Aspettò l'ultimo momento utile, quando il corridoio fuori dal suo laboratorio si svuotava e i colleghi iniziavano a pensare più al cambio turno che a bussare a una porta chiusa. La porta era già chiusa a doppia mandata, *clac clac*, come sempre. Il neon sopra il banco era rimasto l'unico acceso in quell'ala. Aprì il tool aziendale di catalogazione degli artefatti. L'accesso l'avevano ricevuto tutti i Meridians un paio d'anni prima, quando l'azienda, spaventata dai deepfake, aveva deciso di etichettare ogni contenuto prodotto dai propri modelli con il modello, la data, il reparto e un contatto, indicizzato parola per parola. I modelli più vecchi, mai aggiornati, lasciavano solo un sì senza nome. In azienda lo chiamavano trasparenza, ma serviva soprattutto a trovare in fretta un autore interno da dare in pasto ai leoni, se mai fosse scoppiato uno scandalo.
 
 Non caricò nulla, perché qui dentro ogni clic aveva un proprietario. Ribatté a memoria le frasi d'apertura del transcript, quelle che aveva riletto più volte quella mattina, poi lanciò la ricerca nell'archivio.
 
@@ -127,3 +127,4 @@ Il video era un prodotto Meridian, pubblicato su un canale che di Meridian non p
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
 | Feedback di un ascoltatore del podcast: narrazione tirata per le lunghe (analisi del ritmo 2026-11-28) | pacing / style (R6, R10) | integrated (v5.1) | Da 866 a 690 parole. Tolti la casa fredda, la spiegazione del perché Hive sbaglia, il perché non carica nulla (ridotto a una frase). Box `internal_unknown` e chiusa su Elab invariati (autore). |
+| Controllo regole di giudizio (2026-11-28) | style | integrated | R13 (intero, documento, turno), grammatica (ripetendosele) (autore). |
