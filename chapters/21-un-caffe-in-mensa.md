@@ -11,7 +11,7 @@ Alle dodici e venticinque, un quarto d'ora prima di tutti gli altri, Pete entrò
 
 Il supervisore delle scarpe si chiamava Walter ed era entrato con Pete, come ogni giorno, perché in quel quarto d'ora la mensa era vuota e due supervisori che mangiano ognuno al proprio tavolo sembrano due supervisori che hanno litigato. Si conoscevano da quindici anni, avevano fatto lo stesso corso di formazione e portavano la stessa giacca d'ordinanza, che Walter però teneva sbottonata, perché diceva che lo faceva sembrare più umano. Pete lo considerava un senza palle, uno che dopo le polpette avrebbe dovuto chiedere la testa dell'addetto nel cestino e invece aveva chiesto un rimborso per le scarpe, ma in quindici anni non aveva mai trovato nessun altro con cui mangiare in quel quarto d'ora, il che, se ci pensava, non era colpa sua.
 
-Il lunedì c'era la cotoletta di pollo con le patatine fritte, il piatto preferito di Pete, perché era buono e perché lo prendevano tutti, così che guardando i vassoi degli altri non si sentiva così diverso. Walter prese il pesce al vapore con le verdure, per una questione di colesterolo che spiegava a chiunque restasse seduto abbastanza a lungo.
+Il lunedì c'era la cotoletta di pollo con le patatine fritte, il piatto preferito di Pete, perché era buono e perché lo prendevano tutti, così che guardando i vassoi degli altri non si sentiva diverso. Walter prese il pesce al vapore con le verdure, per una questione di colesterolo che spiegava a chiunque restasse seduto abbastanza a lungo.
 
 «Ti siedi lì?» chiese Walter, quando Pete scelse un tavolo in fondo, di fronte alla macchina del caffè, con le spalle al muro.
 
@@ -23,7 +23,7 @@ Pete non rispose. Nella trascrizione del meeting di Tom c'era una riga che aveva
 
 «Ti ho mai detto che le scarpe erano inglesi?» chiese Walter.
 
-Glielo diceva da tre anni, una volta a settimana. Le scarpe ogni volta diventavano più care, mentre le polpette restavano sempre polpette. Mentre Walter raccontava della macchia di sugo, Pete tagliò la cotoletta a quadratini regolari e guardò la porta.
+Glielo diceva da tre anni, una volta a settimana. Le scarpe ogni volta diventavano più care, mentre le polpette restavano sempre polpette. Walter raccontava della macchia di sugo e Pete tagliò la cotoletta a quadratini regolari, guardando la porta.
 
 Alle dodici e quaranta la mensa si riempì di colpo, ma nessuno aveva i capelli rossi.
 
@@ -51,7 +51,7 @@ Walter lo guardò come guardava le polpette e tornò al pesce.
 
 All'una e mezza la mensa cominciò a svuotarsi e il caffè di Tom era finito da mezz'ora. Tom buttò il bicchierino nel contenitore della plastica, si guardò il polso un'ultima volta e uscì senza guardare verso il fondo della sala.
 
-Pete restò seduto con la cotoletta fredda. Un uomo che aspetta da solo per quasi un'ora era un uomo che aveva un appuntamento. Un uomo a cui l'altra parte non si presenta prima o poi ne fissa un altro. In Meridian non poteva più vederlo, perché il nerd aveva imparato dove guardavano le telecamere. Fuori da Meridian, invece, nessuno aveva mai pensato di dire a un supervisore dove non potesse guardare.
+Pete restò seduto con la cotoletta fredda. Tom aveva aspettato da solo per quasi un'ora, quindi aveva un appuntamento. A quella che non era venuta, prima o poi, ne avrebbe chiesto un altro. In Meridian non poteva più vederlo, perché il nerd aveva imparato dove guardavano le telecamere. Fuori da Meridian, invece, nessuno aveva mai pensato di dire a un supervisore dove non potesse guardare.
 
 Alle cinque Tom timbrò, salutò il nastro, che non rispose, poi andò alla fermata dell'autobus sul viale, di fronte al parcheggio dei dipendenti, perché la macchina l'aveva venduta anni prima. Stava leggendo l'orario quando una berlina nera uscì dal parcheggio e gli passò davanti più piano di quanto servisse. Al volante c'era un uomo in completo nero con gli occhiali da sole, anche se il sole era già dietro i capannoni. La berlina girò a destra, verso la città, poi sparì.
 
@@ -73,11 +73,11 @@ Intanto ripassava il messaggio a memoria, come ripassava i numeri di serie degli
 
 *Ciao a tutti. Ho un giradischi da tarare e un disco solo per farlo, Tango, lato A, prima traccia, quella che usano tutti. La sento bene solo dal vivo, in una stanza piccola, con chi ascolta a destra del banco. Qualcuno l'ha mai provata così? Io stasera la ascolto alla Mela Morsicata. C'è un bazar che resta aperto fino a tardi, in via dei Tigli dodici, all'angolo con il viale. Al banco basta dire che si ha un appuntamento alla Mela Morsicata e lasciare un nome. Non il proprio, lì nessuno usa il proprio. Scusate se oggi a pranzo non sono passata. E.*
 
-Per chiunque altro sul forum era una domanda tecnica scritta male, da una che non sapeva che un giradischi non si tara con un disco solo. Per lui la prima traccia di Tango era *Vacanze romane*, l'ultimo disco che aveva messo sul piatto la sera in cui aveva cominciato a cercare il video della ragazza. La stanza piccola era il suo laboratorio, chi ascolta a destra del banco era lui e via dei Tigli era a tre isolati dal suo portone. Che Emma sapesse dove abitava non lo spaventò quanto avrebbe dovuto, perché lo scusate se oggi a pranzo non sono passata lo occupava molto di più. Non era venuta, ma gli aveva scritto dove nessuno di Meridian guardava, in un posto che era suo, con le parole che usava lui.
+Per chiunque altro sul forum era una domanda tecnica scritta male, da una che non sapeva che un giradischi non si tara con un disco solo. Per lui la prima traccia di Tango era *Vacanze romane*, l'ultimo disco che aveva messo sul piatto la sera in cui aveva cominciato a cercare il video della ragazza. La stanza piccola era il suo laboratorio, chi ascolta a destra del banco era lui e via dei Tigli era a tre isolati dal suo portone. Che Emma sapesse dove abitava non lo spaventò quanto avrebbe dovuto, perché quel "scusate se oggi a pranzo non sono passata" lo occupava molto di più. Non era venuta, ma gli aveva scritto dove nessuno di Meridian guardava, in un posto che era suo, con le parole che usava lui.
 
 All'angolo c'era il bazar. Tom ci era passato davanti centinaia di volte senza entrarci, perché era un alimentari indiano e lui di sera non cucinava. L'insegna era gialla, con un elefante dipinto a mano e una scritta in lettere rosse, GANESH BAZAR, che di notte si accendeva a metà, con la seconda parola sola. In vetrina c'erano sacchi di riso, piramidi di barattoli di ceci e un cartello scritto a pennarello che diceva *aperto fino a tardi*, senza specificare fino a quanto. Tom spinse la porta e un campanello suonò sopra la sua testa.
 
-Pete si fermò sul marciapiede di fronte, dietro un furgone, a guardare la porta chiudersi. Il nerd era riscappato di casa per un alimentari, a passo veloce, con il maglione buono. Prima o poi, pensò, da un alimentari si deve uscire.
+Pete si fermò sul marciapiede di fronte, dietro un furgone, a guardare la porta chiudersi. Il nerd era riscappato di casa per un alimentari, a passo veloce, con il maglione buono. Prima o poi, pensò, da quell'alimentari il nerd sarebbe uscito.
 
 Aspettò. Entrarono due ragazzi con lo zaino e non li vide uscire, ma due ragazzi con lo zaino non erano affar suo. L'eWatch gli vibrò di nuovo, per complimentarsi dei diecimila passi, che lui non ricordava di aver fatto. Alle sette e mezza Pete aveva freddo, perché la giacca d'ordinanza era fatta per stare seduti in open space e non dietro un furgone. Sopra la vetrina si era accesa, rossa, la scritta BAZAR.
 
@@ -85,7 +85,7 @@ Alle otto Tom non era ancora uscito.
 
 Pete attraversò la strada e guardò dentro dalla vetrina, tra un sacco di riso e una piramide di ceci. Dietro il banco un uomo anziano con la barba bianca guardava una partita di cricket su un televisore piccolo, uno di quelli vecchi, senza assistente integrato. Gli scaffali erano tre e in fondo c'era una tenda a fiori, ferma. Tom non c'era.
 
-Pete tornò dietro il furgone e restò lì. Per un supervisore, un dipendente che entra da una porta e non esce da nessuna parte non è un mistero, è un'infrazione che non ha ancora trovato la sua riga.
+Pete tornò dietro il furgone e restò lì. Per Pete un dipendente che entrava da una porta e non usciva da nessuna parte non era un mistero, era un'infrazione che non aveva ancora trovato la sua riga.
 
 ## Demolition Log
 
@@ -102,3 +102,4 @@ Pete tornò dietro il furgone e restò lì. Per un supervisore, un dipendente ch
 |---|---|---|---|
 | Feedback di un ascoltatore del podcast: narrazione troppo tirata per le lunghe, descrizioni che "sanno di IA" | pacing / style (R3, R6) | integrated (v1.3) | Taglio di circa un quarto: code esplicative, similitudini decorative, elenchi ridondanti, frasi che ripetono l'azione. Fatti, battute e richiami ai capitoli successivi invariati (autore). |
 | Controllo regole meccaniche (2026-11-28) | style (R1, R7, ", e", tic) | integrated | 13 correzioni: ", e" in narrazione, due punti a metà frase, tic e ripetizioni di "dodici anni" (autore). |
+| Controllo regole di giudizio (2026-11-28) | style | integrated | R13 (così, doppio mentre), virgolette per la citazione, R15 (tre massime rese specifiche); «Sembrano tutti bravi uomini, quelli che aspettano» invariato (autore). |
