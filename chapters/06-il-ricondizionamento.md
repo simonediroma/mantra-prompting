@@ -6,11 +6,11 @@ claim: "Tom trova la conferma definitiva e irreversibile che l'avvertimento del 
 status: complete
 ---
 
-Il televisore arrivò al suo banco in mezzo a una decina di altri apparecchi destinati al ricondizionamento, tutti con la stessa etichetta gialla sul retro. Il carrello del ricondizionamento si annunciava dal corridoio con un *cri-cri* di ruote e aveva un odore suo, plastica tiepida e detergente, che Tom riconosceva prima ancora di vederlo entrare dalla porta. Lo stesso modello, lo stesso colore di quello della signora Voss. Abbastanza per fargli rallentare il polso, non abbastanza per esserne certo. Il numero di serie di quel televisore lo ricordava a memoria.
+Il televisore arrivò al suo banco sul nastro, il primo di una decina di apparecchi destinati al ricondizionamento, tutti con la stessa etichetta gialla sul retro. Il lotto aveva un odore suo, plastica tiepida e detergente, che Tom riconobbe prima ancora di vederlo spuntare dalla parete. Lo stesso modello, lo stesso colore di quello della signora Voss. Abbastanza per fargli accelerare il polso, non abbastanza per esserne certo. Il numero di serie di quel televisore lo ricordava a memoria.
 
 Lo confrontò con quello stampato sul retro dell'apparecchio. Coincideva. Era il televisore della signora Voss.
 
-Il protocollo standard di Meridian prevedeva un periodo minimo di centoventi giorni di giacenza prima che un apparecchio non ritirato potesse essere dichiarato disponibile per il ricondizionamento. Erano passate poco più di tre settimane da quando l'aveva azzerato l'ultima volta. Il protocollo prevedeva anche una scorciatoia, per i casi in cui il cliente, ricontattato per il ritiro, rifiutava di riprendersi il bene e accettava subito il rimborso. Il che significava che la signora Voss, a differenza che con lui, a qualcuno aveva risposto.
+Il protocollo standard di Meridian prevedeva un periodo minimo di centoventi giorni di giacenza prima che un apparecchio non ritirato potesse essere dichiarato disponibile per il ricondizionamento. Erano passate poco più di tre settimane da quando l'aveva azzerato l'ultima volta. C'era anche una scorciatoia, per i casi in cui il cliente, ricontattato per il ritiro, rifiutava di riprendersi il bene e accettava subito il rimborso. Il che significava che la signora Voss, a differenza di quanto aveva fatto con lui, a qualcuno aveva risposto.
 
 Nelle settimane precedenti aveva provato a richiamare la signora Voss più volte, sempre con la stessa voce annoiata da servizio qualità, senza nessuna risposta.
 
@@ -127,3 +127,4 @@ Aprì l'app di YouTube, copiò la frase nella barra di ricerca e premette invio.
 |---|---|---|---|
 | Feedback di un ascoltatore del podcast: narrazione tirata per le lunghe (analisi del ritmo 2026-11-28) | pacing / style (R6, R10) | integrated (v4.7) | Da 1.136 a 883 parole. I due protocolli in un paragrafo (restano centoventi giorni e scorciatoia del rimborso), i tentativi di richiamare la signora in una frase, tolti "Non gli interessava la morte in sé…" e il perché la causa conta (resta il confronto con la diagnosi clinica del claim). Chiusa sulla ricerca su YouTube invariata (autore). |
 | Tratti dei personaggi tolti con l'asciugatura (verifica sui profili in `characters/`) | character | integrated | Ripristinati: "Non gli interessava la morte in sé…" (la convinzione di Tom: il meccanismo, non la giustizia) (autore, 2026-11-28). |
+| Controllo regole di giudizio (2026-11-28) | style | integrated | il lotto arriva sul nastro, un apparecchio alla volta, non su un carrello (coerenza con il resto del libro); R13 (polso, protocollo, a differenza di) (autore). |
