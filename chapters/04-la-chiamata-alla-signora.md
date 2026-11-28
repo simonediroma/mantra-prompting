@@ -32,7 +32,7 @@ Tom non disse altro, dopo. Lasciò che il silenzio facesse il suo lavoro.
 
 «In che senso, scusi?» Non "cosa intende per non a posto". Non "mi dica di più sul guasto". Solo la domanda più piccola e più aperta che gli venne in mente.
 
-«Nel senso che si comportava come se ce l'avesse con me.» Lo disse ridendo di nuovo, come per sdrammatizzare qualcosa che evidentemente l'aveva colpita più di quanto la risata lasciasse intendere. «Lo so, sembra una follia. Ma io ero lì, e quella cosa non voleva accendersi, non "non riusciva" ad accendersi: proprio non voleva. C'è differenza, sa? Un elettrodomestico rotto è muto e basta. Questo mi dava proprio l'idea di uno che si rifiuta.»
+«Nel senso che si comportava come se ce l'avesse con me.» Lo disse ridendo di nuovo. «Lo so, sembra una follia. Ma io ero lì, e quella cosa non voleva accendersi, non "non riusciva" ad accendersi: proprio non voleva. C'è differenza, sa? Un elettrodomestico rotto è muto e basta. Questo mi dava proprio l'idea di uno che si rifiuta.»
 
 Tom strinse il telefono un po' più forte.
 
@@ -50,7 +50,7 @@ Tom non aveva previsto quel dettaglio, ma non poteva certo tirarsi indietro senz
 
 Chiuse la chiamata con le formule di rito, ringraziandola per la disponibilità, augurandole una buona giornata. Restò a fissare il telefono muto come, tre mesi prima, era rimasto a fissare un televisore altrettanto muto.
 
-Guardò l'ora. I quindici minuti di anticipo se n'erano andati tutti, bruciati dalla telefonata. Bastava un piccolo ritardo per dare al supervisore un nuovo pretesto. Si staccò dal tavolo, uscì di casa quasi correndo e fece di corsa anche gli ultimi due isolati fino alla fermata, lui che in dodici anni non aveva mai corso per un autobus.
+Guardò l'ora. I quindici minuti di anticipo se n'erano andati tutti, bruciati dalla telefonata. Bastava un piccolo ritardo per dare al supervisore un nuovo pretesto. Si staccò dal tavolo, uscì di casa in fretta e fece di corsa anche gli ultimi due isolati fino alla fermata, lui che in dodici anni non aveva mai corso per un autobus.
 
 ## Demolition Log
 
@@ -130,3 +130,4 @@ Guardò l'ora. I quindici minuti di anticipo se n'erano andati tutti, bruciati d
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
 | Feedback di un ascoltatore del podcast: narrazione tirata per le lunghe (analisi del ritmo 2026-11-28) | pacing / style (R6, R9, R15) | integrated (v3.7) | Da 1.290 a 1.083 parole. Ridotte l'apertura sulla scusa preparata e il quarto d'ora; tolti la massima sul silenzio (R15), le chiose dentro la telefonata e i due paragrafi finali che la commentano ("Ripensandoci…", "La signora Voss aveva descritto…"). Dialoghi invariati (autore). |
+| Controllo regole di giudizio (2026-11-28) | style | integrated | R9 (chiosa sulla risata), R13 (correre) (autore). |
