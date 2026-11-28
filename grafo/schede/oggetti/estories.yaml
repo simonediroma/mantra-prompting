@@ -1,8 +1,8 @@
 id: estories
 nome: eStories (podcast)
-capitoli: [11]
+capitoli: [6]
 sintesi: "Il canale podcast di Emma, il più difficile da alimentare."
 caratteristiche:
-  - {testo: "Nel cap. 11 Emma non trova nulla di utile e non forza la mano", fonte: "c11:21"}
-  - {testo: "L'approccio generalista degli altri canali si addice poco al formato", fonte: "c11:21"}
+  - {testo: "Nel cap. 6 Emma non trova nulla di utile e non forza la mano", fonte: "c6:44"}
+  - {testo: "L'approccio generalista degli altri canali si addice poco al formato", fonte: "c6:44"}
 

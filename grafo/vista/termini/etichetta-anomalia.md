@@ -8,7 +8,7 @@ La classificazione che Tom usa per rimandare il caso zero nella pipeline invece 
 
 - Indica una complicazione tecnica insorta durante il servizio, non il guasto originale del cliente *(cap. 1 r. 97)*
 - Effetto atteso: secondo giro di diagnosi, che Tom spera di riprendere lui il giorno dopo *(cap. 1 r. 97)*
-- Effetto reale: riassegnazione a un altro tecnico per un reset diagnostico completo *(cap. 2 r. 33-37)*
+- Effetto reale: riassegnazione a un altro tecnico per un reset diagnostico completo *(cap. 2 r. 34-37)*
 
 ## Catena degli eventi
 

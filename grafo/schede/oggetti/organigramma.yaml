@@ -1,12 +1,12 @@
 id: organigramma
 nome: Organigramma e pagina aziendale di Tom
-capitoli: [12]
+capitoli: [7]
 sintesi: "Le fonti interne con cui Emma ricostruisce chi è Tom."
 caratteristiche:
-  - {testo: "Organigramma della Divisione Assistenza Tecnica: un solo Tom, dodici anni di servizio, stesso ruolo", fonte: "c12:31"}
-  - {testo: "Pagina di presentazione aziendale: due righe sul ruolo, link ai profili esterni; compilata anni prima e mai aggiornata", fonte: "c12:33"}
-  - {testo: "Da lì: LinkedIn, con un solo progetto personale e il link al sito", fonte: "c12:33"}
+  - {testo: "Organigramma della Divisione Assistenza Tecnica: un solo Tom, dodici anni di servizio, stesso ruolo", fonte: "c7:31"}
+  - {testo: "Pagina di presentazione aziendale: due righe sul ruolo, link ai profili esterni; compilata anni prima e mai aggiornata", fonte: "c7:33"}
+  - {testo: "Da lì: LinkedIn, con un solo progetto personale e il link al sito", fonte: "c7:33"}
 relazioni:
-  - {verso: tom, tipo: "descrive", fonte: "c12:31"}
-  - {verso: sito-del-giradischi, tipo: "rimanda a", fonte: "c12:33"}
+  - {verso: tom, tipo: "descrive", fonte: "c7:31"}
+  - {verso: sito-del-giradischi, tipo: "rimanda a", fonte: "c7:33"}
 

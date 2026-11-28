@@ -1,10 +1,10 @@
 id: digiuno-intermittente
 nome: Il digiuno intermittente di Tom
-capitoli: [14]
+capitoli: [8]
 sintesi: "Dai quarantuno anni Tom non mangia a mezzogiorno. Per lui la pausa pranzo è un'ora vuota."
 caratteristiche:
-  - {testo: "Cominciato per una scommessa con se stesso, poi abitudine, ormai «un fatto, come l'altezza o il gruppo sanguigno»", fonte: "c14:35"}
-  - {testo: "L'ora di pausa la riempie di solito con un manuale o con il niente", fonte: "c14:35"}
+  - {testo: "Cominciato per una scommessa con se stesso, poi abitudine, ormai «un fatto, come l'altezza o il gruppo sanguigno»", fonte: "c8:35"}
+  - {testo: "L'ora di pausa la riempie di solito con un manuale o con il niente", fonte: "c8:35"}
 relazioni:
-  - {verso: mensa, tipo: "lo tiene lontano dalla", fonte: "c14:35"}
+  - {verso: mensa, tipo: "lo tiene lontano dalla", fonte: "c8:35"}
 

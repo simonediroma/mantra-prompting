@@ -1,19 +1,13 @@
 1: {titolo: Primo contatto, file: chapters/01-primo-contatto.md, versione_analizzata: "3.6"}
-2: {titolo: Stallo burocratico, file: chapters/02-stallo-burocratico.md, versione_analizzata: "3.6"}
-3: {titolo: Secondo contatto, file: chapters/03-secondo-contatto.md, versione_analizzata: "3.9"}
-4: {titolo: La chiamata alla signora, file: chapters/04-la-chiamata-alla-signora.md, versione_analizzata: "3.6"}
-5: {titolo: "L'avvertimento", file: chapters/05-lavvertimento.md, versione_analizzata: "3.7"}
-6: {titolo: Il ricondizionamento, file: chapters/06-il-ricondizionamento.md, versione_analizzata: "4.6"}
-7: {titolo: La ragazza con sei dita, file: chapters/07-la-ragazza-con-sei-dita.md, versione_analizzata: "5.5"}
-8: {titolo: Il canale eTv, file: chapters/08-il-canale-etv.md, versione_analizzata: "4.4"}
-9: {titolo: internal_unknown, file: chapters/09-internal-unknown.md, versione_analizzata: "5.0"}
-10: {titolo: Il bluff, file: chapters/10-il-bluff.md, versione_analizzata: "5.1"}
-11: {titolo: La routine di Emma, file: chapters/11-la-routine-di-emma.md, versione_analizzata: "4.4"}
-12: {titolo: "Solo un tecnico?", file: chapters/12-solo-un-tecnico.md, versione_analizzata: "7.1"}
-13: {titolo: La correlazione, file: chapters/13-la-correlazione.md, versione_analizzata: "3.0"}
-14: {titolo: La fiducia di Tom, file: chapters/14-la-fiducia-di-tom.md, versione_analizzata: "3.0"}
-15: {titolo: "Le 08:00:01", file: chapters/15-le-0800-01.md, versione_analizzata: "3.0"}
-16: {titolo: "Le 23:34 di venerdì", file: chapters/16-le-2334-di-venerdi.md, versione_analizzata: "5.23"}
-17: {titolo: Il bivio, file: chapters/17-il-bivio.md, versione_analizzata: "1.18"}
-18: {titolo: La richiesta di meeting, file: chapters/18-la-richiesta-di-meeting.md, versione_analizzata: "5.5"}
-19: {titolo: Il meeting, file: chapters/19-il-meeting.md, versione_analizzata: "3.12"}
+2: {titolo: Secondo contatto, file: chapters/02-secondo-contatto.md, versione_analizzata: "3.6 (vecchio cap. 2) + 3.9 (vecchio cap. 3)"}
+3: {titolo: "L'avvertimento", file: chapters/03-lavvertimento.md, versione_analizzata: "3.6 (vecchio cap. 4) + 3.7 (vecchio cap. 5)"}
+4: {titolo: La ragazza con sei dita, file: chapters/04-la-ragazza-con-sei-dita.md, versione_analizzata: "4.6 (vecchio cap. 6) + 5.5 (vecchio cap. 7)"}
+5: {titolo: internal_unknown, file: chapters/05-internal-unknown.md, versione_analizzata: "4.4 (vecchio cap. 8) + 5.0 (vecchio cap. 9)"}
+6: {titolo: Il bluff, file: chapters/06-il-bluff.md, versione_analizzata: "5.1 (vecchio cap. 10) + 4.4 (vecchio cap. 11)"}
+7: {titolo: La correlazione, file: chapters/07-la-correlazione.md, versione_analizzata: "7.1 (vecchio cap. 12) + 3.0 (vecchio cap. 13)"}
+8: {titolo: La fiducia di Tom, file: chapters/08-la-fiducia-di-tom.md, versione_analizzata: "3.0"}
+9: {titolo: "Le 08:00:01", file: chapters/09-le-0800-01.md, versione_analizzata: "3.0"}
+10: {titolo: "Le 23:34 di venerdì", file: chapters/10-le-2334-di-venerdi.md, versione_analizzata: "5.23"}
+11: {titolo: Il bivio, file: chapters/11-il-bivio.md, versione_analizzata: "1.18"}
+12: {titolo: La richiesta di meeting, file: chapters/12-la-richiesta-di-meeting.md, versione_analizzata: "5.5"}
+13: {titolo: Il meeting, file: chapters/13-il-meeting.md, versione_analizzata: "3.12"}

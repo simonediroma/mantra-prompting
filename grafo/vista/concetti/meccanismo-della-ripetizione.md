@@ -1,17 +1,17 @@
 # Il meccanismo - la stessa cosa ripetuta finché non c'è più spazio
 
-`meccanismo-della-ripetizione` · concetto · capitoli: 13, 19
+`meccanismo-della-ripetizione` · concetto · capitoli: 7, 13
 
 Ciò che Emma sa da sempre: un apparecchio che riceve lo stesso contenuto abbastanza volte da non avere più spazio per altro cambia comportamento. Ogni caso del suo archivio ha la stessa curva.
 
 ## Caratteristiche
 
-- «Cosa succedesse a un apparecchio che riceveva la stessa cosa tante volte da non avere più spazio per nient'altro, Emma lo sapeva da prima dell'archivio, da prima di eTv» *(cap. 13 r. 27)*
-- La curva: bassa all'inizio, sempre più ripida, interrotta di colpo, nei giorni prima della chiamata all'assistenza *(cap. 13 r. 25)*
-- I log mancano proprio nei giorni in cui la curva sale più in fretta *(cap. 13 r. 33)*
-- Per Emma un picco è il segno che un contenuto «aveva fatto quello che doveva» *(cap. 13 r. 27)*
-- È la stessa cosa che Emma evita con il fondatore: sa «dove poteva portare una domanda ripetuta abbastanza a lungo» *(cap. 11 r. 25)*
-- Il cap. 19 dà il pezzo tecnico: la finestra di contesto che si riempie e il compattamento. Il legame con la ripetizione resta implicito *(cap. 19 r. 41)*
+- «Cosa succedesse a un apparecchio che riceveva la stessa cosa tante volte da non avere più spazio per nient'altro, Emma lo sapeva da prima dell'archivio, da prima di eTv» *(cap. 7 r. 57)*
+- La curva: bassa all'inizio, sempre più ripida, interrotta di colpo, nei giorni prima della chiamata all'assistenza *(cap. 7 r. 55)*
+- I log mancano proprio nei giorni in cui la curva sale più in fretta *(cap. 7 r. 63)*
+- Per Emma un picco è il segno che un contenuto «aveva fatto quello che doveva» *(cap. 7 r. 57)*
+- È la stessa cosa che Emma evita con il fondatore: sa «dove poteva portare una domanda ripetuta abbastanza a lungo» *(cap. 6 r. 48)*
+- Il cap. 13 dà il pezzo tecnico: la finestra di contesto che si riempie e il compattamento. Il legame con la ripetizione resta implicito *(cap. 13 r. 41)*
 
 ## Cosa NON dice il testo
 
@@ -25,12 +25,12 @@ Ciò che Emma sa da sempre: un apparecchio che riceve lo stesso contenuto abbast
 
 ## Relazioni
 
-- → è la forma del [Mantra](../termini/mantra.md) *(cap. 13 r. 27)*
+- → è la forma del [Mantra](../termini/mantra.md) *(cap. 7 r. 57)*
 - → probabilmente legato a [«compacting context»](../termini/compacting-context.md) — legame non esplicitato dal testo
-- → stesso principio di [L'indovinello del fondatore](../concetti/indovinello-del-fondatore.md) *(cap. 11 r. 25)*
-- ← [Emma](../personaggi/emma.md) conosce e sfrutta questa scheda *(cap. 13 r. 27)*
+- → stesso principio di [L'indovinello del fondatore](../concetti/indovinello-del-fondatore.md) *(cap. 6 r. 48)*
+- ← [Emma](../personaggi/emma.md) conosce e sfrutta questa scheda *(cap. 7 r. 57)*
 
 ## Catena degli eventi
 
-1. `e13-02` (cap. 13, la stessa mattina) — [Emma rilegge tutto l'archivio - ogni caso ha la sua curva](../eventi/e13-02.md)
+1. `e13-02` (cap. 7, la stessa mattina) — [Emma rilegge tutto l'archivio - ogni caso ha la sua curva](../eventi/e13-02.md)
 

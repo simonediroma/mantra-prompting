@@ -1,15 +1,15 @@
 # Il disco «Tango» dei Matia Bazar
 
-`disco-tango` · oggetto · capitoli: 7, 8
+`disco-tango` · oggetto · capitoli: 4, 5
 
 Il vinile che Tom mette per concentrarsi la sera in cui cerca il video.
 
 ## Caratteristiche
 
-- Non lo metteva da anni; parte con un «crr» di polvere *(cap. 7 r. 11, cap. 7 r. 15)*
-- Prima canzone: Vacanze romane *(cap. 7 r. 15)*
-- Terza traccia mentre Tom scorre il canale; il lato A finisce senza che se ne accorga («crr crr» a vuoto) *(cap. 8 r. 9, cap. 8 r. 21)*
-- Tom gira il disco e lascia partire «Il video sono io», poi spegne *(cap. 8 r. 21)*
+- Non lo metteva da anni; parte con un «crr» di polvere *(cap. 4 r. 44, cap. 4 r. 48)*
+- Prima canzone: Vacanze romane *(cap. 4 r. 48)*
+- Terza traccia mentre Tom scorre il canale; il lato A finisce senza che se ne accorga («crr crr» a vuoto) *(cap. 5 r. 10, cap. 5 r. 22)*
+- Tom gira il disco e lascia partire «Il video sono io», poi spegne *(cap. 5 r. 22)*
 
 ## Osservazioni di lettura (non errori)
 
@@ -17,11 +17,11 @@ Il vinile che Tom mette per concentrarsi la sera in cui cerca il video.
 
 ## Relazioni
 
-- → suonato su [Giradischi di Tom](../oggetti/giradischi-di-tom.md) *(cap. 7 r. 9)*
+- → suonato su [Giradischi di Tom](../oggetti/giradischi-di-tom.md) *(cap. 4 r. 42)*
 
 ## Catena degli eventi
 
-1. `e07-01` (cap. 7, la stessa sera del cap. 6) — [Tom mette «Tango» sul giradischi](../eventi/e07-01.md)
-1. `e08-01` (cap. 8, la stessa sera dei cap. 6-7) — [Tom scorre il canale eTv - sempre la stessa ragazza](../eventi/e08-01.md)
-1. `e08-03` (cap. 8, la stessa sera, dopo le undici) — [Tom rimanda a domani - con quale IA è stato generato il video](../eventi/e08-03.md)
+1. `e07-01` (cap. 4, la stessa sera del cap. 4) — [Tom mette «Tango» sul giradischi](../eventi/e07-01.md)
+1. `e08-01` (cap. 5, la stessa sera dei cap. 4) — [Tom scorre il canale eTv - sempre la stessa ragazza](../eventi/e08-01.md)
+1. `e08-03` (cap. 5, la stessa sera, dopo le undici) — [Tom rimanda a domani - con quale IA è stato generato il video](../eventi/e08-03.md)
 

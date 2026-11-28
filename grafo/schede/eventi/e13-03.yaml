@@ -1,6 +1,6 @@
 id: e13-03
 nome: La paura - il televisore come angelo della morte; il processo del mattino saltato
-capitolo: 13
+capitolo: 7
 ordine: 13.3
 quando: "la stessa mattina, fino alle dieci passate"
 dove: stanza-di-emma
@@ -8,6 +8,6 @@ dopo: [e13-02]
 coinvolti: [emma, angelo-della-morte, tv-secondo-contatto, signora-voss, articolo-commemorativo-voss, carrello-del-caffe, strumento-di-emma]
 sintesi: "Il televisore non era in casa quando la signora è morta, ma prima ci è rimasto per settimane. Nei giorni senza log potrebbe aver preparato il terreno. Per la prima volta i topic del giorno restano non scremati."
 fatti:
-  - {testo: "La foto e il ragionamento", fonte: "c13:31-33"}
-  - {testo: "Il carrello e l'ora", fonte: "c13:35"}
+  - {testo: "La foto e il ragionamento", fonte: "c7:61-33"}
+  - {testo: "Il carrello e l'ora", fonte: "c7:65"}
 

@@ -5,9 +5,9 @@
    "tipo": "personaggio",
    "nome": "Addetto del negozio",
    "capitoli": [
+    2,
     3,
-    4,
-    15
+    9
    ]
   },
   {
@@ -16,8 +16,8 @@
    "nome": "Audiofili scandinavi",
    "capitoli": [
     1,
-    7,
-    12
+    4,
+    7
    ]
   },
   {
@@ -25,7 +25,7 @@
    "tipo": "personaggio",
    "nome": "Il cameriere della Mela Morsicata",
    "capitoli": [
-    16
+    10
    ]
   },
   {
@@ -34,8 +34,8 @@
    "nome": "Cliente del televisore del primo contatto",
    "capitoli": [
     1,
-    6,
-    19
+    4,
+    13
    ]
   },
   {
@@ -43,7 +43,7 @@
    "tipo": "personaggio",
    "nome": "La cliente del frigorifero",
    "capitoli": [
-    11
+    6
    ]
   },
   {
@@ -51,16 +51,14 @@
    "tipo": "personaggio",
    "nome": "Emma",
    "capitoli": [
+    6,
+    7,
+    8,
+    9,
     10,
     11,
     12,
-    13,
-    14,
-    15,
-    16,
-    17,
-    18,
-    19
+    13
    ]
   },
   {
@@ -68,8 +66,7 @@
    "tipo": "personaggio",
    "nome": "Il fondatore",
    "capitoli": [
-    10,
-    11
+    6
    ]
   },
   {
@@ -77,7 +74,7 @@
    "tipo": "personaggio",
    "nome": "Fornitore di componenti (quello del quaderno)",
    "capitoli": [
-    3
+    2
    ]
   },
   {
@@ -85,7 +82,7 @@
    "tipo": "personaggio",
    "nome": "Fratello della signora Voss",
    "capitoli": [
-    6
+    4
    ]
   },
   {
@@ -93,7 +90,7 @@
    "tipo": "personaggio",
    "nome": "Helge Mandelbrot",
    "capitoli": [
-    16
+    10
    ]
   },
   {
@@ -101,7 +98,7 @@
    "tipo": "personaggio",
    "nome": "Mauro Vargiu (il trisavolo)",
    "capitoli": [
-    7
+    4
    ]
   },
   {
@@ -110,14 +107,13 @@
    "nome": "Pete",
    "capitoli": [
     2,
-    4,
-    5,
-    14,
-    15,
-    16,
-    17,
-    18,
-    19
+    3,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
    ]
   },
   {
@@ -125,12 +121,10 @@
    "tipo": "personaggio",
    "nome": "La ragazza dei video eTv",
    "capitoli": [
+    3,
     4,
     5,
-    7,
-    8,
-    9,
-    19
+    13
    ]
   },
   {
@@ -138,17 +132,14 @@
    "tipo": "personaggio",
    "nome": "Signora Voss",
    "capitoli": [
+    2,
     3,
     4,
-    5,
-    6,
     7,
+    8,
+    9,
     12,
-    13,
-    14,
-    15,
-    18,
-    19
+    13
    ]
   },
   {
@@ -176,13 +167,7 @@
     10,
     11,
     12,
-    13,
-    14,
-    15,
-    16,
-    17,
-    18,
-    19
+    13
    ]
   },
   {
@@ -190,7 +175,7 @@
    "tipo": "personaggio",
    "nome": "«Tommy»",
    "capitoli": [
-    16
+    10
    ]
   },
   {
@@ -208,8 +193,7 @@
    "capitoli": [
     1,
     2,
-    3,
-    11
+    6
    ]
   },
   {
@@ -217,11 +201,11 @@
    "tipo": "organizzazione",
    "nome": "Elab",
    "capitoli": [
-    9,
-    10,
-    14,
-    18,
-    19
+    5,
+    6,
+    8,
+    12,
+    13
    ]
   },
   {
@@ -229,8 +213,8 @@
    "tipo": "organizzazione",
    "nome": "Gli ispettori interni",
    "capitoli": [
-    17,
-    18
+    11,
+    12
    ]
   },
   {
@@ -241,12 +225,11 @@
     1,
     2,
     3,
-    4,
-    9,
+    5,
+    6,
     10,
-    16,
-    17,
-    19
+    11,
+    13
    ]
   },
   {
@@ -260,11 +243,11 @@
   {
    "id": "apparecchi-ordinari",
    "tipo": "oggetto",
-   "nome": "Gli apparecchi ordinari del cap. 14",
+   "nome": "Gli apparecchi ordinari del cap. 8",
    "capitoli": [
-    14,
-    16,
-    18
+    8,
+    10,
+    12
    ]
   },
   {
@@ -272,8 +255,8 @@
    "tipo": "oggetto",
    "nome": "L'appuntamento «Doppia» di Pete",
    "capitoli": [
-    18,
-    19
+    12,
+    13
    ]
   },
   {
@@ -281,8 +264,8 @@
    "tipo": "oggetto",
    "nome": "Archivio interno di catalogazione degli artefatti",
    "capitoli": [
-    9,
-    10
+    5,
+    6
    ]
   },
   {
@@ -290,9 +273,8 @@
    "tipo": "oggetto",
    "nome": "L'archivio delle anomalie di Emma",
    "capitoli": [
-    11,
-    12,
-    13
+    6,
+    7
    ]
   },
   {
@@ -300,8 +282,7 @@
    "tipo": "oggetto",
    "nome": "L'articolo commemorativo sulla signora Voss",
    "capitoli": [
-    12,
-    13
+    7
    ]
   },
   {
@@ -309,7 +290,7 @@
    "tipo": "oggetto",
    "nome": "L'assistente IA di Tom",
    "capitoli": [
-    7
+    4
    ]
   },
   {
@@ -317,8 +298,8 @@
    "tipo": "oggetto",
    "nome": "L'avatar e lo sfondo di Emma",
    "capitoli": [
-    18,
-    19
+    12,
+    13
    ]
   },
   {
@@ -326,7 +307,7 @@
    "tipo": "oggetto",
    "nome": "La bilancia che pesa fantasmi",
    "capitoli": [
-    18
+    12
    ]
   },
   {
@@ -334,14 +315,11 @@
    "tipo": "oggetto",
    "nome": "Il canale eTv",
    "capitoli": [
+    4,
+    5,
+    6,
     7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13,
-    14
+    8
    ]
   },
   {
@@ -349,8 +327,8 @@
    "tipo": "oggetto",
    "nome": "Il carrello del caffè delle dieci",
    "capitoli": [
-    13,
-    18
+    7,
+    12
    ]
   },
   {
@@ -358,7 +336,7 @@
    "tipo": "oggetto",
    "nome": "Carrello del ricondizionamento",
    "capitoli": [
-    6
+    4
    ]
   },
   {
@@ -366,7 +344,7 @@
    "tipo": "oggetto",
    "nome": "Carrello delle pulizie",
    "capitoli": [
-    10
+    6
    ]
   },
   {
@@ -374,7 +352,7 @@
    "tipo": "oggetto",
    "nome": "I cinque cartelli di Tom",
    "capitoli": [
-    19
+    13
    ]
   },
   {
@@ -390,10 +368,8 @@
    "tipo": "oggetto",
    "nome": "Cellulare di Tom",
    "capitoli": [
-    4,
-    5,
-    6,
-    7
+    3,
+    4
    ]
   },
   {
@@ -401,9 +377,8 @@
    "tipo": "oggetto",
    "nome": "Ciao Darwin (programma televisivo)",
    "capitoli": [
-    10,
-    11,
-    17
+    6,
+    11
    ]
   },
   {
@@ -411,10 +386,9 @@
    "tipo": "oggetto",
    "nome": "Computer di Tom (a casa)",
    "capitoli": [
-    7,
-    8,
-    9,
-    17
+    4,
+    5,
+    11
    ]
   },
   {
@@ -423,7 +397,7 @@
    "nome": "Comunicazione formale di scostamento",
    "capitoli": [
     2,
-    17
+    11
    ]
   },
   {
@@ -431,8 +405,8 @@
    "tipo": "oggetto",
    "nome": "Il disco «Tango» dei Matia Bazar",
    "capitoli": [
-    7,
-    8
+    4,
+    5
    ]
   },
   {
@@ -440,7 +414,7 @@
    "tipo": "oggetto",
    "nome": "eBlog",
    "capitoli": [
-    11
+    6
    ]
   },
   {
@@ -448,7 +422,7 @@
    "tipo": "oggetto",
    "nome": "eDj (profilo Mixcloud)",
    "capitoli": [
-    11
+    6
    ]
   },
   {
@@ -456,7 +430,7 @@
    "tipo": "oggetto",
    "nome": "eStories (podcast)",
    "capitoli": [
-    11
+    6
    ]
   },
   {
@@ -464,13 +438,13 @@
    "tipo": "oggetto",
    "nome": "eWatch",
    "capitoli": [
-    3,
-    6,
-    12,
-    14,
-    15,
-    17,
-    18
+    2,
+    4,
+    7,
+    8,
+    9,
+    11,
+    12
    ]
   },
   {
@@ -478,9 +452,9 @@
    "tipo": "oggetto",
    "nome": "Foglio con l'avvertimento decifrato",
    "capitoli": [
-    5,
-    7,
-    18
+    3,
+    4,
+    12
    ]
   },
   {
@@ -497,8 +471,8 @@
    "tipo": "oggetto",
    "nome": "Il frigorifero che non sale sopra i cinque gradi",
    "capitoli": [
-    11,
-    13
+    6,
+    7
    ]
   },
   {
@@ -507,9 +481,9 @@
    "nome": "Giradischi di Tom",
    "capitoli": [
     1,
-    7,
-    8,
-    12
+    4,
+    5,
+    7
    ]
   },
   {
@@ -517,11 +491,10 @@
    "tipo": "oggetto",
    "nome": "elab@meridian.com",
    "capitoli": [
-    9,
-    10,
-    11,
-    14,
-    16
+    5,
+    6,
+    8,
+    10
    ]
   },
   {
@@ -529,7 +502,7 @@
    "tipo": "oggetto",
    "nome": "L'invito di Emma (oggi, 15:00)",
    "capitoli": [
-    18
+    12
    ]
   },
   {
@@ -537,8 +510,8 @@
    "tipo": "oggetto",
    "nome": "Il LED del faretto da giardino (la contromossa di Tom)",
    "capitoli": [
-    18,
-    19
+    12,
+    13
    ]
   },
   {
@@ -547,8 +520,8 @@
    "nome": "LED di accensione",
    "capitoli": [
     1,
-    3,
-    5
+    2,
+    3
    ]
   },
   {
@@ -556,10 +529,9 @@
    "tipo": "oggetto",
    "nome": "Lista dei dispositivi in assistenza",
    "capitoli": [
-    11,
-    12,
-    13,
-    16
+    6,
+    7,
+    10
    ]
   },
   {
@@ -576,8 +548,8 @@
    "tipo": "oggetto",
    "nome": "Log di sistema del secondo televisore",
    "capitoli": [
-    3,
-    19
+    2,
+    13
    ]
   },
   {
@@ -585,11 +557,10 @@
    "tipo": "oggetto",
    "nome": "La prima mail di Tom a Elab (il bluff)",
    "capitoli": [
-    10,
-    12,
-    13,
-    17,
-    18
+    6,
+    7,
+    11,
+    12
    ]
   },
   {
@@ -597,9 +568,9 @@
    "tipo": "oggetto",
    "nome": "La mail delle 23:34 di venerdì",
    "capitoli": [
-    16,
-    17,
-    18
+    10,
+    11,
+    12
    ]
   },
   {
@@ -607,9 +578,9 @@
    "tipo": "oggetto",
    "nome": "La seconda mail di Emma (le scuse)",
    "capitoli": [
-    13,
-    14,
-    16
+    7,
+    8,
+    10
    ]
   },
   {
@@ -618,10 +589,9 @@
    "nome": "Nastro",
    "capitoli": [
     2,
-    3,
-    14,
-    15,
-    19
+    8,
+    9,
+    13
    ]
   },
   {
@@ -629,8 +599,8 @@
    "tipo": "oggetto",
    "nome": "La newsletter di Benessere Meridian (modalità presenza)",
    "capitoli": [
-    16,
-    19
+    10,
+    13
    ]
   },
   {
@@ -638,7 +608,7 @@
    "tipo": "oggetto",
    "nome": "Organigramma e pagina aziendale di Tom",
    "capitoli": [
-    12
+    7
    ]
   },
   {
@@ -646,8 +616,7 @@
    "tipo": "oggetto",
    "nome": "Il pannello di eTv",
    "capitoli": [
-    12,
-    13
+    7
    ]
   },
   {
@@ -655,7 +624,7 @@
    "tipo": "oggetto",
    "nome": "La pipeline di produzione dei contenuti",
    "capitoli": [
-    11
+    6
    ]
   },
   {
@@ -663,7 +632,7 @@
    "tipo": "oggetto",
    "nome": "La pipeline di sorveglianza dei media",
    "capitoli": [
-    12
+    7
    ]
   },
   {
@@ -679,10 +648,9 @@
    "tipo": "oggetto",
    "nome": "Post del fratello (con la foto della signora Voss)",
    "capitoli": [
-    6,
+    4,
     7,
-    12,
-    15
+    9
    ]
   },
   {
@@ -693,10 +661,8 @@
     2,
     3,
     4,
-    5,
-    6,
-    14,
-    15
+    8,
+    9
    ]
   },
   {
@@ -704,7 +670,7 @@
    "tipo": "oggetto",
    "nome": "Il raccoglitore del fondatore",
    "capitoli": [
-    11
+    6
    ]
   },
   {
@@ -713,10 +679,10 @@
    "nome": "Registro interventi",
    "capitoli": [
     2,
-    6,
-    13,
-    14,
-    16
+    4,
+    7,
+    8,
+    10
    ]
   },
   {
@@ -724,7 +690,7 @@
    "tipo": "oggetto",
    "nome": "La richiesta di meeting di Tom (8:26)",
    "capitoli": [
-    18
+    12
    ]
   },
   {
@@ -732,7 +698,7 @@
    "tipo": "oggetto",
    "nome": "Il riepilogo di mezzanotte",
    "capitoli": [
-    17
+    11
    ]
   },
   {
@@ -740,7 +706,7 @@
    "tipo": "oggetto",
    "nome": "I rilevatori pubblici di IA (Hive Moderation, Undetectable AI, ZeroGPT)",
    "capitoli": [
-    9
+    5
    ]
   },
   {
@@ -748,11 +714,9 @@
    "tipo": "oggetto",
    "nome": "La risposta di Emma (16:59)",
    "capitoli": [
-    10,
-    11,
-    12,
-    13,
-    14
+    6,
+    7,
+    8
    ]
   },
   {
@@ -760,10 +724,10 @@
    "tipo": "oggetto",
    "nome": "La risposta di Tom a Emma (solo fatti)",
    "capitoli": [
-    14,
-    15,
-    16,
-    18
+    8,
+    9,
+    10,
+    12
    ]
   },
   {
@@ -771,7 +735,7 @@
    "tipo": "oggetto",
    "nome": "I sette scatti di Pete",
    "capitoli": [
-    19
+    13
    ]
   },
   {
@@ -779,9 +743,9 @@
    "tipo": "oggetto",
    "nome": "Scheda cliente del secondo televisore",
    "capitoli": [
+    2,
     3,
-    4,
-    15
+    9
    ]
   },
   {
@@ -789,7 +753,7 @@
    "tipo": "oggetto",
    "nome": "Il sito e il forum del progetto del giradischi",
    "capitoli": [
-    12
+    7
    ]
   },
   {
@@ -797,8 +761,7 @@
    "tipo": "oggetto",
    "nome": "Lo strumento di analisi dei trend di Emma",
    "capitoli": [
-    10,
-    11
+    6
    ]
   },
   {
@@ -806,9 +769,8 @@
    "tipo": "oggetto",
    "nome": "Tappetino da yoga della signora Voss",
    "capitoli": [
-    5,
-    12,
-    13
+    3,
+    7
    ]
   },
   {
@@ -816,8 +778,8 @@
    "tipo": "oggetto",
    "nome": "La telecamera di sorveglianza e il suo pannello",
    "capitoli": [
-    18,
-    19
+    12,
+    13
    ]
   },
   {
@@ -826,9 +788,9 @@
    "nome": "Terminale del turno",
    "capitoli": [
     2,
-    14,
-    15,
-    18
+    8,
+    9,
+    12
    ]
   },
   {
@@ -836,8 +798,8 @@
    "tipo": "oggetto",
    "nome": "La mail delle 08:00:01",
    "capitoli": [
-    15,
-    16
+    9,
+    10
    ]
   },
   {
@@ -845,7 +807,7 @@
    "tipo": "oggetto",
    "nome": "Transcript del parlato del video di yoga",
    "capitoli": [
-    9
+    5
    ]
   },
   {
@@ -853,7 +815,7 @@
    "tipo": "oggetto",
    "nome": "La trascrizione del meeting",
    "capitoli": [
-    19
+    13
    ]
   },
   {
@@ -861,7 +823,7 @@
    "tipo": "oggetto",
    "nome": "Il tritatutto con la ciotola rigata",
    "capitoli": [
-    15
+    9
    ]
   },
   {
@@ -871,9 +833,8 @@
    "capitoli": [
     1,
     2,
-    3,
-    6,
-    19
+    4,
+    13
    ]
   },
   {
@@ -881,16 +842,14 @@
    "tipo": "oggetto",
    "nome": "Televisore del secondo contatto",
    "capitoli": [
+    2,
     3,
     4,
-    5,
-    6,
-    12,
-    13,
-    14,
-    15,
-    16,
-    19
+    7,
+    8,
+    9,
+    10,
+    13
    ]
   },
   {
@@ -898,11 +857,10 @@
    "tipo": "oggetto",
    "nome": "Il video girato dalla signora Voss",
    "capitoli": [
+    3,
     4,
-    5,
-    6,
-    14,
-    19
+    8,
+    13
    ]
   },
   {
@@ -910,14 +868,11 @@
    "tipo": "oggetto",
    "nome": "Il video di yoga («Yoga fit: diventa bella come me in 15 minuti al giorno»)",
    "capitoli": [
+    3,
     4,
     5,
-    6,
     7,
-    8,
-    9,
-    13,
-    19
+    13
    ]
   },
   {
@@ -925,9 +880,8 @@
    "tipo": "luogo",
    "nome": "Casa della signora Voss",
    "capitoli": [
-    4,
-    5,
-    6
+    3,
+    4
    ]
   },
   {
@@ -935,7 +889,7 @@
    "tipo": "luogo",
    "nome": "Casa di Pete",
    "capitoli": [
-    17
+    11
    ]
   },
   {
@@ -944,14 +898,11 @@
    "nome": "Casa di Tom",
    "capitoli": [
     1,
+    2,
     3,
     4,
     5,
-    6,
-    7,
-    8,
-    9,
-    17
+    11
    ]
   },
   {
@@ -959,7 +910,7 @@
    "tipo": "luogo",
    "nome": "La Mela Morsicata",
    "capitoli": [
-    16
+    10
    ]
   },
   {
@@ -969,13 +920,12 @@
    "capitoli": [
     1,
     2,
-    3,
-    6,
+    4,
+    5,
+    8,
     9,
-    14,
-    15,
-    18,
-    19
+    12,
+    13
    ]
   },
   {
@@ -983,8 +933,8 @@
    "tipo": "luogo",
    "nome": "La mensa",
    "capitoli": [
-    14,
-    19
+    8,
+    13
    ]
   },
   {
@@ -992,8 +942,8 @@
    "tipo": "luogo",
    "nome": "Negozio (punto di consegna)",
    "capitoli": [
-    3,
-    4
+    2,
+    3
    ]
   },
   {
@@ -1001,8 +951,8 @@
    "tipo": "luogo",
    "nome": "La postazione di Pete (open space dei supervisori)",
    "capitoli": [
-    18,
-    19
+    12,
+    13
    ]
   },
   {
@@ -1013,9 +963,8 @@
     1,
     2,
     3,
-    5,
-    14,
-    15
+    8,
+    9
    ]
   },
   {
@@ -1023,11 +972,10 @@
    "tipo": "luogo",
    "nome": "La stanza di Emma (ex laboratorio Elab)",
    "capitoli": [
+    6,
+    7,
     10,
-    11,
-    13,
-    16,
-    19
+    13
    ]
   },
   {
@@ -1035,10 +983,9 @@
    "tipo": "concetto",
    "nome": "I quindici minuti di anticipo",
    "capitoli": [
-    4,
+    3,
     5,
-    9,
-    15
+    9
    ]
   },
   {
@@ -1046,8 +993,8 @@
    "tipo": "concetto",
    "nome": "Calendario ricostruito (giorni della settimana)",
    "capitoli": [
-    3,
-    16
+    2,
+    10
    ]
   },
   {
@@ -1056,9 +1003,8 @@
    "nome": "Limite di 14 minuti per ciclo diagnostico",
    "capitoli": [
     2,
-    3,
-    14,
-    15
+    8,
+    9
    ]
   },
   {
@@ -1067,8 +1013,8 @@
    "nome": "Codice Morse",
    "capitoli": [
     1,
-    3,
-    5
+    2,
+    3
    ]
   },
   {
@@ -1076,9 +1022,8 @@
    "tipo": "concetto",
    "nome": "La copertura del «controllo qualità»",
    "capitoli": [
-    4,
-    5,
-    6
+    3,
+    4
    ]
   },
   {
@@ -1086,7 +1031,7 @@
    "tipo": "concetto",
    "nome": "Il digiuno intermittente di Tom",
    "capitoli": [
-    14
+    8
    ]
   },
   {
@@ -1094,8 +1039,8 @@
    "tipo": "concetto",
    "nome": "Il bivio",
    "capitoli": [
-    17,
-    19
+    11,
+    13
    ]
   },
   {
@@ -1103,8 +1048,7 @@
    "tipo": "concetto",
    "nome": "L'indovinello del fondatore",
    "capitoli": [
-    10,
-    11
+    6
    ]
   },
   {
@@ -1112,7 +1056,7 @@
    "tipo": "concetto",
    "nome": "Perché il LED - l'ipotesi del circuito di standby",
    "capitoli": [
-    5
+    3
    ]
   },
   {
@@ -1120,7 +1064,7 @@
    "tipo": "concetto",
    "nome": "Come il televisore sapeva del cuore - l'ipotesi dell'eWatch",
    "capitoli": [
-    15
+    9
    ]
   },
   {
@@ -1129,9 +1073,8 @@
    "nome": "Il 47 (minuti trattenuti, secondi di margine)",
    "capitoli": [
     2,
-    3,
-    14,
-    15
+    8,
+    9
    ]
   },
   {
@@ -1139,8 +1082,8 @@
    "tipo": "concetto",
    "nome": "Il meccanismo - la stessa cosa ripetuta finché non c'è più spazio",
    "capitoli": [
-    13,
-    19
+    7,
+    13
    ]
   },
   {
@@ -1148,8 +1091,8 @@
    "tipo": "concetto",
    "nome": "La porta accostata",
    "capitoli": [
-    15,
-    17
+    9,
+    11
    ]
   },
   {
@@ -1158,8 +1101,7 @@
    "nome": "Procedura standard",
    "capitoli": [
     1,
-    2,
-    3
+    2
    ]
   },
   {
@@ -1167,12 +1109,12 @@
    "tipo": "concetto",
    "nome": "Le regole (scritte e non) su posta e pausa",
    "capitoli": [
-    13,
-    14,
-    15,
-    16,
-    17,
-    18
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
    ]
   },
   {
@@ -1183,8 +1125,7 @@
     1,
     2,
     3,
-    4,
-    14
+    8
    ]
   },
   {
@@ -1192,7 +1133,7 @@
    "tipo": "concetto",
    "nome": "Il sofisma della sarda salata",
    "capitoli": [
-    16
+    10
    ]
   },
   {
@@ -1200,7 +1141,7 @@
    "tipo": "concetto",
    "nome": "Soglia dei cinque minuti di ritardo",
    "capitoli": [
-    5
+    3
    ]
   },
   {
@@ -1208,8 +1149,8 @@
    "tipo": "concetto",
    "nome": "Trascrizione automatica obbligatoria",
    "capitoli": [
-    18,
-    19
+    12,
+    13
    ]
   },
   {
@@ -1217,7 +1158,7 @@
    "tipo": "concetto",
    "nome": "L'ultima ora di turno",
    "capitoli": [
-    9
+    5
    ]
   },
   {
@@ -1225,7 +1166,7 @@
    "tipo": "termine",
    "nome": "«Angelo della morte»",
    "capitoli": [
-    13
+    7
    ]
   },
   {
@@ -1234,7 +1175,7 @@
    "nome": "«Primo contatto» / «caso zero»",
    "capitoli": [
     1,
-    3
+    2
    ]
   },
   {
@@ -1243,7 +1184,7 @@
    "nome": "«compacting context»",
    "capitoli": [
     1,
-    19
+    13
    ]
   },
   {
@@ -1260,8 +1201,7 @@
    "nome": "Turni e fattore turno",
    "capitoli": [
     2,
-    3,
-    14
+    8
    ]
   },
   {
@@ -1271,9 +1211,8 @@
    "capitoli": [
     1,
     2,
-    3,
-    6,
-    11
+    4,
+    6
    ]
   },
   {
@@ -1281,7 +1220,7 @@
    "tipo": "termine",
    "nome": "internal_unknown",
    "capitoli": [
-    9
+    5
    ]
   },
   {
@@ -1289,8 +1228,8 @@
    "tipo": "termine",
    "nome": "Mantra",
    "capitoli": [
-    6,
-    11
+    4,
+    6
    ]
   },
   {
@@ -1307,9 +1246,9 @@
    "tipo": "termine",
    "nome": "Modalità presenza",
    "capitoli": [
-    16,
-    18,
-    19
+    10,
+    12,
+    13
    ]
   },
   {
@@ -1317,7 +1256,7 @@
    "tipo": "termine",
    "nome": "«Origine non determinabile»",
    "capitoli": [
-    9
+    5
    ]
   },
   {
@@ -1325,8 +1264,8 @@
    "tipo": "termine",
    "nome": "Ricondizionamento (giacenza, rimborso, scorciatoia)",
    "capitoli": [
-    6,
-    13
+    4,
+    7
    ]
   },
   {
@@ -1342,9 +1281,9 @@
    "tipo": "termine",
    "nome": "Smutandata",
    "capitoli": [
-    17,
-    18,
-    19
+    11,
+    12,
+    13
    ]
   },
   {
@@ -1352,9 +1291,9 @@
    "tipo": "termine",
    "nome": "Tabella di Conversione (di Pete)",
    "capitoli": [
-    17,
-    18,
-    19
+    11,
+    12,
+    13
    ]
   },
   {
@@ -1363,8 +1302,8 @@
    "nome": "Verifica di conformità",
    "capitoli": [
     1,
-    3,
-    15
+    2,
+    9
    ]
   },
   {
@@ -1372,7 +1311,7 @@
    "tipo": "termine",
    "nome": "«Yoga fit»",
    "capitoli": [
-    7
+    4
    ]
   },
   {
@@ -1388,7 +1327,7 @@
    "tipo": "evento",
    "nome": "Antefatto Voss - lo yoga, il televisore che si rifiuta, il video, il negozio",
    "capitoli": [
-    4
+    3
    ]
   },
   {
@@ -1468,7 +1407,7 @@
    "tipo": "evento",
    "nome": "Tre mesi di efficienza perfetta e di quaderno",
    "capitoli": [
-    3
+    2
    ]
   },
   {
@@ -1476,7 +1415,7 @@
    "tipo": "evento",
    "nome": "Arriva il secondo televisore",
    "capitoli": [
-    3
+    2
    ]
   },
   {
@@ -1484,7 +1423,7 @@
    "tipo": "evento",
    "nome": "Procedura in 7:12 e apertura del log del secondo televisore",
    "capitoli": [
-    3
+    2
    ]
   },
   {
@@ -1492,7 +1431,7 @@
    "tipo": "evento",
    "nome": "«Ti senti solo?» → NO SONO QUI CON TE",
    "capitoli": [
-    3
+    2
    ]
   },
   {
@@ -1500,7 +1439,7 @@
    "tipo": "evento",
    "nome": "Tom resetta il secondo televisore",
    "capitoli": [
-    3
+    2
    ]
   },
   {
@@ -1508,7 +1447,7 @@
    "tipo": "evento",
    "nome": "La quinta voce - «ce n'è più di uno.»",
    "capitoli": [
-    3
+    2
    ]
   },
   {
@@ -1516,7 +1455,7 @@
    "tipo": "evento",
    "nome": "Tom prova la scusa per la telefonata e rinuncia",
    "capitoli": [
-    4
+    3
    ]
   },
   {
@@ -1524,7 +1463,7 @@
    "tipo": "evento",
    "nome": "Tom chiama la signora Voss fingendosi il controllo qualità",
    "capitoli": [
-    4
+    3
    ]
   },
   {
@@ -1532,7 +1471,7 @@
    "tipo": "evento",
    "nome": "La signora racconta - «proprio non voleva»",
    "capitoli": [
-    4
+    3
    ]
   },
   {
@@ -1540,7 +1479,7 @@
    "tipo": "evento",
    "nome": "«Ho un video, sa?» - la signora lo manderà su WhatsApp",
    "capitoli": [
-    4
+    3
    ]
   },
   {
@@ -1548,7 +1487,7 @@
    "tipo": "evento",
    "nome": "Tom chiude, si giudica un principiante e corre all'autobus",
    "capitoli": [
-    4
+    3
    ]
   },
   {
@@ -1556,7 +1495,7 @@
    "tipo": "evento",
    "nome": "Tom arriva con due minuti di ritardo",
    "capitoli": [
-    5
+    3
    ]
   },
   {
@@ -1564,7 +1503,7 @@
    "tipo": "evento",
    "nome": "Un turno con la testa altrove - il video resta chiuso",
    "capitoli": [
-    5
+    3
    ]
   },
   {
@@ -1572,7 +1511,7 @@
    "tipo": "evento",
    "nome": "Tom decifra il video - STAI ESAGERANDO CON LO YOGA…",
    "capitoli": [
-    5
+    3
    ]
   },
   {
@@ -1580,7 +1519,7 @@
    "tipo": "evento",
    "nome": "Perché il Morse; Tom decide di richiamare al mattino e annota il quaderno",
    "capitoli": [
-    5
+    3
    ]
   },
   {
@@ -1588,7 +1527,7 @@
    "tipo": "evento",
    "nome": "La signora Voss non risponde",
    "capitoli": [
-    5
+    3
    ]
   },
   {
@@ -1596,7 +1535,7 @@
    "tipo": "evento",
    "nome": "Il televisore Voss torna sul banco di Tom per il ricondizionamento",
    "capitoli": [
-    6
+    4
    ]
   },
   {
@@ -1604,7 +1543,7 @@
    "tipo": "evento",
    "nome": "Tom legge nel registro il rifiuto e il decesso",
    "capitoli": [
-    6
+    4
    ]
   },
   {
@@ -1612,7 +1551,7 @@
    "tipo": "evento",
    "nome": "Tom rinuncia a interrogare il televisore e lo ricondiziona",
    "capitoli": [
-    6
+    4
    ]
   },
   {
@@ -1620,7 +1559,7 @@
    "tipo": "evento",
    "nome": "Tom trova il post del fratello - il cuore, durante lo yoga",
    "capitoli": [
-    6
+    4
    ]
   },
   {
@@ -1628,7 +1567,7 @@
    "tipo": "evento",
    "nome": "Tom decide di cercare il video di yoga",
    "capitoli": [
-    6
+    4
    ]
   },
   {
@@ -1636,7 +1575,7 @@
    "tipo": "evento",
    "nome": "Tom richiama la signora per settimane, senza risposta",
    "capitoli": [
-    6
+    4
    ]
   },
   {
@@ -1644,7 +1583,7 @@
    "tipo": "evento",
    "nome": "L'assistenza ricontatta la signora Voss - «non lo voglio più in casa»",
    "capitoli": [
-    6
+    4
    ]
   },
   {
@@ -1652,7 +1591,7 @@
    "tipo": "evento",
    "nome": "La signora Voss muore facendo yoga",
    "capitoli": [
-    6
+    4
    ]
   },
   {
@@ -1660,7 +1599,7 @@
    "tipo": "evento",
    "nome": "Tom mette «Tango» sul giradischi",
    "capitoli": [
-    7
+    4
    ]
   },
   {
@@ -1668,7 +1607,7 @@
    "tipo": "evento",
    "nome": "Tom filtra i risultati e fa ordinare i video all'assistente IA",
    "capitoli": [
-    7
+    4
    ]
   },
   {
@@ -1676,7 +1615,7 @@
    "tipo": "evento",
    "nome": "Tom individua il video - «bella», velocità doppia",
    "capitoli": [
-    7
+    4
    ]
   },
   {
@@ -1684,7 +1623,7 @@
    "tipo": "evento",
    "nome": "Sei dita per due fotogrammi - il video è generato",
    "capitoli": [
-    7
+    4
    ]
   },
   {
@@ -1692,7 +1631,7 @@
    "tipo": "evento",
    "nome": "Tom clicca sul nome del canale - eTv",
    "capitoli": [
-    7
+    4
    ]
   },
   {
@@ -1700,7 +1639,7 @@
    "tipo": "evento",
    "nome": "Tom scorre il canale eTv - sempre la stessa ragazza",
    "capitoli": [
-    8
+    5
    ]
   },
   {
@@ -1708,7 +1647,7 @@
    "tipo": "evento",
    "nome": "Tom nota cosa manca - identità, iscritti, ritmo",
    "capitoli": [
-    8
+    5
    ]
   },
   {
@@ -1716,7 +1655,7 @@
    "tipo": "evento",
    "nome": "Tom rimanda a domani - con quale IA è stato generato il video",
    "capitoli": [
-    8
+    5
    ]
   },
   {
@@ -1724,7 +1663,7 @@
    "tipo": "evento",
    "nome": "Hive dà il video per reale",
    "capitoli": [
-    9
+    5
    ]
   },
   {
@@ -1732,7 +1671,7 @@
    "tipo": "evento",
    "nome": "Tom trascrive il parlato - due rilevatori su tre lo danno per generato",
    "capitoli": [
-    9
+    5
    ]
   },
   {
@@ -1740,7 +1679,7 @@
    "tipo": "evento",
    "nome": "Tom cerca il testo nell'archivio interno - corrispondenza trovata",
    "capitoli": [
-    9
+    5
    ]
   },
   {
@@ -1748,7 +1687,7 @@
    "tipo": "evento",
    "nome": "Tom riconosce il nome Elab",
    "capitoli": [
-    9
+    5
    ]
   },
   {
@@ -1756,7 +1695,7 @@
    "tipo": "evento",
    "nome": "La routine del mattino di Emma - il falso trend del sifone",
    "capitoli": [
-    10
+    6
    ]
   },
   {
@@ -1764,7 +1703,7 @@
    "tipo": "evento",
    "nome": "Emma legge la mail di Tom e capisce che mente",
    "capitoli": [
-    10
+    6
    ]
   },
   {
@@ -1772,7 +1711,7 @@
    "tipo": "evento",
    "nome": "Il tono di Emma si raffredda; risponde alle 16:59",
    "capitoli": [
-    10
+    6
    ]
   },
   {
@@ -1780,7 +1719,7 @@
    "tipo": "evento",
    "nome": "Tom scrive a elab@meridian.com",
    "capitoli": [
-    10
+    6
    ]
   },
   {
@@ -1788,7 +1727,7 @@
    "tipo": "evento",
    "nome": "Emma controlla la casella - Tom non ha risposto",
    "capitoli": [
-    11
+    6
    ]
   },
   {
@@ -1796,7 +1735,7 @@
    "tipo": "evento",
    "nome": "Emma produce tre contenuti - eTv, eBlog, eDj",
    "capitoli": [
-    11
+    6
    ]
   },
   {
@@ -1804,7 +1743,7 @@
    "tipo": "evento",
    "nome": "Secondo controllo prima di pranzo - niente",
    "capitoli": [
-    11
+    6
    ]
   },
   {
@@ -1812,7 +1751,7 @@
    "tipo": "evento",
    "nome": "La visita del fondatore - l'indovinello, il foglio stampato",
    "capitoli": [
-    11
+    6
    ]
   },
   {
@@ -1820,7 +1759,7 @@
    "tipo": "evento",
    "nome": "Emma aggiorna l'archivio delle anomalie - il frigorifero, gli smoothie",
    "capitoli": [
-    11
+    6
    ]
   },
   {
@@ -1828,7 +1767,7 @@
    "tipo": "evento",
    "nome": "Alle diciassette Emma chiude l'inbox, vuota",
    "capitoli": [
-    11
+    6
    ]
   },
   {
@@ -1836,7 +1775,7 @@
    "tipo": "evento",
    "nome": "Antefatto - il frigorifero che si rifiuta",
    "capitoli": [
-    11
+    6
    ]
   },
   {
@@ -1844,7 +1783,7 @@
    "tipo": "evento",
    "nome": "La pipeline media intercetta l'articolo - Emma riconosce il nome Voss",
    "capitoli": [
-    12
+    7
    ]
   },
   {
@@ -1852,7 +1791,7 @@
    "tipo": "evento",
    "nome": "Emma scopre che il tecnico del televisore Voss era Tom",
    "capitoli": [
-    12
+    7
    ]
   },
   {
@@ -1860,7 +1799,7 @@
    "tipo": "evento",
    "nome": "Due ipotesi - un investigatore con la casella di Tom, o Tom che indaga",
    "capitoli": [
-    12
+    7
    ]
   },
   {
@@ -1868,7 +1807,7 @@
    "tipo": "evento",
    "nome": "Emma ricostruisce chi è Tom - organigramma, LinkedIn, forum",
    "capitoli": [
-    12
+    7
    ]
   },
   {
@@ -1876,7 +1815,7 @@
    "tipo": "evento",
    "nome": "Emma decide di scoprire chi c'è dietro la mail e apre il pannello di eTv",
    "capitoli": [
-    12
+    7
    ]
   },
   {
@@ -1884,7 +1823,7 @@
    "tipo": "evento",
    "nome": "I parenti pubblicano l'articolo commemorativo",
    "capitoli": [
-    12
+    7
    ]
   },
   {
@@ -1892,7 +1831,7 @@
    "tipo": "evento",
    "nome": "Emma trova lo spettatore unico del video di yoga",
    "capitoli": [
-    13
+    7
    ]
   },
   {
@@ -1900,7 +1839,7 @@
    "tipo": "evento",
    "nome": "Emma rilegge tutto l'archivio - ogni caso ha la sua curva",
    "capitoli": [
-    13
+    7
    ]
   },
   {
@@ -1908,7 +1847,7 @@
    "tipo": "evento",
    "nome": "La paura - il televisore come angelo della morte; il processo del mattino saltato",
    "capitoli": [
-    13
+    7
    ]
   },
   {
@@ -1916,7 +1855,7 @@
    "tipo": "evento",
    "nome": "Emma decide di non togliere il video",
    "capitoli": [
-    13
+    7
    ]
   },
   {
@@ -1924,7 +1863,7 @@
    "tipo": "evento",
    "nome": "Emma scopre le due volte di Tom",
    "capitoli": [
-    13
+    7
    ]
   },
   {
@@ -1932,7 +1871,7 @@
    "tipo": "evento",
    "nome": "Emma decide di riscrivere a Tom - le scuse",
    "capitoli": [
-    13
+    7
    ]
   },
   {
@@ -1940,7 +1879,7 @@
    "tipo": "evento",
    "nome": "Le scuse di Emma arrivano sull'eWatch a metà intervento",
    "capitoli": [
-    14
+    8
    ]
   },
   {
@@ -1948,7 +1887,7 @@
    "tipo": "evento",
    "nome": "Tom legge le scuse - non è più solo; il margine dei 47 secondi salta",
    "capitoli": [
-    14
+    8
    ]
   },
   {
@@ -1956,7 +1895,7 @@
    "tipo": "evento",
    "nome": "Tom mette in fila cosa dire e cosa tacere",
    "capitoli": [
-    14
+    8
    ]
   },
   {
@@ -1964,7 +1903,7 @@
    "tipo": "evento",
    "nome": "In pausa pranzo Tom scrive le domande, le cancella, scrive i fatti",
    "capitoli": [
-    14
+    8
    ]
   },
   {
@@ -1972,7 +1911,7 @@
    "tipo": "evento",
    "nome": "Tom invia quando il nastro riparte",
    "capitoli": [
-    14
+    8
    ]
   },
   {
@@ -1980,7 +1919,7 @@
    "tipo": "evento",
    "nome": "Un pomeriggio a controllare la casella; la sera il quaderno resta vuoto",
    "capitoli": [
-    14
+    8
    ]
   },
   {
@@ -1988,7 +1927,7 @@
    "tipo": "evento",
    "nome": "Tom legge la prima risposta di Emma e tace per due giorni",
    "capitoli": [
-    14
+    8
    ]
   },
   {
@@ -1996,7 +1935,7 @@
    "tipo": "evento",
    "nome": "Tom lascia la porta accostata",
    "capitoli": [
-    15
+    9
    ]
   },
   {
@@ -2004,7 +1943,7 @@
    "tipo": "evento",
    "nome": "Le 08:00:01 - «intendeva proprio quello?»",
    "capitoli": [
-    15
+    9
    ]
   },
   {
@@ -2012,7 +1951,7 @@
    "tipo": "evento",
    "nome": "Pete passa davanti alla porta e rallenta",
    "capitoli": [
-    15
+    9
    ]
   },
   {
@@ -2020,7 +1959,7 @@
    "tipo": "evento",
    "nome": "Riparando un tritatutto, Tom arriva all'ipotesi dell'eWatch",
    "capitoli": [
-    15
+    9
    ]
   },
   {
@@ -2028,7 +1967,7 @@
    "tipo": "evento",
    "nome": "Tom dimentica la rondella e riga la ciotola",
    "capitoli": [
-    15
+    9
    ]
   },
   {
@@ -2036,7 +1975,7 @@
    "tipo": "evento",
    "nome": "«Ciao Emma,» - Tom cancella e non risponde",
    "capitoli": [
-    15
+    9
    ]
   },
   {
@@ -2044,7 +1983,7 @@
    "tipo": "evento",
    "nome": "Emma legge la risposta di Tom - tutto dell'apparecchio, niente della morte",
    "capitoli": [
-    16
+    10
    ]
   },
   {
@@ -2052,7 +1991,7 @@
    "tipo": "evento",
    "nome": "Emma sceglie la domanda sul verbo «si rifiuta»",
    "capitoli": [
-    16
+    10
    ]
   },
   {
@@ -2060,7 +1999,7 @@
    "tipo": "evento",
    "nome": "Una settimana di silenzio - Emma segue Tom sulla lista",
    "capitoli": [
-    16
+    10
    ]
   },
   {
@@ -2068,7 +2007,7 @@
    "tipo": "evento",
    "nome": "Emma decide di parlargli lei della morte, lunedì alle otto",
    "capitoli": [
-    16
+    10
    ]
   },
   {
@@ -2076,7 +2015,7 @@
    "tipo": "evento",
    "nome": "Venerdì sera alla Mela Morsicata - Tommy e la sarda salata",
    "capitoli": [
-    16
+    10
    ]
   },
   {
@@ -2084,7 +2023,7 @@
    "tipo": "evento",
    "nome": "Alle 23:34 Emma scrive a Tom fuori orario",
    "capitoli": [
-    16
+    10
    ]
   },
   {
@@ -2092,7 +2031,7 @@
    "tipo": "evento",
    "nome": "La mail delle 23:34 sveglia Tom - non la apre",
    "capitoli": [
-    17
+    11
    ]
   },
   {
@@ -2100,7 +2039,7 @@
    "tipo": "evento",
    "nome": "Il bivio - vederla o chiudere",
    "capitoli": [
-    17
+    11
    ]
   },
   {
@@ -2108,7 +2047,7 @@
    "tipo": "evento",
    "nome": "Alle 23:59 Pete riceve il riepilogo di mezzanotte",
    "capitoli": [
-    17
+    11
    ]
   },
   {
@@ -2116,7 +2055,7 @@
    "tipo": "evento",
    "nome": "Pete fiuta l'osso - «Dai. Aprila.»",
    "capitoli": [
-    17
+    11
    ]
   },
   {
@@ -2124,7 +2063,7 @@
    "tipo": "evento",
    "nome": "Alle otto Tom apre in regola la mail delle 23:34",
    "capitoli": [
-    18
+    12
    ]
   },
   {
@@ -2132,7 +2071,7 @@
    "tipo": "evento",
    "nome": "Tom ripara la bilancia e alle 8:26 chiede un meeting in presenza",
    "capitoli": [
-    18
+    12
    ]
   },
   {
@@ -2140,7 +2079,7 @@
    "tipo": "evento",
    "nome": "Pete legge il thread intero - il primo mattone",
    "capitoli": [
-    18
+    12
    ]
   },
   {
@@ -2148,7 +2087,7 @@
    "tipo": "evento",
    "nome": "Emma risponde con un invito - «oggi» alle 15",
    "capitoli": [
-    18
+    12
    ]
   },
   {
@@ -2156,7 +2095,7 @@
    "tipo": "evento",
    "nome": "«Pete, prova a prendermi» - Tom accetta e prepara il LED",
    "capitoli": [
-    18
+    12
    ]
   },
   {
@@ -2164,7 +2103,7 @@
    "tipo": "evento",
    "nome": "Pete attiva la trascrizione e si crea l'appuntamento «Doppia»",
    "capitoli": [
-    18
+    12
    ]
   },
   {
@@ -2172,7 +2111,7 @@
    "tipo": "evento",
    "nome": "Le tre meno due - Tom pronto, Pete spreca il primo scatto",
    "capitoli": [
-    19
+    13
    ]
   },
   {
@@ -2180,7 +2119,7 @@
    "tipo": "evento",
    "nome": "Le 15:00:01 - Emma entra; i due si vedono",
    "capitoli": [
-    19
+    13
    ]
   },
   {
@@ -2188,7 +2127,7 @@
    "tipo": "evento",
    "nome": "«Per la trascrizione» - Tom detta, Emma capisce",
    "capitoli": [
-    19
+    13
    ]
   },
   {
@@ -2196,7 +2135,7 @@
    "tipo": "evento",
    "nome": "Pete muove la telecamera; Tom accende il LED",
    "capitoli": [
-    19
+    13
    ]
   },
   {
@@ -2204,7 +2143,7 @@
    "tipo": "evento",
    "nome": "I cinque cartelli",
    "capitoli": [
-    19
+    13
    ]
   },
   {
@@ -2212,7 +2151,7 @@
    "tipo": "evento",
    "nome": "Il clic del filtro - «un caffè in mensa»",
    "capitoli": [
-    19
+    13
    ]
   },
   {
@@ -2220,7 +2159,7 @@
    "tipo": "evento",
    "nome": "Emma resta sola - lo sfondo senza nessuno davanti",
    "capitoli": [
-    19
+    13
    ]
   },
   {
@@ -2228,7 +2167,7 @@
    "tipo": "evento",
    "nome": "Alle quattro Pete legge la trascrizione e ingrandisce il settimo scatto - «Inizia la caccia»",
    "capitoli": [
-    19
+    13
    ]
   }
  ],
@@ -2238,7 +2177,7 @@
    "a": "scheda-cliente-secondo-tv",
    "tipo": "compila",
    "nota": "",
-   "fonte": "c3:17"
+   "fonte": "c2:58"
   },
   {
    "da": "audiofili-scandinavi",
@@ -2259,364 +2198,364 @@
    "a": "elab",
    "tipo": "ultima componente di",
    "nota": "",
-   "fonte": "c10:13"
+   "fonte": "c6:14"
   },
   {
    "da": "emma",
    "a": "meridian",
    "tipo": "lavora per",
    "nota": "",
-   "fonte": "c10:13"
+   "fonte": "c6:14"
   },
   {
    "da": "emma",
    "a": "fondatore",
    "tipo": "riceve le visite di",
    "nota": "",
-   "fonte": "c10:13"
+   "fonte": "c6:14"
   },
   {
    "da": "emma",
    "a": "strumento-di-emma",
    "tipo": "ha costruito",
    "nota": "",
-   "fonte": "c10:9"
+   "fonte": "c6:10"
   },
   {
    "da": "emma",
    "a": "stanza-di-emma",
    "tipo": "sta in",
    "nota": "",
-   "fonte": "c10:13"
+   "fonte": "c6:14"
   },
   {
    "da": "emma",
    "a": "tom",
    "tipo": "sa che le ha mentito",
    "nota": "",
-   "fonte": "c10:21"
+   "fonte": "c6:22"
   },
   {
    "da": "emma",
    "a": "risposta-di-emma",
    "tipo": "ha scritto",
    "nota": "",
-   "fonte": "c10:27"
+   "fonte": "c6:28"
   },
   {
    "da": "emma",
    "a": "canale-etv",
    "tipo": "produce i contenuti di",
    "nota": "",
-   "fonte": "c11:15"
+   "fonte": "c6:38"
   },
   {
    "da": "emma",
    "a": "eblog",
    "tipo": "produce i contenuti di",
    "nota": "",
-   "fonte": "c11:17"
+   "fonte": "c6:40"
   },
   {
    "da": "emma",
    "a": "edj",
    "tipo": "produce i contenuti di",
    "nota": "",
-   "fonte": "c11:19"
+   "fonte": "c6:42"
   },
   {
    "da": "emma",
    "a": "estories",
    "tipo": "produce i contenuti di",
    "nota": "",
-   "fonte": "c11:21"
+   "fonte": "c6:44"
   },
   {
    "da": "emma",
    "a": "archivio-di-emma",
    "tipo": "tiene",
    "nota": "",
-   "fonte": "c11:29"
+   "fonte": "c6:52"
   },
   {
    "da": "emma",
    "a": "indovinello-del-fondatore",
    "tipo": "risponde sbagliando apposta a",
    "nota": "",
-   "fonte": "c11:25"
+   "fonte": "c6:48"
   },
   {
    "da": "emma",
    "a": "pipeline-media",
    "tipo": "ha costruito",
    "nota": "",
-   "fonte": "c12:11"
+   "fonte": "c7:11"
   },
   {
    "da": "emma",
    "a": "signora-voss",
    "tipo": "ha in archivio il caso di",
    "nota": "",
-   "fonte": "c12:15"
+   "fonte": "c7:15"
   },
   {
    "da": "emma",
    "a": "tom",
    "tipo": "indaga su",
    "nota": "",
-   "fonte": "c12:29-37"
+   "fonte": "c7:29-37"
   },
   {
    "da": "emma",
    "a": "pannello-di-etv",
    "tipo": "consulta",
    "nota": "",
-   "fonte": "c13:11"
+   "fonte": "c7:41"
   },
   {
    "da": "emma",
    "a": "meccanismo-della-ripetizione",
    "tipo": "conosce e sfrutta",
    "nota": "",
-   "fonte": "c13:27"
+   "fonte": "c7:57"
   },
   {
    "da": "emma",
    "a": "mail-di-scuse-di-emma",
    "tipo": "decide di scrivere",
    "nota": "",
-   "fonte": "c13:45"
+   "fonte": "c7:75"
   },
   {
    "da": "emma",
    "a": "terza-mail-di-emma",
    "tipo": "ha scritto",
    "nota": "",
-   "fonte": "c15:15"
+   "fonte": "c9:15"
   },
   {
    "da": "emma",
    "a": "la-mela-morsicata",
    "tipo": "frequenta ogni venerdì",
    "nota": "",
-   "fonte": "c16:25"
+   "fonte": "c10:25"
   },
   {
    "da": "emma",
    "a": "tommy",
    "tipo": "riceve il sofisma da",
    "nota": "",
-   "fonte": "c16:39"
+   "fonte": "c10:39"
   },
   {
    "da": "emma",
    "a": "mail-delle-2334",
    "tipo": "ha scritto",
    "nota": "",
-   "fonte": "c16:43"
+   "fonte": "c10:43"
   },
   {
    "da": "emma",
    "a": "invito-di-emma",
    "tipo": "ha mandato",
    "nota": "",
-   "fonte": "c18:39"
+   "fonte": "c12:39"
   },
   {
    "da": "emma",
    "a": "avatar-di-emma",
    "tipo": "configura",
    "nota": "",
-   "fonte": "c18:37"
+   "fonte": "c12:37"
   },
   {
    "da": "fondatore",
    "a": "meridian",
    "tipo": "fondatore di",
    "nota": "",
-   "fonte": "c10:13"
+   "fonte": "c6:14"
   },
   {
    "da": "fondatore",
    "a": "elab",
    "tipo": "fondatore di",
    "nota": "",
-   "fonte": "c10:13"
+   "fonte": "c6:14"
   },
   {
    "da": "fondatore",
    "a": "indovinello-del-fondatore",
    "tipo": "ripete",
    "nota": "",
-   "fonte": "c11:25"
+   "fonte": "c6:48"
   },
   {
    "da": "fondatore",
    "a": "raccoglitore-del-fondatore",
    "tipo": "archivia in",
    "nota": "",
-   "fonte": "c11:27"
+   "fonte": "c6:50"
   },
   {
    "da": "fornitore-del-quaderno",
    "a": "quaderno-nero",
    "tipo": "ha regalato",
    "nota": "",
-   "fonte": "c3:13"
+   "fonte": "c2:54"
   },
   {
    "da": "fratello-della-voss",
    "a": "post-del-fratello",
    "tipo": "ha scritto",
    "nota": "",
-   "fonte": "c6:31"
+   "fonte": "c4:32"
   },
   {
    "da": "pete",
    "a": "divisione-assistenza-tecnica",
    "tipo": "supervisore della",
    "nota": "",
-   "fonte": "c2:23"
+   "fonte": "c2:24"
   },
   {
    "da": "pete",
    "a": "comunicazione-formale-scostamento",
    "tipo": "firma",
    "nota": "",
-   "fonte": "c2:23"
+   "fonte": "c2:24"
   },
   {
    "da": "pete",
    "a": "tom",
    "tipo": "sorveglia",
    "nota": "",
-   "fonte": "c15:23"
+   "fonte": "c9:23"
   },
   {
    "da": "pete",
    "a": "riepilogo-di-mezzanotte",
    "tipo": "riceve",
    "nota": "",
-   "fonte": "c17:40"
+   "fonte": "c11:40"
   },
   {
    "da": "pete",
    "a": "casa-di-pete",
    "tipo": "abita in",
    "nota": "",
-   "fonte": "c17:26"
+   "fonte": "c11:26"
   },
   {
    "da": "pete",
    "a": "ispettori-interni",
    "tipo": "aspira a diventare / invidia",
    "nota": "",
-   "fonte": "c17:58"
+   "fonte": "c11:58"
   },
   {
    "da": "pete",
    "a": "ciao-darwin",
    "tipo": "guarda",
    "nota": "",
-   "fonte": "c17:38"
+   "fonte": "c11:38"
   },
   {
    "da": "pete",
    "a": "postazione-di-pete",
    "tipo": "lavora in",
    "nota": "",
-   "fonte": "c18:41"
+   "fonte": "c12:41"
   },
   {
    "da": "pete",
    "a": "telecamera-di-sorveglianza",
    "tipo": "può usare",
    "nota": "",
-   "fonte": "c18:66-68"
+   "fonte": "c12:66-68"
   },
   {
    "da": "pete",
    "a": "scatti-di-pete",
    "tipo": "ha fatto",
    "nota": "",
-   "fonte": "c19:17"
+   "fonte": "c13:17"
   },
   {
    "da": "pete",
    "a": "trascrizione-del-meeting",
    "tipo": "riceve",
    "nota": "",
-   "fonte": "c19:85"
+   "fonte": "c13:85"
   },
   {
    "da": "ragazza-del-video-yoga",
    "a": "video-yoga",
    "tipo": "compare in",
    "nota": "",
-   "fonte": "c4:31"
+   "fonte": "c3:32"
   },
   {
    "da": "signora-voss",
    "a": "tv-secondo-contatto",
    "tipo": "proprietario di",
    "nota": "",
-   "fonte": "c3:17"
+   "fonte": "c2:58"
   },
   {
    "da": "signora-voss",
    "a": "addetto-negozio",
    "tipo": "detta la segnalazione a",
    "nota": "",
-   "fonte": "c3:17"
+   "fonte": "c2:58"
   },
   {
    "da": "signora-voss",
    "a": "video-yoga",
    "tipo": "guarda ripetutamente",
    "nota": "",
-   "fonte": "c4:31"
+   "fonte": "c3:32"
   },
   {
    "da": "signora-voss",
    "a": "video-della-voss",
    "tipo": "ha girato",
    "nota": "",
-   "fonte": "c4:41"
+   "fonte": "c3:42"
   },
   {
    "da": "signora-voss",
    "a": "negozio",
    "tipo": "ha portato il televisore al",
    "nota": "",
-   "fonte": "c4:31"
+   "fonte": "c3:32"
   },
   {
    "da": "signora-voss",
    "a": "tom",
    "tipo": "crede sia del controllo qualità",
    "nota": "",
-   "fonte": "c4:19"
+   "fonte": "c3:20"
   },
   {
    "da": "signora-voss",
    "a": "fratello-della-voss",
    "tipo": "sorella di",
    "nota": "",
-   "fonte": "c6:31"
+   "fonte": "c4:32"
   },
   {
    "da": "signora-voss",
    "a": "ewatch",
    "tipo": "indossa",
    "nota": "",
-   "fonte": "c6:31"
+   "fonte": "c4:32"
   },
   {
    "da": "tecnico-turno-b",
    "a": "tv-caso-zero",
    "tipo": "resetta",
    "nota": "fuori scena, presunto da Tom",
-   "fonte": "c2:39"
+   "fonte": "c2:40"
   },
   {
    "da": "tecnico-turno-b",
@@ -2637,14 +2576,14 @@
    "a": "divisione-assistenza-tecnica",
    "tipo": "tecnico della",
    "nota": "",
-   "fonte": "c2:23"
+   "fonte": "c2:24"
   },
   {
    "da": "tom",
    "a": "pete",
    "tipo": "sottoposto di",
    "nota": "lo evita; lo conosce quasi solo per iscritto",
-   "fonte": "c2:25"
+   "fonte": "c2:26"
   },
   {
    "da": "tom",
@@ -2658,7 +2597,7 @@
    "a": "casa-di-tom",
    "tipo": "abita in",
    "nota": "",
-   "fonte": "c3:13"
+   "fonte": "c2:54"
   },
   {
    "da": "tom",
@@ -2679,7 +2618,7 @@
    "a": "quaderno-nero",
    "tipo": "tiene",
    "nota": "",
-   "fonte": "c3:13"
+   "fonte": "c2:54"
   },
   {
    "da": "tom",
@@ -2693,7 +2632,7 @@
    "a": "ewatch",
    "tipo": "indossa",
    "nota": "obbligatorio in orario di lavoro",
-   "fonte": "c3:9"
+   "fonte": "c2:50"
   },
   {
    "da": "tom",
@@ -2714,161 +2653,161 @@
    "a": "margine-47-secondi",
    "tipo": "si impone",
    "nota": "",
-   "fonte": "c3:9"
+   "fonte": "c2:50"
   },
   {
    "da": "tom",
    "a": "signora-voss",
    "tipo": "telefona a",
    "nota": "sotto copertura",
-   "fonte": "c4:19"
+   "fonte": "c3:20"
   },
   {
    "da": "tom",
    "a": "cellulare-di-tom",
    "tipo": "usa",
    "nota": "",
-   "fonte": "c4:13"
+   "fonte": "c3:14"
   },
   {
    "da": "tom",
    "a": "copertura-controllo-qualita",
    "tipo": "inventa",
    "nota": "",
-   "fonte": "c4:9"
+   "fonte": "c3:10"
   },
   {
    "da": "tom",
    "a": "anticipo-di-quindici-minuti",
    "tipo": "abitudine",
    "nota": "",
-   "fonte": "c4:11"
+   "fonte": "c3:12"
   },
   {
    "da": "tom",
    "a": "foglio-avvertimento",
    "tipo": "ha scritto",
    "nota": "",
-   "fonte": "c5:25"
+   "fonte": "c3:72"
   },
   {
    "da": "tom",
    "a": "ipotesi-canale-standby",
    "tipo": "formula",
    "nota": "",
-   "fonte": "c5:27"
+   "fonte": "c3:74"
   },
   {
    "da": "tom",
    "a": "mauro-vargiu",
    "tipo": "discendente di",
    "nota": "",
-   "fonte": "c7:13"
+   "fonte": "c4:46"
   },
   {
    "da": "tom",
    "a": "assistente-ia-di-tom",
    "tipo": "usa",
    "nota": "",
-   "fonte": "c7:17"
+   "fonte": "c4:50"
   },
   {
    "da": "tom",
    "a": "computer-di-tom",
    "tipo": "usa",
    "nota": "",
-   "fonte": "c7:15"
+   "fonte": "c4:48"
   },
   {
    "da": "tom",
    "a": "archivio-artefatti",
    "tipo": "consulta",
    "nota": "",
-   "fonte": "c9:25"
+   "fonte": "c5:34"
   },
   {
    "da": "tom",
    "a": "transcript-del-video",
    "tipo": "ha scritto",
    "nota": "",
-   "fonte": "c9:15"
+   "fonte": "c5:24"
   },
   {
    "da": "tom",
    "a": "emma",
    "tipo": "scrive a",
    "nota": "senza sapere chi leggerà",
-   "fonte": "c10:19"
+   "fonte": "c6:20"
   },
   {
    "da": "tom",
    "a": "mail-bluff-di-tom",
    "tipo": "ha scritto",
    "nota": "",
-   "fonte": "c10:19"
+   "fonte": "c6:20"
   },
   {
    "da": "tom",
    "a": "sito-del-giradischi",
    "tipo": "gestisce",
    "nota": "",
-   "fonte": "c12:33"
+   "fonte": "c7:33"
   },
   {
    "da": "tom",
    "a": "risposta-di-tom",
    "tipo": "ha scritto",
    "nota": "",
-   "fonte": "c14:37"
+   "fonte": "c8:37"
   },
   {
    "da": "tom",
    "a": "digiuno-intermittente",
    "tipo": "pratica",
    "nota": "",
-   "fonte": "c14:35"
+   "fonte": "c8:35"
   },
   {
    "da": "tom",
    "a": "ipotesi-ewatch",
    "tipo": "formula",
    "nota": "",
-   "fonte": "c15:27"
+   "fonte": "c9:27"
   },
   {
    "da": "tom",
    "a": "porta-accostata",
    "tipo": "decide",
    "nota": "",
-   "fonte": "c15:9"
+   "fonte": "c9:9"
   },
   {
    "da": "tom",
    "a": "il-bivio",
    "tipo": "davanti a",
    "nota": "",
-   "fonte": "c17:22"
+   "fonte": "c11:22"
   },
   {
    "da": "tom",
    "a": "richiesta-di-meeting",
    "tipo": "ha scritto",
    "nota": "",
-   "fonte": "c18:31"
+   "fonte": "c12:31"
   },
   {
    "da": "tom",
    "a": "led-del-faretto",
    "tipo": "prepara",
    "nota": "",
-   "fonte": "c18:60"
+   "fonte": "c12:60"
   },
   {
    "da": "tom",
    "a": "cartelli-di-tom",
    "tipo": "ha scritto",
    "nota": "",
-   "fonte": "c19:39"
+   "fonte": "c13:39"
   },
   {
    "da": "coordinamento-assistenza",
@@ -2882,7 +2821,7 @@
    "a": "tv-caso-zero",
    "tipo": "ordina il reset di",
    "nota": "",
-   "fonte": "c2:36"
+   "fonte": "c2:37"
   },
   {
    "da": "divisione-assistenza-tecnica",
@@ -2896,21 +2835,21 @@
    "a": "meridian",
    "tipo": "laboratorio di",
    "nota": "",
-   "fonte": "c9:39"
+   "fonte": "c5:48"
   },
   {
    "da": "elab",
    "a": "indirizzo-elab",
    "tipo": "risponde a",
    "nota": "",
-   "fonte": "c9:35"
+   "fonte": "c5:44"
   },
   {
    "da": "elab",
    "a": "stanza-di-emma",
    "tipo": "ha sede in",
    "nota": "",
-   "fonte": "c10:13"
+   "fonte": "c6:14"
   },
   {
    "da": "ispettori-interni",
@@ -2924,7 +2863,7 @@
    "a": "ewatch",
    "tipo": "ha distribuito",
    "nota": "a tutti i dipendenti, quell'inverno",
-   "fonte": "c3:9"
+   "fonte": "c2:50"
   },
   {
    "da": "meridian",
@@ -2938,7 +2877,7 @@
    "a": "archivio-artefatti",
    "tipo": "gestisce",
    "nota": "",
-   "fonte": "c9:25"
+   "fonte": "c5:34"
   },
   {
    "da": "ufficio-hr",
@@ -2952,140 +2891,140 @@
    "a": "terminale-del-turno",
    "tipo": "ha scelto il suono del",
    "nota": "",
-   "fonte": "c2:9"
+   "fonte": "c2:10"
   },
   {
    "da": "apparecchi-ordinari",
    "a": "rito-delle-domande",
    "tipo": "sottoposti al",
    "nota": "",
-   "fonte": "c14:31"
+   "fonte": "c8:31"
   },
   {
    "da": "appuntamento-doppia",
    "a": "smutandata",
    "tipo": "prende il nome dalla",
    "nota": "",
-   "fonte": "c18:49"
+   "fonte": "c12:49"
   },
   {
    "da": "appuntamento-doppia",
    "a": "invito-di-emma",
    "tipo": "ricalca l'orario di",
    "nota": "",
-   "fonte": "c18:62"
+   "fonte": "c12:62"
   },
   {
    "da": "archivio-artefatti",
    "a": "internal-unknown",
    "tipo": "restituisce",
    "nota": "",
-   "fonte": "c9:34"
+   "fonte": "c5:43"
   },
   {
    "da": "archivio-artefatti",
    "a": "indirizzo-elab",
    "tipo": "restituisce",
    "nota": "",
-   "fonte": "c9:35"
+   "fonte": "c5:44"
   },
   {
    "da": "archivio-di-emma",
    "a": "lista-dispositivi-in-assistenza",
    "tipo": "costruito sulla",
    "nota": "",
-   "fonte": "c11:29"
+   "fonte": "c6:52"
   },
   {
    "da": "archivio-di-emma",
    "a": "frigorifero-anomalo",
    "tipo": "registra",
    "nota": "",
-   "fonte": "c11:31"
+   "fonte": "c6:54"
   },
   {
    "da": "articolo-commemorativo-voss",
    "a": "signora-voss",
    "tipo": "ricorda",
    "nota": "",
-   "fonte": "c12:13"
+   "fonte": "c7:13"
   },
   {
    "da": "articolo-commemorativo-voss",
    "a": "tv-secondo-contatto",
    "tipo": "mostra",
    "nota": "",
-   "fonte": "c12:13"
+   "fonte": "c7:13"
   },
   {
    "da": "articolo-commemorativo-voss",
    "a": "tappetino-da-yoga",
    "tipo": "mostra",
    "nota": "",
-   "fonte": "c12:13"
+   "fonte": "c7:13"
   },
   {
    "da": "articolo-commemorativo-voss",
    "a": "ewatch",
    "tipo": "mostra",
    "nota": "",
-   "fonte": "c12:13"
+   "fonte": "c7:13"
   },
   {
    "da": "assistente-ia-di-tom",
    "a": "giradischi-di-tom",
    "tipo": "usato per costruire",
    "nota": "",
-   "fonte": "c7:17"
+   "fonte": "c4:50"
   },
   {
    "da": "avatar-di-emma",
    "a": "modalita-presenza",
    "tipo": "realizza la",
    "nota": "",
-   "fonte": "c18:37"
+   "fonte": "c12:37"
   },
   {
    "da": "avatar-di-emma",
    "a": "elab",
    "tipo": "viene dalle cartelle di",
    "nota": "",
-   "fonte": "c18:37"
+   "fonte": "c12:37"
   },
   {
    "da": "bilancia-marisa",
    "a": "rito-delle-domande",
    "tipo": "sottoposta al",
    "nota": "",
-   "fonte": "c18:21"
+   "fonte": "c12:21"
   },
   {
    "da": "canale-etv",
    "a": "ragazza-del-video-yoga",
    "tipo": "ha come unica protagonista",
    "nota": "",
-   "fonte": "c8:9"
+   "fonte": "c5:10"
   },
   {
    "da": "canale-etv",
    "a": "pipeline-di-produzione",
    "tipo": "alimentato dalla",
    "nota": "",
-   "fonte": "c11:13-15"
+   "fonte": "c6:36-15"
   },
   {
    "da": "carrello-del-caffe",
    "a": "stanza-di-emma",
    "tipo": "passa davanti a",
    "nota": "",
-   "fonte": "c13:35"
+   "fonte": "c7:65"
   },
   {
    "da": "carrello-del-ricondizionamento",
    "a": "ricondizionamento",
    "tipo": "serve al",
    "nota": "",
-   "fonte": "c6:9"
+   "fonte": "c4:10"
   },
   {
    "da": "carrello-del-ricondizionamento",
@@ -3099,126 +3038,126 @@
    "a": "stanza-di-emma",
    "tipo": "entra in",
    "nota": "",
-   "fonte": "c10:13"
+   "fonte": "c6:14"
   },
   {
    "da": "cartelli-di-tom",
    "a": "emma",
    "tipo": "mostrati a",
    "nota": "",
-   "fonte": "c19:45"
+   "fonte": "c13:45"
   },
   {
    "da": "cartelli-di-tom",
    "a": "led-del-faretto",
    "tipo": "protetti dal",
    "nota": "",
-   "fonte": "c19:45"
+   "fonte": "c13:45"
   },
   {
    "da": "cartelli-di-tom",
    "a": "video-della-voss",
    "tipo": "rivelano l'esistenza di",
    "nota": "",
-   "fonte": "c19:61"
+   "fonte": "c13:61"
   },
   {
    "da": "cartelli-di-tom",
    "a": "tv-caso-zero",
    "tipo": "rivelano l'esistenza di",
    "nota": "",
-   "fonte": "c19:67"
+   "fonte": "c13:67"
   },
   {
    "da": "cartelli-di-tom",
    "a": "codice-morse",
    "tipo": "rivelano",
    "nota": "",
-   "fonte": "c19:47"
+   "fonte": "c13:47"
   },
   {
    "da": "cassetto-della-scrivania",
    "a": "laboratorio-di-tom",
    "tipo": "si trova in",
    "nota": "",
-   "fonte": "c2:41"
+   "fonte": "c2:42"
   },
   {
    "da": "computer-di-tom",
    "a": "casa-di-tom",
    "tipo": "si trova in",
    "nota": "",
-   "fonte": "c7:15"
+   "fonte": "c4:48"
   },
   {
    "da": "comunicazione-formale-scostamento",
    "a": "tom",
    "tipo": "indirizzata a",
    "nota": "",
-   "fonte": "c2:9"
+   "fonte": "c2:10"
   },
   {
    "da": "comunicazione-formale-scostamento",
    "a": "tv-caso-zero",
    "tipo": "riguarda l'intervento su",
    "nota": "",
-   "fonte": "c2:12"
+   "fonte": "c2:13"
   },
   {
    "da": "comunicazione-formale-scostamento",
    "a": "ciclo-diagnostico-14-minuti",
    "tipo": "applica",
    "nota": "",
-   "fonte": "c2:13"
+   "fonte": "c2:14"
   },
   {
    "da": "comunicazione-formale-scostamento",
    "a": "fattore-turno",
    "tipo": "applica",
    "nota": "",
-   "fonte": "c2:21"
+   "fonte": "c2:22"
   },
   {
    "da": "disco-tango",
    "a": "giradischi-di-tom",
    "tipo": "suonato su",
    "nota": "",
-   "fonte": "c7:9"
+   "fonte": "c4:42"
   },
   {
    "da": "eblog",
    "a": "pipeline-di-produzione",
    "tipo": "alimentato dalla",
    "nota": "",
-   "fonte": "c11:17"
+   "fonte": "c6:40"
   },
   {
    "da": "edj",
    "a": "pipeline-di-produzione",
    "tipo": "alimentato dalla",
    "nota": "",
-   "fonte": "c11:19"
+   "fonte": "c6:42"
   },
   {
    "da": "ewatch",
    "a": "ipotesi-ewatch",
    "tipo": "al centro della",
    "nota": "",
-   "fonte": "c15:27"
+   "fonte": "c9:27"
   },
   {
    "da": "foglio-avvertimento",
    "a": "casa-di-tom",
    "tipo": "si trova in",
    "nota": "",
-   "fonte": "c5:17"
+   "fonte": "c3:64"
   },
   {
    "da": "foglio-io-sono-qui",
    "a": "cassetto-della-scrivania",
    "tipo": "conservato in",
    "nota": "",
-   "fonte": "c2:43"
+   "fonte": "c2:44"
   },
   {
    "da": "foglio-io-sono-qui",
@@ -3232,14 +3171,14 @@
    "a": "cliente-del-frigorifero",
    "tipo": "appartiene a",
    "nota": "",
-   "fonte": "c11:31"
+   "fonte": "c6:54"
   },
   {
    "da": "frigorifero-anomalo",
    "a": "eblog",
    "tipo": "preceduto da letture ripetute su",
    "nota": "",
-   "fonte": "c11:33"
+   "fonte": "c6:56"
   },
   {
    "da": "frigorifero-anomalo",
@@ -3260,35 +3199,35 @@
    "a": "emma",
    "tipo": "gestita da",
    "nota": "",
-   "fonte": "c10:17"
+   "fonte": "c6:18"
   },
   {
    "da": "invito-di-emma",
    "a": "richiesta-di-meeting",
    "tipo": "risponde a",
    "nota": "",
-   "fonte": "c18:39"
+   "fonte": "c12:39"
   },
   {
    "da": "invito-di-emma",
    "a": "tom",
    "tipo": "indirizzato a",
    "nota": "",
-   "fonte": "c18:51"
+   "fonte": "c12:51"
   },
   {
    "da": "invito-di-emma",
    "a": "modalita-presenza",
    "tipo": "sposta l'incontro in",
    "nota": "",
-   "fonte": "c18:37"
+   "fonte": "c12:37"
   },
   {
    "da": "led-del-faretto",
    "a": "telecamera-di-sorveglianza",
    "tipo": "puntato contro",
    "nota": "",
-   "fonte": "c18:60"
+   "fonte": "c12:60"
   },
   {
    "da": "led-di-accensione",
@@ -3302,7 +3241,7 @@
    "a": "divisione-assistenza-tecnica",
    "tipo": "aggiornata da",
    "nota": "",
-   "fonte": "c11:29"
+   "fonte": "c6:52"
   },
   {
    "da": "log-tv-caso-zero",
@@ -3323,63 +3262,63 @@
    "a": "log-tv-caso-zero",
    "tipo": "interrotto allo stesso modo di",
    "nota": "",
-   "fonte": "c3:19"
+   "fonte": "c2:60"
   },
   {
    "da": "log-tv-secondo-contatto",
    "a": "compacting-context",
    "tipo": "termina con",
    "nota": "",
-   "fonte": "c19:39"
+   "fonte": "c13:39"
   },
   {
    "da": "mail-bluff-di-tom",
    "a": "indirizzo-elab",
    "tipo": "inviata a",
    "nota": "",
-   "fonte": "c10:17"
+   "fonte": "c6:18"
   },
   {
    "da": "mail-bluff-di-tom",
    "a": "tv-secondo-contatto",
    "tipo": "allude a",
    "nota": "«un televisore», non specificato",
-   "fonte": "c10:19"
+   "fonte": "c6:20"
   },
   {
    "da": "mail-delle-2334",
    "a": "tom",
    "tipo": "indirizzata a",
    "nota": "",
-   "fonte": "c16:47"
+   "fonte": "c10:47"
   },
   {
    "da": "mail-delle-2334",
    "a": "pete",
    "tipo": "segnalata a",
    "nota": "",
-   "fonte": "c16:45"
+   "fonte": "c10:45"
   },
   {
    "da": "mail-delle-2334",
    "a": "regole-sulla-posta",
    "tipo": "infrange",
    "nota": "",
-   "fonte": "c16:45"
+   "fonte": "c10:45"
   },
   {
    "da": "mail-di-scuse-di-emma",
    "a": "tom",
    "tipo": "destinata a",
    "nota": "",
-   "fonte": "c13:45"
+   "fonte": "c7:75"
   },
   {
    "da": "mail-di-scuse-di-emma",
    "a": "risposta-di-emma",
    "tipo": "si scusa per",
    "nota": "",
-   "fonte": "c13:45"
+   "fonte": "c7:75"
   },
   {
    "da": "nastro",
@@ -3393,203 +3332,203 @@
    "a": "modalita-presenza",
    "tipo": "promuove",
    "nota": "",
-   "fonte": "c16:17"
+   "fonte": "c10:17"
   },
   {
    "da": "organigramma",
    "a": "tom",
    "tipo": "descrive",
    "nota": "",
-   "fonte": "c12:31"
+   "fonte": "c7:31"
   },
   {
    "da": "organigramma",
    "a": "sito-del-giradischi",
    "tipo": "rimanda a",
    "nota": "",
-   "fonte": "c12:33"
+   "fonte": "c7:33"
   },
   {
    "da": "pannello-di-etv",
    "a": "canale-etv",
    "tipo": "pannello di",
    "nota": "",
-   "fonte": "c12:39"
+   "fonte": "c7:39"
   },
   {
    "da": "pannello-di-etv",
    "a": "video-yoga",
    "tipo": "mostra le statistiche di",
    "nota": "",
-   "fonte": "c13:15"
+   "fonte": "c7:45"
   },
   {
    "da": "pipeline-media",
    "a": "articolo-commemorativo-voss",
    "tipo": "intercetta",
    "nota": "",
-   "fonte": "c12:11"
+   "fonte": "c7:11"
   },
   {
    "da": "post-del-fratello",
    "a": "signora-voss",
    "tipo": "annuncia la morte di",
    "nota": "",
-   "fonte": "c6:31"
+   "fonte": "c4:32"
   },
   {
    "da": "post-del-fratello",
    "a": "ewatch",
    "tipo": "mostra",
    "nota": "",
-   "fonte": "c6:31"
+   "fonte": "c4:32"
   },
   {
    "da": "post-del-fratello",
    "a": "tv-secondo-contatto",
    "tipo": "mostra",
    "nota": "",
-   "fonte": "c6:31"
+   "fonte": "c4:32"
   },
   {
    "da": "quaderno-nero",
    "a": "fornitore-del-quaderno",
    "tipo": "regalato da",
    "nota": "",
-   "fonte": "c3:13"
+   "fonte": "c2:54"
   },
   {
    "da": "quaderno-nero",
    "a": "tv-caso-zero",
    "tipo": "registra (voce 1)",
    "nota": "",
-   "fonte": "c3:15"
+   "fonte": "c2:56"
   },
   {
    "da": "quaderno-nero",
    "a": "tv-secondo-contatto",
    "tipo": "registra (voce 5)",
    "nota": "",
-   "fonte": "c3:37"
+   "fonte": "c2:78"
   },
   {
    "da": "raccoglitore-del-fondatore",
    "a": "stanza-di-emma",
    "tipo": "si trova in",
    "nota": "",
-   "fonte": "c11:27"
+   "fonte": "c6:50"
   },
   {
    "da": "richiesta-di-meeting",
    "a": "mail-delle-2334",
    "tipo": "risponde a",
    "nota": "",
-   "fonte": "c18:27"
+   "fonte": "c12:27"
   },
   {
    "da": "richiesta-di-meeting",
    "a": "emma",
    "tipo": "indirizzata a",
    "nota": "",
-   "fonte": "c18:29"
+   "fonte": "c12:29"
   },
   {
    "da": "richiesta-di-meeting",
    "a": "il-bivio",
    "tipo": "scioglie",
    "nota": "Tom sceglie di chiederle di vedersi",
-   "fonte": "c18:31"
+   "fonte": "c12:31"
   },
   {
    "da": "riepilogo-di-mezzanotte",
    "a": "mail-delle-2334",
    "tipo": "segnala",
    "nota": "",
-   "fonte": "c17:45"
+   "fonte": "c11:45"
   },
   {
    "da": "riepilogo-di-mezzanotte",
    "a": "divisione-assistenza-tecnica",
    "tipo": "riguarda",
    "nota": "",
-   "fonte": "c17:44"
+   "fonte": "c11:44"
   },
   {
    "da": "risposta-di-emma",
    "a": "mail-bluff-di-tom",
    "tipo": "risponde a",
    "nota": "",
-   "fonte": "c10:27"
+   "fonte": "c6:28"
   },
   {
    "da": "risposta-di-emma",
    "a": "tom",
    "tipo": "indirizzata a",
    "nota": "",
-   "fonte": "c10:27"
+   "fonte": "c6:28"
   },
   {
    "da": "risposta-di-tom",
    "a": "mail-di-scuse-di-emma",
    "tipo": "risponde a",
    "nota": "",
-   "fonte": "c14:37"
+   "fonte": "c8:37"
   },
   {
    "da": "risposta-di-tom",
    "a": "emma",
    "tipo": "indirizzata a",
    "nota": "",
-   "fonte": "c14:39"
+   "fonte": "c8:39"
   },
   {
    "da": "scatti-di-pete",
    "a": "telecamera-di-sorveglianza",
    "tipo": "fatti con la",
    "nota": "",
-   "fonte": "c19:17"
+   "fonte": "c13:17"
   },
   {
    "da": "scatti-di-pete",
    "a": "tom",
    "tipo": "ritraggono",
    "nota": "",
-   "fonte": "c19:87"
+   "fonte": "c13:87"
   },
   {
    "da": "scatti-di-pete",
    "a": "avatar-di-emma",
    "tipo": "ritraggono",
    "nota": "",
-   "fonte": "c19:87"
+   "fonte": "c13:87"
   },
   {
    "da": "sito-del-giradischi",
    "a": "giradischi-di-tom",
    "tipo": "documenta",
    "nota": "",
-   "fonte": "c12:33"
+   "fonte": "c7:33"
   },
   {
    "da": "sito-del-giradischi",
    "a": "audiofili-scandinavi",
    "tipo": "frequentato da",
    "nota": "",
-   "fonte": "c12:35"
+   "fonte": "c7:35"
   },
   {
    "da": "strumento-di-emma",
    "a": "pipeline-di-produzione",
    "tipo": "alimenta",
    "nota": "",
-   "fonte": "c11:13"
+   "fonte": "c6:36"
   },
   {
    "da": "tappetino-da-yoga",
    "a": "casa-della-voss",
    "tipo": "si trova in",
    "nota": "",
-   "fonte": "c5:19"
+   "fonte": "c3:66"
   },
   {
    "da": "tappetino-da-yoga",
@@ -3603,14 +3542,14 @@
    "a": "laboratorio-di-tom",
    "tipo": "si trova in",
    "nota": "",
-   "fonte": "c18:60"
+   "fonte": "c12:60"
   },
   {
    "da": "telecamera-di-sorveglianza",
    "a": "ispettori-interni",
    "tipo": "video completo riservato a",
    "nota": "",
-   "fonte": "c18:68"
+   "fonte": "c12:68"
   },
   {
    "da": "terminale-del-turno",
@@ -3624,49 +3563,49 @@
    "a": "registro-interventi",
    "tipo": "dà accesso a",
    "nota": "",
-   "fonte": "c2:29"
+   "fonte": "c2:30"
   },
   {
    "da": "terza-mail-di-emma",
    "a": "risposta-di-tom",
    "tipo": "risponde a",
    "nota": "",
-   "fonte": "c15:15"
+   "fonte": "c9:15"
   },
   {
    "da": "terza-mail-di-emma",
    "a": "scheda-cliente-secondo-tv",
    "tipo": "cita",
    "nota": "",
-   "fonte": "c15:15"
+   "fonte": "c9:15"
   },
   {
    "da": "terza-mail-di-emma",
    "a": "tom",
    "tipo": "indirizzata a",
    "nota": "",
-   "fonte": "c15:11"
+   "fonte": "c9:11"
   },
   {
    "da": "transcript-del-video",
    "a": "rilevatori-ia",
    "tipo": "analizzato da",
    "nota": "",
-   "fonte": "c9:19"
+   "fonte": "c5:28"
   },
   {
    "da": "trascrizione-del-meeting",
    "a": "trascrizione-automatica",
    "tipo": "prodotta dalla",
    "nota": "",
-   "fonte": "c19:85"
+   "fonte": "c13:85"
   },
   {
    "da": "trascrizione-del-meeting",
    "a": "compacting-context",
    "tipo": "cita",
    "nota": "",
-   "fonte": "c19:85"
+   "fonte": "c13:85"
   },
   {
    "da": "tv-caso-zero",
@@ -3701,35 +3640,35 @@
    "a": "tv-secondo-contatto",
    "tipo": "stesso modello di",
    "nota": "",
-   "fonte": "c3:17"
+   "fonte": "c2:58"
   },
   {
    "da": "tv-secondo-contatto",
    "a": "log-tv-secondo-contatto",
    "tipo": "ha come log",
    "nota": "",
-   "fonte": "c3:19"
+   "fonte": "c2:60"
   },
   {
    "da": "tv-secondo-contatto",
    "a": "led-di-accensione",
    "tipo": "comunica tramite",
    "nota": "",
-   "fonte": "c3:23"
+   "fonte": "c2:64"
   },
   {
    "da": "tv-secondo-contatto",
    "a": "codice-morse",
    "tipo": "usa",
    "nota": "",
-   "fonte": "c3:25"
+   "fonte": "c2:66"
   },
   {
    "da": "tv-secondo-contatto",
    "a": "scheda-cliente-secondo-tv",
    "tipo": "accompagnato da",
    "nota": "",
-   "fonte": "c3:17"
+   "fonte": "c2:58"
   },
   {
    "da": "tv-secondo-contatto",
@@ -3743,91 +3682,91 @@
    "a": "video-della-voss",
    "tipo": "ripreso in",
    "nota": "",
-   "fonte": "c4:41"
+   "fonte": "c3:42"
   },
   {
    "da": "tv-secondo-contatto",
    "a": "video-yoga",
    "tipo": "ha riprodotto ripetutamente",
    "nota": "",
-   "fonte": "c4:31"
+   "fonte": "c3:32"
   },
   {
    "da": "tv-secondo-contatto",
    "a": "ipotesi-canale-standby",
    "tipo": "spiegato da",
    "nota": "",
-   "fonte": "c5:27"
+   "fonte": "c3:74"
   },
   {
    "da": "tv-secondo-contatto",
    "a": "ricondizionamento",
    "tipo": "sottoposto a",
    "nota": "",
-   "fonte": "c6:25"
+   "fonte": "c4:26"
   },
   {
    "da": "video-della-voss",
    "a": "cellulare-di-tom",
    "tipo": "destinato a",
    "nota": "",
-   "fonte": "c4:47"
+   "fonte": "c3:48"
   },
   {
    "da": "video-della-voss",
    "a": "foglio-avvertimento",
    "tipo": "trascritto su",
    "nota": "",
-   "fonte": "c5:25"
+   "fonte": "c3:72"
   },
   {
    "da": "video-della-voss",
    "a": "tappetino-da-yoga",
    "tipo": "mostra",
    "nota": "",
-   "fonte": "c5:19"
+   "fonte": "c3:66"
   },
   {
    "da": "video-della-voss",
    "a": "casa-della-voss",
    "tipo": "girato in",
    "nota": "",
-   "fonte": "c5:19"
+   "fonte": "c3:66"
   },
   {
    "da": "video-yoga",
    "a": "canale-etv",
    "tipo": "pubblicato da",
    "nota": "",
-   "fonte": "c7:33"
+   "fonte": "c4:66"
   },
   {
    "da": "video-yoga",
    "a": "yoga-fit",
    "tipo": "appartiene al filone",
    "nota": "",
-   "fonte": "c7:19"
+   "fonte": "c4:52"
   },
   {
    "da": "video-yoga",
    "a": "elab",
    "tipo": "riconducibile a",
    "nota": "",
-   "fonte": "c9:35"
+   "fonte": "c5:44"
   },
   {
    "da": "video-yoga",
    "a": "internal-unknown",
    "tipo": "generato dal modello",
    "nota": "",
-   "fonte": "c9:34"
+   "fonte": "c5:43"
   },
   {
    "da": "video-yoga",
    "a": "transcript-del-video",
    "tipo": "trascritto in",
    "nota": "",
-   "fonte": "c9:15"
+   "fonte": "c5:24"
   },
   {
    "da": "casa-della-voss",
@@ -3841,7 +3780,7 @@
    "a": "quaderno-nero",
    "tipo": "custodisce",
    "nota": "",
-   "fonte": "c3:13"
+   "fonte": "c2:54"
   },
   {
    "da": "casa-di-tom",
@@ -3855,14 +3794,14 @@
    "a": "cameriere-della-mela",
    "tipo": "luogo di lavoro di",
    "nota": "",
-   "fonte": "c16:31"
+   "fonte": "c10:31"
   },
   {
    "da": "la-mela-morsicata",
    "a": "helge-mandelbrot",
    "tipo": "ha il bancone costruito da",
    "nota": "",
-   "fonte": "c16:29"
+   "fonte": "c10:29"
   },
   {
    "da": "laboratorio-di-tom",
@@ -3876,14 +3815,14 @@
    "a": "nastro",
    "tipo": "servito da",
    "nota": "",
-   "fonte": "c2:45"
+   "fonte": "c2:46"
   },
   {
    "da": "mensa",
    "a": "sede-assistenza",
    "tipo": "si trova in",
    "nota": "",
-   "fonte": "c14:35"
+   "fonte": "c8:35"
   },
   {
    "da": "negozio",
@@ -3918,63 +3857,63 @@
    "a": "rito-delle-domande",
    "tipo": "applica alle persone il",
    "nota": "",
-   "fonte": "c4:13"
+   "fonte": "c3:14"
   },
   {
    "da": "digiuno-intermittente",
    "a": "mensa",
    "tipo": "lo tiene lontano dalla",
    "nota": "",
-   "fonte": "c14:35"
+   "fonte": "c8:35"
   },
   {
    "da": "il-bivio",
    "a": "mail-delle-2334",
    "tipo": "provocato da",
    "nota": "",
-   "fonte": "c17:16"
+   "fonte": "c11:16"
   },
   {
    "da": "ipotesi-canale-standby",
    "a": "led-di-accensione",
    "tipo": "riguarda",
    "nota": "",
-   "fonte": "c5:27"
+   "fonte": "c3:74"
   },
   {
    "da": "ipotesi-canale-standby",
    "a": "codice-morse",
    "tipo": "spiega l'uso del",
    "nota": "",
-   "fonte": "c5:27"
+   "fonte": "c3:74"
   },
   {
    "da": "ipotesi-ewatch",
    "a": "tv-secondo-contatto",
    "tipo": "spiega",
    "nota": "",
-   "fonte": "c15:27"
+   "fonte": "c9:27"
   },
   {
    "da": "ipotesi-ewatch",
    "a": "signora-voss",
    "tipo": "riguarda",
    "nota": "",
-   "fonte": "c15:27"
+   "fonte": "c9:27"
   },
   {
    "da": "margine-47-secondi",
    "a": "comunicazione-formale-scostamento",
    "tipo": "nasce da",
    "nota": "",
-   "fonte": "c3:9"
+   "fonte": "c2:50"
   },
   {
    "da": "meccanismo-della-ripetizione",
    "a": "mantra",
    "tipo": "è la forma del",
    "nota": "",
-   "fonte": "c13:27"
+   "fonte": "c7:57"
   },
   {
    "da": "meccanismo-della-ripetizione",
@@ -3988,14 +3927,14 @@
    "a": "indovinello-del-fondatore",
    "tipo": "stesso principio di",
    "nota": "",
-   "fonte": "c11:25"
+   "fonte": "c6:48"
   },
   {
    "da": "porta-accostata",
    "a": "laboratorio-di-tom",
    "tipo": "riguarda",
    "nota": "",
-   "fonte": "c15:9"
+   "fonte": "c9:9"
   },
   {
    "da": "procedura-standard",
@@ -4009,77 +3948,77 @@
    "a": "ciclo-diagnostico-14-minuti",
    "tipo": "va chiusa entro",
    "nota": "",
-   "fonte": "c2:13"
+   "fonte": "c2:14"
   },
   {
    "da": "sofisma-della-sarda-salata",
    "a": "tommy",
    "tipo": "detto da",
    "nota": "",
-   "fonte": "c16:39"
+   "fonte": "c10:39"
   },
   {
    "da": "sofisma-della-sarda-salata",
    "a": "risposta-di-tom",
    "tipo": "applicato a",
    "nota": "",
-   "fonte": "c16:41"
+   "fonte": "c10:41"
   },
   {
    "da": "soglia-ritardo-cinque-minuti",
    "a": "sede-assistenza",
    "tipo": "applicata al varco di",
    "nota": "",
-   "fonte": "c5:9"
+   "fonte": "c3:56"
   },
   {
    "da": "trascrizione-automatica",
    "a": "pete",
    "tipo": "attivata da",
    "nota": "",
-   "fonte": "c18:64"
+   "fonte": "c12:64"
   },
   {
    "da": "trascrizione-automatica",
    "a": "invito-di-emma",
    "tipo": "applicata al meeting di",
    "nota": "",
-   "fonte": "c18:64"
+   "fonte": "c12:64"
   },
   {
    "da": "ultima-ora-di-turno",
    "a": "laboratorio-di-tom",
    "tipo": "si svolge in",
    "nota": "",
-   "fonte": "c9:25"
+   "fonte": "c5:34"
   },
   {
    "da": "angelo-della-morte",
    "a": "tv-secondo-contatto",
    "tipo": "detto del",
    "nota": "",
-   "fonte": "c13:37"
+   "fonte": "c7:67"
   },
   {
    "da": "caso-zero",
    "a": "tv-caso-zero",
    "tipo": "indica",
    "nota": "",
-   "fonte": "c3:15"
+   "fonte": "c2:56"
   },
   {
    "da": "mantra",
    "a": "video-yoga",
    "tipo": "detto del",
    "nota": "",
-   "fonte": "c6:33"
+   "fonte": "c4:34"
   },
   {
    "da": "mantra",
    "a": "indovinello-del-fondatore",
    "tipo": "detto del",
    "nota": "",
-   "fonte": "c11:25"
+   "fonte": "c6:48"
   },
   {
    "da": "meridians",
@@ -4093,56 +4032,56 @@
    "a": "rilevatori-ia",
    "tipo": "risposta dei",
    "nota": "",
-   "fonte": "c9:19"
+   "fonte": "c5:28"
   },
   {
    "da": "scostamento",
    "a": "comunicazione-formale-scostamento",
    "tipo": "oggetto della",
    "nota": "",
-   "fonte": "c2:11"
+   "fonte": "c2:12"
   },
   {
    "da": "scostamento",
    "a": "ciclo-diagnostico-14-minuti",
    "tipo": "misurato rispetto a",
    "nota": "",
-   "fonte": "c2:13"
+   "fonte": "c2:14"
   },
   {
    "da": "smutandata",
    "a": "pete",
    "tipo": "gergo di",
    "nota": "",
-   "fonte": "c17:28"
+   "fonte": "c11:28"
   },
   {
    "da": "smutandata",
    "a": "tabella-di-conversione",
    "tipo": "unità di misura della",
    "nota": "",
-   "fonte": "c17:32"
+   "fonte": "c11:32"
   },
   {
    "da": "tabella-di-conversione",
    "a": "pete",
    "tipo": "ideata da",
    "nota": "",
-   "fonte": "c17:28"
+   "fonte": "c11:28"
   },
   {
    "da": "tabella-di-conversione",
    "a": "tom",
    "tipo": "applicata da Pete a",
    "nota": "",
-   "fonte": "c17:58"
+   "fonte": "c11:58"
   },
   {
    "da": "tabella-di-conversione",
    "a": "comunicazione-formale-scostamento",
    "tipo": "ha come precedente",
    "nota": "i 47 minuti portano il conto alla tripla",
-   "fonte": "c17:58"
+   "fonte": "c11:58"
   },
   {
    "da": "e00-01",

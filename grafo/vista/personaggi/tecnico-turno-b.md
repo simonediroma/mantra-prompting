@@ -6,12 +6,12 @@ Collega senza nome (campo «Tecnico: [omesso]») che prende in carico il televis
 
 ## Caratteristiche
 
-- Nel registro: Turno B, Tecnico [omesso] *(cap. 2 r. 34-35)*
-- Per Tom è «un collega del suo stesso turno» che non ha dovuto aprire nessuna comunicazione personale e non ha idea di cosa abbia davanti *(cap. 2 r. 39)*
+- Nel registro: Turno B, Tecnico [omesso] *(cap. 2 r. 35-35)*
+- Per Tom è «un collega del suo stesso turno» che non ha dovuto aprire nessuna comunicazione personale e non ha idea di cosa abbia davanti *(cap. 2 r. 40)*
 
 ## Relazioni
 
-- → resetta [Televisore del primo contatto (caso zero)](../oggetti/tv-caso-zero.md) — fuori scena, presunto da Tom *(cap. 2 r. 39)*
+- → resetta [Televisore del primo contatto (caso zero)](../oggetti/tv-caso-zero.md) — fuori scena, presunto da Tom *(cap. 2 r. 40)*
 - → tecnico della [Divisione Assistenza Tecnica](../organizzazioni/divisione-assistenza-tecnica.md)
 
 ## Catena degli eventi

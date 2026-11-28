@@ -6,13 +6,13 @@ Il cassetto dove Tom tiene il foglio. Si incastra a metà corsa e va convinto co
 
 ## Caratteristiche
 
-- Si incastra sempre a metà corsa, va convinto con il palmo *(cap. 2 r. 41)*
-- Contiene manuali tecnici e procedurali vecchi di anni, che nessuno ha chiesto indietro e che Tom considera suoi *(cap. 2 r. 43)*
+- Si incastra sempre a metà corsa, va convinto con il palmo *(cap. 2 r. 42)*
+- Contiene manuali tecnici e procedurali vecchi di anni, che nessuno ha chiesto indietro e che Tom considera suoi *(cap. 2 r. 44)*
 
 ## Relazioni
 
-- → si trova in [Laboratorio di Tom](../luoghi/laboratorio-di-tom.md) *(cap. 2 r. 41)*
-- ← [Foglio «IO / SONO / QUI»](../oggetti/foglio-io-sono-qui.md) conservato in questa scheda *(cap. 2 r. 43)*
+- → si trova in [Laboratorio di Tom](../luoghi/laboratorio-di-tom.md) *(cap. 2 r. 42)*
+- ← [Foglio «IO / SONO / QUI»](../oggetti/foglio-io-sono-qui.md) conservato in questa scheda *(cap. 2 r. 44)*
 
 ## Catena degli eventi
 

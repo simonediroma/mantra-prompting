@@ -1,14 +1,14 @@
 # «Tommy»
 
-`tommy` · personaggio · capitoli: 16
+`tommy` · personaggio · capitoli: 10
 
 Lo sconosciuto che compare accanto a Emma alla Mela Morsicata e le porge il sofisma della sarda salata.
 
 ## Caratteristiche
 
-- Si presenta: «Ciao, sono Tommy»; «con ogni probabilità non si chiamava Tommy» *(cap. 16 r. 39)*
-- «Lo sai che la sarda salata fa bere e ribere? Il bere e ribere estingue la sete. Quindi la sarda salata estingue la sete.» *(cap. 16 r. 39)*
-- Resta ad aspettare la risposta mentre Emma scrive a Tom *(cap. 16 r. 43)*
+- Si presenta: «Ciao, sono Tommy»; «con ogni probabilità non si chiamava Tommy» *(cap. 10 r. 39)*
+- «Lo sai che la sarda salata fa bere e ribere? Il bere e ribere estingue la sete. Quindi la sarda salata estingue la sete.» *(cap. 10 r. 39)*
+- Resta ad aspettare la risposta mentre Emma scrive a Tom *(cap. 10 r. 43)*
 
 ## Cosa NON dice il testo
 
@@ -20,11 +20,11 @@ Lo sconosciuto che compare accanto a Emma alla Mela Morsicata e le porge il sofi
 
 ## Relazioni
 
-- ← [Emma](../personaggi/emma.md) riceve il sofisma da questa scheda *(cap. 16 r. 39)*
-- ← [Il sofisma della sarda salata](../concetti/sofisma-della-sarda-salata.md) detto da questa scheda *(cap. 16 r. 39)*
+- ← [Emma](../personaggi/emma.md) riceve il sofisma da questa scheda *(cap. 10 r. 39)*
+- ← [Il sofisma della sarda salata](../concetti/sofisma-della-sarda-salata.md) detto da questa scheda *(cap. 10 r. 39)*
 
 ## Catena degli eventi
 
-1. `e16-05` (cap. 16, venerdì sera, una settimana dopo) — [Venerdì sera alla Mela Morsicata - Tommy e la sarda salata](../eventi/e16-05.md)
-1. `e16-06` (cap. 16, venerdì, 23:34) — [Alle 23:34 Emma scrive a Tom fuori orario](../eventi/e16-06.md)
+1. `e16-05` (cap. 10, venerdì sera, una settimana dopo) — [Venerdì sera alla Mela Morsicata - Tommy e la sarda salata](../eventi/e16-05.md)
+1. `e16-06` (cap. 10, venerdì, 23:34) — [Alle 23:34 Emma scrive a Tom fuori orario](../eventi/e16-06.md)
 

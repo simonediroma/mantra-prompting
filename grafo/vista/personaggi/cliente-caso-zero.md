@@ -1,14 +1,14 @@
 # Cliente del televisore del primo contatto
 
-`cliente-caso-zero` · personaggio · capitoli: 1, 6, 19
+`cliente-caso-zero` · personaggio · capitoli: 1, 4, 13
 
 Proprietario senza nome del caso zero. Ha consegnato il televisore lamentando che non si accendeva e non rispondeva al telecomando.
 
 ## Caratteristiche
 
 - Lamentela: non si accende più, non risponde al telecomando *(cap. 1 r. 93)*
-- Tom non sa cosa guardasse sul televisore *(cap. 6 r. 33)*
-- Per Emma: «qualcuno che guardava qualcosa», forse qualcosa di suo *(cap. 19 r. 69)*
+- Tom non sa cosa guardasse sul televisore *(cap. 4 r. 34)*
+- Per Emma: «qualcuno che guardava qualcosa», forse qualcosa di suo *(cap. 13 r. 69)*
 
 ## Cosa NON dice il testo
 

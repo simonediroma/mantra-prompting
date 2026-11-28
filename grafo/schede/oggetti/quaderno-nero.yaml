@@ -1,32 +1,32 @@
 id: quaderno-nero
 nome: Quaderno nero
 alias: ["l'archivio di Tom"]
-capitoli: [2, 3, 4, 5, 6, 14, 15]
+capitoli: [2, 3, 4, 8, 9]
 sintesi: "L'archivio privato di Tom: un quaderno tenuto solo a casa, dove ogni sera registra a memoria i guasti di tutti i televisori del modello del caso zero."
 caratteristiche:
-  - {testo: "Deciso a fine cap. 2: archivio privato, non protocollato, difeso di giorno dalla memoria e trascritto la sera a casa", fonte: "c2:45"}
-  - {testo: "Quaderno nero, copertina di cartone gonfia agli angoli, logo del fornitore mezzo scolorito sul dorso", fonte: "c3:13"}
-  - {testo: "Non entra mai in laboratorio, nemmeno per un giorno: basterebbe una tasca sbagliata o un controllo al varco", fonte: "c3:13"}
-  - {testo: "Sta accanto alla pila di manuali di elettronica", fonte: "c3:13, c3:39"}
-  - {testo: "Criterio: tutti i guasti dei TV di modello simile al caso zero, banali o no, per dedurre l'estensione dell'anomalia", fonte: "c3:13"}
-  - {testo: "Campi di ogni voce: modello, orario dell'ultimo log disponibile, contenuto esatto del messaggio, pattern LED presente/assente, dati essenziali del proprietario", fonte: "c3:13, c3:37"}
-  - {testo: "Voce 1: il caso zero, con nota a margine riscritta tre volte: «irripetibile? verificare.»", fonte: "c3:15"}
-  - {testo: "Voci 2-4: tre guasti veri e banali (alimentatori bruciati, un cortocircuito, un firmware corrotto in aggiornamento)", fonte: "c3:15"}
-  - {testo: "Voce 5: il secondo televisore, con la riga «ce n'è più di uno.»", fonte: "c3:37"}
-  - {testo: "La quinta voce contiene numero di telefono, nome e indirizzo della signora Voss", fonte: "c4:9"}
-  - {testo: "Sotto la quinta voce Tom annota: «video in arrivo su WhatsApp.»", fonte: "c4:49"}
-  - {testo: "Sotto la voce Voss, la sera del video: «consapevole. Benevolo, non ostile.» Le prime parole scritte «con vera certezza»", fonte: "c5:33"}
-  - {testo: "Tom annota (e ricorda a memoria) anche i numeri di serie", fonte: "c6:9"}
-  - {testo: "Ha una «colonna dei dati del proprietario»: per la Voss aggiunge l'eWatch al polso nella foto, «un apparecchio Meridian nella stessa casa»", fonte: "c6:37"}
-  - {testo: "Sotto la voce Voss: «causa confermata. Vedi video: perché quello, non un altro.»", fonte: "c6:37"}
-  - {testo: "Ha colonne; «non rispondeva»: è l'unico a cui Tom ha mostrato ciò che ha visto", fonte: "c14:27, c14:43"}
-  - {testo: "La sera del cap. 14 Tom lo apre e lo richiude senza scrivere: solo guasti veri", fonte: "c14:45"}
-  - {testo: "La riga sull'eWatch della signora, scritta la sera del ricondizionamento, era «un dato come il numero di serie, niente di più»: è da lì che nasce l'ipotesi", fonte: "c15:27"}
-  - {testo: "È la certezza di Tom: «l'unica cosa che, nelle sere in cui il primo contatto gli sembrava troppo strano per essere vero, gli diceva che non se l'era inventato». Perderlo a un controllo al varco vorrebbe dire perdere quella certezza", fonte: "c3:13"}
+  - {testo: "Deciso a fine cap. 2: archivio privato, non protocollato, difeso di giorno dalla memoria e trascritto la sera a casa", fonte: "c2:46"}
+  - {testo: "Quaderno nero, copertina di cartone gonfia agli angoli, logo del fornitore mezzo scolorito sul dorso", fonte: "c2:54"}
+  - {testo: "Non entra mai in laboratorio, nemmeno per un giorno: basterebbe una tasca sbagliata o un controllo al varco", fonte: "c2:54"}
+  - {testo: "Sta accanto alla pila di manuali di elettronica", fonte: "c2:54, c2:80"}
+  - {testo: "Criterio: tutti i guasti dei TV di modello simile al caso zero, banali o no, per dedurre l'estensione dell'anomalia", fonte: "c2:54"}
+  - {testo: "Campi di ogni voce: modello, orario dell'ultimo log disponibile, contenuto esatto del messaggio, pattern LED presente/assente, dati essenziali del proprietario", fonte: "c2:54, c2:78"}
+  - {testo: "Voce 1: il caso zero, con nota a margine riscritta tre volte: «irripetibile? verificare.»", fonte: "c2:56"}
+  - {testo: "Voci 2-4: tre guasti veri e banali (alimentatori bruciati, un cortocircuito, un firmware corrotto in aggiornamento)", fonte: "c2:56"}
+  - {testo: "Voce 5: il secondo televisore, con la riga «ce n'è più di uno.»", fonte: "c2:78"}
+  - {testo: "La quinta voce contiene numero di telefono, nome e indirizzo della signora Voss", fonte: "c3:10"}
+  - {testo: "Sotto la quinta voce Tom annota: «video in arrivo su WhatsApp.»", fonte: "c3:50"}
+  - {testo: "Sotto la voce Voss, la sera del video: «consapevole. Benevolo, non ostile.» Le prime parole scritte «con vera certezza»", fonte: "c3:80"}
+  - {testo: "Tom annota (e ricorda a memoria) anche i numeri di serie", fonte: "c4:10"}
+  - {testo: "Ha una «colonna dei dati del proprietario»: per la Voss aggiunge l'eWatch al polso nella foto, «un apparecchio Meridian nella stessa casa»", fonte: "c4:38"}
+  - {testo: "Sotto la voce Voss: «causa confermata. Vedi video: perché quello, non un altro.»", fonte: "c4:38"}
+  - {testo: "Ha colonne; «non rispondeva»: è l'unico a cui Tom ha mostrato ciò che ha visto", fonte: "c8:27, c8:43"}
+  - {testo: "La sera del cap. 8 Tom lo apre e lo richiude senza scrivere: solo guasti veri", fonte: "c8:45"}
+  - {testo: "La riga sull'eWatch della signora, scritta la sera del ricondizionamento, era «un dato come il numero di serie, niente di più»: è da lì che nasce l'ipotesi", fonte: "c9:27"}
+  - {testo: "È la certezza di Tom: «l'unica cosa che, nelle sere in cui il primo contatto gli sembrava troppo strano per essere vero, gli diceva che non se l'era inventato». Perderlo a un controllo al varco vorrebbe dire perdere quella certezza", fonte: "c2:54"}
 relazioni:
-  - {verso: fornitore-del-quaderno, tipo: "regalato da", fonte: "c3:13"}
-  - {verso: tv-caso-zero, tipo: "registra (voce 1)", fonte: "c3:15"}
-  - {verso: tv-secondo-contatto, tipo: "registra (voce 5)", fonte: "c3:37"}
+  - {verso: fornitore-del-quaderno, tipo: "regalato da", fonte: "c2:54"}
+  - {verso: tv-caso-zero, tipo: "registra (voce 1)", fonte: "c2:56"}
+  - {verso: tv-secondo-contatto, tipo: "registra (voce 5)", fonte: "c2:78"}
 
 note:
-  - {testo: "A fine cap. 3 Tom chiude il quaderno e spegne la lampada (c3 r. 39); il cap. 4 dice che «poco dopo» aver trascritto il numero era alla scrivania con il quaderno aperto a provare la scusa (c4 r. 9). L'ordine della serata va sistemato in uno dei due capitoli."}
+  - {testo: "A fine cap. 2 Tom chiude il quaderno e spegne la lampada (c3 r. 39); il cap. 3 dice che «poco dopo» aver trascritto il numero era alla scrivania con il quaderno aperto a provare la scusa (c4 r. 9). L'ordine della serata va sistemato in uno dei due capitoli."}

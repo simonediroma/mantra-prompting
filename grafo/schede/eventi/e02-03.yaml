@@ -8,5 +8,5 @@ dopo: [e02-02]
 coinvolti: [tom, foglio-io-sono-qui, cassetto-della-scrivania]
 sintesi: "Il foglio piegato in quattro è la sola prova rimasta. Tom lo rimette sotto i vecchi manuali."
 fatti:
-  - {testo: "Il foglio e il cassetto", fonte: "c2:41-43"}
+  - {testo: "Il foglio e il cassetto", fonte: "c2:42-43"}
 

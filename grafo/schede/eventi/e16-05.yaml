@@ -1,6 +1,6 @@
 id: e16-05
 nome: Venerdì sera alla Mela Morsicata - Tommy e la sarda salata
-capitolo: 16
+capitolo: 10
 ordine: 16.3
 quando: "venerdì sera, una settimana dopo"
 dove: la-mela-morsicata
@@ -8,8 +8,8 @@ dopo: [e16-04]
 coinvolti: [emma, la-mela-morsicata, cameriere-della-mela, tommy, sofisma-della-sarda-salata, helge-mandelbrot, risposta-di-tom]
 sintesi: "Emma non riesce a stare attenta: risponde ai ping e lascia alla seconda battuta. Uno sconosciuto, «Tommy», le porge un sofisma che le spiega la sua impasse."
 fatti:
-  - {testo: "Il locale", fonte: "c16:25-33"}
-  - {testo: "Perché Emma ci va", fonte: "c16:35"}
-  - {testo: "Quella sera", fonte: "c16:37"}
-  - {testo: "Tommy e il sofisma", fonte: "c16:39-41"}
+  - {testo: "Il locale", fonte: "c10:25-33"}
+  - {testo: "Perché Emma ci va", fonte: "c10:35"}
+  - {testo: "Quella sera", fonte: "c10:37"}
+  - {testo: "Tommy e il sofisma", fonte: "c10:39-41"}
 

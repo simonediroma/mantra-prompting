@@ -1,12 +1,12 @@
 # Fratello della signora Voss
 
-`fratello-della-voss` · personaggio · capitoli: 6
+`fratello-della-voss` · personaggio · capitoli: 4
 
 Autore del post che annuncia la morte della sorella.
 
 ## Caratteristiche
 
-- Scrive «poche righe asciutte»: «Il cuore ha ceduto mentre faceva il suo yoga, la mattina, come ogni giorno. Non ha voluto ascoltare nessuno.» *(cap. 6 r. 31)*
+- Scrive «poche righe asciutte»: «Il cuore ha ceduto mentre faceva il suo yoga, la mattina, come ogni giorno. Non ha voluto ascoltare nessuno.» *(cap. 4 r. 32)*
 
 ## Cosa NON dice il testo
 
@@ -14,11 +14,11 @@ Autore del post che annuncia la morte della sorella.
 
 ## Relazioni
 
-- → ha scritto [Post del fratello (con la foto della signora Voss)](../oggetti/post-del-fratello.md) *(cap. 6 r. 31)*
-- ← [Signora Voss](../personaggi/signora-voss.md) sorella di questa scheda *(cap. 6 r. 31)*
+- → ha scritto [Post del fratello (con la foto della signora Voss)](../oggetti/post-del-fratello.md) *(cap. 4 r. 32)*
+- ← [Signora Voss](../personaggi/signora-voss.md) sorella di questa scheda *(cap. 4 r. 32)*
 
 ## Catena degli eventi
 
-1. `e06-0c` (cap. 6, una mattina, dopo il rifiuto del ritiro; registrata «pochi giorni dopo» la prima voce) — [La signora Voss muore facendo yoga](../eventi/e06-0c.md)
-1. `e06-04` (cap. 6, la sera dello stesso giorno) — [Tom trova il post del fratello - il cuore, durante lo yoga](../eventi/e06-04.md)
+1. `e06-0c` (cap. 4, una mattina, dopo il rifiuto del ritiro; registrata «pochi giorni dopo» la prima voce) — [La signora Voss muore facendo yoga](../eventi/e06-0c.md)
+1. `e06-04` (cap. 4, la sera dello stesso giorno) — [Tom trova il post del fratello - il cuore, durante lo yoga](../eventi/e06-04.md)
 
