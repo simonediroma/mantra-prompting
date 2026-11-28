@@ -88,6 +88,7 @@ DEFAULT_PODCAST = {
     "subcategory": None,      # e.g. "Science Fiction"
     "explicit": False,
     "type": "episodic",       # "serial" when episodes must be heard in order
+    "guid_prefix": "",        # prefix for <guid>: change it to republish every episode as new
 }
 
 SAMPLE_RATE = 22050
@@ -971,15 +972,14 @@ def feed(project_dir):
         meta, _ = split_frontmatter(script.read_text(encoding="utf-8"))
         date = datetime.fromtimestamp(entry["pub"], tz=timezone.utc)
         url = f"{base}/{mp3.name}" if base else mp3.name
-        if entry.get("rev"):
-            url += f"?v={entry['rev']}"
+        url += f"?v={entry.get('rev') or 1}"   # always versioned: a new render gets a new URL
         seconds = entry["seconds"]
         items.append(f"""    <item>
       <title>{escape(meta.get('title', script.stem))}</title>
       <itunes:title>{escape(meta.get('title', script.stem))}</itunes:title>
       <description>{escape(meta.get('description', ''))}</description>
       <enclosure url="{escape(url)}" length="{entry['length']}" type="audio/mpeg"/>
-      <guid isPermaLink="false">{escape(script.stem)}</guid>
+      <guid isPermaLink="false">{escape((settings.get('guid_prefix') or '') + script.stem)}</guid>
       <pubDate>{format_datetime(date)}</pubDate>
       <itunes:duration>{seconds // 60}:{seconds % 60:02d}</itunes:duration>
       <itunes:episode>{escape(meta.get('episode', ''))}</itunes:episode>
@@ -1015,9 +1015,10 @@ def feed(project_dir):
     out.write_text(xml, encoding="utf-8")
     if (project_dir / "docs").is_dir():   # GitHub Pages copy + listening page
         (project_dir / "docs" / "feed.xml").write_text(xml, encoding="utf-8")
+        versions = {s: registry[s].get("rev") or 1 for s in registry}
         episodes_html = "".join(
             f'<li><h3>{escape(m.get("title", s.stem))}</h3><p>{escape(m.get("description", ""))}</p>'
-            f'<audio controls preload="none" src="{escape(f"{base}/{s.stem}.mp3")}"></audio></li>'
+            f'<audio controls preload="none" src="{escape(f"{base}/{s.stem}.mp3?v={versions[s.stem]}")}"></audio></li>'
             for s in scripts for m in [split_frontmatter(s.read_text(encoding="utf-8"))[0]])
         page = f"""<!doctype html>
 <html lang="{escape(config.get('language', 'en'))}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">

@@ -130,7 +130,8 @@
     "category": "Fiction",
     "subcategory": "Science Fiction",
     "explicit": false,
-    "type": "serial"
+    "type": "serial",
+    "guid_prefix": "ed2-"
   },
   "style_guide": "style-guide.md"
 }
