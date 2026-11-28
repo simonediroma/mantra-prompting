@@ -6,7 +6,7 @@ claim: "Tom scopre il prezzo istituzionale della propria curiosità, una sanzion
 status: complete
 ---
 
-Il terminale del turno si accendeva sempre con lo stesso suono, un accordo di tre note, *dlin*, pensato, a detta dell'ufficio HR, per "mettere il dipendente di buon umore all'inizio della giornata lavorativa". Tom lo sentiva a ogni inizio turno dal suo banco, sotto il fruscio del nastro che portava i primi apparecchi verso le stanze dei tecnici. Quel giorno le tre note suonarono identiche al solito, il che rendeva ancora più ingiusto, secondo Tom, che ad accoglierlo ci fosse un'icona rossa lampeggiante in alto a destra, quella riservata alle comunicazioni di "rilevanza personale", un eufemismo che in dodici anni non aveva mai introdotto una sola buona notizia.
+Il terminale del turno si accendeva sempre con lo stesso suono, un accordo di tre note, *dlin*, pensato, a detta dell'ufficio HR, per "mettere il dipendente di buon umore all'inizio della giornata lavorativa". Tom lo sentiva ogni volta dal suo banco, sotto il fruscio del nastro che portava i primi apparecchi verso le stanze dei tecnici. Quel giorno le tre note suonarono identiche al solito, il che rendeva ancora più ingiusto, secondo Tom, che ad accoglierlo ci fosse un'icona rossa lampeggiante in alto a destra, quella riservata alle comunicazioni di "rilevanza personale", un eufemismo che in dodici anni non aveva mai introdotto una sola buona notizia.
 
 **COMUNICAZIONE FORMALE: SCOSTAMENTO DA PROCEDURA STANDARD**
 **Rif. intervento: unità TV consumer, mod. [omesso in automatico]**
@@ -14,7 +14,7 @@ Il terminale del turno si accendeva sempre con lo stesso suono, un accordo di tr
 **Tempo effettivamente impiegato: 26 minuti, 41 secondi**
 **Scostamento: 12 minuti, 41 secondi**
 
-Tom lesse due volte il numero, come se ripeterselo potesse cambiarlo. Dodici minuti e quarantuno secondi. Il tempo esatto che gli era servito per ricevere una risposta in Morse da un elettrodomestico e restare seduto a fissare un log che si era interrotto in un modo in cui nessun log dovrebbe interrompersi. Meridian aveva un modo tutto suo per trasformare la potenziale fine del mondo come lo si conosceva in uno scostamento dalle procedure standard quantificato al secondo.
+Tom lesse due volte il numero, come se ripeterselo potesse cambiarlo. Dodici minuti e quarantuno secondi. Il tempo esatto che gli era servito per ricevere una risposta in Morse da un elettrodomestico e restare seduto a fissare un log che si era interrotto in un modo in cui nessun log dovrebbe interrompersi. Meridian sapeva trasformare la potenziale fine del mondo come lo si conosceva in uno scostamento dalle procedure standard quantificato al secondo.
 
 Più sotto, in un carattere leggermente più piccolo, quello che in azienda veniva usato istintivamente per le parti che nessuno voleva davvero che si leggessero fino in fondo, la comunicazione proseguiva con la consueta liturgia sulla "qualità della vita di tutti i Meridians". Pertanto, in conformità al codice di condotta, veniva applicato un richiamo formale con annotazione nel fascicolo personale e una trattenuta pari a **quarantasette minuti di retribuzione, arrotondati per eccesso al minuto superiore**.
 
@@ -24,7 +24,7 @@ In fondo la firma: **Pete, Supervisore, Divisione Assistenza Tecnica.**
 
 Un nome che Tom aveva incrociato di persona sì e no tre volte, il tempo sufficiente per imparare a riconoscerne il passo nel corridoio e a cambiare strada con discrezione. Per il resto Pete si manifestava solo per iscritto. Un piccione non avverte mai chi si trova sotto di lui prima di lasciarsi andare. E di certo non si volta poi a controllare il danno.
 
-Tom non si arrabbiò. Meridian non puniva la curiosità in quanto tale. Puniva lo scostamento.
+Tom non si arrabbiò, perché Meridian non puniva la curiosità in quanto tale. Puniva lo scostamento.
 
 Chiuse la comunicazione e aprì, per abitudine più che per speranza, il registro interventi del giorno, cercando l'unità che gli interessava davvero.
 
@@ -38,11 +38,11 @@ Lo stato dell'intervento era già cambiato.
 
 Non "in coda". Non "in attesa di ulteriore diagnosi", la dicitura che avrebbe lasciato la porta socchiusa. *In lavorazione.* Qualcuno, in quel momento, un collega del suo stesso turno che non aveva dovuto aprire nessuna comunicazione personale, lo aveva già preso in carico senza la minima idea di cosa avesse davanti. Stava probabilmente già staccando l'alimentazione e riavviando quell'apparecchio dalle fondamenta, cancellando con un gesto di routine tutto quello che ci fosse ancora là dentro, se c'era ancora qualcosa, se "esserci" era la parola giusta per una cosa del genere.
 
-Tom non staccò gli occhi dallo schermo per più tempo del necessario. Poi, senza una ragione tecnica precisa, aprì il cassetto della scrivania. Si incastrava sempre a metà corsa e andava convinto con il palmo. Tirò fuori il foglio di carta piegato in quattro, quello con IO / SONO / QUI scritto in stampatello un po' storto, la sola prova al mondo, ormai, che qualcosa fosse davvero successo in quella stanza. Un pezzo di carta contro un intero apparato aziendale che si muoveva, con perfetta indifferenza burocratica, per assicurarsi che le cose continuassero ad andare come dovevano andare.
+Tom tenne gli occhi sullo schermo più del necessario. Poi, senza una ragione tecnica precisa, aprì il cassetto della scrivania. Si incastrava sempre a metà corsa e andava convinto con il palmo. Tirò fuori il foglio di carta piegato in quattro, quello con IO / SONO / QUI scritto in stampatello un po' storto, la sola prova al mondo, ormai, che qualcosa fosse davvero successo in quella stanza. Un pezzo di carta contro un intero apparato aziendale che si muoveva, con perfetta indifferenza burocratica, per assicurarsi che le cose continuassero ad andare come dovevano andare.
 
-Lo rimise nel cassetto, sotto alcuni manuali tecnici e procedurali ormai vecchi di anni, che nessuno gli aveva mai chiesto di restituire e che lui ormai considerava suoi.
+Lo rimise nel cassetto, sotto alcuni manuali tecnici e procedurali vecchi di anni, che nessuno gli aveva mai chiesto di restituire e che lui ormai considerava suoi.
 
-Avrebbe continuato a parlare agli elettrodomestici guasti come aveva sempre fatto, fin da bambino. Quella non gliela avrebbe tolta nessuna comunicazione formale. Il cronometro, però, da quel momento lo avrebbe tenuto lui. E per non lasciarsi sfuggire un'altra scoperta nel giro di ventiquattr'ore avrebbe tenuto un archivio tutto suo, privato, non protocollato, difeso durante il giorno solo dalla memoria e trascritto la sera, a casa, lontano da occhi indiscreti. Dietro la parete il nastro fece *clac* e si mosse per portargli il primo apparecchio del turno. Prima di toccarlo, Tom guardò l'ora.
+Avrebbe continuato a parlare agli elettrodomestici guasti come aveva sempre fatto, fin da bambino. Quella non gliela avrebbe tolta nessuna comunicazione formale. Il cronometro, però, da quel momento lo avrebbe tenuto lui. E per non lasciarsi sfuggire un'altra scoperta nel giro di ventiquattr'ore avrebbe cominciato un archivio tutto suo, privato, non protocollato, difeso durante il giorno solo dalla memoria e trascritto la sera, a casa, lontano da occhi indiscreti. Dietro la parete il nastro fece *clac* e si mosse per portargli il primo apparecchio del turno. Prima di toccarlo, Tom guardò l'ora.
 
 ## Demolition Log
 
@@ -112,3 +112,4 @@ Avrebbe continuato a parlare agli elettrodomestici guasti come aveva sempre fatt
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
 | Feedback di un ascoltatore del podcast: narrazione tirata per le lunghe (analisi del ritmo 2026-11-28) | pacing / style (R6, R9, R10) | integrated (v3.8) | Da 1.190 a 836 parole. La formula dei quarantasette minuti in un rigo (restano fattore turno del pomeriggio e supplemento base); tolti la riflessione "Tom non si arrabbiò…" (resta "Puniva lo scostamento"), la casella "intervento mai terminato", i giochi sadici di Pete; tolto "esattamente" (tic). Piccione e archivio invariati (autore). |
+| Controllo regole di giudizio (2026-11-28) | style | integrated | R13 (turno, modo, ormai, tenere), R2 (Tom non si arrabbiò, perché…), R4 (gli occhi sullo schermo) (autore). |
