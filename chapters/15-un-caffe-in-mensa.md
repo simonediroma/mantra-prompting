@@ -1,7 +1,7 @@
 ---
 title: Un caffè in mensa
-version: 1.3
-revised: 2026-11-27
+version: 1.4
+revised: 2026-11-28
 claim: "Il caffè in mensa che Tom ha nominato per la trascrizione diventa l'appuntamento di Pete più che il suo. Emma non viene, perché da una stanza non si esce, e risponde dove Pete non legge. Pete, che non ha mai avuto bisogno di uscire dalle regole per inseguire qualcuno, esce dall'orario per la prima volta e perde Tom dentro un negozio di spezie."
 status: complete
 summary: "G34, lunedì. Alle dodici e venticinque Pete entra in mensa con il quarto d'ora dei supervisori, insieme a Walter, il supervisore del magazzino delle polpette, suo collega storico, che disprezza e con cui mangia da anni: cotoletta con patatine, la storia delle scarpe raccontata di nuovo, Pete seduto di fronte alla macchina del caffè perché nella trascrizione c'era «un caffè in mensa». Alle dodici e quaranta Tom entra in mensa per la prima volta in dodici anni, prende solo un caffè (digiuno intermittente), riconosce Pete, aspetta guardandosi il polso. Emma non viene. Alle cinque Tom prende l'autobus; alla fermata gli passa davanti la macchina di Pete. Pete, con l'indirizzo dall'anagrafica dei sottoposti, parcheggia sotto casa di Tom, fuori orario, cercando nel codice di condotta una regola che glielo vieti e non trovandola. Tom sale e riscende dopo dieci minuti. In strada, Tom ripassa a memoria il messaggio di E. sul forum del giradischi (Tango, lato A, prima traccia; la Mela Morsicata; il bazar aperto fino a tardi; un nome che non sia il proprio). Pete lo segue a piedi e lo vede entrare nel Ganesh Bazar. Aspetta. Tom non esce più."
@@ -71,9 +71,9 @@ Tom si era fermato un attimo sul portone a guardare la strada, perché la berlin
 
 Intanto ripassava il messaggio a memoria, come ripassava i numeri di serie degli apparecchi che lo avevano colpito.
 
-*Ciao a tutti. Ho un giradischi da tarare e un disco solo per farlo, Tango, lato A, prima traccia, quella che usano tutti. La sento bene solo dal vivo, in una stanza piccola, con chi ascolta a destra del banco. Qualcuno l'ha mai provata così? Io stasera la ascolto alla Mela Morsicata. C'è un bazar che resta aperto fino a tardi, in via dei Tigli dodici, all'angolo con il viale. Al banco basta dire che si ha un appuntamento alla Mela Morsicata e lasciare un nome. Non il proprio, lì nessuno usa il proprio. Scusate se oggi a pranzo non sono passata. E.*
+*Ciao a tutti. Ho ereditato da mia nonna un vecchio giradischi, con tutto l'impianto high fidelity che il nonno aveva comprato negli anni Novanta e montato nel salotto di casa loro. Devo ancora provarlo per bene, per ora ci ho sentito solo un disco dei Matia Bazar, Tango, che al nonno piaceva molto. Se qualcuno può darmi qualche dritta, qui oppure dal vivo, mi trova stasera alla Mela Morsicata. C'è un bazar che resta aperto fino a tardi, in via dei Tigli dodici, all'angolo con il viale. Al banco basta dire che si ha un appuntamento alla Mela Morsicata e lasciare un nome. Non il proprio, lì nessuno usa il proprio. Scusate se oggi a pranzo non sono passata. E.*
 
-Per chiunque altro sul forum era una domanda tecnica scritta male, da una che non sapeva che un giradischi non si tara con un disco solo. Per lui la prima traccia di Tango era *Vacanze romane*, l'ultimo disco che aveva messo sul piatto la sera in cui aveva cominciato a cercare il video della ragazza. La stanza piccola era il suo laboratorio, chi ascolta a destra del banco era lui e via dei Tigli era a tre isolati dal suo portone. Che Emma sapesse dove abitava non lo spaventò quanto avrebbe dovuto, perché quel "scusate se oggi a pranzo non sono passata" lo occupava molto di più. Non era venuta, ma gli aveva scritto dove nessuno di Meridian guardava, in un posto che era suo, con le parole che usava lui.
+Per chiunque altro sul forum era il messaggio di una principiante che aveva ereditato un impianto più grande di lei. Per lui *Tango* era l'ultimo disco che aveva messo sul piatto, la sera in cui aveva cominciato a cercare il video della ragazza, mentre via dei Tigli era a tre isolati dal suo portone. Che Emma sapesse dove abitava non lo spaventò quanto avrebbe dovuto, perché quel "scusate se oggi a pranzo non sono passata" lo occupava molto di più. Non era venuta, ma gli aveva scritto dove nessuno di Meridian guardava, in un posto che era suo, con le parole che usava lui.
 
 All'angolo c'era il bazar. Tom ci era passato davanti centinaia di volte senza entrarci, perché era un alimentari indiano e lui di sera non cucinava. L'insegna era gialla, con un elefante dipinto a mano e una scritta in lettere rosse, GANESH BAZAR, che di notte si accendeva a metà, con la seconda parola sola. In vetrina c'erano sacchi di riso, piramidi di barattoli di ceci e un cartello scritto a pennarello che diceva *aperto fino a tardi*, senza specificare fino a quanto. Tom spinse la porta e un campanello suonò sopra la sua testa.
 
@@ -88,6 +88,12 @@ Pete attraversò la strada e guardò dentro dalla vetrina, tra un sacco di riso 
 Pete tornò dietro il furgone e restò lì. Per Pete un dipendente che entrava da una porta e non usciva da nessuna parte non era un mistero, era un'infrazione che non aveva ancora trovato la sua riga.
 
 ## Demolition Log
+
+### Messaggio del forum — 2026-11-28 (v1.4)
+
+| Issue | Category | Status | Resolution |
+|---|---|---|---|
+| Il messaggio di Emma sul forum (giradischi da tarare con un disco solo, la stanza piccola, chi ascolta a destra del banco) la faceva sembrare stupida più che principiante | character / voice | integrated (v1.4) | Nuovo testo dell'autore: giradischi ereditato dalla nonna, impianto high fidelity comprato dal nonno negli anni Novanta, per ora solo *Tango* dei Matia Bazar, dritte qui o dal vivo; indicazioni per il bazar invariate. Il paragrafo dopo, in cui Tom decifra il messaggio, perde la stanza piccola e la destra del banco: per gli altri è il messaggio di una principiante, per lui *Tango* e via dei Tigli. Coerente con il cap. 16 (Emma: Tango tra i dischi preferiti di Tom, l'input per «Mattia»). |
 
 ### Cycle 1 — 2026-11-23
 
