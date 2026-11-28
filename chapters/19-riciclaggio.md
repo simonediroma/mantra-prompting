@@ -1,6 +1,6 @@
 ---
 title: Riciclaggio
-version: 0.3
+version: 0.4
 revised: 2026-11-28
 claim: "L'arresto di Tom non ha niente a che fare con Meridian, con Elab o con quello che è successo sotto il bazar. Il posto che ti cambia i vestiti sporchi con quelli puliti è lo stesso che ti incastra: nella tasca dei suoi jeans, lavati e piegati, c'è un ledger che Tom non ha mai visto."
 status: complete
@@ -15,7 +15,7 @@ In lavanderia l'inserviente con il grembiule era lo stesso della sera prima. Gua
 
 L'inserviente annuì, mise i jeans neri nel cesto e tornò a piegare magliette sotto la luce bianca, mentre le lavatrici senza chip giravano piano, una dopo l'altra.
 
-Fuori la strada era vuota, a parte una macchina grigia parcheggiata dall'altra parte, che Tom non guardò perché camminava con gli occhi sui piedi, uno dopo l'altro. Fece una decina di passi. Le portiere della macchina grigia si aprirono e scesero due uomini in giacca scura, senza fretta, con la faccia di chi ha bevuto troppo caffè da un thermos. Uno dei due gli si mise davanti, l'altro gli arrivò alle spalle. Prima che Tom capisse cosa stesse succedendo si ritrovò con la faccia contro la vetrina di un negozio chiuso, una mano aperta tra le scapole che lo teneva lì.
+Fuori la strada era vuota, a parte una macchina grigia parcheggiata dall'altra parte, che Tom non guardò perché camminava con gli occhi sui piedi, uno dopo l'altro. Fece una decina di passi. Le portiere della macchina grigia si aprirono e scesero due uomini in giacca scura, senza fretta, con la faccia di chi ha bevuto troppo caffè da un thermos. Uno dei due gli si mise davanti, guardò la mela a strisce colorate sul bavero dell'Harrington, poi guardò Tom, mentre l'altro gli arrivava alle spalle. Prima che Tom capisse cosa stesse succedendo si ritrovò con la faccia contro la vetrina di un negozio chiuso, una mano aperta tra le scapole che lo teneva lì.
 
 «Polizia» disse quello davanti, sbattendogli un distintivo a un palmo dagli occhi, che si richiuse prima che Tom riuscisse a leggerlo. «Documenti.»
 
@@ -74,6 +74,12 @@ La portiera si chiuse. Tom appoggiò la fronte al finestrino, perché la schiena
 Qualche isolato più in là, sul gradino di una ferramenta, davanti a un portone con la crepa nell'angolo, Pete aprì l'ultima busta, gusto pizza, quella che aveva tenuto per la fine.
 
 ## Demolition Log
+
+### Seme della mela — 2026-11-28 (v0.4)
+
+| Issue | Category | Status | Resolution |
+|---|---|---|---|
+| La regola della mela (richiesta di Emma, cap. 16) tornava solo con il ragazzo del bazar e l'inserviente; seme proposto nel cap. 17: riusarla come segno di riconoscimento dei poliziotti | structure / payoff | integrated (v0.4) | Il poliziotto davanti a Tom "guardò la mela a strisce colorate sul bavero dell'Harrington, poi guardò Tom", stesso gesto del ragazzo (cap. 18) e dell'inserviente (R12). Nessuna spiegazione del narratore: resta sottesa (autore). |
 
 ### Cycle 1 — 2026-11-23
 
