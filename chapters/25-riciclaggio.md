@@ -23,7 +23,7 @@ Tom provò a infilare la mano nella tasca dell'Harrington e la mano tra le scapo
 
 «A quest'ora da una lavanderia?»
 
-«Ho ritirato i jeans» disse Tom, contro il vetro, ed era vero.
+«Ho ritirato i jeans» disse Tom, contro il vetro. Era vero.
 
 Lo girarono di scatto, con la schiena contro la vetrina. A Tom il fiato si fermò a metà.
 
@@ -39,7 +39,7 @@ Il secondo poliziotto glielo strappò dal palmo, facendolo girare sotto il lampi
 
 «Era nella tua tasca.»
 
-«Sono i miei jeans» disse Tom, e si accorse mentre lo diceva di quanto suonasse male. «Ma questo non è mio. Li ho lasciati qui ieri sera, me li hanno lavati, li ho ritirati adesso. Quando li ho lasciati non c'era. Non so cosa sia. Cioè, so cosa sia, ma non è mio.»
+«Sono i miei jeans» disse Tom, accorgendosi mentre lo diceva di quanto suonasse male. «Ma questo non è mio. Li ho lasciati qui ieri sera, me li hanno lavati, li ho ritirati adesso. Quando li ho lasciati non c'era. Non so cosa sia. Cioè, so cosa sia, ma non è mio.»
 
 «Una lavanderia che ti restituisce i jeans alle nove di sera» disse il primo, con il tono con cui si legge una voce di listino. «E ti lascia in tasca un portafoglio di bitcoin.»
 
@@ -61,7 +61,7 @@ Il secondo poliziotto non lo ascoltava. Aveva aperto un'altra finestra sul porta
 
 «Non sono una cellula» disse Tom. «Ospitano una mailing list. Ho presentato un giradischi.»
 
-«Un giradischi» disse il primo, e rise, mentre l'altro girava lo schermo verso di lui come si mostra la prova regina. «Un tecnico che parla in un covo di hacker legati al terrorismo, con un portafoglio di bitcoin in tasca e tre transazioni in un giorno. Sai come si chiama questo, a casa mia? Finanziamento.»
+«Un giradischi» disse il primo ridendo, mentre l'altro girava lo schermo verso di lui come si mostra la prova regina. «Un tecnico che parla in un covo di hacker legati al terrorismo, con un portafoglio di bitcoin in tasca e tre transazioni in un giorno. Sai come si chiama questo, a casa mia? Finanziamento.»
 
 Tom capì che non c'era niente da spiegare, perché ogni parola vera che diceva entrava nella frase sbagliata.
 
@@ -86,3 +86,4 @@ Qualche isolato più in là, sul gradino di una ferramenta, davanti a un portone
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
 | Feedback di un ascoltatore del podcast; similitudini da tecnico in serie nei cap. 22-25 (analisi del ritmo 2026-11-28) | pacing / style (R6, R8) | integrated (v0.3) | Taglio leggero, da 1.444 a 1.395 parole: tolte quattro similitudini da tecnico (saldature, nastro inceppato, componente sconosciuto, log riempito da altri) e un doppione; una ", e" in narrazione divisa. Ledger, Autistici e chiusa su Pete invariati (autore). |
+| Controllo regole meccaniche (2026-11-28) | style (R1, R7, ", e", tic) | integrated | 3 correzioni: ", e" in narrazione, due punti a metà frase, tic e ripetizioni di "dodici anni" (autore). |
