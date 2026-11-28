@@ -1,13 +1,13 @@
 ---
 title: Riciclaggio
-version: 0.2
-revised: 2026-11-22
+version: 0.3
+revised: 2026-11-28
 claim: "L'arresto di Tom non ha niente a che fare con Meridian, con Elab o con quello che è successo sotto il bazar. Il posto che ti cambia i vestiti sporchi con quelli puliti è lo stesso che ti incastra: nella tasca dei suoi jeans, lavati e piegati, c'è un ledger che Tom non ha mai visto."
 status: complete
 summary: "G35, sera. Tom esce di sotto passate le nove, dolorante dalla nuca ai reni e poco lucido. In lavanderia lascia i jeans neri del giorno prima e si rimette i suoi, lavati e piegati, senza accorgersi che in tasca gli hanno messo un ledger, un portafoglio hardware per bitcoin. Fuori, i due agenti in borghese della polizia telematica lo fermano per un controllo, gli fanno svuotare le tasche e trovano il ledger; lo collegano al portatile della volante e vedono transazioni di importi rilevanti avvenute poco prima, mentre Tom era di sotto: abbastanza per fargli passare qualche giorno in prigione. Accusa di riciclaggio. Tom ripete che non è suo, che i jeans li ha appena ritirati in una lavanderia; detto ad alta voce suona come la peggiore delle scuse. Qualche isolato più in là Pete apre la busta gusto pizza."
 ---
 
-Uscì dall'ultima cella dell'anello che erano passate le nove di sera. Non sapeva quanto tempo fosse rimasto di sotto, perché di sotto il tempo lo teneva solo il ronzio, così quando si alzò dalla poltrona le gambe gli dissero un numero di ore che la testa non riuscì a convertire. Gli faceva male tutto, dalla nuca ai reni, un dolore largo e caldo che si muoveva con lui a ogni passo, come se si fosse portato addosso il banco del laboratorio. La prima volta che era sceso là sotto se l'era fatta addosso. La seconda si era distrutto la schiena. Pensò che, se avesse continuato a quel ritmo, alla terza ci avrebbe lasciato un rene, e gli venne da ridere, il che fece ancora più male. Seguì lungo l'anello il cartello con la freccia sola e la parola sola, USCITA, curva dopo curva, appoggiandosi alla roccia con una mano, fino alla scala stretta e alla porta di ferro.
+Uscì dall'ultima cella dell'anello che erano passate le nove di sera. Non sapeva quanto tempo fosse rimasto di sotto, perché di sotto il tempo lo teneva solo il ronzio, così quando si alzò dalla poltrona le gambe gli dissero un numero di ore che la testa non riuscì a convertire. Gli faceva male tutto, dalla nuca ai reni, un dolore largo e caldo che si muoveva con lui a ogni passo, come se si fosse portato addosso il banco del laboratorio. La prima volta che era sceso là sotto se l'era fatta addosso. La seconda si era distrutto la schiena. Pensò che, se avesse continuato a quel ritmo, alla terza ci avrebbe lasciato un rene. Gli venne da ridere, il che fece ancora più male. Seguì lungo l'anello il cartello con la freccia sola e la parola sola, USCITA, curva dopo curva, appoggiandosi alla roccia con una mano, fino alla scala stretta e alla porta di ferro.
 
 In lavanderia l'inserviente con il grembiule era lo stesso della sera prima. Guardò la spilletta con la mela a strisce colorate sul bavero dell'Harrington, poi guardò Tom, quindi senza dire niente si girò verso gli scaffali. Tom non ebbe bisogno di chiedere. Si tolse i jeans neri che aveva preso lì il giorno prima, dietro la tenda, piano, perché ogni movimento gli costava, poi li posò sul bancone. L'inserviente gli diede in cambio i suoi, quelli che aveva lasciato la sera prima nel sacco con il numero, lavati, asciutti e piegati con una cura che Tom non aveva mai avuto per un paio di jeans in vita sua. Odoravano di pulito. Se li infilò con una gamba alla volta, appoggiato al muro, senza mettere le mani in tasca, perché le mani in quel momento gli servivano per stare in piedi.
 
@@ -15,7 +15,7 @@ In lavanderia l'inserviente con il grembiule era lo stesso della sera prima. Gua
 
 L'inserviente annuì, mise i jeans neri nel cesto e tornò a piegare magliette sotto la luce bianca, mentre le lavatrici senza chip giravano piano, una dopo l'altra.
 
-Fuori la strada era vuota, a parte una macchina grigia parcheggiata dall'altra parte, che Tom non guardò perché camminava guardando i piedi, uno dopo l'altro, come si controllano le saldature di una scheda. Fece una decina di passi. Le portiere della macchina grigia si aprirono e scesero due uomini in giacca scura, senza fretta, con la faccia di chi ha bevuto troppo caffè da un thermos. Uno dei due gli si mise davanti, l'altro gli arrivò alle spalle. Prima che Tom capisse cosa stesse succedendo si ritrovò con la faccia contro la vetrina di un negozio chiuso, una mano aperta tra le scapole che lo teneva lì.
+Fuori la strada era vuota, a parte una macchina grigia parcheggiata dall'altra parte, che Tom non guardò perché camminava guardando i piedi, uno dopo l'altro. Fece una decina di passi. Le portiere della macchina grigia si aprirono e scesero due uomini in giacca scura, senza fretta, con la faccia di chi ha bevuto troppo caffè da un thermos. Uno dei due gli si mise davanti, l'altro gli arrivò alle spalle. Prima che Tom capisse cosa stesse succedendo si ritrovò con la faccia contro la vetrina di un negozio chiuso, una mano aperta tra le scapole che lo teneva lì.
 
 «Polizia» disse quello davanti, sbattendogli un distintivo a un palmo dagli occhi, che si richiuse prima che Tom riuscisse a leggerlo. «Documenti.»
 
@@ -25,11 +25,11 @@ Tom provò a infilare la mano nella tasca dell'Harrington e la mano tra le scapo
 
 «Ho ritirato i jeans» disse Tom, contro il vetro, ed era vero.
 
-Lo girarono di scatto, con la schiena contro la vetrina. A Tom il fiato si fermò a metà, come un nastro che si inceppa.
+Lo girarono di scatto, con la schiena contro la vetrina. A Tom il fiato si fermò a metà.
 
 «Svuota le tasche. Tutte. Adesso.»
 
-Tom infilò le mani nelle tasche dei jeans. Nella sinistra c'erano le chiavi di casa, che non ricordava di averci messo. Nella destra le sue dita trovarono una cosa piccola, liscia e fredda, rettangolare, che non c'era quando aveva lasciato i jeans nel sacco. La tirò fuori e la guardò sul palmo come si guarda un componente sconosciuto trovato dentro un apparecchio che si credeva di conoscere. Per un attimo pensò che fosse la chiavetta del bazar, tornata da sola dal secchio della tatuatrice, poi si ricordò che quella era nera e questa grigia. Era un ledger, un portafoglio hardware per criptovalute, di quelli che sembrano chiavette e servono a custodire i bitcoin fuori dalla rete, con un piccolo schermo spento e due tasti sul fianco. Tom ne aveva riparati un paio, anni prima, per un collega che li usava per qualcosa di cui preferiva non parlare.
+Tom infilò le mani nelle tasche dei jeans. Nella sinistra c'erano le chiavi di casa, che non ricordava di averci messo. Nella destra le sue dita trovarono una cosa piccola, liscia e fredda, rettangolare, che non c'era quando aveva lasciato i jeans nel sacco. La tirò fuori e la guardò sul palmo. Per un attimo pensò che fosse la chiavetta del bazar, tornata da sola dal secchio della tatuatrice, poi si ricordò che quella era nera e questa grigia. Era un ledger, un portafoglio hardware per criptovalute, di quelli che sembrano chiavette e servono a custodire i bitcoin fuori dalla rete, con un piccolo schermo spento e due tasti sul fianco. Tom ne aveva riparati un paio, anni prima, per un collega che li usava per qualcosa di cui preferiva non parlare.
 
 Il secondo poliziotto glielo strappò dal palmo, facendolo girare sotto il lampione.
 
@@ -51,7 +51,7 @@ Aprì la portiera posteriore della macchina grigia, dove sul sedile c'era un por
 
 «Una transazione alle undici e quaranta di stamattina» disse il secondo, leggendo. «Un'altra alle due e dieci. Un'altra alle sei e cinquantadue.» Fece scorrere il dito sul trackpad. «Importi rilevanti. Molto rilevanti, per uno che ritira i jeans in lavanderia.»
 
-Tom, a quell'ora, era di sotto, su una poltrona con il suo nome nuovo scritto sullo schienale, in un posto che non poteva nominare. Non poteva dirlo. Guardò la colonna di cifre sullo schermo, che non riusciva nemmeno a leggere da lì, capendo soltanto che tutte quelle righe erano state scritte mentre lui non c'era, nel modo in cui un tecnico capisce che un log è stato riempito da qualcun altro.
+Tom, a quell'ora, era di sotto, su una poltrona con il suo nome nuovo scritto sullo schienale, in un posto che non poteva nominare. Guardò la colonna di cifre sullo schermo, che non riusciva nemmeno a leggere da lì, capendo soltanto che tutte quelle righe erano state scritte mentre lui non c'era.
 
 «Non sono mie» disse.
 
@@ -80,3 +80,9 @@ Qualche isolato più in là, sul gradino di una ferramenta, davanti a un portone
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
 | Il dolore alla schiena insistito svela il tatuaggio prima del cap. 26 | mystery / structure | integrated | Il dolore resta, ma in parallelo con la prima volta: "la prima volta se l'era fatta addosso, la seconda si era distrutto la schiena"; il lettore lo legge come effetto collaterale della seduta (autore). |
+
+### Asciugatura — 2026-11-28 (v0.3)
+
+| Issue | Category | Status | Resolution |
+|---|---|---|---|
+| Feedback di un ascoltatore del podcast; similitudini da tecnico in serie nei cap. 22-25 (analisi del ritmo 2026-11-28) | pacing / style (R6, R8) | integrated (v0.3) | Taglio leggero, da 1.444 a 1.395 parole: tolte quattro similitudini da tecnico (saldature, nastro inceppato, componente sconosciuto, log riempito da altri) e un doppione; una ", e" in narrazione divisa. Ledger, Autistici e chiusa su Pete invariati (autore). |
