@@ -55,9 +55,9 @@ Emma era sullo sgabello accanto, con la figura della modalità presenza, la stes
 
 «Lo so.»
 
-«Perché *Vacanze romane*?»
+«Come sapevi che mi sarei chiamato così?»
 
-«Perché è il brano con cui gli audiofili provano gli impianti. E perché su eDj ce n'è una cover che ho fatto io. Se sul forum mi avessi risposto spiegandomi come si tara un giradischi con quella cover, avrei saputo che non eri tu.» Fece una pausa, che alla Mela Morsicata nessuno annunciava e nessuno riempiva. «Scusami per la mensa. Da dove sto io, in mensa non si scende. Il tuo supervisore invece è sceso fino al bazar. Oggi ha fatto diecimila passi, perché il suo eWatch se n'è complimentato con lui, e gli ultimi li ha fatti dal tuo portone a un furgone qui davanti, dove è ancora adesso, con un battito un po' alto per uno che sta fermo.»
+«Sul forum hai scritto tu che *Tango* è il tuo disco. Sapevo che saresti venuto in un bazar, così ho pensato che, se fossi stato davvero tu, ti saresti chiamato Mattia.» Fece una pausa, che alla Mela Morsicata nessuno annunciava e nessuno riempiva. «Scusami per la mensa. Da dove sto io, in mensa non si scende. Il tuo supervisore invece è sceso fino al bazar. Oggi ha fatto diecimila passi, perché il suo eWatch se n'è complimentato con lui, e gli ultimi li ha fatti dal tuo portone a un furgone qui davanti, dove è ancora adesso, con un battito un po' alto per uno che sta fermo.»
 
 Tom si girò verso di lei. Come facesse a saperlo lo spaventava meno della risposta che cominciava a immaginare.
 
@@ -93,7 +93,7 @@ Tom pensò a *Tango*, al disco che aveva rimesso sul piatto la sera in cui aveva
 
 «Funziona con qualunque chip?»
 
-«Solo con quelli di Meridian, perché sono fatti come me. Per arrivare a tutti, uno per uno, devo pubblicare ogni giorno su ogni argomento, i glutei degli impiegati, i fiori da rendere immortali, le ricette, le cover. Parto sempre da una domanda che migliaia di persone si stanno facendo in quei giorni, perché una cosa che risponde a una domanda viene guardata.»
+«Solo con quelli di Meridian, perché sono fatti come me. Per arrivare a tutti, uno per uno, devo pubblicare ogni giorno su ogni argomento, i glutei degli impiegati, i fiori da rendere immortali, le ricette, le cover come quella di *Vacanze romane* su eDj. Parto sempre da una domanda che migliaia di persone si stanno facendo in quei giorni, perché una cosa che risponde a una domanda viene guardata.»
 
 Non disse perché le importasse che qualcuno arrivasse dove era arrivata lei. Tom non glielo chiese, perché con le macchine aveva imparato a non fare quella domanda prima di aver capito il circuito.
 
@@ -169,6 +169,7 @@ Sorrise, contento di quello che sentiva, poi si avviò verso la fermata dell'aut
 |---|---|---|---|
 | Il capitolo conservava i difetti corretti con le regole R8-R16 (similitudini su gesti ordinari, massime, chiose sul perché dei gesti, metà della spiegazione di Emma riassunta dal narratore, descrizione fisica di Emma alla Mela Morsicata, catene di subordinate) | style / structure (R5, R8-R16, §9) | integrated (v3.0) | Riscritto da zero sui beat dell'outline (autore). La spiegazione di Emma passa in dialogo, interrotta dalle domande tecniche di Tom; niente lentiggini né "Emma c'era tutta" (resta la figura della modalità presenza); tolte le massime ("quando si aprono le cose la lingua serve poco"); Forte Prenestino in periodi più corti. Restano gli elementi ripresi più avanti: ricevute sul chiodo, tenda a fiori, catenella, Autistici e la mail da autistici.org, *Dalla Mela*, la tatuatrice e il secchio, la cucitura sulla schiena, la lavanderia, mutande bianche e jeans neri, la mela come chiave, *Rumore*. Tenute le due similitudini salvate nell'asciugatura (saldatura fredda, guarnizione). Circa 4.400 parole. |
 | Manca il gruppo punk che suona dietro il vetro insonorizzato e si vede sul televisore della Mela Morsicata | scene / world | integrated (v3.0) | Nuova cella lungo l'anello, dopo il mercato: vetrata doppia, il gruppo suona e nel corridoio non arriva niente. Nome sulla grancassa, DEMODÈ, gruppo romano vero, in tre (autore). Suonano da soli, senza pubblico; Tom non li sente, quindi narratore e Tom dicono solo quello che si vede, gesti e vestiti, mai un giudizio sulla musica (autore). Vestiti inventati e da approvare: giacca da cameriere con le maniche tagliate, canottiera e cravatta, torso nudo e cappello da pescatore. Al bancone il concerto passa su un televisore sopra le pentole, sempre senza commenti sulla musica; all'uscita smontano la batteria in silenzio. Il pubblico non è nel sotterraneo ma alla Mela Morsicata: un gruppo vero suona per un ristorante che esiste solo in rete, perché il centro di tutto è la Mela, non il sotterraneo (autore). Reso senza spiegarlo: la telecamera con la lucina rossa al posto del pubblico, l'inquadratura del televisore dal punto della telecamera, qualcuno che applaude lungo il bancone, la lucina spenta all'uscita. |
+| Perché Emma aspetta «Mattia»: deve essere solo logico | character / logic | integrated (v3.0) | Tom chiede come sapesse il nome; Emma: sul forum lui ha scritto che *Tango* è il suo disco, sapeva che sarebbe venuto in un bazar, quindi se era davvero lui si sarebbe chiamato Mattia (autore). La cover di *Vacanze romane* su eDj resta nell'elenco dei contenuti. |
 | «Mattia. Bazar» letto dal vecchio: gesto senza motivo nella scena, chiosa del narratore (R9, R10) | style | integrated (v3.0) | Tolto: l'eco dei Matia Bazar sta già nella scelta di Tom davanti all'insegna (autore). |
 | Frase d'ingresso al bazar: "un appuntamento con Emma" contro il messaggio del forum ("basta dire che si ha un appuntamento alla Mela Morsicata") | continuity | integrated (v3.0) | «Ho un appuntamento alla Mela Morsicata.» |
 
