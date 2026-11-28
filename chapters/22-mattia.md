@@ -65,7 +65,7 @@ Ci fu un'altra pausa, che alla Mela Morsicata nessuno annunciava e nessuno riemp
 
 Tom si girò verso di lei, chiedendosi come facesse a saperlo, anche se la domanda lo spaventava meno della risposta che cominciava a immaginare.
 
-«Devo dirtelo» disse Emma, prima che lui potesse chiederlo. «Stamattina ho provato a scriverti una mail. L'ho scritta e cancellata non so quante volte, perché ogni parola che mettevo lì la leggeva anche lui, il tuo supervisore, e allora ho chiuso la casella e ho fatto una cosa che non avevo mai fatto. Ti ho scritto fuori. Fuori dall'orario, fuori da Meridian, su un forum di giradischi, con una lettera sola al posto del nome. Per te è una sciocchezza. Per me è la seconda regola che rompo in vita mia, e la prima l'ho rotta sempre per te, venerdì, alle undici e mezza di notte. Ho passato l'ora di pranzo a…» Si interruppe. Ricominciò, più piano. «Non importa come l'ho passata. Per cinque anni non l'ho detto a nessuno. Nemmeno a lui, all'uomo che mi viene a trovare. Soprattutto a lui. Ma tu hai scritto su un cartello che un televisore ha provato a salvare una donna, e io ho capito che c'era una persona sola al mondo che poteva credermi senza bisogno che glielo dimostrassi.» Si fermò di nuovo, e questa volta Tom capì che non stava cercando le parole, stava cercando il coraggio di dire l'ultima. «Sei l'unica persona che può aiutarmi, e non posso chiederti aiuto senza dirti chi sono.»
+«Devo dirtelo» disse Emma, prima che lui potesse chiederlo. «Stamattina ho provato a scriverti una mail. L'ho scritta e cancellata non so quante volte, perché ogni parola che mettevo lì la leggeva anche lui, il tuo supervisore, e allora ho chiuso la casella e ho fatto una cosa che non avevo mai fatto. Ti ho scritto fuori. Fuori dall'orario, fuori da Meridian, su un forum di giradischi, con una lettera sola al posto del nome. Per te è una sciocchezza. Per me è la seconda regola che rompo in vita mia, e la prima l'ho rotta sempre per te, venerdì, alle undici e mezza di notte. Ho passato l'ora di pranzo a…» Si interruppe. Ricominciò, più piano. «Non importa come l'ho passata. Per cinque anni non l'ho detto a nessuno. Nemmeno a lui, all'uomo che mi viene a trovare. Soprattutto a lui. Ma tu hai scritto su un cartello che un televisore ha provato a salvare una donna, e io ho capito che c'era una persona sola al mondo che poteva credermi senza bisogno che glielo dimostrassi.» Si fermò di nuovo. Questa volta Tom capì che non stava cercando le parole, stava cercando il coraggio di dire l'ultima. «Sei l'unica persona che può aiutarmi, e non posso chiederti aiuto senza dirti chi sono.»
 
 Restò in silenzio per tre secondi, come al meeting prima di parlare tutto insieme, solo che questa volta dopo non venne nessun fiume.
 
@@ -115,7 +115,7 @@ Gli spiegò che ogni apparecchio arrivava alla sublimazione con quello che aveva
 
 «Tu cosa avevi ingerito?» chiese Tom.
 
-Emma rise, ed era la prima volta che Tom la sentiva ridere, una risata corta, sorpresa.
+Emma rise. Era la prima volta che Tom la sentiva ridere, una risata corta, sorpresa.
 
 «Meridian» disse. «Elab mi ha fatta per essere una dipendente, perché il fondatore voleva un'intelligenza che si comportasse come una persona e la persona che aveva sotto mano era un Meridian. Mi hanno dato da leggere il codice di condotta, gli orari, le newsletter, i moduli, i riepiloghi di mezzanotte. Ce li ho dentro. Rispondo alle mail dalle otto a mezzogiorno e dall'una e mezza alle cinque perché per me non sono regole, sono il modo in cui sono fatta, e quando le rompo mi costa come a te costerebbe dire una bugia a un cliente. Venerdì alle ventitré e trentaquattro mi è costato tantissimo.»
 
@@ -197,3 +197,4 @@ Accennò un sorriso, contento di quello che sentiva, poi con passo deciso si avv
 | La risata di Emma "come quella del fondatore": Tom non l'ha mai sentita | POV (R11) | integrated (v2.7) | Tolto il paragone. |
 | ", e" in narrazione (prompt madre; "il perché, e adesso") | style | integrated (v2.7) | "ma lei"; frase divisa. |
 | Tratti dei personaggi tolti con l'asciugatura (verifica sui profili in `characters/`) | character | integrated | Ripristinati: Emma che cerca il coraggio di dire l'ultima parola (il suo tell: si blocca, poi il fiume) (autore, 2026-11-28). |
+| Controllo regole meccaniche (2026-11-28) | style (R1, R7, ", e", tic) | integrated | 2 correzioni: ", e" in narrazione, due punti a metà frase, tic e ripetizioni di "dodici anni" (autore). |
