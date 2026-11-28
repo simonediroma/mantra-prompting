@@ -119,7 +119,7 @@ Voleva solo capire come diavolo fosse accaduto. E perché.
 | R-03 Tic lessicali: 3× "esattamente", 2× "il tipo di" | style / AI-slop | integrated (v3.0) | Ridotti a 1 ciascuno. |
 | R-14 Incipit "Fu in quel momento, non prima, non dopo, esattamente…" ridondante | padding | integrated (v3.0) | Asciugato in "Fu in quel momento di impasse professionale, quando non sapeva più come andare avanti". |
 | R-04 Doppia struttura "Non X. Non Y." ("Non a caso. Non nel pattern…" + "Non un trucco. Non un guasto.") | style / AI-slop | integrated (v3.0) | Tenuta "Non un trucco. Non un guasto."; l'altra riformulata in positivo ("troppo regolare per essere il pattern casuale di un guasto"). |
-| R-10 "un giradischi ottant'anni più vecchio di lui": Tom ha 53 anni, il giradischi ne avrebbe 133 | factual | integrated (v3.0) | → "un giradischi di ottant'anni fa". Nessun conflitto con il cap. 7. |
+| R-10 "un giradischi ottant'anni più vecchio di lui": Tom ha 53 anni, il giradischi ne avrebbe 133 | factual | integrated (v3.0) | → "un giradischi di ottant'anni fa". Nessun conflitto con il cap. 4. |
 | R-11 Logica del checksum spiegata due volte | redundancy | integrated (v3.0) | Secondo paragrafo ridotto a un richiamo ("la verifica di conformità, fatta due volte, lo aveva già escluso"); sistemata anche la frase finale contorta. |
 | R-12 "come un log di sistema si conviene." sgrammaticata + paragrafo di una riga "Non lo fece." | rule violation / grammar | integrated (v3.0) | → "come si conviene a un log di sistema. Non lo fece." nello stesso paragrafo. |
 | R-13 "Non si aspettava… una risposta" ripetuto nello stesso paragrafo | redundancy | integrated (v3.0) | Tolta la prima occorrenza (e il doppio "chiaramente"). |

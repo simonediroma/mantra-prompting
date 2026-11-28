@@ -87,7 +87,7 @@ Chiuse il quaderno, lo rimise accanto ai manuali e spense la lampada. Per la pri
 |---|---|---|---|
 | Fusione dei vecchi cap. 2 «Stallo burocratico» (v3.8) e 3 «Secondo contatto» (v3.10) nel nuovo cap. 2 (analisi del ritmo 2026-11-28, sezione 3) | structure | integrated (v1.0) | Titolo «Secondo contatto» (autore). Testi invariati; stacco di scena `***` sul salto di tre mesi. |
 | L'archivio descritto due volte a cavallo della giunzione (R12) | repetition | integrated (v1.0) | Nel vecchio cap. 2 la frase chiude su "un archivio tutto suo, privato, non protocollato."; il come (a memoria di giorno, trascritto la sera a casa) lo racconta il vecchio cap. 3 (autore). |
-| "Quarantasette" (minuti nel cap. 2, secondi nel cap. 3) e "dodici anni" una volta per metà | repetition | rejected (autore) | Eco voluta, occorrenze lontane: invariate. |
+| "Quarantasette" (minuti nel cap. 2, secondi nel cap. 2) e "dodici anni" una volta per metà | repetition | rejected (autore) | Eco voluta, occorrenze lontane: invariate. |
 
 ### Dal cap. 2 «Stallo burocratico» (v3.8)
 
@@ -102,7 +102,7 @@ Chiuse il quaderno, lo rimise accanto ai manuali e spense la lampada. Per la pri
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
 | La metafora del "temporale/forza della natura" per la firma anonima di Pete gli conferiva una statura mitica in contrasto con il suo profilo (banale, adolescenziale, patetico). | theme coherence | integrated (v2.0) | Sostituita con una metafora triviale e sgradevole (un piccione che non avverte chi ha sotto), coerente con la futura caratterizzazione di Pete come figura piccola e patetica. |
-| Il capitolo faceva promettere a Tom di non parlare più ad alta voce ai televisori guasti, in contraddizione con il cap. 3 già pianificato (un secondo contatto verbale identico). | contradiction | integrated (v2.0) | Rimossa la promessa sul silenzio; l'abitudine di parlare agli elettrodomestici resta invariata (è sua fin da bambino). La promessa è ora circoscritta alla disciplina sui tempi e all'avvio di un archivio segreto delle riparazioni, che aggancia direttamente il cap. 3. |
+| Il capitolo faceva promettere a Tom di non parlare più ad alta voce ai televisori guasti, in contraddizione con il cap. 2 già pianificato (un secondo contatto verbale identico). | contradiction | integrated (v2.0) | Rimossa la promessa sul silenzio; l'abitudine di parlare agli elettrodomestici resta invariata (è sua fin da bambino). La promessa è ora circoscritta alla disciplina sui tempi e all'avvio di un archivio segreto delle riparazioni, che aggancia direttamente il cap. 2. |
 | Il testo diceva che Tom aveva "passato" 12 minuti e 41 secondi con l'unità, confondendo lo scostamento con il tempo totale d'intervento (26:41 secondo l'intestazione). | logical | integrated (v2.0) | Corretto a "26 minuti e 41 secondi". Aggiunto anche che il ciclo diagnostico non è mai stato completato, un dettaglio che la comunicazione disciplinare non è in grado di registrare. |
 
 #### Cycle 2 — 2026-10-10 (revisione cross-capitolo esterna, issue ALTA)
@@ -137,7 +137,7 @@ Chiuse il quaderno, lo rimise accanto ai manuali e spense la lampada. Per la pri
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
 | §9 anticipava parola per parola la decisione del finale (due punti a metà frase, quasi paragrafo-lampo) | redundancy | integrated (v3.3) | Paragrafo tolto. |
-| §16 chiudeva spiegando il metodo che il cap. 3 mostra | structure (R-74) | integrated (v3.3) | Asciugato; chiude sul nastro che porta il primo apparecchio e Tom che guarda l'ora. |
+| §16 chiudeva spiegando il metodo che il cap. 2 mostra | structure (R-74) | integrated (v3.3) | Asciugato; chiude sul nastro che porta il primo apparecchio e Tom che guarda l'ora. |
 
 #### Cycle — 2026-10-31 (blocco R1)
 
@@ -165,13 +165,13 @@ Chiuse il quaderno, lo rimise accanto ai manuali e spense la lampada. Per la pri
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
-| Il log del televisore Voss non veniva mai aperto, ma nel cap. 19 Tom ne cita l'ultima riga | foundation / continuity | integrated (v3.8) | Frase dell'autore: "Aprì anche il log, che si interrompeva di netto, senza un errore come il primo televisore." |
+| Il log del televisore Voss non veniva mai aperto, ma nel cap. 13 Tom ne cita l'ultima riga | foundation / continuity | integrated (v3.8) | Frase dell'autore: "Aprì anche il log, che si interrompeva di netto, senza un errore come il primo televisore." |
 
 #### Cycle 1 — 2026-09-02
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
-| Il testo usava l'eWatch come meccanismo di riconoscimento dell'identità di Tom, ma questo è contraddetto dal fatto (stabilito altrove nella storia) che le TV Meridian hanno già il controllo vocale: un microfono basta a spiegare la risposta senza bisogno dell'eWatch. | external / logical | integrated (v2.0) | Rimosso il meccanismo dell'eWatch da questa scena (riservato al caso della signora, cap. 4-5). L'eWatch resta citato solo come dettaglio innocuo (Tom lo usa come cronometro). La reazione di Tom alla risposta "sono qui con te" resta un'inquietudine irrisolta, non una deduzione tecnica scorretta. |
+| Il testo usava l'eWatch come meccanismo di riconoscimento dell'identità di Tom, ma questo è contraddetto dal fatto (stabilito altrove nella storia) che le TV Meridian hanno già il controllo vocale: un microfono basta a spiegare la risposta senza bisogno dell'eWatch. | external / logical | integrated (v2.0) | Rimosso il meccanismo dell'eWatch da questa scena (riservato al caso della signora, cap. 3). L'eWatch resta citato solo come dettaglio innocuo (Tom lo usa come cronometro). La reazione di Tom alla risposta "sono qui con te" resta un'inquietudine irrisolta, non una deduzione tecnica scorretta. |
 | L'ordine delle voci nel quaderno non tornava con la cronologia: il caso del cap. 1, che ha originato l'archivio, era descritto come la quarta voce invece che la prima. | contradiction | integrated (v2.0) | Il caso del cap. 1 è ora "il caso zero", la prima voce del quaderno; i tre guasti banali sono arrivati dopo. |
 | Il campo `claim` nel frontmatter era rimasto ancorato alla versione scartata del meccanismo eWatch. | internal consistency | integrated (v2.0) | Riscritto per riflettere la versione finale del capitolo. |
 
@@ -179,7 +179,7 @@ Chiuse il quaderno, lo rimise accanto ai manuali e spense la lampada. Per la pri
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
-| Il turno di Tom cambiava senza che il testo lo dichiarasse: nel cap. 2 la sanzione è calcolata con il "fattore turno del pomeriggio" (2,5), mentre dal cap. 4 in poi Tom è chiaramente sul turno del mattino (esce di casa con 15 minuti di anticipo, telefona "appena iniziato il turno del mattino", ed Emma nel cap. 11 ragiona sulla sua mattinata). In un libro che ostenta precisione sui turni e sui fattori di conversione, il silenzio si nota. | contradiction / world consistency | integrated (v2.0) | Aggiunte due frasi nel primo paragrafo, dove il salto di tre mesi rende naturale dichiararlo: i turni ruotano per trimestre secondo una tabella incomprensibile e per quel trimestre gli tocca il mattino. Effetto collaterale voluto: il pomeriggio del cap. 1 diventa retroattivamente sfortuna, perché è l'unico dei tre turni a moltiplicare per due e mezzo. Nessuna modifica alla sanzione da 47 minuti, che resta il pilastro collegato al margine dei 47 secondi. |
+| Il turno di Tom cambiava senza che il testo lo dichiarasse: nel cap. 2 la sanzione è calcolata con il "fattore turno del pomeriggio" (2,5), mentre dal cap. 4 in poi Tom è chiaramente sul turno del mattino (esce di casa con 15 minuti di anticipo, telefona "appena iniziato il turno del mattino", ed Emma nel cap. 6 ragiona sulla sua mattinata). In un libro che ostenta precisione sui turni e sui fattori di conversione, il silenzio si nota. | contradiction / world consistency | integrated (v2.0) | Aggiunte due frasi nel primo paragrafo, dove il salto di tre mesi rende naturale dichiararlo: i turni ruotano per trimestre secondo una tabella incomprensibile e per quel trimestre gli tocca il mattino. Effetto collaterale voluto: il pomeriggio del cap. 1 diventa retroattivamente sfortuna, perché è l'unico dei tre turni a moltiplicare per due e mezzo. Nessuna modifica alla sanzione da 47 minuti, che resta il pilastro collegato al margine dei 47 secondi. |
 
 #### Cycle 3 — 2026-10-10 (revisione cross-capitolo esterna, issue ALTA)
 
@@ -202,7 +202,7 @@ Chiuse il quaderno, lo rimise accanto ai manuali e spense la lampada. Per la pri
 | C-44 (3.7) Il corpo di Tom prima della domanda (e gli sgabelli del cap | descriptive | integrated (v3.1) | Inserto: "Si appoggiò al banco con tutte e due le mani, in piedi, perché gli sgabelli restavano quel…" |
 | C-45 (3.16) Gesto di chiusura | descriptive | integrated (v3.1) | Inserto: "Chiuse il quaderno, lo rimise accanto ai manuali e spense la lampada. Per la prima volta…" |
 
-#### Cycle — 2026-10-31 (giro completo, cap. 3)
+#### Cycle — 2026-10-31 (giro completo, cap. 2)
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
@@ -231,13 +231,13 @@ Chiuse il quaderno, lo rimise accanto ai manuali e spense la lampada. Per la pri
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
-| La scheda del televisore Voss ("Si rifiuta di accendersi. Lampeggia in un modo strano.", fissata nel cap. 15) era incompatibile con un Tom che prende l'apparecchio "con calma" e un cliente "come tutti gli altri" | contradiction | integrated (v3.6) | §17: Tom legge la scheda, riconosce la frase che aspetta da tre mesi e proprio per questo la tratta come un fatto qualsiasi, dentro i tempi che si è dato. |
+| La scheda del televisore Voss ("Si rifiuta di accendersi. Lampeggia in un modo strano.", fissata nel cap. 9) era incompatibile con un Tom che prende l'apparecchio "con calma" e un cliente "come tutti gli altri" | contradiction | integrated (v3.6) | §17: Tom legge la scheda, riconosce la frase che aspetta da tre mesi e proprio per questo la tratta come un fatto qualsiasi, dentro i tempi che si è dato. |
 
 #### Revisione — 2026-11-06 (v3.7)
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
-| Turni troppo vincolati (autore: rendere il cap. 3 più flessibile) | continuity / world | integrated (v3.7) | Via "per quel trimestre" (durata della rotazione non più fissata) e "tornare che il pomeriggio era ancora intero" (contraddiceva i cap. 10, 11, 14, dove Tom lavora fino a sera). Resta: la tabella che nessuno capisce, i tre turni, il mattino "da qualche settimana", l'uscita con il buio. |
+| Turni troppo vincolati (autore: rendere il cap. 2 più flessibile) | continuity / world | integrated (v3.7) | Via "per quel trimestre" (durata della rotazione non più fissata) e "tornare che il pomeriggio era ancora intero" (contraddiceva i cap. 6, 8, dove Tom lavora fino a sera). Resta: la tabella che nessuno capisce, i tre turni, il mattino "da qualche settimana", l'uscita con il buio. |
 
 #### Revisione — 2026-11-15 (v3.9)
 

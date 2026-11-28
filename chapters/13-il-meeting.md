@@ -98,7 +98,7 @@ Si appoggiò allo schienale con la sua solita veemenza, portandolo a piegarsi fi
 
 ### Allineamento — 2026-11-14 (v3.11)
 
-Plausibilità dell'abbagliamento (autore). La stanza di Tom è in luce bassa dal mattino (neon spento, lampada da banco su piano, terminale e cartelli; cap. 18 v5.3), quindi la telecamera della sorveglianza è già in modalità notturna e il LED la sbianca subito.
+Plausibilità dell'abbagliamento (autore). La stanza di Tom è in luce bassa dal mattino (neon spento, lampada da banco su piano, terminale e cartelli; cap. 12 v5.3), quindi la telecamera della sorveglianza è già in modalità notturna e il LED la sbianca subito.
 
 | Punto | Prima | Ora |
 |---|---|---|
@@ -120,14 +120,14 @@ Licenza dichiarata (v3.11): nella realtà il ritorno alla modalità giorno richi
 |---|---|---|---|
 | Sfondo di Tom diverso tra i due POV (scaffali / banco d'acciaio) | continuity | integrated (v3.10) | "gli scaffali dei ricambi, con una fila di barattoli di viti" |
 | "Temuto per settimane": dal G24 al G32 sono otto giorni | timeline | integrated (v3.10) | "temeva da più di una settimana" |
-| La colonna contata "ogni mese", "da mesi": nel cap. 11 nasce il G23 | timeline / contradiction | integrated (v3.10) | Colonna fatta nove giorni prima su un anno di righe; "lo sapeva da nove giorni", il momento spostato ogni giorno di un giorno |
-| Due "primo mattone" di Pete (cap. 18 e 19) | continuity | integrated (v3.10) | Il settimo scatto è il secondo mattone |
+| La colonna contata "ogni mese", "da mesi": nel cap. 6 nasce il G23 | timeline / contradiction | integrated (v3.10) | Colonna fatta nove giorni prima su un anno di righe; "lo sapeva da nove giorni", il momento spostato ogni giorno di un giorno |
+| Due "primo mattone" di Pete (cap. 12 e 13) | continuity | integrated (v3.10) | Il settimo scatto è il secondo mattone |
 
 ### Cycle 2 — 2026-11-13 (scena di Pete)
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
-| L'anteprima in diretta smonta la regola dei sette scatti e il limite di Pete (cap. 18: video solo ispettori) | foundation / contradiction | integrated (v3.1) | Anteprima a quadratini come il PIP dei televisori di inizio duemila, senza audio, non salvabile; il parere legale distingue sulla riconoscibilità (le facce): un flusso in cui non si distingue una faccia da un barattolo non viola niente, sette foto nitide sì, otto no. Pete muove la telecamera perché dai quadratini non capisce; il pennarello lo vede solo nel secondo scatto. |
+| L'anteprima in diretta smonta la regola dei sette scatti e il limite di Pete (cap. 12: video solo ispettori) | foundation / contradiction | integrated (v3.1) | Anteprima a quadratini come il PIP dei televisori di inizio duemila, senza audio, non salvabile; il parere legale distingue sulla riconoscibilità (le facce): un flusso in cui non si distingue una faccia da un barattolo non viola niente, sette foto nitide sì, otto no. Pete muove la telecamera perché dai quadratini non capisce; il pennarello lo vede solo nel secondo scatto. |
 | Il settimo scatto mostra il foglio che la schiena copriva nel secondo, senza il fatto che lo rende possibile | logical (pattern: salti logici) | integrated (v3.1) | Tom, chinato a sinistra verso l'interruttore, lascia scappare il pennarello, che rotola fino al bordo del banco; la carta resta coperta dalla schiena (v3.7, autore: Pete non può sapere il verso del foglio). Via "la mano larga posata sopra". |
 | Pete ragiona come Tom (le cose scritte a mano non finiscono in nessun registro) | character | integrated (v3.1) | Pete non deduce niente: gli importa che un tecnico abbia armeggiato con carta e pennarello e tenga la carta a faccia in giù. Pensiero dell'autore: "Quel pennarello te lo faccio mangiare". |
 | Tre durate per lo stesso meeting (l'ora di Emma, la mezz'ora di Pete, i dieci minuti della scena) | contradiction / continuity | integrated (v3.1) | Durata canonica nove minuti, coerente con quanto si dice (chiusura alle tre e nove): "un meeting di nove minuti"; Emma ringrazia "di averle dato il suo tempo". Più è breve meglio è anche per Tom, che punta alla velocità (autore). |
@@ -136,9 +136,9 @@ Licenza dichiarata (v3.11): nella realtà il ritorno alla modalità giorno richi
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
-| Il quinto cartello dice "NON SO DI CHI FOSSE", ma il caso zero è la prima voce del quaderno con i dati del cliente (cap. 3): Tom sa di chi era il primo televisore, non cosa guardava | contradiction / continuity | integrated (v3.3) | Cartello dell'autore: "C'È UN ALTRO TELEVISORE, MA NON SO COSA GUARDASSE PRIMA DI SMETTERE DI LOGGARE"; reazione di Emma allineata ("di quel qualcosa Tom non aveva trovato traccia") |
+| Il quinto cartello dice "NON SO DI CHI FOSSE", ma il caso zero è la prima voce del quaderno con i dati del cliente (cap. 2): Tom sa di chi era il primo televisore, non cosa guardava | contradiction / continuity | integrated (v3.3) | Cartello dell'autore: "C'È UN ALTRO TELEVISORE, MA NON SO COSA GUARDASSE PRIMA DI SMETTERE DI LOGGARE"; reazione di Emma allineata ("di quel qualcosa Tom non aveva trovato traccia") |
 
-| La coda di Emma ("l'ultimo le diceva che stava ancora succedendo") è sbagliata: Emma sa benissimo che sta succedendo (autore) | character / contradiction | integrated (v3.4) | Il cartello pesa perché qualcuno l'ha scritto: gli apparecchi con quel guasto stanno diventando troppi (colonna dell'archivio, cap. 11), era chiaro che prima o poi sarebbe diventato palese a qualcun altro, mai immaginato un tecnico con un pennarello |
+| La coda di Emma ("l'ultimo le diceva che stava ancora succedendo") è sbagliata: Emma sa benissimo che sta succedendo (autore) | character / contradiction | integrated (v3.4) | Il cartello pesa perché qualcuno l'ha scritto: gli apparecchi con quel guasto stanno diventando troppi (colonna dell'archivio, cap. 6), era chiaro che prima o poi sarebbe diventato palese a qualcun altro, mai immaginato un tecnico con un pennarello |
 
 | Emma sembra stupida ("senza che avesse mai immaginato"): spingere sull'ansia (autore) | character / voice | integrated (v3.5) | Due paure distinte: quella del video (essere stata vista) e quella della colonna che cresce, contata anche da altri; il giorno spostato ogni mese di un mese, Tom glielo scrive con un pennarello |
 
@@ -164,16 +164,16 @@ Licenza dichiarata (v3.11): nella realtà il ritorno alla modalità giorno richi
 
 ### Write — 2026-11-13 (v3.0, scena di Pete, ex cap. 20)
 
-Fusione del cap. 20 in questo capitolo (autore). Nuove parti: Pete alle tre meno uno (promemoria, pannello, regola dei sette scatti, primo scatto bruciato sulla call vuota); secondo scatto e frecce della telecamera; Tom che sente il motore (*zzz*) e accende il LED (conferma di un'ipotesi); anteprima bianca, guasto che Pete si è procurato da solo, quattro scatti a raffica; settimo scatto dopo il clic; coda alle quattro con la trascrizione (zero minuti), il settimo scatto ingrandito (donna mai vista, logo vecchio, foglio girato), la fantasia dell'ispettore, «Inizia la caccia». Aggiunte da dichiarare: metà dei neon spenti il sabato (newsletter del benessere dei Meridian), vicino di banco andato via all'una, secondo sacchetto di onion rings, parere dell'ufficio legale (sette foto non sono un video, otto sì), anteprima a francobollo non salvabile, le frecce sul pannello, «come un telecomando che non risponde», «pulita come la camicia di Pete», il piatto non suo sul menu, l'armadietto del liceo, la cartella salvata con il nome dell'appuntamento.
+Fusione del cap. 14 in questo capitolo (autore). Nuove parti: Pete alle tre meno uno (promemoria, pannello, regola dei sette scatti, primo scatto bruciato sulla call vuota); secondo scatto e frecce della telecamera; Tom che sente il motore (*zzz*) e accende il LED (conferma di un'ipotesi); anteprima bianca, guasto che Pete si è procurato da solo, quattro scatti a raffica; settimo scatto dopo il clic; coda alle quattro con la trascrizione (zero minuti), il settimo scatto ingrandito (donna mai vista, logo vecchio, foglio girato), la fantasia dell'ispettore, «Inizia la caccia». Aggiunte da dichiarare: metà dei neon spenti il sabato (newsletter del benessere dei Meridian), vicino di banco andato via all'una, secondo sacchetto di onion rings, parere dell'ufficio legale (sette foto non sono un video, otto sì), anteprima a francobollo non salvabile, le frecce sul pannello, «come un telecomando che non risponde», «pulita come la camicia di Pete», il piatto non suo sul menu, l'armadietto del liceo, la cartella salvata con il nome dell'appuntamento.
 
 ### Cycle 1 — 2026-11-12
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
-| Il LED lascia screenshot bianchi proprio durante il meeting: traccia per Pete | logical (pattern: salti logici) | resolved (cap. 20) | Pete pensa a un riflesso del neon o a un guasto della telecamera; ha le foto prima del LED e l'ultima dopo il clic. Da mostrare nel cap. 20. |
-| «Mi va» contro la paura e la bugia dell'«oggi» (cap. 18) | character / contradiction (pattern: reazione in due fasi) | integrated (v2.0) | Nuova bugia, un altro domani da rimandare; visibile nella coda di Emma. |
+| Il LED lascia screenshot bianchi proprio durante il meeting: traccia per Pete | logical (pattern: salti logici) | resolved (cap. 14) | Pete pensa a un riflesso del neon o a un guasto della telecamera; ha le foto prima del LED e l'ultima dopo il clic. Da mostrare nel cap. 14. |
+| «Mi va» contro la paura e la bugia dell'«oggi» (cap. 12) | character / contradiction (pattern: reazione in due fasi) | integrated (v2.0) | Nuova bugia, un altro domani da rimandare; visibile nella coda di Emma. |
 | A voce Tom cita il televisore del cap. 1, quello della sanzione: mattone per Pete | logical | integrated (v2.0) | Anche il log del televisore Voss finiva con `compacting context`: Tom cita quello; Emma spiega cos'è e perché il log si interrompe. |
-| Emma esclude "una riga di archivio", che è la strada di Tom (cap. 9) | contradiction | integrated (v2.0) | Emma deduce la strada intera; il colpo resta la sua ragazza vista da Tom. |
+| Emma esclude "una riga di archivio", che è la strada di Tom (cap. 5) | contradiction | integrated (v2.0) | Emma deduce la strada intera; il colpo resta la sua ragazza vista da Tom. |
 | Tom ha studiato quel volto fotogramma per fotogramma e prova solo una familiarità vaga | foundation / character | integrated (v2.0) | L'età cambia tutto, Tom è preso dal meeting e si sta invaghendo di Emma (mostrato, non nominato). |
 
 ### Revise — 2026-11-13 (v2.1)
@@ -185,7 +185,7 @@ Fusione del cap. 20 in questo capitolo (autore). Nuove parti: Pete alle tre meno
 | G3 "banco" ripetuto | style | integrated (v2.1) | "mentre con la sinistra rialzava l'interruttore" |
 | G4 contrapposizione slegata | R2 | integrated (v2.1) | "mentre l'ultimo le diceva" |
 | P1-P2 «» per testo scritto | punctuation | integrated (v2.1) | "meeting in presenza", "oggi" |
-| K1 nastro che sospende le consegne per un appuntamento | continuity / world | integrated (ledger) | Regola di mondo registrata; il pensiero di Pete nel cap. 18 ("avrebbe dovuto riparare qualcosa") resta valido: senza il meeting Tom avrebbe riparato qualcosa (autore) |
+| K1 nastro che sospende le consegne per un appuntamento | continuity / world | integrated (ledger) | Regola di mondo registrata; il pensiero di Pete nel cap. 12 ("avrebbe dovuto riparare qualcosa") resta valido: senza il meeting Tom avrebbe riparato qualcosa (autore) |
 | "All'altezza del resto" poco chiaro (autore) | clarity / character | integrated (v2.2) | "Smise di chiedersi dove l'avesse vista quando si accorse che le stava contando le lentiggini. Si costrinse a staccare gli occhi da quel volto, perché quella call aveva uno scopo e non era quello…": l'invaghimento lo distrae, la missione lo riporta in sé. |
 | Emma: troppi riferimenti al corpo; "un altro" da specificare; la modalità presenza spenta da contestualizzare (autore) | character / mystery | integrated (v2.3) | Il corpo reagisce solo come avatar ("l'avatar raddrizzò le spalle", "l'avatar stava annuendo"); "la stanza farsi più piccola" → "Di tutto il meeting, per Emma restò una parola sola"; via le mani sul tavolo ("Restò nella finestra vuota della call"); "una scusa per declinare l'avrebbe trovata"; spenta la modalità presenza, le istruzioni dicono che l'anteprima torna alla telecamera "per mostrare a ciascuno la faccia che aveva davvero", ma resta solo lo sfondo, senza nessuno davanti. |
 | Ansia della stanza che si restringe (autore) | voice | integrated (v2.4) | Ripristinata: "Emma sentì la stanza farsi più piccola." |

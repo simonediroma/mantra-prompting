@@ -80,15 +80,15 @@ Tornò indietro alla pagina del video e cliccò sul nome del canale: eTv.
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
 | Il claim del frontmatter indicava come scoperta più inquietante "la velocità sospetta con cui il caso è stato chiuso", ma nel testo finale quella velocità viene spiegata; il vero nodo tecnico aperto è se il televisore abbia fatto una diagnosi clinica precisa. | internal consistency | integrated (v2.0) | Claim riscritto per riflettere il contenuto finale. |
-| "Distanziando i tentativi apposta per non sembrare troppo insistente" non tornava con la scena del cap. 5, dove le due chiamate a vuoto erano ravvicinate nella stessa mattina per ansia, non distanziate. | contradiction | integrated (v2.0) | Chiarito lo schema: due squilli ravvicinati per occasione (come nel cap. 5), ma mai un tentativo al giorno. |
+| "Distanziando i tentativi apposta per non sembrare troppo insistente" non tornava con la scena del cap. 3, dove le due chiamate a vuoto erano ravvicinate nella stessa mattina per ansia, non distanziate. | contradiction | integrated (v2.0) | Chiarito lo schema: due squilli ravvicinati per occasione (come nel cap. 3), ma mai un tentativo al giorno. |
 | "Il televisore aveva provato ad avvertirla / a preservare una vita umana" era riaffermato tre volte ravvicinate nel capitolo, ridondante. | style / rhythm | integrated (v2.0) | Tagliata la ripetizione in apertura del paragrafo "Una cosa... restava certa", mantenuta solo la domanda aperta sulla relazione tra il video e la presa di coscienza. |
-| Il meccanismo dell'eWatch (setup nel cap. 3) non veniva mai ripreso nel caso della signora come promesso in `book-memory.md`, e per come definito (dotazione solo ai dipendenti) non poteva nemmeno spiegarsi sul suo caso (lei è una cliente). | foundation / broken promise | integrated (v2.0) | Chiarito (da `contesto-romanzo-emma.md`) che l'eWatch è anche un prodotto consumer: la signora ne possiede uno proprio, collegato alla sua TV. Reveal esplicito rimandato a un capitolo successivo al 6. |
+| Il meccanismo dell'eWatch (setup nel cap. 2) non veniva mai ripreso nel caso della signora come promesso in `book-memory.md`, e per come definito (dotazione solo ai dipendenti) non poteva nemmeno spiegarsi sul suo caso (lei è una cliente). | foundation / broken promise | integrated (v2.0) | Chiarito (da `contesto-romanzo-emma.md`) che l'eWatch è anche un prodotto consumer: la signora ne possiede uno proprio, collegato alla sua TV. Reveal esplicito rimandato a un capitolo successivo al 6. |
 
 #### Cycle 2 — 2026-09-17 (consistency check terminologico)
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
-| Il capitolo chiamava "archivio interno di catalogazione" il registro delle pratiche di assistenza (matricola, rimborso, decesso, erede), cioè lo stesso nome con cui `book-memory.md` e il cap. 9 indicano l'archivio degli artefatti generati (modello, data, provenance). Collisione di nomi tra due sistemi diversi: il lettore attento conclude che Tom stia già usando l'archivio che nel cap. 9 gli darà la rivelazione, e si chiede perché non ci trovi subito tutto. | terminology / world consistency | integrated (v2.0) | Rinominato in "registro interventi", termine già in uso nel cap. 2. La lettura orizzontale resta come dettaglio di colore sulla cultura aziendale. L'espressione "archivio interno di catalogazione (degli artefatti)" è ora riservata al solo sistema del cap. 9, con le sue regole di accesso (scrittura verticale, lettura orizzontale, vista trasversale ai soli ispettori). |
+| Il capitolo chiamava "archivio interno di catalogazione" il registro delle pratiche di assistenza (matricola, rimborso, decesso, erede), cioè lo stesso nome con cui `book-memory.md` e il cap. 5 indicano l'archivio degli artefatti generati (modello, data, provenance). Collisione di nomi tra due sistemi diversi: il lettore attento conclude che Tom stia già usando l'archivio che nel cap. 5 gli darà la rivelazione, e si chiede perché non ci trovi subito tutto. | terminology / world consistency | integrated (v2.0) | Rinominato in "registro interventi", termine già in uso nel cap. 2. La lettura orizzontale resta come dettaglio di colore sulla cultura aziendale. L'espressione "archivio interno di catalogazione (degli artefatti)" è ora riservata al solo sistema del cap. 5, con le sue regole di accesso (scrittura verticale, lettura orizzontale, vista trasversale ai soli ispettori). |
 
 #### Cycle 3 — 2026-10-10 (revisione cross-capitolo esterna, issue ALTA)
 
@@ -97,7 +97,7 @@ Tornò indietro alla pagina del video e cliccò sul nome del canale: eTv.
 | R-03 Tic lessicali: 3× "esattamente", 2× "il tipo di", "restò a fissare" | style / AI-slop | integrated (v3.0) | Ridotti a 1 per tipo; "Tom rilesse la riga". |
 | R-53 "a lavoro" | consistency | integrated | → "al lavoro" (uniformato in tutto il libro). |
 | R-60 Non è chiaro chi abbia rifiutato il ritiro né quando la signora sia morta | contradiction | integrated (v3.0) | Allineato a `mappa-eventi.md` (rifiuto da viva tra G2 e G5, morte poco dopo): la seconda voce del registro è "registrata pochi giorni dopo". |
-| R-61 "da quando l'aveva riparato": nel cap. 3 era solo un reset | factual | integrated (v3.0) | → "resettato". |
+| R-61 "da quando l'aveva riparato": nel cap. 2 era solo un reset | factual | integrated (v3.0) | → "resettato". |
 | R-62 "ma mai un tentativo al giorno" | grammar | integrated (v3.0) | → "mai più di un tentativo al giorno". |
 | R-63 "il video rivisto in loop come un mantra": anticipa il titolo | rule violation (early reveal) | rejected (autore) | Indizio voluto per il lettore attento: resta invariato. |
 | R-64 "Rise sonoramente dentro di sé" (ossimoro) | style | integrated (v3.0) | → "Rise tra sé". |
@@ -108,11 +108,11 @@ Tornò indietro alla pagina del video e cliccò sul nome del canale: eTv.
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
-| Il televisore Voss è sul banco ma Tom lo ignora; "l'unica strada tangibile era il video" sembra una svista; il ricondizionamento (presupposto da cap. 13 e 15) non è mai mostrato. | logical / foundation | integrated (v4.0) | Tom sa di aver già cancellato tutto con il reset del cap. 3 (il TV non è più stato acceso): niente da interrogare, scritto dal suo POV. Lo ricondiziona nello stesso turno come routine, senza distruggere prove (già distrutte nel cap. 3). |
-| "Diagnosi clinica precisa" / "esattamente la causa prevista": il Morse del cap. 5 è un avvertimento generico ("il tuo fisico non regge più yoga"), uno scettico come Tom non dovrebbe stupirsi di una profezia vaga avverata; indebolisce anche il reveal dell'eWatch. | logical / claim | integrated (v4.0) | Il messaggio Morse del cap. 5 viene reso specifico sul cuore (formulazione esatta in integrazione; deve conservare "STAI ESAGERANDO" per il cap. 7). Propagare a cap. 5, outline, mappa-eventi, contesto-romanzo-emma. Rende necessario il reveal dell'eWatch. |
-| Salto logico: nulla collega il video alla *presa di coscienza* del TV (solo all'avvertimento); manca il controesempio del cap. 1. | logical (pattern ricorrente) | integrated (v4.0) | Resa esplicita come intuizione disperata, unica strada percorribile, fondata sui fatti dei cap. 4-5 (rifiuto proprio alla richiesta del video, yoga nel Morse). Il cap. 1 per Tom è un'incognita, non un controesempio: non si svela che il video è uno dei tanti artefatti di Emma. |
-| Cronologia troppo compressa: rifiuto, morte, certificato, verifica, reindirizzo del rimborso e lotto di ricondizionamento in ≤4 giorni, in contrasto con la Meridian lenta e burocratica del resto del libro. | contradiction / world consistency | integrated (v4.0) | Dilatata: il TV torna sul banco ~3 settimane dopo il reset (G6 → ~G20; tutti i G successivi scalano in blocco). Costo da gestire in integrazione: Tom deve fare più tentativi di chiamata, o avere una ragione per fermarsi. Aggiornare "sei giorni" in cap. 6, outline, mappa-eventi, book-memory. |
-| Il necrologio/trafiletto riporta una diagnosi clinica ("attacco di cuore aggravato da attività fisica intensa"): fonte inverosimile proprio per la conferma chiave. | external / plausibility | integrated (v4.0) | Fonte sostituita con un post di condoglianze del fratello/parenti ("un infarto, mentre faceva il suo yoga"). Scartato l'articolo commemorativo del cap. 12: è pubblicato il giorno prima della lettura di Emma (incompatibile) e la foto con l'eWatch brucerebbe il reveal per Tom. |
+| Il televisore Voss è sul banco ma Tom lo ignora; "l'unica strada tangibile era il video" sembra una svista; il ricondizionamento (presupposto da cap. 7 e 9) non è mai mostrato. | logical / foundation | integrated (v4.0) | Tom sa di aver già cancellato tutto con il reset del cap. 2 (il TV non è più stato acceso): niente da interrogare, scritto dal suo POV. Lo ricondiziona nello stesso turno come routine, senza distruggere prove (già distrutte nel cap. 2). |
+| "Diagnosi clinica precisa" / "esattamente la causa prevista": il Morse del cap. 3 è un avvertimento generico ("il tuo fisico non regge più yoga"), uno scettico come Tom non dovrebbe stupirsi di una profezia vaga avverata; indebolisce anche il reveal dell'eWatch. | logical / claim | integrated (v4.0) | Il messaggio Morse del cap. 3 viene reso specifico sul cuore (formulazione esatta in integrazione; deve conservare "STAI ESAGERANDO" per il cap. 4). Propagare a cap. 3, outline, mappa-eventi, contesto-romanzo-emma. Rende necessario il reveal dell'eWatch. |
+| Salto logico: nulla collega il video alla *presa di coscienza* del TV (solo all'avvertimento); manca il controesempio del cap. 1. | logical (pattern ricorrente) | integrated (v4.0) | Resa esplicita come intuizione disperata, unica strada percorribile, fondata sui fatti dei cap. 3 (rifiuto proprio alla richiesta del video, yoga nel Morse). Il cap. 1 per Tom è un'incognita, non un controesempio: non si svela che il video è uno dei tanti artefatti di Emma. |
+| Cronologia troppo compressa: rifiuto, morte, certificato, verifica, reindirizzo del rimborso e lotto di ricondizionamento in ≤4 giorni, in contrasto con la Meridian lenta e burocratica del resto del libro. | contradiction / world consistency | integrated (v4.0) | Dilatata: il TV torna sul banco ~3 settimane dopo il reset (G6 → ~G20; tutti i G successivi scalano in blocco). Costo da gestire in integrazione: Tom deve fare più tentativi di chiamata, o avere una ragione per fermarsi. Aggiornare "sei giorni" in cap. 4, outline, mappa-eventi, book-memory. |
+| Il necrologio/trafiletto riporta una diagnosi clinica ("attacco di cuore aggravato da attività fisica intensa"): fonte inverosimile proprio per la conferma chiave. | external / plausibility | integrated (v4.0) | Fonte sostituita con un post di condoglianze del fratello/parenti ("un infarto, mentre faceva il suo yoga"). Scartato l'articolo commemorativo del cap. 7: è pubblicato il giorno prima della lettura di Emma (incompatibile) e la foto con l'eWatch brucerebbe il reveal per Tom. |
 
 #### Cycle — 2026-10-31 (corrections dal giudizio editoriale)
 
@@ -129,7 +129,7 @@ Tornò indietro alla pagina del video e cliccò sul nome del canale: eTv.
 | C-50 (6.1) Secondo odore: il carrello del ricondizionamento | descriptive | integrated (v4.2) | Inserto: "tutti con la stessa etichetta gialla sul retro. Il carrello del ricondizionamento aveva un…" |
 | C-51 (6.12) Stagione: la prima finestra aperta | descriptive | integrated (v4.2) | Inserto: "Lo cercò quella sera, da casa, con la finestra aperta per la prima volta da mesi: chiarame…" |
 
-#### Cycle — 2026-10-31 (giro completo, cap. 6)
+#### Cycle — 2026-10-31 (giro completo, cap. 4)
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
@@ -154,7 +154,7 @@ Tornò indietro alla pagina del video e cliccò sul nome del canale: eTv.
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
-| Tom non aveva mai visto la signora Voss con un eWatch: la deduzione del cap. 15 non aveva il suo dato | foundation | integrated (v4.6) | §31: la foto del post del fratello (la stessa dell'articolo del cap. 12) mostra l'eWatch al polso; §37: Tom lo annota nel quaderno tra i dati del proprietario, come un dato qualsiasi. |
+| Tom non aveva mai visto la signora Voss con un eWatch: la deduzione del cap. 9 non aveva il suo dato | foundation | integrated (v4.6) | §31: la foto del post del fratello (la stessa dell'articolo del cap. 7) mostra l'eWatch al polso; §37: Tom lo annota nel quaderno tra i dati del proprietario, come un dato qualsiasi. |
 
 #### Asciugatura — 2026-11-28 (v4.7)
 
@@ -178,7 +178,7 @@ Tornò indietro alla pagina del video e cliccò sul nome del canale: eTv.
 | R-73 Frase ridondante sull'"aura di competenza" | logic | integrated (v4.0) | → "gli dava un'aria da smanettone che il suo lavoro, da solo, non gli avrebbe mai garantito." |
 | R-74 Paragrafo che riassume gli eventi al lettore | redundancy / AI-slop | integrated (v4.0) | Ridotto a una sola deduzione: "Se quel video era stato generato, qualcuno lo aveva anche caricato. Decise che doveva capire chi." |
 | R-75 ", e contò di nuovo" | rule violation (', e') | integrated (v4.0) | Già risolta con R-03. |
-| R-76 Profilo "donna sulla cinquantina": Tom non conosce l'età | logic | integrated (v4.0) | "ricavato dal necrologio" (letto nel cap. 6). |
+| R-76 Profilo "donna sulla cinquantina": Tom non conosce l'età | logic | integrated (v4.0) | "ricavato dal necrologio" (letto nel cap. 4). |
 | Controllo finale: ", e" in narrazione | rule violation (", e") | integrated (v4.0) | → "tornando ad analizzare". |
 
 #### Cycle 2 — 2026-10-13 (demolizione dedicata)
@@ -186,11 +186,11 @@ Tornò indietro alla pagina del video e cliccò sul nome del canale: eTv.
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
 | Identificazione del video fondata su indizi deboli ("bella" circolare rispetto alla query, conto 15 min × 10 a 2x costruito a ritroso); le sei dita provano che il video è generato, non che sia quello della signora | logical (pattern ricorrente) | integrated (v5.0) | Nuovo tratto di Tom: metodo rigoroso nell'esecuzione ("prova e scarta", come nei guasti multipli), intuizione laterale per associazione di parole nella scelta della pista. L'autoinganno è voluto: Tom sta vacillando, è una tappa del suo arco. Lo scarto si vede (filtro, shortlist), la scelta finale è per intuizione. Da registrare in `characters/tom.md`. |
-| Sei dita: nessun innesco per notare 2 fotogrammi (~70 ms) a velocità piena/2x; l'app mobile di YouTube non va avanti un fotogramma alla volta | foundation / factual | integrated (v5.0) | Tom guarda il video sul PC, al desktop (tasti `,` `.`); nota il piede rallentando la riproduzione (0,25x), passo successivo del suo prova e scarta. Raccordare con la fine del cap. 6 (telefono). |
-| Apertura con tre paragrafi di digressione (giradischi, Matia Bazar, dogana) subito dopo il cliffhanger del cap. 6 | rhythm / structure | accepted-limitation | Scelta d'autore: la digressione resta dov'è. Il freno a mano sul più bello è voluto (modello: puntata "Fly" di *Breaking Bad*), dà respiro e colora il personaggio. |
-| Il Morse "STAI ESAGERANDO", conservato nel cap. 6 apposta per il cap. 7 e previsto dall'outline, non viene mai richiamato | contradiction / broken promise | integrated (v5.0) | Tom ripensa al Morse prima di scegliere il video: "esagerando" porta a "intensivo", che porta a "yoga fit"; poi "bella" conferma. |
-| "ricavato dal necrologio": la fonte del cap. 6 è un post del fratello; le dieci volte al giorno vengono dalla telefonata del cap. 4 | consistency | integrated (v5.0) | "necrologio" → post del fratello (età); citata la telefonata del cap. 4 per le dieci ripetizioni ("giovane e bella" disponibile come eco). |
-| Il finale descrive la pagina del canale (argomenti disparati, fabbrica di annunci), rubando la scoperta al cap. 8; ultima riga di commento del narratore | structure / voice | integrated (v5.0) | Tagliato il paragrafo sulla pagina del canale (passa al cap. 8). Dopo "cliccò sul nome del canale: eTv." resta una chiosa riscritta che lega l'intuizione al cambiamento di Tom: "Per un tecnico abituato a smontare le cose una vite alla volta, seguire una parola non era il suo modus operandi abituale. Eppure c'era qualcosa che lo spingeva a continuare in quella direzione, a dispetto della debolezza delle prove." |
+| Sei dita: nessun innesco per notare 2 fotogrammi (~70 ms) a velocità piena/2x; l'app mobile di YouTube non va avanti un fotogramma alla volta | foundation / factual | integrated (v5.0) | Tom guarda il video sul PC, al desktop (tasti `,` `.`); nota il piede rallentando la riproduzione (0,25x), passo successivo del suo prova e scarta. Raccordare con la fine del cap. 4 (telefono). |
+| Apertura con tre paragrafi di digressione (giradischi, Matia Bazar, dogana) subito dopo il cliffhanger del cap. 4 | rhythm / structure | accepted-limitation | Scelta d'autore: la digressione resta dov'è. Il freno a mano sul più bello è voluto (modello: puntata "Fly" di *Breaking Bad*), dà respiro e colora il personaggio. |
+| Il Morse "STAI ESAGERANDO", conservato nel cap. 4 apposta per il cap. 4 e previsto dall'outline, non viene mai richiamato | contradiction / broken promise | integrated (v5.0) | Tom ripensa al Morse prima di scegliere il video: "esagerando" porta a "intensivo", che porta a "yoga fit"; poi "bella" conferma. |
+| "ricavato dal necrologio": la fonte del cap. 4 è un post del fratello; le dieci volte al giorno vengono dalla telefonata del cap. 3 | consistency | integrated (v5.0) | "necrologio" → post del fratello (età); citata la telefonata del cap. 3 per le dieci ripetizioni ("giovane e bella" disponibile come eco). |
+| Il finale descrive la pagina del canale (argomenti disparati, fabbrica di annunci), rubando la scoperta al cap. 5; ultima riga di commento del narratore | structure / voice | integrated (v5.0) | Tagliato il paragrafo sulla pagina del canale (passa al cap. 5). Dopo "cliccò sul nome del canale: eTv." resta una chiosa riscritta che lega l'intuizione al cambiamento di Tom: "Per un tecnico abituato a smontare le cose una vite alla volta, seguire una parola non era il suo modus operandi abituale. Eppure c'era qualcosa che lo spingeva a continuare in quella direzione, a dispetto della debolezza delle prove." |
 
 #### Cycle — 2026-10-31 (passata descrittiva, giudizio §7)
 
@@ -200,7 +200,7 @@ Tornò indietro alla pagina del video e cliccò sul nome del canale: eTv.
 | C-53 (7.4) Gli occhiali del cap | descriptive | integrated (v5.1) | Inserto: "Tom si tolse gli occhiali da lettura, li pulì sul bordo della felpa, li rimise, lasciò il …" |
 | C-54 (7.10) Il corpo nel momento della scoperta | descriptive | integrated (v5.1) | Inserto: "Tom fermò il video, si avvicinò allo schermo fino a sentirne il calore sulla faccia e torn…" |
 
-#### Cycle — 2026-10-31 (giro completo, cap. 7)
+#### Cycle — 2026-10-31 (giro completo, cap. 4)
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
@@ -230,5 +230,5 @@ Tornò indietro alla pagina del video e cliccò sul nome del canale: eTv.
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
-| Feedback di un ascoltatore del podcast: narrazione tirata per le lunghe (analisi del ritmo 2026-11-28) | pacing / style (R6, R8) | integrated (v5.6) | Da 1.201 a 1.017 parole. Storia del cognome in tre righe (restano Vardju, la dogana, Mauro Vargiu e l'aria da smanettone), tolti la calibrazione rispiegata, il terzo passaggio del video e la copertina ritoccata. Restano la libreria e il calcolo dei quindici minuti per dieci a velocità doppia: lo deduce Tom, che indaga, e va tolto dal POV di Emma nel cap. 13 (autore). |
+| Feedback di un ascoltatore del podcast: narrazione tirata per le lunghe (analisi del ritmo 2026-11-28) | pacing / style (R6, R8) | integrated (v5.6) | Da 1.201 a 1.017 parole. Storia del cognome in tre righe (restano Vardju, la dogana, Mauro Vargiu e l'aria da smanettone), tolti la calibrazione rispiegata, il terzo passaggio del video e la copertina ritoccata. Restano la libreria e il calcolo dei quindici minuti per dieci a velocità doppia: lo deduce Tom, che indaga, e va tolto dal POV di Emma nel cap. 7 (autore). |
 | Controllo regole di giudizio (2026-11-28) | style | integrated | R4 (quella lucidità), R13 (dimostrare gli esercizi), tic "il tipo" (autore). |

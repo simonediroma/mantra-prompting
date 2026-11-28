@@ -93,7 +93,7 @@ Pete tornò dietro il furgone e restò lì. Per Pete un dipendente che entrava d
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
-| Tom, dopo mensa e berlina, porta Pete al bazar senza prudenza | character / logical (pattern: salti logici) | integrated (v1.1) | Tom considera di essere seguito e fa il conto: fuori da Meridian Pete non ha giurisdizione, per segnalarlo dovrebbe provare un'infrazione, mentre l'unica certa è la sua (fuori orario). Innocuo fino a prova contraria (autore). Ripreso nel cap. 24. |
+| Tom, dopo mensa e berlina, porta Pete al bazar senza prudenza | character / logical (pattern: salti logici) | integrated (v1.1) | Tom considera di essere seguito e fa il conto: fuori da Meridian Pete non ha giurisdizione, per segnalarlo dovrebbe provare un'infrazione, mentre l'unica certa è la sua (fuori orario). Innocuo fino a prova contraria (autore). Ripreso nel cap. 18. |
 | Emma cita la crepa nel vetro del portone di Tom, dettaglio fisico che non può conoscere (pattern: certezze di Emma = accesso) | foundation / character | integrated (v1.2) | Nel messaggio solo l'indirizzo del bazar (via dei Tigli dodici); Tom capisce che lei sa dove abita perché è a tre isolati da casa sua (autore). |
 
 ### Asciugatura — 2026-11-27 (v1.3)

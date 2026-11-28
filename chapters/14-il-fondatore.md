@@ -49,16 +49,16 @@ L'archivio adesso occupava tutta la parete dello stanzino in fondo al corridoio.
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
-| La sublimazione raccontata due volte (narratore nel cap. 20, Emma a Tom nel cap. 22): reveal dal narratore, cap. 22 svuotato, viola "ogni fatto una volta" | contradiction / structure (pattern: beat ripetuto) | integrated (v1.1) | Tolta la parte nella testa di Emma; al suo posto un glitch di un istante sul terminale visto da Bob (rima con l'interferenza del finale), poi tutto normale. Il racconto resta solo a Emma nel cap. 22 (autore). |
+| La sublimazione raccontata due volte (narratore nel cap. 14, Emma a Tom nel cap. 16): reveal dal narratore, cap. 16 svuotato, viola "ogni fatto una volta" | contradiction / structure (pattern: beat ripetuto) | integrated (v1.1) | Tolta la parte nella testa di Emma; al suo posto un glitch di un istante sul terminale visto da Bob (rima con l'interferenza del finale), poi tutto normale. Il racconto resta solo a Emma nel cap. 16 (autore). |
 | Il *chiedere* di Bob sul report dei resi apre un filo che il libro non chiude (Bob non riappare, nessun confronto creatore/creatura) | scope | superseded (v2.0) | Il report dei resi è stato tolto con la visita a Emma; seme da recuperare nel Libro 2 (`book-memory.md`). |
-| La svolta di Emma (scrivere a Tom sul forum, preludio alla rivelazione) avviene fuori scena e senza costo: niente due fasi, niente guardrail | foundation / character (pattern: salti logici) | integrated (v1.2, cap. 22 v2.2) | Tolto il finale con Emma dal cap. 20: il messaggio lo scoprono Tom e il lettore nel cap. 21. Il perché e il costo li dice Emma a Tom nel cap. 22. |
+| La svolta di Emma (scrivere a Tom sul forum, preludio alla rivelazione) avviene fuori scena e senza costo: niente due fasi, niente guardrail | foundation / character (pattern: salti logici) | integrated (v1.2, cap. 16 v2.2) | Tolto il finale con Emma dal cap. 20: il messaggio lo scoprono Tom e il lettore nel cap. 15. Il perché e il costo li dice Emma a Tom nel cap. 16. |
 
 ### Cycle 2 — 2026-11-24 (revisione v2.0)
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
-| Capitolo poco amato dall'autore; visita a Emma e indovinelli già visti nel cap. 11 | structure | integrated (v2.0) | Dopo l'intro il capitolo va nel passato: nascita del mantra prompting, cinque anni di Elab, la notte, la lettera di Pankow, la tesi degli oggetti fisici che spiega l'archivio (autore). |
-| Bob "il più bravo con le mani" e Meridian che fa "sistemi operativi per lavatrici" | character / world | integrated | Bob è il creativo dei quattro; Meridian nasce con lo schermo nero (anche cap. 23, riga 92). La lavatrice resta come aneddoto universitario nel cap. 23 (autore). |
+| Capitolo poco amato dall'autore; visita a Emma e indovinelli già visti nel cap. 6 | structure | integrated (v2.0) | Dopo l'intro il capitolo va nel passato: nascita del mantra prompting, cinque anni di Elab, la notte, la lettera di Pankow, la tesi degli oggetti fisici che spiega l'archivio (autore). |
+| Bob "il più bravo con le mani" e Meridian che fa "sistemi operativi per lavatrici" | character / world | integrated | Bob è il creativo dei quattro; Meridian nasce con lo schermo nero (anche cap. 17, riga 92). La lavatrice resta come aneddoto universitario nel cap. 17 (autore). |
 | `compacting context` "che aspettava da mesi" sul registro di sistema: Bob non poteva aspettarselo, il log di chi sublima si interrompe e lo avrebbe fatto indagare | logical | integrated | La riga compare nell'interfaccia del modello, già vista molte volte; Bob non ci fa caso (autore). |
 | R1: due punti a metà frase (Bob alle presentazioni; la scelta della lettera) | style (R1) | integrated | Sostituiti con "tanto che" e "una scelta tra… e…". |
 | R4: "Lui lo chiamava così" su Maurice, rimando a "Bob" di cinque frasi prima | style (R4) | integrated | "Maurice lo chiamava Bob"; nella frase dopo "gli" al posto del nome ripetuto. |
@@ -80,6 +80,6 @@ L'archivio adesso occupava tutta la parete dello stanzino in fondo al corridoio.
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
-| "Come si fa con un telecomando che non risponde" già nel cap. 19 (Pete e gli scatti) | style (R8, R12) | integrated (v2.3) | Tolta la similitudine; resta il gesto, il pulsante premuto tre volte (analisi del ritmo 2026-11-28, autore). |
+| "Come si fa con un telecomando che non risponde" già nel cap. 13 (Pete e gli scatti) | style (R8, R12) | integrated (v2.3) | Tolta la similitudine; resta il gesto, il pulsante premuto tre volte (analisi del ritmo 2026-11-28, autore). |
 | Controllo regole meccaniche (2026-11-28) | style (R1, R7, ", e", tic) | integrated | 11 correzioni: ", e" in narrazione, due punti a metà frase, tic e ripetizioni di "dodici anni" (autore). |
 | Controllo regole di giudizio (2026-11-28) | style | integrated | R2 e R5: ricucite le frasi spezzate dalle correzioni sulla ", e" (autore). |

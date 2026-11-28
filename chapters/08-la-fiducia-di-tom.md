@@ -3,7 +3,7 @@ title: La fiducia di Tom
 version: 3.1
 claim: "Le scuse di Emma arrivano a Tom nel mezzo di un intervento cronometrato e gli fanno rompere, per la prima volta, il suo margine dei quarantasette secondi. Dopo due giorni di paralisi la mail gli toglie la solitudine di sempre proprio sull'evento più sconvolgente della sua vita. Decide di fidarsi, ma da tecnico: il primo istinto è farle lui le domande, poi capisce che, se la mette alle strette, lei si richiude e lui non saprà mai cosa sono quei video. Le risponde con fatti verificabili e si tiene per sé il Morse, il quaderno, il video e la telefonata alla signora. Manda la risposta quando il nastro si rimette in moto, dove nessun supervisore può dirgli niente. Nel pomeriggio, tra un test e l'altro, nasce una sensazione vaga di doverla conoscere."
 status: complete
-merged: "2026-10-29, parte 1 del cap. 15 'Il bivio' (il chiodo fisso, mai scritta)"
+merged: "2026-10-29, parte 1 del cap. 9 'Il bivio' (il chiodo fisso, mai scritta)"
 revised: 2026-11-28
 summary: "Tom, nel turno del mattino di G24, sta rimettendo in piedi un aspirapolvere esausto quando l'eWatch vibra con una mail di elab. Finisce in anticipo, non chiude l'intervento e usa i minuti residui per leggere le scuse di Emma, che si offre di aiutarlo e gli chiede che apparecchio fosse, che guasto avesse e se sia tornato \"al cliente\"; chiude sull'ultimo secondo, rompendo per la prima volta il margine dei quarantasette secondi. Il ricordo della prima risposta (al lei, smonta il bluff in una riga) rende le scuse una mano tesa: per la prima volta da più di tre mesi Tom non si sente solo con quello che ha visto. Nella pausa pranzo, vuota per il digiuno intermittente, scrive prima le sue domande, poi le cancella: se la mette alle strette lei si richiude, e lui non saprà mai se quei video sono un progetto Meridian o qualcosa che lei porta avanti da sola. Risponde con i fatti del registro (modello, guasto, mancato ritiro, ricondizionamento; se dica anche della morte resta in sospeso, il lettore lo scoprirà quando Emma leggerà) e tiene per sé Morse, quaderno, video e la telefonata, che su un server Meridian sarebbe un regalo per Pete; invia al clic del nastro che riparte. Nel pomeriggio, tra il firmware del tostapane, una macchina del caffè in E04 e un ferro da stiro, aggiorna la casella a ogni test: una sensazione vaga di doverla conoscere. La sera il quaderno resta vuoto. La mail delle 8:00:01 arriverà la mattina dopo."
 ---
@@ -51,12 +51,12 @@ Quella sera aprì il quaderno per scrivere la giornata. Gli apparecchi erano sta
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
 | Tom interroga ogni apparecchio (sei verifiche nel capitolo) ma non mette alla prova la mail di Emma: fiducia come comodità d'autore | logical | integrated (v2.0) | Al momento della scrittura Tom ragiona: da "adesso le faccio io le domande" a "mi conviene essere accondiscendente", perché se la interroga lei si richiude e lui non saprà mai cosa sa e cosa sono i video (progetto Meridian o cosa sua). |
-| Emma tace per giorni dopo una risposta vera che aspettava con impazienza (cap. 11, 13): silenzio senza ragione | contradiction | integrated (v2.0) | Opzione A: coda compressa nel pomeriggio e nella notte di G24, mail delle 8:00:01 la mattina dopo (G25). Il chiodo fisso è il primo segnale, lasco, dell'invaghimento. |
+| Emma tace per giorni dopo una risposta vera che aspettava con impazienza (cap. 6, 7): silenzio senza ragione | contradiction | integrated (v2.0) | Opzione A: coda compressa nel pomeriggio e nella notte di G24, mail delle 8:00:01 la mattina dopo (G25). Il chiodo fisso è il primo segnale, lasco, dell'invaghimento. |
 | Telefonata: §12 "niente di male" vs §16 esitazione vs §8 paura del server | contradiction | integrated (v2.0) | Errore: Tom non scrive della telefonata, per non finire nel mirino del supervisore. La domanda delle 8:00:01 si appoggia sulla scheda ("si rifiuta di accendersi"); il thread per Pete resta una riparazione banale. |
 | La coda ripete le domande già risolte al momento della scrittura e manca del segnale nuovo | structure / redundancy | integrated (v2.0) | La coda è solo la sensazione di doverla conoscere; via §20 (domande) e §21 (lavoro, Pete, 47 secondi). |
 | "Da più di tre settimane" per "la cosa più strana": il mistero di Tom parte dal primo contatto | timeline | integrated (v2.0) | "Da più di tre mesi", dalla prima volta. |
 | §4 "La lesse tutta d'un fiato." paragrafo-lampo | style (pattern) | integrated (v2.0) | Da assorbire nel paragrafo circostante in integrazione. |
-| R-110 (cap. 11, deferred): la prima risposta di Emma mai mostrata | foundation | integrated (v2.0) | Letta da Tom in flashback ai §6-7 (al lei, smonta il bluff dei log). |
+| R-110 (cap. 6, deferred): la prima risposta di Emma mai mostrata | foundation | integrated (v2.0) | Letta da Tom in flashback ai §6-7 (al lei, smonta il bluff dei log). |
 
 ### Cycle — 2026-10-31 (corrections dal giudizio editoriale, C-29…C-34)
 
@@ -66,7 +66,7 @@ Quella sera aprì il quaderno per scrivere la giornata. Gli apparecchi erano sta
 | C-31 "il genere di … un supervisore come Pete" due volte con la stessa costruzione | style (R-03) | integrated (v2.1) | Seconda occorrenza riformulata ("bastava a un supervisore per aprire una pratica"). |
 | C-32 Paragrafo "Componeva ogni frase…" ridondante con la pausa pranzo | redundancy | integrated (v2.1) | Tolto; salvata la frase sulla mail che non appartiene più al dipendente, in coda al paragrafo precedente. |
 | C-33 "Ogni mattina" / "ogni giorno di silenzio" per una sola mattina tra G22 e G24 | timeline | integrated (v2.1) | "Il giorno dopo… Quella mattina lo stesso"; "Ogni ora di silenzio". |
-| C-34 Ventuno minuti di slot contro i quattordici del ciclo diagnostico (cap. 2-3) | continuity | integrated (v2.1) | "sette in più del ciclo diagnostico, perché c'erano pezzi da cambiare". |
+| C-34 Ventuno minuti di slot contro i quattordici del ciclo diagnostico (cap. 2) | continuity | integrated (v2.1) | "sette in più del ciclo diagnostico, perché c'erano pezzi da cambiare". |
 
 ### Cycle — 2026-10-31 (corrections, C-37)
 
@@ -74,7 +74,7 @@ Quella sera aprì il quaderno per scrivere la giornata. Gli apparecchi erano sta
 |---|---|---|---|
 | C-37 Il contenuto della risposta di Tom era tutto anticipato dal suo ragionamento (regola POV mail senza payoff) | structure | integrated (v2.2) | Scelta dell'autore: se Tom dica della morte resta in sospeso ("l'unico che non si decideva a mettere in fila"); lo si scopre quando Emma legge. |
 
-### Cycle — 2026-10-31 (giro completo, cap. 14)
+### Cycle — 2026-10-31 (giro completo, cap. 8)
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
@@ -92,7 +92,7 @@ Quella sera aprì il quaderno per scrivere la giornata. Gli apparecchi erano sta
 |---|---|---|
 | Un relè incollato non accende un forno a un'ora precisa | persona-tecnico | resolved (v2.5) |
 
-### Revisione di stile — 2026-11-06 (v3.0, criteri del cap. 16 e di `style-guide.md`)
+### Revisione di stile — 2026-11-06 (v3.0, criteri del cap. 10 e di `style-guide.md`)
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
@@ -104,6 +104,6 @@ Quella sera aprì il quaderno per scrivere la giornata. Gli apparecchi erano sta
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
-| Feedback di un ascoltatore del podcast: narrazione tirata per le lunghe (analisi del ritmo 2026-11-28) | pacing / style (R6, R9, R12) | integrated (v3.1) | Da 2.093 a 1.654 parole. Ridotti cosa dire e cosa no (il registro non viene rispiegato per la terza volta), cosa resta fuori, la pausa pranzo con la regola dell'ora di invio (mezza riga), il pomeriggio del tostapane. Restano l'aspirapolvere (riparazione vera), gli apparecchi della mattina ripresi nel cap. 16, la ferita della stanza singola e il metodo di Tom con Emma (autore). |
+| Feedback di un ascoltatore del podcast: narrazione tirata per le lunghe (analisi del ritmo 2026-11-28) | pacing / style (R6, R9, R12) | integrated (v3.1) | Da 2.093 a 1.654 parole. Ridotti cosa dire e cosa no (il registro non viene rispiegato per la terza volta), cosa resta fuori, la pausa pranzo con la regola dell'ora di invio (mezza riga), il pomeriggio del tostapane. Restano l'aspirapolvere (riparazione vera), gli apparecchi della mattina ripresi nel cap. 10, la ferita della stanza singola e il metodo di Tom con Emma (autore). |
 | Controllo regole meccaniche (2026-11-28) | style (R1, R7, ", e", tic) | integrated | 1 correzioni: ", e" in narrazione, due punti a metà frase, tic e ripetizioni di "dodici anni" (autore). |
 | Controllo regole di giudizio (2026-11-28) | style | integrated | R13 (pezzi da cambiare, domanda, poi), R2 (la risposta impossibile da dare), R4 (La scrisse; il soggetto di "qualcosa di vago") (autore). |

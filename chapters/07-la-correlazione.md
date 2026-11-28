@@ -80,7 +80,7 @@ Avrebbe cominciato scusandosi per quel tono, non perché ne fosse pentita ma per
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
-| Fusione dei vecchi cap. 12 «Solo un tecnico?» (v7.2) e 13 «La correlazione» (v3.1) nel nuovo cap. 7 (analisi del ritmo 2026-11-28, sezione 3) | structure | integrated (v1.0) | Titolo «La correlazione» (autore). Testi invariati; nessuno stacco di scena (stessa mattina, stessa scrivania). Fusioni precedenti, dai vecchi frontmatter: cap. 12 = "12-la-notizia (v4.0) + 13-il-sospetto-su-tom (v1.0, bozza)"; cap. 13 = "2026-10-27, nucleo del cap. 14 'Le due volte di Tom' (bozza v1.0, tagliata); 2026-10-28, decisione della mail di scuse (ex cap. 14 'Le scuse', mai scritto)". |
+| Fusione dei vecchi cap. 12 «Solo un tecnico?» (v7.2) e 13 «La correlazione» (v3.1) nel nuovo cap. 7 (analisi del ritmo 2026-11-28, sezione 3) | structure | integrated (v1.0) | Titolo «La correlazione» (autore). Testi invariati; nessuno stacco di scena (stessa mattina, stessa scrivania). Fusioni precedenti, dai vecchi frontmatter: cap. 7 = "12-la-notizia (v4.0) + 13-il-sospetto-su-tom (v1.0, bozza)"; cap. 7 = "2026-10-27, nucleo del cap. 8 'Le due volte di Tom' (bozza v1.0, tagliata); 2026-10-28, decisione della mail di scuse (ex cap. 14 'Le scuse', mai scritto)". |
 | Il pannello di eTv si apriva due volte a cavallo della giunzione (R12) | repetition | integrated (v1.0) | Tolta l'ultima frase del vecchio cap. 12 ("Aprì il pannello di eTv."); il vecchio cap. 12 chiude su "Per quella non le serviva Tom." (autore). |
 | claim e summary dei due capitoli | frontmatter | integrated (v1.0) | Uniti e accorciati; il calcolo della velocità doppia resta fuori dal POV di Emma (nel summary solo il dato del box, 2x). |
 
@@ -107,14 +107,14 @@ Avrebbe cominciato scusandosi per quel tono, non perché ne fosse pentita ma per
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
-| Emma non incrocia "Tom" con la lista per due giorni (G22-G23) | foundation | withdrawn | Già accepted-limitation nel cap. 10 ciclo 2 ("lo farà più avanti"): è questo capitolo. |
+| Emma non incrocia "Tom" con la lista per due giorni (G22-G23) | foundation | withdrawn | Già accepted-limitation nel cap. 6 ciclo 2 ("lo farà più avanti"): è questo capitolo. |
 | Nome "Tom" come unico identificativo | logical | withdrawn | Superata dalla nuova intuizione (televisore + assistenza + mail): la lista conferma, non identifica. |
 | Reazione solo analitica alla foto, contro la regola delle due fasi (`emma.md`, 2026-10-23) e il "primo vero contraccolpo emotivo" della mappa | character / contradiction | integrated (v4.0) | Attenzione (non sguardo) che resta sul televisore → sgomento che sale senza argine → lampo della mail di Tom → lucidità fredda e decisione di indagare. Dubbio sul televisore ancora mai confermato. |
 | "L'intuizione… era diventata un fatto. Decise di scoprirlo" ripete una decisione già presa | logical | integrated (v4.0) | Decisione spostata nel momento della lucidità; finale su un gesto: "Riaprì la sua mail e la rilesse dall'inizio." |
 | Paragrafi-lampo "Lesse il nome. / Voss." e "Tom." | rule (rhythm) | integrated (v4.0) | "Il nome della donna era Voss." in apertura di paragrafo; "Si chiamava Tom." dentro il paragrafo della lista. |
 | R1: cinque due punti a metà frase (§1, §2, §3, §5 ×2) | rule R1 | integrated (v4.0) | Sostituiti con punto, virgola, "perché" o riformulazione. |
 | Pipeline "per sapere prima di chiunque in azienda" che scopre la morte giorni dopo registro, Tom e social | contradiction | integrated (v4.0) | Ri-scopata: monitora l'esposizione di Meridian su giornali, siti di notizie e tv, per sapere prima che si diffonda l'informazione se Meridian rischia di finire in cronaca. La morte in sé non è il suo campo. |
-| Lunghezza (~360 parole, un terzo della media) | length | deferred | Per ora resta separato. Decisione sulla fusione con il cap. 12 rimandata a dopo le prove podcast dell'autore. |
+| Lunghezza (~360 parole, un terzo della media) | length | deferred | Per ora resta separato. Decisione sulla fusione con il cap. 7 rimandata a dopo le prove podcast dell'autore. |
 
 #### Revisione — 2026-10-23
 
@@ -134,12 +134,12 @@ Avrebbe cominciato scusandosi per quel tono, non perché ne fosse pentita ma per
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
-| Lunghezza del vecchio cap. 12 (~360 parole) | length | integrated (v5.0) | Fusione con il vecchio cap. 13 nel cap. 12 "Solo un tecnico" (2026-10-24). |
+| Lunghezza del vecchio cap. 12 (~360 parole) | length | integrated (v5.0) | Fusione con il vecchio cap. 13 nel cap. 7 "Solo un tecnico" (2026-10-24). |
 | L'ipotesi "investigatore sulla morte" è incompatibile con la cronologia: Tom ha avuto il TV prima della morte, l'organigramma lo dà in Meridian da dodici anni | contradiction | integrated (v6.0) | Due ipotesi compatibili: (A) qualcuno che indaga ha usato l'account di Tom per tendere la trappola; (B) è Tom stesso a indagare, da tecnico, per conto suo o di qualcuno. |
-| La rassicurazione non segue dalle prove: il sito dimostra che Tom è reale con un hobby vero, non esclude A e rafforza B | logical | integrated (v6.0) | Titolo → "Solo un tecnico?", dubbio aperto. Emma decide solo che deve scoprire chi c'è dietro la mail. Scartata la variante "accetterà con gioia il meeting" (contraddice il terrore del cap. 22 e brucia il beat del cap. 14). |
+| La rassicurazione non segue dalle prove: il sito dimostra che Tom è reale con un hobby vero, non esclude A e rafforza B | logical | integrated (v6.0) | Titolo → "Solo un tecnico?", dubbio aperto. Emma decide solo che deve scoprire chi c'è dietro la mail. Scartata la variante "accetterà con gioia il meeting" (contraddice il terrore del cap. 16 e brucia il beat del cap. 8). |
 | Verifica senza le capacità di Emma; ricerca web "Tom + assistenza Meridian" regge solo su un'imprudenza di Tom incoerente con il profilo | foundation | integrated (v6.0) | Log di invio scartati in integrazione (accesso troppo privilegiato per una dipendente; le intestazioni non bastano): Emma confronta lo stile della mail con le note di Tom sulla lista dell'assistenza, stessa mano → esclusa l'ipotesi A, prima rassicurazione. Al sito arriva da organigramma → pagina profilo aziendale di Tom → link ai social (LinkedIn) → tra i progetti personali il giradischi. Il sito resta generico (nessun titolo di brano). |
 
-Idea emersa e annotata in `book-memory.md` → Idee da valutare: *Vacanze romane* come domanda-test da audiofilo nella mail di Emma (collocazione proposta: cap. 14, mail di scuse; payoff cap. 15).
+Idea emersa e annotata in `book-memory.md` → Idee da valutare: *Vacanze romane* come domanda-test da audiofilo nella mail di Emma (collocazione proposta: cap. 8, mail di scuse; payoff cap. 9).
 
 #### Revisione — 2026-10-24 (v6.2)
 
@@ -150,7 +150,7 @@ Idea emersa e annotata in `book-memory.md` → Idee da valutare: *Vacanze romane
 | G3 "…della sua casella, la mail l'aveva scritta Tom" | grammar | integrated | Punto e virgola. |
 | "Se fosse per questo che Tom le aveva scritto" | grammar | integrated | "le avesse scritto" (corretto anche l'indicativo; scelta di uniformità dell'autore). |
 | K1 "seconda ipotesi" / "seconda lettura" ravvicinati | style | integrated | "quell'altra lettura". |
-| "dispositivo per dispositivo" | continuity | integrated | "per tipo di dispositivo": gli analytics mostrano solo la categoria del dispositivo, mai matricola o ID univoco (autore, 2026-10-25, dialogo cap. 13). |
+| "dispositivo per dispositivo" | continuity | integrated | "per tipo di dispositivo": gli analytics mostrano solo la categoria del dispositivo, mai matricola o ID univoco (autore, 2026-10-25, dialogo cap. 7). |
 
 #### Cycle — 2026-10-31 (corrections dal giudizio editoriale)
 
@@ -164,7 +164,7 @@ Idea emersa e annotata in `book-memory.md` → Idee da valutare: *Vacanze romane
 |---|---|---|---|
 | C-64 (12.13) Un dettaglio del forum che dice chi è Tom (le due di notte del cap | descriptive | integrated (v6.4) | Inserto: "Erano anni di domande, prove fallite e tentativi ripresi da capo, quasi tutti firmati con …" |
 
-#### Cycle — 2026-10-31 (giro completo, cap. 12)
+#### Cycle — 2026-10-31 (giro completo, cap. 7)
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
@@ -172,14 +172,14 @@ Idea emersa e annotata in `book-memory.md` → Idee da valutare: *Vacanze romane
 | §12 descrizione del giradischi quasi identica al cap. 1 (R-02) | repetition across POV | integrated (v6.5) | Riscritta con parole di Emma. |
 | Separatore "---" residuo | structure | integrated (v6.5) | Tolto. |
 
-#### Revisione di stile — 2026-11-06 (v7.0, criteri del cap. 16 e di `style-guide.md`)
+#### Revisione di stile — 2026-11-06 (v7.0, criteri del cap. 10 e di `style-guide.md`)
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
 | Metafora da tradurre "ferma come una mano che non si decide a lasciare una maniglia… La mano lasciò la maniglia" | R3 | integrated | Tolta; resta il fatto (l'attenzione sul televisore, il pensiero della mail). |
 | "goffamente" in anticipo sulla rilettura della bugia (§9) | repetition | integrated | Tolto al §5, resta al §9. |
 | Sentenze a coppie ("Che Tom fosse… Che lo fosse e basta…", "Era la stessa mano. Nessun estraneo…") | R5 / R2 | integrated | Legate nella stessa frase. |
-| §16 anticipava la spiegazione delle statistiche mostrate nel cap. 13 | repetition | integrated | Tolta; resta la domanda e il pannello. |
+| §16 anticipava la spiegazione delle statistiche mostrate nel cap. 7 | repetition | integrated | Tolta; resta la domanda e il pannello. |
 
 #### Asciugatura — 2026-11-28 (v7.2)
 
@@ -195,7 +195,7 @@ Idea emersa e annotata in `book-memory.md` → Idee da valutare: *Vacanze romane
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
 | C1 Emma "scopre" un meccanismo che il testo dice già noto ("lo sapeva da prima dell'archivio"); il frigorifero annotato "come una coincidenza" | contradiction | integrated (v2.0) | Emma conosce il meccanismo e vedeva già i picchi come risultato atteso; fino alla morte della signora non aveva avuto bisogno di approfondire. La correlazione è picco → persona/morte. Togliere "coincidenza", ritoccare "non si ricordava di averlo pubblicato", rimotivare lo scorrimento dell'archivio. |
-| C2 Analytics per singolo utente anonimo, ordinamento per riproduzioni e velocità non esistono su YouTube Studio | external | accepted-limitation | Limite noto; YouTube non nominato nel cap. 13 (il cap. 7 colloca già eTv su YouTube). |
+| C2 Analytics per singolo utente anonimo, ordinamento per riproduzioni e velocità non esistono su YouTube Studio | external | accepted-limitation | Limite noto; YouTube non nominato nel cap. 7 (il cap. 4 colloca già eTv su YouTube). |
 | C3 Riquadro "ultime 7 settimane" con un solo 0 finale al G24 | contradiction | integrated (v2.0) | Il periodo lo sceglie Emma, fino al giorno dopo l'ultima riproduzione: mostrarlo in prosa e nell'intestazione del riquadro. |
 | C4 Il senso di colpa non costa niente: video online, produzione solo rimandata, rimozione scartata per sola prudenza | implication | integrated (v2.0) | Deve sapere prima di agire. Paragrafo riscritto con l'autore in quattro passi: impulso di togliere il video → il problema eventualmente è l'apparecchio ("angelo della morte") → deve sapere → come senza lasciare traccia; la domanda vera cresce fino a coprire tutto. |
 | C5 "L'unico che lo avesse visto acceso": anche la signora | logical | integrated (v2.0) | La signora è morta: Tom è l'unico ancora vivo (il video WhatsApp è solo suo, Emma non ne sa nulla). |
@@ -208,14 +208,14 @@ Idea emersa e annotata in `book-memory.md` → Idee da valutare: *Vacanze romane
 | P1 "smettere di obbedire" ×3 | style | integrated | §9 "smettere di rispondere ai comandi". |
 | P2 "settimane" ×5 | style | integrated | §9 "da tempo". |
 | P3 massima "Un risultato non obbliga nessuno…" | rule (narratore) | lasciata | Letta come pensiero di Emma. |
-| T1 "in laboratorio dal giorno dopo la telefonata" (passaggio in negozio, cap. 4) | timeline | integrated | "da pochi giorni dopo la telefonata". |
+| T1 "in laboratorio dal giorno dopo la telefonata" (passaggio in negozio, cap. 3) | timeline | integrated | "da pochi giorni dopo la telefonata". |
 | K1 "quattro ore al giorno" estese a tutte le settimane | continuity | integrated | "acceso per ore, ogni giorno". |
 
-#### Integrazione — 2026-10-27 (v2.2, fusione del cap. 14)
+#### Integrazione — 2026-10-27 (v2.2, fusione del cap. 8)
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
-| Cap. 14 "Le due volte di Tom" (bozza v1.0), demolizione ciclo 1, critica 1: ripeteva l'arco del finale del cap. 13 (Tom unico testimone vivo, "forse non mi dà la caccia", ripartire dalla mail) | structure / redundancy | integrated | Capitolo tagliato (autore). Il nucleo strategico (ricerca per matricola, due righe di Tom, centoventi giorni, registro interventi, Tom sapeva della morte e ha scritto il giorno dopo) entra nell'ultimo paragrafo del cap. 13 (~200 parole). Lasciati fuori "Come posso averlo?" e lo shop dei ricondizionati (bozza archiviata in `docs/scartati/14-le-due-volte-di-tom.md`). Capitoli 15-26 rinumerati 14-25. |
+| Cap. 8 "Le due volte di Tom" (bozza v1.0), demolizione ciclo 1, critica 1: ripeteva l'arco del finale del cap. 7 (Tom unico testimone vivo, "forse non mi dà la caccia", ripartire dalla mail) | structure / redundancy | integrated | Capitolo tagliato (autore). Il nucleo strategico (ricerca per matricola, due righe di Tom, centoventi giorni, registro interventi, Tom sapeva della morte e ha scritto il giorno dopo) entra nell'ultimo paragrafo del cap. 7 (~200 parole). Lasciati fuori "Come posso averlo?" e lo shop dei ricondizionati (bozza archiviata in `docs/scartati/14-le-due-volte-di-tom.md`). Capitoli 9-20 rinumerati 14-25. |
 
 #### Revisione — 2026-10-28 (v2.3)
 
@@ -234,7 +234,7 @@ Idea emersa e annotata in `book-memory.md` → Idee da valutare: *Vacanze romane
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
-| Il cap. 14 "Le scuse" sarebbe stato un altro capitolo vuoto: solo la decisione di scrivere e l'attesa dell'orario, con il testo della mail invisibile per la regola POV | structure / redundancy | integrated | Capitolo tagliato (autore). La decisione entra come paragrafo finale del cap. 13: rilettura della bugia, scuse come appiglio (non pentimento), domande-trappola, dieci e mezza nel turno di Tom, le regole Meridian sugli orari coprono i sentimenti. Testo e invio non mostrati. Il gancio *Vacanze romane* resta fuori, da usare più avanti. Capitoli 15-21 rinumerati 14-20. |
+| Il cap. 8 "Le scuse" sarebbe stato un altro capitolo vuoto: solo la decisione di scrivere e l'attesa dell'orario, con il testo della mail invisibile per la regola POV | structure / redundancy | integrated | Capitolo tagliato (autore). La decisione entra come paragrafo finale del cap. 7: rilettura della bugia, scuse come appiglio (non pentimento), domande-trappola, dieci e mezza nel turno di Tom, le regole Meridian sugli orari coprono i sentimenti. Testo e invio non mostrati. Il gancio *Vacanze romane* resta fuori, da usare più avanti. Capitoli 9-15 rinumerati 14-20. |
 
 #### Cycle — 2026-10-31 (corrections dal giudizio editoriale)
 
@@ -255,7 +255,7 @@ Idea emersa e annotata in `book-memory.md` → Idee da valutare: *Vacanze romane
 |---|---|---|---|
 | Emoji 🏅 nel pannello eTv: non esiste in stampa, inutile in audio | typography | integrated (v2.7) | Tolta; resta la frase del riquadro. |
 
-#### Cycle — 2026-10-31 (giro completo, cap. 13)
+#### Cycle — 2026-10-31 (giro completo, cap. 7)
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
@@ -268,7 +268,7 @@ Idea emersa e annotata in `book-memory.md` → Idee da valutare: *Vacanze romane
 |---|---|---|---|
 | Suoni dell'ambiente assenti o solo descritti | descriptive / audio | integrated (v2.9) | 1 onomatopea/e in corsivo, suono fisso per macchina (vedi book-memory → Onomatopee). In audio: letta e suonata. |
 
-#### Revisione di stile — 2026-11-06 (v3.0, criteri del cap. 16 e di `style-guide.md`)
+#### Revisione di stile — 2026-11-06 (v3.0, criteri del cap. 10 e di `style-guide.md`)
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
@@ -278,7 +278,7 @@ Idea emersa e annotata in `book-memory.md` → Idee da valutare: *Vacanze romane
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
-| Feedback di un ascoltatore del podcast: narrazione tirata per le lunghe (analisi del ritmo 2026-11-28) | pacing / style (R6, R15) | integrated (v3.1) | Da 1.620 a 1.341 parole. Blocco centrale dimezzato (restano i giorni senza log, "preparato il terreno", l'angelo della morte); ridotto il perché non togliere il video (resta "Il primo impulso fu togliere il video"); centoventi giorni in mezza riga, già spiegati nel cap. 6. Sopra l'obiettivo dell'analisi (1.100) per tenere il sollievo, la schermata dei complimenti e "Per cinque anni…" (autore). |
-| Il calcolo della velocità doppia (quattro ore al giorno) dal POV di Emma | POV / structure | integrated (v3.1) | Tolto: lo deduce Tom, che indaga, nel cap. 7 (autore). |
+| Feedback di un ascoltatore del podcast: narrazione tirata per le lunghe (analisi del ritmo 2026-11-28) | pacing / style (R6, R15) | integrated (v3.1) | Da 1.620 a 1.341 parole. Blocco centrale dimezzato (restano i giorni senza log, "preparato il terreno", l'angelo della morte); ridotto il perché non togliere il video (resta "Il primo impulso fu togliere il video"); centoventi giorni in mezza riga, già spiegati nel cap. 4. Sopra l'obiettivo dell'analisi (1.100) per tenere il sollievo, la schermata dei complimenti e "Per cinque anni…" (autore). |
+| Il calcolo della velocità doppia (quattro ore al giorno) dal POV di Emma | POV / structure | integrated (v3.1) | Tolto: lo deduce Tom, che indaga, nel cap. 4 (autore). |
 | Tratti dei personaggi tolti con l'asciugatura (verifica sui profili in `characters/`) | character | integrated | Ripristinati: la ragione meno nobile per non togliere il video (la difesa di sé, ferita di Emma) (autore, 2026-11-28). |
 | Controllo regole di giudizio (2026-11-28) | style | integrated | R13 (doppio Poi), R2 (la seconda riga del registro) (autore). |

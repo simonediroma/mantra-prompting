@@ -110,7 +110,7 @@ Tom restò fermo in quella cucina più a lungo del previsto, con l'ultimo squill
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
-| Il capitolo collocava il secondo contatto (cap. 3) in due momenti incompatibili: "trascritto solo pochi giorni prima" e "vissuto nel suo laboratorio qualche giorno prima" contro "un evento di poche ore prima" riferito al reset. La gaffe di Tom funziona solo se il reset è recentissimo (si tradisce parlando al presente), e la scusa provata "la sera prima" con il quaderno aperto è la stessa sera in cui, nel cap. 3, scrive la quinta voce. | contradiction / chronology | integrated (v2.0) | Allineato tutto al giorno precedente: "pochi giorni prima" → "la sera prima", "qualche giorno prima" → "il giorno prima". Per non ripetere "la sera prima" a due righe di distanza, il secondo riferimento è diventato "poco dopo" (stessa sera, stessa scrivania). Cronologia risultante: martedì secondo contatto, la sera quaderno e scusa, mercoledì mattina la telefonata. |
+| Il capitolo collocava il secondo contatto (cap. 2) in due momenti incompatibili: "trascritto solo pochi giorni prima" e "vissuto nel suo laboratorio qualche giorno prima" contro "un evento di poche ore prima" riferito al reset. La gaffe di Tom funziona solo se il reset è recentissimo (si tradisce parlando al presente), e la scusa provata "la sera prima" con il quaderno aperto è la stessa sera in cui, nel cap. 2, scrive la quinta voce. | contradiction / chronology | integrated (v2.0) | Allineato tutto al giorno precedente: "pochi giorni prima" → "la sera prima", "qualche giorno prima" → "il giorno prima". Per non ripetere "la sera prima" a due righe di distanza, il secondo riferimento è diventato "poco dopo" (stessa sera, stessa scrivania). Cronologia risultante: martedì secondo contatto, la sera quaderno e scusa, mercoledì mattina la telefonata. |
 
 #### Cycle 4 — 2026-10-10 (revisione cross-capitolo esterna, issue ALTA)
 
@@ -132,7 +132,7 @@ Tom restò fermo in quella cucina più a lungo del previsto, con l'ultimo squill
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
-| C-18 "tutto rosso" senza riscontro nel cap. 1 (LED verde) né nel cap. 5 | continuity | integrated (v3.2) | Scelta dell'autore: tolto il colore dalla battuta della signora. |
+| C-18 "tutto rosso" senza riscontro nel cap. 1 (LED verde) né nel cap. 3 | continuity | integrated (v3.2) | Scelta dell'autore: tolto il colore dalla battuta della signora. |
 
 #### Cycle — 2026-10-31 (passata descrittiva, giudizio §7)
 
@@ -140,7 +140,7 @@ Tom restò fermo in quella cucina più a lungo del previsto, con l'ultimo squill
 |---|---|---|---|
 | C-46 (4.4) La casa della signora, dalla voce | descriptive | integrated (v3.3) | Inserto: "«Pronto?»  La voce arrivava da una stanza con una radio accesa, abbassata subito dopo.  «B…" |
 
-#### Cycle — 2026-10-31 (giro completo, cap. 4)
+#### Cycle — 2026-10-31 (giro completo, cap. 3)
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
@@ -178,7 +178,7 @@ Tom restò fermo in quella cucina più a lungo del previsto, con l'ultimo squill
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
-| "Per esperienza diretta" contro il cap. 17 (una sola sanzione in dodici anni) | contradiction | integrated (v3.7) | "Dopo i quarantasette minuti non aveva nessuna voglia di scoprire cosa costasse…" |
+| "Per esperienza diretta" contro il cap. 11 (una sola sanzione in dodici anni) | contradiction | integrated (v3.7) | "Dopo i quarantasette minuti non aveva nessuna voglia di scoprire cosa costasse…" |
 
 #### Cycle 1 — 2026-09-03
 
@@ -192,7 +192,7 @@ Tom restò fermo in quella cucina più a lungo del previsto, con l'ultimo squill
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
-| Contraddizione interna al capitolo: "la telefonata di due giorni prima" (richiamo alla signora Voss) contro "per la seconda volta in due giorni" dieci righe più sotto, che colloca le due mattine in giorni consecutivi. La catena del capitolo (telefonata la mattina, video la sera dello stesso giorno, richiamo la mattina dopo) e il riassunto in `book-memory.md` ("richiama la mattina dopo, stessa ora") confermano la seconda versione. | contradiction / chronology | integrated (v2.0) | Corretto in "della telefonata del giorno prima". Nessun effetto su altri capitoli: restano validi il conteggio dei sei giorni del cap. 6 e il riassunto in `book-memory.md`. |
+| Contraddizione interna al capitolo: "la telefonata di due giorni prima" (richiamo alla signora Voss) contro "per la seconda volta in due giorni" dieci righe più sotto, che colloca le due mattine in giorni consecutivi. La catena del capitolo (telefonata la mattina, video la sera dello stesso giorno, richiamo la mattina dopo) e il riassunto in `book-memory.md` ("richiama la mattina dopo, stessa ora") confermano la seconda versione. | contradiction / chronology | integrated (v2.0) | Corretto in "della telefonata del giorno prima". Nessun effetto su altri capitoli: restano validi il conteggio dei sei giorni del cap. 4 e il riassunto in `book-memory.md`. |
 
 #### Cycle 3 — 2026-10-10 (revisione cross-capitolo esterna, issue ALTA)
 
@@ -205,15 +205,15 @@ Tom restò fermo in quella cucina più a lungo del previsto, con l'ultimo squill
 | R-50 Decisione di aspettare il video espressa due volte | redundancy | integrated (v3.0) | Primo paragrafo accorciato, terzo riscritto ("A casa aspettò ancora, fino a dopo cena…"); tenuta la battuta sulla fame. |
 | R-51 "quella che la signora Voss gli disse ridendo" | grammar | integrated (v3.0) | → "gli aveva detto ridendo". |
 | R-52 "almeno non negli ultimi 10 anni" vs dodici anni di servizio | consistency | integrated (v3.0) | → "almeno non in dodici anni di servizio". |
-| R-53 "a lavoro" | consistency | integrated (v3.0) | → "al lavoro" (×2; anche cap. 6 e 7). |
+| R-53 "a lavoro" | consistency | integrated (v3.0) | → "al lavoro" (×2; anche cap. 4). |
 | R-54 Tom dovrebbe notare che la signora non poteva leggere il Morse | consistency | integrated (v3.0) | Già coperto dal paragrafo di R-01 ("che dall'altra parte qualcuno sapesse leggerlo… veniva dopo"). |
-| Trascrizione Morse senza punto finale (incoerente con cap. 1 e 3) | rule (Morse) | integrated (v3.0) | Aggiunto il punto finale, su conferma dell'autore. |
+| Trascrizione Morse senza punto finale (incoerente con cap. 1 e 2) | rule (Morse) | integrated (v3.0) | Aggiunto il punto finale, su conferma dell'autore. |
 
 #### Cycle — 2026-10-31 (corrections dal giudizio editoriale)
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
-| C-17 (A3.4) Il salotto della signora esisteva solo nella foto del cap. 12 | descriptive | integrated (v3.1) | Nel video, quando l'inquadratura sbanda, si vedono divano, coperta, tappetino srotolato, finestra con luce del mattino. |
+| C-17 (A3.4) Il salotto della signora esisteva solo nella foto del cap. 7 | descriptive | integrated (v3.1) | Nel video, quando l'inquadratura sbanda, si vedono divano, coperta, tappetino srotolato, finestra con luce del mattino. |
 
 #### Cycle — 2026-10-31 (passata descrittiva, giudizio §7)
 
@@ -224,13 +224,13 @@ Tom restò fermo in quella cucina più a lungo del previsto, con l'ultimo squill
 | C-49a (5.14) Allineamento al cap | continuity | integrated (v3.2) | Inserto: "Il mattino dopo, in piedi in cucina come la prima volta,…" |
 | C-49b (5.17) Idem | continuity | integrated (v3.2) | Inserto: "Tom restò fermo in quella cucina più a lungo del previsto,…" |
 
-#### Cycle — 2026-10-31 (giro completo, cap. 5)
+#### Cycle — 2026-10-31 (giro completo, cap. 3)
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
 | §4-5 due paragrafi consecutivi aperti da "A casa" | repetition | integrated (v3.3) | "Dopo cena lavò il piatto…". |
 | §9 "Questo lo rassicurò." didascalia | telling | integrated (v3.3) | Tolta. |
-| Tom non si chiedeva come un televisore sapesse del cuore della signora (promessa eWatch, pagata nel cap. 15) | foundation / open promise | integrated (v3.3) | Domanda piantata in coda a §10 e messa da parte "come un componente di cui non si sa ancora dove vada". |
+| Tom non si chiedeva come un televisore sapesse del cuore della signora (promessa eWatch, pagata nel cap. 9) | foundation / open promise | integrated (v3.3) | Domanda piantata in coda a §10 e messa da parte "come un componente di cui non si sa ancora dove vada". |
 
 #### Cycle — 2026-10-31 (blocco R1)
 

@@ -79,12 +79,12 @@ Qualche isolato più in là, sul gradino di una ferramenta, davanti a un portone
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
-| Il dolore alla schiena insistito svela il tatuaggio prima del cap. 26 | mystery / structure | integrated | Il dolore resta, ma in parallelo con la prima volta: "la prima volta se l'era fatta addosso, la seconda si era distrutto la schiena"; il lettore lo legge come effetto collaterale della seduta (autore). |
+| Il dolore alla schiena insistito svela il tatuaggio prima del cap. 20 | mystery / structure | integrated | Il dolore resta, ma in parallelo con la prima volta: "la prima volta se l'era fatta addosso, la seconda si era distrutto la schiena"; il lettore lo legge come effetto collaterale della seduta (autore). |
 
 ### Asciugatura — 2026-11-28 (v0.3)
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
-| Feedback di un ascoltatore del podcast; similitudini da tecnico in serie nei cap. 22-25 (analisi del ritmo 2026-11-28) | pacing / style (R6, R8) | integrated (v0.3) | Taglio leggero, da 1.444 a 1.395 parole: tolte quattro similitudini da tecnico (saldature, nastro inceppato, componente sconosciuto, log riempito da altri) e un doppione; una ", e" in narrazione divisa. Ledger, Autistici e chiusa su Pete invariati (autore). |
+| Feedback di un ascoltatore del podcast; similitudini da tecnico in serie nei cap. 16-19 (analisi del ritmo 2026-11-28) | pacing / style (R6, R8) | integrated (v0.3) | Taglio leggero, da 1.444 a 1.395 parole: tolte quattro similitudini da tecnico (saldature, nastro inceppato, componente sconosciuto, log riempito da altri) e un doppione; una ", e" in narrazione divisa. Ledger, Autistici e chiusa su Pete invariati (autore). |
 | Controllo regole meccaniche (2026-11-28) | style (R1, R7, ", e", tic) | integrated | 3 correzioni: ", e" in narrazione, due punti a metà frase, tic e ripetizioni di "dodici anni" (autore). |
 | Controllo regole di giudizio (2026-11-28) | style | integrated | R13 (guardò/guardando) (autore). |

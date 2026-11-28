@@ -54,7 +54,7 @@ Il video era un prodotto Meridian, pubblicato su un canale che di Meridian non p
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
 | Fusione dei vecchi cap. 8 «Il canale eTv» (v4.5) e 9 «internal_unknown» (v5.1) nel nuovo cap. 5 (analisi del ritmo 2026-11-28, sezione 3) | structure | integrated (v1.0) | Titolo «internal_unknown» (autore). Testi invariati; stacco di scena `***` tra la notte e il mattino dopo. |
-| Il proposito di fine cap. 8 (con quale IA fosse stato generato il video) torna come speranza a inizio cap. 9 (R12) | repetition | rejected (autore) | Il primo è il piano, il secondo l'azione: invariati. |
+| Il proposito di fine cap. 5 (con quale IA fosse stato generato il video) torna come speranza a inizio cap. 5 (R12) | repetition | rejected (autore) | Il primo è il piano, il secondo l'azione: invariati. |
 
 ### Dal cap. 8 «Il canale eTv» (v4.5)
 
@@ -63,7 +63,7 @@ Il video era un prodotto Meridian, pubblicato su un canale che di Meridian non p
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
 | R-05 Chiusura prevedibile con riga sul quaderno, ridondante rispetto al paragrafo precedente | structure | integrated (v3.0) | Rimossa la nota; la domanda su chi ci sia dietro resta implicita. Aggiornata `mappa-eventi.md`. |
-| R-80 "Una cover acustica" su eTv vs cover su eDj (cap. 11) | world consistency | rejected (autore) | Nessun conflitto: le cover video con chitarra acustica sono un formato tipico di YouTube; eDj pubblica solo audio. La cover di Tom è una canzone qualsiasi (il reveal di *Vacanze romane* riguarda la cover eDj del cap. 11). |
+| R-80 "Una cover acustica" su eTv vs cover su eDj (cap. 6) | world consistency | rejected (autore) | Nessun conflitto: le cover video con chitarra acustica sono un formato tipico di YouTube; eDj pubblica solo audio. La cover di Tom è una canzone qualsiasi (il reveal di *Vacanze romane* riguarda la cover eDj del cap. 6). |
 | R-81 "Sulle note di *Il video sono io*": un lato di LP dura circa 20 minuti, ma sono passate ore | factual | integrated (v3.0) | Tom si accorge che il lato A è finito da un pezzo, gira il disco (B1 *Il video sono io*), poi spegne. |
 | R-82 "Nessun essere umano pubblica così… Nessun essere umano, però, aveva bisogno di un piano": ragionamento contraddittorio | clarity | integrated (v3.0) | → "Un piano, però, serve a chi vuole costruirsi un pubblico; a chi vuole soltanto inondarlo, no." |
 | R-83 Capitolo corto (circa 630 parole contro una media di circa 1.350) | length | rejected (autore) | Resta corto per scelta dell'autore. |
@@ -73,7 +73,7 @@ Il video era un prodotto Meridian, pubblicato su un canale che di Meridian non p
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
 | "Farsi rivedere dallo stesso spettatore": deduzione non fondata sui dati in mano a Tom, anticipa il reveal della ripetizione | logical (pattern) | integrated (v4.0) | Anticipazione tolta. Tom conclude "massimizzazione delle views": rapporto views/iscritti che *sembra* basso (unico paragone: testate note come il New York Times); RPM alto solo come ipotesi (non è visibile dall'esterno). |
-| "Se quel video fosse davvero generato": contraddice la prova delle sei dita (cap. 7) e il "fatto acquisito" (cap. 9); frase successiva ridondante; "il video/i video" | contradiction / rhythm | integrated (v4.0) | Non "se", ma "da quale IA": un passo nel vuoto per trovare un appiglio (lo strumento → i suoi clienti → chi c'è dietro eTv). Accenno al collegamento a discrezione dell'autore in integrazione. |
+| "Se quel video fosse davvero generato": contraddice la prova delle sei dita (cap. 4) e il "fatto acquisito" (cap. 5); frase successiva ridondante; "il video/i video" | contradiction / rhythm | integrated (v4.0) | Non "se", ma "da quale IA": un passo nel vuoto per trovare un appiglio (lo strumento → i suoi clienti → chi c'è dietro eTv). Accenno al collegamento a discrezione dell'autore in integrazione. |
 | "Nessun essere umano pubblica così": falso (le raffiche sono tipiche di chi è umano e disorganizzato) e contrario alla nuova lettura (l'algoritmo premia la costanza) | logical / external | integrated (v4.0) | Frase rimossa. Le raffiche diventano un'anomalia: incoerenti con un piano sensato di massimizzazione delle views, come se chi gestisce il canale non percepisse l'esigenza di pubblicare con regolarità. |
 | 2° e 3° paragrafo ripetono la stessa deduzione (niente nome, niente brand, "se fosse un'agenzia") | rhythm / redundancy | integrated (v4.0) | Ridondanza tolta; lo spazio va ai concetti nuovi (views, incoerenza del ritmo di pubblicazione). |
 
@@ -87,7 +87,7 @@ Aggiornati in integrazione (v4.0): claim nel frontmatter, `book-memory.md`, `map
 | C-56 (8.5) L'immagine bassa e fisica del capitolo | descriptive | integrated (v4.1) | Inserto: "Era un'operazione, sistematica quanto anonima, un supermercato aperto di notte con tutte l…" |
 | C-57 (8.6) Temperatura della stanza a fine serata | descriptive | integrated (v4.1) | Inserto: "Erano ormai le undici passate e la stanza si era raffreddata. Domani,…" |
 
-#### Cycle — 2026-10-31 (giro completo, cap. 8)
+#### Cycle — 2026-10-31 (giro completo, cap. 5)
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
@@ -102,7 +102,7 @@ Aggiornati in integrazione (v4.0): claim nel frontmatter, `book-memory.md`, `map
 |---|---|---|---|
 | Suoni dell'ambiente assenti o solo descritti | descriptive / audio | integrated (v4.3) | 1 onomatopea/e in corsivo, suono fisso per macchina (vedi book-memory → Onomatopee). In audio: letta e suonata. |
 
-#### Revisione di stile — 2026-11-06 (v4.4, criteri del cap. 16 e di `style-guide.md`)
+#### Revisione di stile — 2026-11-06 (v4.4, criteri del cap. 10 e di `style-guide.md`)
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
@@ -112,7 +112,7 @@ Aggiornati in integrazione (v4.0): claim nel frontmatter, `book-memory.md`, `map
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
-| Nessun fatto nuovo in 533 parole (analisi del ritmo 2026-11-28: obiettivo 200, da fondere nel cap. 9) | pacing / structure | integrated (v4.5) | Da 533 a 256 parole: il canale in un paragrafo (tre video, la stessa ragazza, descrizioni vuote, tante visualizzazioni e pochi iscritti, nessun calendario, il supermercato aperto di notte). Tolti la scheda madre pin per pin, il New York Times, le nicchie pubblicitarie. Lato B con *Il video sono io* invariato (autore). |
+| Nessun fatto nuovo in 533 parole (analisi del ritmo 2026-11-28: obiettivo 200, da fondere nel cap. 5) | pacing / structure | integrated (v4.5) | Da 533 a 256 parole: il canale in un paragrafo (tre video, la stessa ragazza, descrizioni vuote, tante visualizzazioni e pochi iscritti, nessun calendario, il supermercato aperto di notte). Tolti la scheda madre pin per pin, il New York Times, le nicchie pubblicitarie. Lato B con *Il video sono io* invariato (autore). |
 | Controllo regole di giudizio (2026-11-28) | style | integrated | R13 (doppio ma), R15 (ogni strumento ha i suoi clienti) (autore). |
 
 ### Dal cap. 9 «internal_unknown» (v5.1)
@@ -137,7 +137,7 @@ Aggiornati in integrazione (v4.0): claim nel frontmatter, `book-memory.md`, `map
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
-| 1° paragrafo: Tom non si aspettava dai tool l'identità del modello, contro la nuova pista del cap. 8 ("da quale IA") | contradiction (cascade) | integrated | → "Sperava che almeno uno dei tre gli dicesse con quale modello, oltre a confermargli quello che ormai considerava un fatto acquisito." |
+| 1° paragrafo: Tom non si aspettava dai tool l'identità del modello, contro la nuova pista del cap. 5 ("da quale IA") | contradiction (cascade) | integrated | → "Sperava che almeno uno dei tre gli dicesse con quale modello, oltre a confermargli quello che ormai considerava un fatto acquisito." |
 
 #### Cycle 3 — 2026-10-22 (demolizione dedicata)
 
@@ -153,7 +153,7 @@ Aggiornati in integrazione (v4.0): claim nel frontmatter, `book-memory.md`, `map
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
 | 23 correzioni di grammatica e punteggiatura (R1, tempi verbali, pronome "Lo", ripetizioni, tic "con la stessa X", paragrafo non separato) | grammar / R1 | integrated (v4.0) | Applicate in blocco; G5 e P20 lasciati come intenzionali. |
-| K1 Transcript al voi e con parole diverse dalla frase del cap. 7 | continuity | integrated (v4.0) | Allineato al cap. 7: tutto al tu, frase sulla velocità doppia riportata alla lettera. |
+| K1 Transcript al voi e con parole diverse dalla frase del cap. 4 | continuity | integrated (v4.0) | Allineato al cap. 4: tutto al tu, frase sulla velocità doppia riportata alla lettera. |
 
 #### Cycle — 2026-10-31 (corrections dal giudizio editoriale)
 
@@ -171,7 +171,7 @@ Aggiornati in integrazione (v4.0): claim nel frontmatter, `book-memory.md`, `map
 | C-58 (9.1) La cucina al mattino, il caffè che non tocca | descriptive | integrated (v4.2) | Inserto: "In cucina, con il computer sul tavolo e il caffè che si raffreddava accanto senza che lo t…" |
 | C-59 (9.11) Il corpo al colpo di scena | descriptive | integrated (v4.2) | Inserto: "Il risultato arrivò in pochi secondi. Tom si accorse di essersi alzato in piedi senza aver…" |
 
-#### Cycle — 2026-10-31 (giro completo, cap. 9)
+#### Cycle — 2026-10-31 (giro completo, cap. 5)
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
@@ -191,7 +191,7 @@ Aggiornati in integrazione (v4.0): claim nel frontmatter, `book-memory.md`, `map
 |---|---|---|
 | Undetectable AI e ZeroGPT non accettano video; errore di cronologia ("la sera prima" per caricamenti della mattina) | persona-tecnico | resolved (v4.5) |
 
-#### Revisione di stile — 2026-11-06 (v5.0, criteri del cap. 16 e di `style-guide.md`)
+#### Revisione di stile — 2026-11-06 (v5.0, criteri del cap. 10 e di `style-guide.md`)
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
