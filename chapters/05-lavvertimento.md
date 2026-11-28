@@ -14,9 +14,9 @@ A casa aspettò ancora, fino a dopo cena. Si disse che era una precauzione, ma l
 
 Dopo cena lavò il piatto, spense la luce della cucina e si sedette alla scrivania con la sola lampada accesa e il telefono appoggiato contro una pila di libri, per tenerlo fermo. Fece partire il file.
 
-Il video era girato in prima persona dalla signora Voss stessa, il telefono tenuto a pochi centimetri dal televisore, ma con una mano tutt'altro che ferma. L'inquadratura sbandava ogni pochi secondi e mostrava, al posto del LED, pezzi di un salotto qualunque, un divano chiaro, un tappetino da yoga srotolato sul pavimento. Poi tornava sul LED di accensione, per perderlo di nuovo proprio nei momenti peggiori. Si sentiva la sua voce, con il tono paziente di chi lo ha già ripetuto altre volte quel giorno: «Dai, accenditi, e proiettami il video yoga di quella bella ragazza con cui mi alleno.» Il televisore restava spento. L'unico segno di vita che dava era una sequenza di lampeggiamenti del LED di accensione.
+Il video era girato in prima persona dalla signora Voss stessa, il telefono tenuto a pochi centimetri dal televisore, ma con una mano tutt'altro che ferma. L'inquadratura sbandava ogni pochi secondi e mostrava, al posto del LED, pezzi di un salotto qualunque, un divano chiaro, un tappetino da yoga srotolato sul pavimento. Poi tornava sul LED di accensione, per perderlo di nuovo proprio nei momenti peggiori. Si sentiva la sua voce, con il tono paziente di chi lo ha già ripetuto altre volte quel giorno: «Dai, accenditi, e proiettami il video yoga di quella bella ragazza con cui mi alleno.» Il televisore restava spento. L'unico segno di vita che dava era una sequenza di lampeggiamenti del LED.
 
-Tom dovette ricostruire il messaggio a tratti. Mandò indietro il video decine di volte, fermandolo fotogramma per fotogramma ogni volta che l'inquadratura tornava sul LED. I frammenti raccolti gli lasciarono solo una manciata di lettere da completare su un'intera frase, abbastanza per non lasciare alcun dubbio. Tra le parole della signora Voss e i propri sospetti, si era preparato a trovare qualcosa di ostile. Il senso della frase, una volta ricomposta, andava nella direzione opposta.
+Tom dovette ricostruire il messaggio a tratti. Mandò indietro il video decine di volte, fermandolo fotogramma per fotogramma ogni volta che l'inquadratura tornava sul LED. I frammenti raccolti gli lasciarono solo una manciata di lettere da completare su un'intera frase, abbastanza per non avere alcun dubbio. Tra le parole della signora Voss e i propri sospetti, si era preparato a trovare qualcosa di ostile. Il senso della frase, una volta ricomposta, andava nella direzione opposta.
 
 STAI / ESAGERANDO / CON / LO / YOGA / IL / TUO / CUORE / NON / REGGE / PIU / FERMATI / O / RISCHI / LA / VITA.
 
@@ -24,7 +24,7 @@ Rimase chino sul foglio abbastanza a lungo da sentire il collo indolenzirsi. Non
 
 Solo più tardi, ripiegando il foglio, si chiese perché il Morse, con una donna che non poteva capirlo, quando il televisore aveva uno schermo e due altoparlanti. La risposta che si diede fu la più semplice. Il LED di accensione restava alimentato anche a televisore spento, in standby, mentre schermo e audio avrebbero richiesto di risvegliare tutto il resto. Quella cosa aveva usato il canale che costava meno energia. Come facesse un televisore a sapere qualcosa del cuore di una donna era una domanda più grossa. La mise da parte.
 
-Quello che sentì dopo, dentro di sé, lo chiamò con un'etichetta da scheda d'intervento: urgenza di verifica. Se l'apparecchio aveva davvero previsto un rischio reale, doveva esistere un modo per saperlo con certezza. Quel modo passava attraverso la stessa persona che glielo aveva appena mostrato senza saperlo.
+Quello che sentì dopo, dentro di sé, lo chiamò con un'etichetta da scheda d'intervento: urgenza di verifica. Se l'apparecchio aveva davvero previsto un rischio reale, doveva esistere un modo per saperlo con certezza. Quel modo passava attraverso la stessa persona che glielo aveva appena mostrato senza rendersene conto.
 
 Prima di andare a dormire aprì il quaderno, aggiungendo una riga sotto la voce della signora Voss: *consapevole. Benevolo, non ostile.* Poche parole, ma erano le prime che si sentisse di scrivere con vera certezza da quando aveva iniziato quell'archivio.
 
@@ -119,3 +119,4 @@ Tom restò fermo in quella cucina più a lungo del previsto, con l'ultimo squill
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
 | Feedback di un ascoltatore del podcast: narrazione tirata per le lunghe (analisi del ritmo 2026-11-28) | pacing / style (R6, R8, R10) | integrated (v3.8) | Da 1.135 a 783 parole. Ridotti i due minuti di ritardo, l'attesa fino a dopo cena (resta la battuta della fame), la spiegazione del LED in standby (da circa 180 a 100 parole); tolti "Non aprì il video al lavoro" e la decisione di richiamare la mattina con il suo perché. Tappetino da yoga e chiusa sul telefono che squilla invariati (autore). |
+| Controllo regole di giudizio (2026-11-28) | style | integrated | R13 (LED di accensione, lasciare, saperlo) (autore). |
