@@ -2,6 +2,6 @@
 podcast/voices/
 podcast/samples/
 podcast/episodes/
-podcast/cache/
+podcast/cache/**/*.pcm
 __pycache__/
 podcast/*.zip

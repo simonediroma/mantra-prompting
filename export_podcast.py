@@ -184,11 +184,20 @@ def list_elevenlabs_voices():
         labels = ", ".join(f"{k}={x}" for k, x in (v.get("labels") or {}).items())
         print(f"  {v['voice_id']}  {v['name']:<28} {labels}")
 
+def pack_cache_file(pcm_path):
+    """Write the lossless .flac twin of a cached .pcm paragraph (the one kept in git)."""
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ar", str(SAMPLE_RATE), "-ac", "1",
+                    "-i", str(pcm_path), "-compression_level", "8", str(pcm_path.with_suffix(".flac"))], check=True)
+
 def synthesize_elevenlabs(project_dir, text, voice_cfg, previous_text=None, next_text=None):
     """One paragraph via the ElevenLabs API, cached by text + voice settings."""
     params = {k: voice_cfg.get(k) for k in ("voice", "model", "speed", "stability", "similarity_boost", "style")}
     key = hashlib.sha256(json.dumps([text, params], sort_keys=True).encode()).hexdigest()[:24]
     cache = Path(project_dir) / "podcast" / "cache" / "elevenlabs" / f"{key}.pcm"
+    packed = cache.with_suffix(".flac")   # lossless copy committed to git (the .pcm is ignored)
+    if not cache.exists() and packed.exists():
+        cache.write_bytes(subprocess.run(["ffmpeg", "-v", "error", "-i", str(packed), "-f", "s16le", "-ac", "1",
+                                          "-ar", str(SAMPLE_RATE), "-"], capture_output=True, check=True).stdout)
     if not cache.exists():
         payload = {
             "text": text,
@@ -207,6 +216,8 @@ def synthesize_elevenlabs(project_dir, text, voice_cfg, previous_text=None, next
         pcm = elevenlabs_request(f"/text-to-speech/{params['voice']}?output_format=pcm_{SAMPLE_RATE}", payload)
         cache.parent.mkdir(parents=True, exist_ok=True)
         cache.write_bytes(pcm)
+    if not packed.exists():
+        pack_cache_file(cache)
     return np.frombuffer(cache.read_bytes(), dtype=np.int16)
 
 def synthesize(project_dir, text, voice_cfg):
@@ -1249,7 +1260,7 @@ def cost(project_dir, names):
             params = {k: vc.get(k) for k in ("voice", "model", "speed", "stability", "similarity_boost", "style")}
             key = hashlib.sha256(json.dumps([text, params], sort_keys=True).encode()).hexdigest()[:24]
             allc += len(text)
-            if not (cache_dir / f"{key}.pcm").exists():
+            if not (cache_dir / f"{key}.pcm").exists() and not (cache_dir / f"{key}.flac").exists():
                 new += len(text)
         total_new += new; total_all += allc
         print(f"{script.stem}: {new:>6} caratteri da sintetizzare su {allc:>6}  ({'tutto in cache' if new == 0 else f'{100 * new // max(allc, 1)}% nuovo'})")
