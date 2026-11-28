@@ -5,20 +5,26 @@ Fonte: `chapters/` (tutti `complete`). I copioni si rigenerano dai capitoli con 
 
 | Ep | Capitolo | Parole | Caratteri | Durata | Stato |
 |---|---|---|---|---|---|
-| 1 | Primo contatto | 2.257 | 14.102 | ~16 min | da rigenerare (copione approvato) |
-| 2 | Stallo burocratico | 1.314 | 8.566 | ~10 min | da rigenerare (copione approvato) |
-| 3 | Secondo contatto | 1.348 | 8.453 | ~10 min | da rigenerare (copione approvato) |
-| 4 | La chiamata alla signora | 1.366 | 8.282 | ~10 min | da rigenerare (copione approvato) |
-| 5 | L'avvertimento | 1.110 | 6.925 | ~8 min | da rigenerare (copione approvato) |
-| 6 | Il ricondizionamento | 1.152 | 7.383 | ~8 min | da rigenerare (copione approvato) |
-| 7 | La ragazza con sei dita | 1.298 | 7.865 | ~9 min | da rigenerare (copione approvato) |
-| 8 | Il canale eTv | 617 | 3.808 | ~4 min | da rigenerare (copione approvato) |
-| 9 | internal_unknown | 996 | 6.373 | ~7 min | da rigenerare (copione approvato) |
-| 10 | Il bluff | 1.211 | 7.536 | ~9 min | da rigenerare (copione approvato) |
-| 11 | La routine di Emma | 1.260 | 7.834 | ~9 min | da rigenerare (copione approvato) |
-| 12 | Solo un tecnico? | 1.249 | 7.635 | ~9 min | da rigenerare (copione approvato) |
-| 13 | La correlazione | 1.676 | 10.341 | ~12 min | da rigenerare (copione approvato) |
-| 14 | La fiducia di Tom | 2.138 | 12.775 | ~15 min | copione da approvare, poi audio |
+| 1 | Primo contatto | 1.909 | 11.746 | ~14 min | copione da rifare dopo la fusione (2026-11-28) |
+| 2 | Secondo contatto | 1.716 | 10.910 | ~12 min | copione da rifare dopo la fusione (2026-11-28) |
+| 3 | L'avvertimento | 1.850 | 11.061 | ~13 min | copione da rifare dopo la fusione (2026-11-28) |
+| 4 | La ragazza con sei dita | 1.881 | 11.475 | ~13 min | copione da rifare dopo la fusione (2026-11-28) |
+| 5 | internal_unknown | 948 | 5.940 | ~7 min | copione da rifare dopo la fusione (2026-11-28) |
+| 6 | Il bluff | 1.832 | 11.255 | ~13 min | copione da rifare dopo la fusione (2026-11-28) |
+| 7 | La correlazione | 2.343 | 14.126 | ~17 min | copione da rifare dopo la fusione (2026-11-28) |
+| 8 | La fiducia di Tom | 1.651 | 9.824 | ~12 min | copione da rifare dopo la fusione (2026-11-28) |
+| 9 | Le 08:00:01 | 1.505 | 8.880 | ~11 min | copione da rifare dopo la fusione (2026-11-28) |
+| 10 | Le 23:34 di venerdì | 1.721 | 10.208 | ~12 min | copione da rifare dopo la fusione (2026-11-28) |
+| 11 | Il bivio | 1.738 | 10.371 | ~12 min | copione da rifare dopo la fusione (2026-11-28) |
+| 12 | La richiesta di meeting | 2.475 | 14.672 | ~18 min | copione da rifare dopo la fusione (2026-11-28) |
+| 13 | Il meeting | 3.033 | 17.910 | ~22 min | copione da rifare dopo la fusione (2026-11-28) |
+| 14 | Il fondatore | 1.372 | 8.190 | ~10 min | copione da rifare dopo la fusione (2026-11-28) |
+| 15 | Un caffè in mensa | 2.147 | 12.271 | ~15 min | copione da rifare dopo la fusione (2026-11-28) |
+| 16 | Mattia | 4.918 | 28.560 | ~35 min | copione da rifare dopo la fusione (2026-11-28) |
+| 17 | La vellutata di zucca | 3.764 | 22.199 | ~27 min | copione da rifare dopo la fusione (2026-11-28) |
+| 18 | Il foglio | 2.762 | 16.035 | ~20 min | copione da rifare dopo la fusione (2026-11-28) |
+| 19 | Riciclaggio | 1.393 | 8.087 | ~10 min | copione da rifare dopo la fusione (2026-11-28) |
+| 20 | Fa male | 549 | 3.245 | ~4 min | copione da rifare dopo la fusione (2026-11-28) |
 
 ## Pronunciation
 
@@ -43,9 +49,9 @@ Con ElevenLabs i termini inglesi restano come nel libro: valgono solo le regole 
 | `elab@meridian.com` | elab chiocciola meridian punto com | |
 | `2x`, `15 minuti`, `33%` nei box e nei titoli | doppia, quindici minuti, trentatré per cento | numeri sempre in lettere |
 | eTv, eBlog, eDj, eStories, Mixcloud, LinkedIn, YouTube, WhatsApp, E04 | invariati | letti correttamente da ElevenLabs; verificare eDj ed E04 al primo ascolto |
-| 8:00:01 (cap. 15, futuro) | le otto, zero zero e un secondo | da scrivere così nel copione |
+| 8:00:01 (cap. 9, futuro) | le otto, zero zero e un secondo | da scrivere così nel copione |
 | compacting context, checksum, LED, IA, Meridian(s), reset, log | invariati | letti correttamente |
-| ribere (cap. 16) | ribére | altrimenti rischia "rìbere"; applicato dal generatore (`PRONUNCIATION` in `export_podcast.py`), vale anche con ElevenLabs |
+| ribere (cap. 10) | ribére | altrimenti rischia "rìbere"; applicato dal generatore (`PRONUNCIATION` in `export_podcast.py`), vale anche con ElevenLabs |
 
 ## Suoni d'ambiente e Morse (2026-11-01)
 
