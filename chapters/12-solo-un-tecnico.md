@@ -20,7 +20,7 @@ L'archivio le restituì data, modello e la descrizione del comportamento anomalo
 
 Andò a cercarlo sulla lista originale dell'assistenza tecnica. Trovò il numero di matricola del televisore, poi il nome del tecnico che se n'era occupato. Si chiamava Tom. Riaprì la sua mail e la rilesse dall'inizio.
 
-La mail era sempre la stessa, quattro righe e una firma, ma adesso Emma sapeva a quale televisore si riferisse. Qualche settimana dopo aveva scritto alla casella di Elab per chiedere di un televisore, senza dire quale. Le tornò in mente il tappetino da yoga arrotolato nell'angolo della foto. Tra i video di eTv c'erano anche quelli di yoga, fatti per essere seguiti in casa, davanti a uno schermo grande. Le venne da chiedersi se la signora ne avesse guardato qualcuno. Se fosse per questo che Tom le avesse scritto.
+La mail era sempre la stessa, quattro righe e una firma, ma adesso Emma sapeva a quale televisore si riferisse. Tom aveva avuto in mano quell'apparecchio e qualche settimana dopo aveva scritto alla casella di Elab per chiedere di un televisore, senza dire quale. Le tornò in mente il tappetino da yoga arrotolato nell'angolo della foto. Tra i video di eTv c'erano anche quelli di yoga, fatti per essere seguiti in casa, davanti a uno schermo grande. Le venne da chiedersi se la signora ne avesse guardato qualcuno. Se fosse per questo che Tom le avesse scritto.
 
 Quando l'aveva ricevuta, quella mail le era sembrata la bugia di un tecnico che non sapeva come fare una domanda. Riletta adesso le sembrava troppo goffa per essere sincera. Un tecnico che lavorava ogni giorno sui dispositivi Meridian doveva sapere quali storie reggessero e quali no. Una bugia così fragile poteva servire solo a vedere chi avrebbe risposto e come. Lei aveva risposto in poche ore, smontandola riga per riga. Da allora Tom non aveva più scritto.
 
@@ -140,3 +140,4 @@ Idea emersa e annotata in `book-memory.md` → Idee da valutare: *Vacanze romane
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
 | Feedback di un ascoltatore del podcast: narrazione tirata per le lunghe (analisi del ritmo 2026-11-28) | pacing / style (R6) | integrated (v7.2) | Da 1.116 a 1.000 parole. Ridotti la spiegazione della pipeline delle notizie, la lista dell'assistenza, il confronto di stile (restano le note accanto alla mail e "la stessa mano"). Resta il pensiero "che monta in fretta": è il tratto di Emma che non si raccapezza ancora con le emozioni nuove e le situazioni inaspettate (emozione prima, analisi dopo), da conservare in tutto il libro (autore). |
+| Controllo regole di giudizio (2026-11-28) | style | integrated | R4 (soggetto sparito con un taglio) (autore). |
