@@ -15,7 +15,7 @@ In lavanderia l'inserviente con il grembiule era lo stesso della sera prima. Gua
 
 L'inserviente annuì, mise i jeans neri nel cesto e tornò a piegare magliette sotto la luce bianca, mentre le lavatrici senza chip giravano piano, una dopo l'altra.
 
-Fuori la strada era vuota, a parte una macchina grigia parcheggiata dall'altra parte, che Tom non guardò perché camminava guardando i piedi, uno dopo l'altro. Fece una decina di passi. Le portiere della macchina grigia si aprirono e scesero due uomini in giacca scura, senza fretta, con la faccia di chi ha bevuto troppo caffè da un thermos. Uno dei due gli si mise davanti, l'altro gli arrivò alle spalle. Prima che Tom capisse cosa stesse succedendo si ritrovò con la faccia contro la vetrina di un negozio chiuso, una mano aperta tra le scapole che lo teneva lì.
+Fuori la strada era vuota, a parte una macchina grigia parcheggiata dall'altra parte, che Tom non guardò perché camminava con gli occhi sui piedi, uno dopo l'altro. Fece una decina di passi. Le portiere della macchina grigia si aprirono e scesero due uomini in giacca scura, senza fretta, con la faccia di chi ha bevuto troppo caffè da un thermos. Uno dei due gli si mise davanti, l'altro gli arrivò alle spalle. Prima che Tom capisse cosa stesse succedendo si ritrovò con la faccia contro la vetrina di un negozio chiuso, una mano aperta tra le scapole che lo teneva lì.
 
 «Polizia» disse quello davanti, sbattendogli un distintivo a un palmo dagli occhi, che si richiuse prima che Tom riuscisse a leggerlo. «Documenti.»
 
@@ -87,3 +87,4 @@ Qualche isolato più in là, sul gradino di una ferramenta, davanti a un portone
 |---|---|---|---|
 | Feedback di un ascoltatore del podcast; similitudini da tecnico in serie nei cap. 22-25 (analisi del ritmo 2026-11-28) | pacing / style (R6, R8) | integrated (v0.3) | Taglio leggero, da 1.444 a 1.395 parole: tolte quattro similitudini da tecnico (saldature, nastro inceppato, componente sconosciuto, log riempito da altri) e un doppione; una ", e" in narrazione divisa. Ledger, Autistici e chiusa su Pete invariati (autore). |
 | Controllo regole meccaniche (2026-11-28) | style (R1, R7, ", e", tic) | integrated | 3 correzioni: ", e" in narrazione, due punti a metà frase, tic e ripetizioni di "dodici anni" (autore). |
+| Controllo regole di giudizio (2026-11-28) | style | integrated | R13 (guardò/guardando) (autore). |
