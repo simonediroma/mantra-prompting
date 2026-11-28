@@ -1389,6 +1389,9 @@ def adapt_chapter_body(body, sfx_map=None, morse_pov=False):
         lines = [l for l in para.splitlines() if l.strip()]
         if not lines or lines[0].strip() == "---" or lines[0].startswith("#"):
             continue
+        if lines[0].strip() in ("***", "* * *"):                              # scene break
+            out.append("[pause 2]")
+            continue
         spoken = []
         for word in sorted(sfx_map, key=len, reverse=True):
             if re.search(r"\*" + re.escape(word) + r"[^\w*]*\*", para, flags=re.IGNORECASE):

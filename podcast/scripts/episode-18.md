@@ -1,86 +1,136 @@
 ---
 episode: 18
-title: "Capitolo 18 — La richiesta di meeting"
-description: "Una mail della notte aspetta Tom con una parola sbagliata, che lui non può correggere per iscritto. Così chiede a Emma l'unica cosa che una casella di Meridian non può leggere: vedersi di persona."
-source: chapters/18-la-richiesta-di-meeting.md
-status: "approved"
-recap: "nel cuore della notte una mail di Emma ha svegliato Tom, che ha deciso di non aprirla prima delle otto, mentre Pete, sul divano, aspettava che lo facesse."
-teaser: "alle tre, un meeting in presenza, un pennarello e una telecamera che può scattare solo sette foto."
+title: "Capitolo 18 — Il foglio"
+description: ""
+source: chapters/18-il-foglio.md
+status: "script"
+recap: ""
+teaser: ""
 ---
 Mantra Prompting. Incontrando Emma. Episodio diciotto.
 
-Nell'episodio precedente, nel cuore della notte una mail di Emma ha svegliato Tom, che ha deciso di non aprirla prima delle otto, mentre Pete, sul divano, aspettava che lo facesse.
-
 [pause 1]
 
-# Capitolo diciotto. La richiesta di meeting
+# Capitolo diciotto. Il foglio
 
-Alle otto meno cinque di sabato Tom era seduto da dieci minuti sullo sgabello troppo basso, davanti al terminale ancora spento, sapendo cosa ci avrebbe trovato. Lo sgabello era lo stesso da dodici anni e da dodici anni Tom lo disprezzava apertamente, come tutti gli sgabelli da laboratorio, che erano fatti per un tecnico di altezza media mentre lui superava il metro e novanta. Per arrivare al banco con le mani doveva stare con le ginocchia quasi all'altezza del piano, le scarpe da trekking puntate sul poggiapiedi e la schiena curva, come un clown dentro la sua macchinina. La mail l'aveva lasciata chiusa in cucina e chiusa l'avrebbe ritrovata lì.
+Alle sette del mattino, con il sole che entrava di sbieco dalla finestra del salotto e *Easy Listening Vol. tre* di nuovo sul piatto, al giro numero non sapeva più quanto, Tom fece una cosa che in dodici anni di Meridian non aveva mai fatto. Si mise in malattia.
 
-[sfx terminale]
-Cinque minuti dopo il terminale si accese con il suo accordo di tre note, *dlin*, quello che secondo l'ufficio HR metteva il dipendente di buon umore, mentre dietro la parete il nastro cominciava a frusciare. In cima alla casella, in grassetto, con accanto l'ora della notte, c'era la mail di Emma. Tom la aprì.
+La procedura era più semplice di quanto avesse immaginato, il che lo deluse un poco, perché per una cosa che non aveva mai fatto si aspettava almeno un modulo. Bastava un tasto nell'app dell'eWatch, *Non mi sento bene*, con una scala da uno a cinque fatta di faccine che andavano dal sorriso tirato al termometro in bocca. Tom scelse la terza, perché la quarta gli sembrava una bugia e la seconda una scusa. L'eWatch gli augurò una pronta guarigione e lo informò che, come previsto dal programma Benessere, il medico dell'azienda sarebbe potuto passare a trovarlo tra le nove e le diciannove, una finestra che l'azienda chiamava di reperibilità e che serviva a controllare che chi stava male stesse male nel modo giusto. Tom lesse la notifica e la chiuse.
 
-*"Tom, ti scrivo a quest'ora e so che non si fa. La signora del televisore è morta. L'ho letto nel registro interventi, come avrebbe potuto leggerlo chiunque in Meridian, e ho visto la sua foto nell'articolo che le hanno dedicato. Il televisore era lì, alle sue spalle. Tu lo sapevi quando mi hai risposto e credo di capire perché non l'hai scritto. Te lo chiedo lo stesso. Secondo te lei si sentiva minacciata da quell'apparecchio? Emma"*
+Non era malato, almeno non di una cosa che un medico dell'azienda avrebbe saputo scrivere su un referto. Non aveva dormito, aveva le orecchie che fischiavano piano e nella testa la musica non aveva smesso un momento, nemmeno quando aveva tolto il disco. Ma la ragione vera era un'altra. Non sarebbe riuscito a stare dieci ore davanti al nastro, a cambiare guarnizioni e a rispondere a Pete con la faccia di un tecnico qualunque, sapendo quello che sapeva e sapendo che, da qualche parte sotto un alimentari indiano, Emma gli aveva già lasciato un messaggio.
 
-La lesse una volta in fretta, poi una seconda con il dito sullo schermo, come leggeva le schede quando una frase non gli tornava. Emma la morte l'aveva trovata nello stesso registro in cui l'aveva trovata lui, quindi adesso sapeva anche che lui, rispondendole, l'aveva tolta. Tom sentì il caldo salirgli dal collo alle orecchie, come quando da ragazzo un professore gli restituiva un compito copiato senza dire una parola. Nella domanda, però, c'era una parola sbagliata. La signora, al telefono, rideva di quel televisore che non voleva accendersi, come si ride di un gatto che non vuole scendere dall'armadio, mentre il televisore, nell'unica volta in cui Tom l'aveva visto parlarle, le aveva detto "stai esagerando con lo yoga il tuo cuore non regge piu fermati o rischi la vita" Chi minaccia non avverte. Tom lo sapeva da un mese, Emma no, ma per dirglielo avrebbe dovuto scrivere il Morse, il quaderno e la telefonata, cioè tutto quello che da venerdì notte non poteva più passare da una casella di Meridian.
+Non aspettò niente. Alle sette e mezza, all'ora di sempre, uscì di casa con i jeans neri della lavanderia, la felpa con il cappuccio e l'Harrington con la mela sul bavero. Se Pete era ancora lì, da qualche parte, doveva vedere quello che vedeva ogni mattina chiunque lo conoscesse, un tecnico che andava alla fermata.
 
-Il nastro gli portò una bilancia pesapersone, bianca, con la scheda incollata sul vetro. *"Parla anche quando non ci sale nessuno e ogni volta dice un peso diverso."* Tom la posò sul banco, collegò il cavo della diagnostica e lanciò la verifica di conformità, che aveva i suoi quattordici minuti di giro sul firmware. La mail restò aperta dietro la finestra della diagnostica, dove Tom non la guardava. La bilancia, sul banco, si illuminò da sola.
+Pete era ancora lì. Aveva passato la notte sul gradino della ferramenta, con le ginocchia in bocca e una busta di onion rings vuota accartocciata in tasca, dormendo a scatti, come dormono i cani da guardia e i supervisori che non vogliono ammettere di essersi addormentati. Quando il portone con la crepa si aprì e il nerd uscì, con lo zaino su una spalla sola e il passo di tutte le mattine, Pete si sentì sollevato e deluso insieme. Il nerd andava a lavorare. Pete guardò l'eWatch, vide l'ora e capì che, se voleva essere alla sua postazione alle otto, doveva correre alla macchina con la giacca della sera prima e la faccia di uno che non si è fatto la barba. Corse.
 
-«Ciao! Oggi sei a tre chili e quattro. Ogni passo conta!»
+Tom arrivò alla fermata, lasciò passare il suo autobus, girò l'angolo e fece i tre isolati a piedi, con le mani in tasca e la musica in testa. Fuori da Meridian, Pete non era niente. Al Ganesh Bazar la saracinesca era alzata a metà e la scritta dell'insegna era spenta. Tom si chinò, passò sotto la saracinesca e il campanello suonò sopra la sua testa. Dietro il banco, al posto del vecchio con la barba bianca, c'era un ragazzo con la stessa barba, ancora nera, che guardava lo stesso cricket sullo stesso televisore piccolo, con l'antenna a coniglio, anche se a quell'ora, da qualche parte del mondo, il cricket era una replica.
 
-«Non c'è nessuno» le disse Tom.
+«Buongiorno» disse Tom. «Emma mi ha lasciato qualcosa.»
 
-Dopo un minuto la bilancia ci riprovò con undici chili, poi con zero virgola otto, sempre con lo stesso entusiasmo, come un'annunciatrice che legge i numeri del lotto a una sala vuota. Da una cella di carico storta Tom si sarebbe aspettato un peso fisso, che la bilancia avrebbe azzerato da sola alla prima accensione come fanno tutte, mentre un peso che cambiava ogni volta voleva dire un contatto che andava e veniva. La capovolse, svitò il fondo e premette con un dito i quattro angoli dove stavano le celle, uno alla volta. Con i primi tre la bilancia restò zitta. Al quarto, appena sfiorò il filo che usciva dalla cella, lo schermo saltò a diciannove chili e la bilancia salutò Tom con un «Ciao!». La saldatura del filo sulla scheda aveva una crepa sottile come un capello, che si apriva e si chiudeva con il calore e con le vibrazioni del pavimento, abbastanza da far credere alla bilancia che qualcuno fosse salito, ogni volta qualcuno di diverso. Tom rifece la saldatura, rimise il fondo e ci salì sopra, per collaudo.
+Il ragazzo staccò gli occhi dal cricket e non guardò lui. Guardò il bavero dell'Harrington, la mela a strisce colorate, per un secondo, poi annuì. Si chinò sotto il banco e tirò fuori una chiavetta piccola, nera, senza marca, con un piccolo schermo spento e due tasti sul fianco. Gliela mise in mano senza tenerla per niente, come si dà il resto.
 
-«Bentornata, Marisa! Oggi sei a settantotto chili. Ottimo lavoro!»
+«Falla vedere giù» disse. «Sai come arrivarci.»
 
-Tom scese senza correggerla. Allo slot mancavano sei minuti. Tornò alla mail e aprì la finestra di risposta. Scrisse, guardò l'ora, cancellò tenendo premuto il tasto finché il cursore non tornò all'inizio. Scrisse di nuovo, più corto. Rilesse quello che aveva scritto con gli occhi di Pete, il modo in cui da quella notte avrebbe riletto ogni riga, poi cancellò anche quello. All'ultimo tentativo restò a lungo con le dita sopra la tastiera senza toccarla, mentre la bilancia aspettava sul nastro di essere portata via. Alle otto e ventisei chiuse l'intervento e, con il banco di nuovo vuoto, cliccò su invia.
+Poi tornò al cricket.
 
-La risposta di Tom arrivò alle otto e ventisei, mentre il corridoio fuori dalla stanza di Emma era ancora silenzioso. Emma aveva aperto la casella alle otto e da allora non l'aveva più chiusa.
+Tom se la rigirò tra le dita. Dentro c'era il messaggio di Emma, chiuso con la chiave pubblica della Mela Morsicata, in una copia fisica che il cameriere aveva fatto nascere nel momento stesso in cui Emma gliel'aveva consegnato. In superficie non lo poteva leggere nessuno. Per diventare un foglio doveva prima tornare giù, dove qualcuno aveva l'altra chiave.
 
-*"Emma, possiamo fissare un meeting in presenza? Tom"*
+Il bagno era lo stesso, con le piastrelle verdi e la catenella con il pomello di porcellana. Tom tirò la catenella, aspettò lo scatto dietro il muro e il rumore dei contrappesi, poi scese la scala nella roccia con la chiavetta stretta nel pugno, senza provare nemmeno a premere i tasti.
 
-Non c'era il ciao, che Tom le aveva scritto l'ultima volta, non c'era una parola sulla sua domanda, né sulla signora, né sul registro. Era una frase a cui un supervisore non avrebbe potuto togliere niente, perché non c'era niente da togliere. In Meridian "presenza" ormai era il nome dell'avatar, così per dire che due persone si sarebbero viste nella stessa stanza non era rimasta una parola che non suonasse antiquata, ma Tom intendeva proprio quello, una stanza e due sedie. Emma chiuse la casella prima di arrivare al punto interrogativo. La riaprì dopo un minuto, come se nel frattempo la frase potesse essere cambiata. In tutta la sua vita non aveva mai fatto un meeting con qualcuno che non fosse di Elab, perché il fondatore, quando passava, era di casa e tutto il resto le arrivava per iscritto, con il tempo di scegliere le parole una per una. Un meeting voleva dire una persona che ti guarda mentre rispondi, con le pause che si vedono, mentre a un incontro nella stessa stanza non riusciva nemmeno a pensare fino in fondo. Eppure Tom le chiedeva di vedersi proprio perché per iscritto non voleva dirle niente, quindi quello che sapeva l'avrebbe saputo solo così.
+Di sotto il ronzio degli aghi e dei ventilatori lo accolse come la sera prima, con le lampadine appese al cavo e le frecce con i nomi lungo le pareti. Questa volta non lesse i LED. Andò dritto all'ultima cella dell'anello, quella con le quattro poltrone, perché se c'era qualcuno a cui far vedere qualcosa, di sotto, era l'unica persona che gli avesse rivolto la parola.
 
-Provò a scrivere un no e le sembrò una porta chiusa in faccia a chi aveva appena bussato. Provò con "non posso", che a Tom sarebbe suonato come un segreto, cioè proprio quello che era. Alla fine scelse una parola sola, oggi. Oggi non poteva, il che non diceva perché e lasciava a Tom un domani in cui sperare, mentre lei di domani ne avrebbe trovato sempre un altro. Era la prima bugia che diceva a Tom, se le domande delle scuse, di cui conosceva già le risposte, si potevano ancora chiamare domande.
+La tatuatrice era lì, china su un ragazzo a pancia in giù, con l'ago che ronzava sopra una spalla. Alzò gli occhi quando Tom entrò, lo riconobbe, guardò i jeans neri e fece un mezzo sorriso, senza dire niente, cosa di cui Tom le fu più grato che di qualunque battuta. Spense l'ago, si tolse un guanto e tese la mano.
 
-Restava il meeting, che in Meridian voleva dire l'avatar antiocchiaie e lo sfondo antidisordine casalingo, anche se si era in azienda. Emma non aveva mai fatto un meeting con qualcuno fuori da Elab e, da quando l'azienda aveva introdotto la modalità presenza, non ne aveva fatto nessuno, quindi non aveva mai avuto la necessità di preparare tutto il set di asset. Cercò nelle vecchie cartelle di Elab qualcosa di utile e trovò il pacchetto di avvio che il laboratorio aveva ricevuto quando a Elab arrivava ancora tutto quello che arrivava agli altri, con le istruzioni e una cartella di sfondi. Ci mise più di un'ora, una pagina alla volta, perché ogni passaggio delle istruzioni rimandava a un menu che nel frattempo aveva cambiato nome. L'avatar, come voleva il regolamento, era fedele al suo aspetto attuale, perché il benessere di non mostrarsi stanchi finiva dove cominciava il diritto dell'azienda di sapere con chi stava parlando. Quando comparve sullo schermo, Emma non lo guardò a lungo. Come sfondo prese il primo della cartella, una parete chiara con il logo di Meridian.
+Tom le diede la chiavetta.
 
-[sfx carrello]
-Alle dieci, mentre dal corridoio passava, *cri-cri*, il carrello del caffè, invece di rispondere alla mail mandò un invito in calendario, perché un invito si poteva accettare senza scrivere una parola e a Tom, quella mattina, le parole sembravano costare più che a lei.
+[sfx stampante]
+Lei la attaccò al tablet appeso al muro con un cavetto che stava già lì, come se aspettasse solo quella, perché la chiave per aprirla stava laggiù e da nessun'altra parte. Sullo schermo del tablet comparve una barra che si riempì piano, mentre sul display della chiavetta, per la prima volta, si accese una parola sola, *decrittazione*, che Tom lesse capovolta. Quando la barra fu piena la tatuatrice staccò la chiavetta, gli fece un cenno di aspettare e uscì nella galleria, verso la cella con il cartello *Dalla Mela*. Tom sentì, da lontano, sopra il ronzio degli aghi, il *frrr* della stampante grande che si svegliava. Lei tornò poco dopo con un foglio ancora caldo e glielo porse.
 
-Pete arrivò puntuale come sempre anche quel giorno, nonostante la nottataccia passata sul divano ad aspettare la prossima mossa di Tom. Arrivò alla sua postazione, si slacciò la giacca d'ordinanza nera e gettò gli occhiali da sole sulla scrivania, accanto alla tastiera. Si lasciò cadere sulla sedia con le rotelle, imprimendole una spinta che la fece sbattere contro il pannello divisorio della postazione, senza effetti collaterali, dato che il suo vicino di banco non era ancora arrivato. Poi dalla tasca della giacca tirò fuori la sua colazione, un sacchetto di onion rings gusto pizza preso alla macchinetta del corridoio. Come tutti i supervisori lavorava in un open space, in una postazione uguale alle altre, mentre sognava un ufficio tutto suo, con una porta, come quelli degli ispettori interni. Soprattutto sognava che lo snack gli arrivasse con il carrello, come succedeva alle persone più importanti dell'azienda.
+Tom lo lesse in piedi, una volta sola, perché non ebbe bisogno di una seconda. Da tecnico capì subito una cosa. Quello che c'era scritto lì, così, su un foglio, non serviva a niente. Non era fatto per la carta, come certi schemi non sono fatti per lo schermo su cui li leggi ma per la piastra su cui andranno incisi. Poi lo ripiegò in quattro e glielo restituì. Lei lo infilò nella tasca del grembiule, poi buttò la chiavetta in un secchio insieme ai guanti usati. Con la mano ancora senza guanto gli indicò una poltrona della cella, quella accanto alla sua, spenta, senza nessun nome. Toccò qualcosa sul tablet e sopra lo schienale la striscia di LED si accese, una lettera alla volta, in rosso, con il suo nome nuovo.
 
-Alle otto e un minuto lesse la mail delle undici e trentaquattro, perché Tom l'aveva aperta alle otto in punto, in orario, il che voleva dire niente smutandata. La lesse due volte, senza capirci quasi niente. Alle otto e ventisei arrivò la risposta di Tom e con la risposta si aprì il thread intero, dalla prima mail all'ultima, per la prima volta da quando quel nome era comparso nel riepilogo.
+[sfx morse MATTIA]
+Mattia.
 
-Lo scorse dall'inizio, con un dito unto di colazione sulla rotella del mouse. Un tecnico che diceva di aver trovato un indirizzo nei registri di un apparecchio. Una ricercatrice che gli rispondeva al lei, poi si scusava al tu. Un televisore che non si accendeva, la frase di una cliente copiata da una scheda, una vecchia morta, la domanda se la vecchia avesse paura del suo televisore. Che la vecchia fosse morta per cause naturali, senza che il televisore c'entrasse niente, Pete lo diede per scontato, perché i televisori non ammazzavano nessuno e la riparazione, sulla scheda di Tom, aveva tutta l'aria di essere stata noiosa. Di Elab non sapeva niente e non gli interessava saperlo. Chi fosse questa Emma e perché a una ricercatrice importasse tanto una riparazione così, se lo chiese per il tempo di un onion ring, poi lasciò perdere, perché Emma non era sotto di lui e quello che non era sotto di lui non poteva generare conseguenze interessanti per lui. Erano cose da nerd. Gente che parlava dei sentimenti dei televisori come altri parlano del calcio, con la differenza che il calcio almeno aveva un risultato.
+Tom rimase un attimo in piedi davanti alla poltrona. Pensò alla prima radio smontata sul tavolo della cucina, a quarant'anni passati ad aspettare un compito che non arrivava. Poi si sedette, piano, con le mani sui braccioli.
 
-Una cosa però la vide, perché le date le guardava sempre prima delle parole. La morte della vecchia stava nel registro da giorni, da prima del ricondizionamento e quindi da prima che Tom rispondesse alla ricercatrice, eppure nella risposta di Tom non c'era. Tom lo sapeva e non l'aveva scritto. Non era un'infrazione, né nel codice di condotta né nella Tabella, ma era la prima cosa che Tom nascondeva da quando Pete lo conosceva, mentre le cose nascoste, nella sua esperienza, prima o poi diventavano infrazioni. La mise da parte come si mette da parte il primo mattone, senza sapere ancora per che cosa.
+«È il momento» disse.
 
-Gli interessava l'ultima riga. Tom, che in dodici anni non aveva mai chiesto niente a nessuno, nemmeno un giorno di ferie fuori stagione, chiedeva di vedere di persona una di un altro reparto, una stanza e due sedie, cosa che in Meridian non faceva più nessuno. Un meeting che con la sua lista di riparazioni non c'entrava niente, il che aveva un nome preciso nel codice di condotta e nella Tabella di Conversione di Pete un valore altrettanto preciso. Meeting inutile, doppia smutandata, trenta minuti. Solo che un meeting inutile, per essere sanzionato, doveva prima esserci. Pete si mise in bocca un altro onion ring e aspettò, come la sera prima, ma senza il divano.
+Non lo disse alla tatuatrice, che si stava già voltando verso il suo ragazzo a pancia in giù, né a Emma, che non era lì.
 
-[sfx ewatch-mail]
-L'invito arrivò alle dieci, mentre Tom aveva tra le mani un frullatore a immersione che, secondo la scheda, frullava solo quando voleva lui. L'eWatch fece *bzz bzz* e Tom posò il frullatore.
+Alle otto e mezza, alla postazione, con la giacca stropicciata da una notte su un gradino e gli occhi che gli bruciavano dietro gli occhiali da sole, Pete aprì il pannello delle presenze e trovò accanto al nome di Tom una faccina con il termometro in bocca, la terza su cinque. Il nerd non era al banco. Il nerd, alle sette e mezza, era uscito di casa, aveva camminato fino alla fermata con il passo di tutte le mattine, mentre lui, Pete, era corso in ufficio come un cretino. Il nerd non si era mai ammalato e si ammalava il giorno dopo un alimentari indiano da cui non si esce. Pete non ebbe bisogno di nessuna Tabella per capire che non era una febbre, né per capire dove fosse andato. Passò la giornata alla postazione, perché un supervisore che lascia la postazione durante l'orario è un supervisore sanzionabile, a guardare l'orologio come Tom lo guardava in mensa. Alle diciassette in punto spense il terminale e alle cinque e venti era davanti al Ganesh Bazar. Questa volta non sarebbe rimasto dietro un furgone. Attraversò la strada e spinse la porta. Il campanello suonò sopra la sua testa.
 
-Invito. Emma. oggi, quindici in punto.
-«Sentiamoci oggi pomeriggio, alle tre. Non riesco a fare meeting in presenza oggi.».
+Dietro il banco c'era un ragazzo con la barba nera che guardava il cricket. Alzò gli occhi, vide un uomo enorme con un cappellino da camminata al contrario e la giacca abbottonata fino al collo, poi glieli tenne addosso un secondo più del necessario.
 
-Lo lesse una volta sola. Aveva chiesto una stanza e gli arrivava uno schermo, cioè la sua stanza, il suo banco e la telecamera nell'angolo sopra la porta, con Pete dietro a tutti e tre. Avrebbe dovuto rifiutare, o almeno proporre un domani, come l'invito stesso gli suggeriva. Pensò invece che alle tre l'avrebbe sentita parlare e che, di tutto quello che gli era successo in dodici anni in quella stanza, era un evento di magnitudine seconda soltanto ai due televisori con cui aveva tenuto le conversazioni più interessanti della sua vita. Decise di fare di tutto per preservare quell'incontro, anche dalla rete di controllo di Meridian.
+«Buonasera» disse. «Cosa le serve?»
 
-«Pete, prova a prendermi» disse alla stanza, con un tono che alle sue stesse orecchie suonò decisamente determinato.
+«Il bagno» disse Pete, che questa volta aveva una risposta, perché era vera. Due panini con le polpette al sugo, una notte su un gradino e otto ore di postazione gli avevano lasciato un bisogno che nessun codice di condotta avrebbe potuto sanzionare.
 
-Cliccò su accetta, senza aggiungere una parola. Poi riprese il frullatore, lo girò e gli chiese, per abitudine, se avesse qualcosa da dirgli. Quando l'ebbe finito, prima che il nastro gli portasse il pezzo successivo, aprì il cassetto dei componenti di recupero e tirò fuori il LED di un faretto da giardino che anni prima un cliente aveva restituito perché, secondo la scheda, «faceva più luce del sole». Lo saldò con due fili su un ritaglio di scheda collegato a un vecchio alimentatore, poi posò tutto per terra, nell'angolo accanto alla porta, con il LED rivolto in su, dritto verso la telecamera della sorveglianza avvitata al muro sopra lo stipite. Con un filo lungo portò l'interruttore sotto il banco, dove la mano poteva trovarlo senza che lui abbassasse gli occhi. Per ultimo spense il neon e accese la lampada da banco, quella a braccio delle saldature, piegandola finché il cerchio di luce non prese soltanto il piano e il terminale. Dopo qualche secondo, dall'angolo sopra la porta, la telecamera rispose con un *clic*, perché al buio toglieva da sola il filtro davanti all'obiettivo e si metteva a guardare in bianco e nero, con tutta la sensibilità che aveva. Era così che Tom la voleva alle tre, perché un occhio abituato al buio si abbaglia con poco.
+Il ragazzo indicò la tenda a fiori con il mento, senza dire niente, poi tornò al cricket.
 
-Nel calendario di Tom, che Pete poteva vedere come quello di ogni suo sottoposto, alle dieci e due minuti comparve un blocco verde alle tre del pomeriggio, accettato. "Non riesco a fare meeting in presenza oggi", aveva scritto lei, il che voleva dire che il meeting Tom l'avrebbe fatto dalla sua stanza, seduto al suo banco, a un'ora in cui avrebbe dovuto riparare qualcosa. Pete non sentì il bisogno di fantasticare. La fantasia l'aveva consumata tutta sul divano, dove non aveva prodotto niente. Adesso aveva un'ora e un posto, che erano molto meglio.
+La porta con il cartello *WC* era chiusa. Pete l'aprì senza bussare, come aveva fatto la sera prima e come al liceo non aveva mai osato.
 
-Aprì le impostazioni dei meeting della divisione e cercò il nome di Tom. Accanto c'era un'opzione che non aveva mai usato con nessuno, perché nessuno dei suoi tecnici faceva meeting. *Trascrizione automatica obbligatoria*. La attivò, per Tom e per quel solo appuntamento, così che alle quattro, nella sua casella, ci sarebbe stato tutto quello che si erano detti, parola per parola, abbastanza per capire se la lista di riparazioni c'entrava qualcosa o no. Poi aprì il pannello della sorveglianza e scelse la stanza di Tom.
+Dentro non c'era nessuno. C'erano le piastrelle verdi, il lavandino con un rubinetto solo e il water con la cassetta in alto, che era pieno fino all'orlo di quello che il litro di vellutata di zucca, la sera prima, aveva deciso di lasciare lì. Nessuno l'aveva toccato da allora. Sopra, attaccato alla cassetta con il nastro adesivo, c'era un cartello scritto a pennarello che la sera prima non c'era. *Inutile scaricare, è rotto.*
 
-Laboratorio. Divisione Assistenza Tecnica. Tom.
-Accesso supervisore: anteprima in diretta, fino a sette scatti a comando.
-Video completo: riservato agli ispettori interni.
+L'odore arrivò a Pete un attimo dopo l'immagine, con la precisione di una sanzione notificata. Il bisogno che lo aveva portato lì sparì di colpo, come certe febbri il lunedì mattina. Richiuse la porta più in fretta di quanto l'avesse aperta e decise che quel bagno poteva esplorarlo qualcun altro. Il nerd, pensò, lì dentro non poteva essere entrato, perché nessun nerd, per quanto nerd, sarebbe entrato lì dentro.
 
-Pete lesse l'ultima riga come la leggeva ogni volta, con la faccia di chi trova una porta chiusa a chiave e la riconosce. Sette scatti bastavano. Dove c'era una trascrizione, sette foto erano tutto quello che serviva per mettere una faccia accanto alle parole. Chiuse il pannello, prese l'ultimo onion ring dal fondo del sacchetto e nel suo calendario creò un appuntamento alle quindici, privato, senza invitati. Lo chiamò "Doppia". Poi, per scrupolo, gli mise un promemoria un minuto prima.
+Tornò indietro tra gli scaffali respirando con la bocca, uscì dal bazar senza salutare e attraversò la strada, fino al furgone della sera prima, che era ancora lì. Si appoggiò al cassone e tirò fuori il telefono di lavoro.
+
+Alla prima mail non aveva risposto nessuno. Pete aveva controllato la casella ogni ora per tutta la giornata, poi ogni mezz'ora, poi ogni dieci minuti, trovando ogni volta solo la conferma automatica di ricezione, *La sua segnalazione è stata presa in carico*, che non diceva da chi. Aveva immaginato il carrello del caffè fermarsi davanti a una porta con una targhetta nuova.
+
+Scrisse la seconda mail in piedi, contro il furgone, più in fretta della prima.
+
+Da: Pete, Supervisore, Divisione Assistenza Tecnica.
+A: Segnalazioni urgenti. Ispettori interni.
+Oggetto: SOLLECITO, URGENTE, Possibile esfiltrazione di dati sensibili, Tom, Divisione Assistenza Tecnica.
+.
+Faccio seguito alla segnalazione di questa notte, ore zero e quarantuno, a cui non ho ricevuto riscontro.
+.
+In data odierna il dipendente si è assentato dal lavoro per malattia, per la prima volta in dodici anni. Alle ore sette e trenta, in piena fascia di reperibilità, è uscito dal proprio domicilio simulando di recarsi al lavoro e si ritiene sia entrato di nuovo nell'esercizio commerciale Ganesh Bazar, al numero dodici di via dei Tigli, dove si trova tuttora. Il comportamento conferma il quadro già segnalato. Si ritiene necessario un intervento ispettivo immediato.
+.
+Pete, Supervisore, Divisione Assistenza Tecnica.
+
+Premette invio. L'icona girò un attimo e sparì.
+
+Rimase appoggiato al furgone a guardare la vetrina del bazar, i sacchi di riso, la piramide di ceci, il ragazzo con la barba nera che guardava il cricket. Ogni tanto abbassava gli occhi sul telefono. Il telefono non vibrava. Pete aveva sperato che quella fosse la sera in cui avrebbe fatto il salto, da un pugno di nerd da sorvegliare in open space a una porta con la targhetta e un carrello che gli portava il caffè. Era una sera di maggio come le altre, con l'aria più tiepida di quanto un completo nero sopportasse, in cui il salto, per il momento, non c'era.
+
+Restò al furgone finché la scritta BAZAR non si accese del tutto, rossa, sopra la vetrina. Poi prese una decisione, l'unica che un supervisore senza risposta possa prendere da solo. Riattraversò la strada e rientrò nel bazar. Il campanello suonò sopra la sua testa e il ragazzo con la barba nera, questa volta, non alzò nemmeno gli occhi dal cricket.
+
+Pete non andò verso la tenda a fiori. Andò al terzo scaffale, quello delle cose che la sera prima non sapeva cosa fossero, dove in basso, dietro una fila di barattoli di sottaceti, trovò degli onion rings in busta, della stessa marca della macchinetta del corridoio, in tre gusti, pizza, rosmarino e paprika. Ne prese due buste per gusto, poi tornò indietro e ne prese un'altra di pizza, perché la pizza era il gusto del sabato e quella era una sera che meritava un sabato.
+
+Il ragazzo le passò allo scanner una per una, senza commentare, poi gliele mise in un sacchetto di carta.
+
+«Buona serata» disse.
+
+Pete prese il sacchetto, uscì e tornò a piedi verso il palazzo con le persiane verdi, curvo, sul marciapiede opposto, con il cappellino girato e il sacchetto di onion rings che frusciava a ogni passo come un walkie-talkie senza nessuno dall'altra parte. Si sedette sul gradino della ferramenta, nell'ombra del portico, tra la saracinesca e il furgone, davanti al portone con la crepa nell'angolo. Aprì la prima busta, gusto paprika, perché il rosmarino lo teneva per dopo e la pizza per la fine.
+
+Il nerd prima o poi doveva tornare a casa. Pete cominciò ad aspettare.
+
+La seconda mail arrivò dove era arrivata la prima. Il capo supremo la lesse nel suo ufficio all'ultimo piano, con il resto del piano già vuoto, perché a quell'ora, secondo le sue stesse regole, nessuno avrebbe dovuto essere lì tranne lui. Lesse *SOLLECITO* nell'oggetto e quasi sorrise. Lesse *malattia, per la prima volta in dodici anni* e *simulando di recarsi al lavoro*, poi questa volta sorrise davvero, perché un uomo che si metteva in malattia e alle sette e mezza usciva di casa all'ora di sempre, per farsi vedere da chi lo guardava, sapeva di essere guardato. Era il tipo di uomo che lui preferiva tenere d'occhio. In fondo, come la notte prima, c'era l'avviso automatico della mail partita fuori orario.
+
+Archiviò anche quella, senza inoltrarla a nessun ispettore, poi prese il telefono personale.
+
+«È tornato» disse, quando dall'altra parte risposero. «È dentro adesso.»
+
+«Al bazar?» chiese Maurice.
+
+«Da stamattina, dice il suo supervisore.»
+
+Ci fu una pausa, il rumore di una sedia. «Va bene, Pankow» disse Maurice. «Mando due dei miei alla lavanderia. Il tuo posto comincia a piacere anche ai tecnici.»
+
+«Piace a tutti perché nessuno lo guarda» disse Pankow. «Niente registri, niente nomi, nemmeno io so chi c'è là sotto. Le regole se le sono date da soli. Se laggiù sentissero anche solo l'odore di un controllo, non ci scenderebbe più nessuno, e invece ci scendono, uno dopo l'altro, convinti di averlo scoperto loro.»
+
+«E il resto te lo porta un supervisore fuori orario» disse Maurice.
+
+«Già che ti ho» aggiunse poi, con il tono di chi cambia argomento senza cambiarlo. «Ho autorizzato il pagamento dell'ultima partita. Il sistema che avete montato nelle camere di sicurezza è un successo. Novanta per cento.»
+
+«Novanta per cento di cosa?»
+
+«Nel prevedere chi darà problemi in cella. Li riconosce prima che aprano bocca. Dalla faccia, da come camminano, da come si spogliano.» Maurice rise piano. «I miei dicono che è meglio di un vecchio secondino.»
+
+«È per questo che lo vendiamo» disse Pankow, poi chiuse.
+
+Due agenti in borghese arrivarono davanti alla lavanderia poco dopo le sei, in una macchina grigia senza nessun segno, di quelle che la gente non guarda perché non c'è niente da guardare. Parcheggiarono dall'altra parte della strada, con il muso verso la vetrina, poi spensero il motore. Dentro la lavanderia l'inserviente piegava magliette sotto la luce bianca, mentre le lavatrici senza chip giravano piano, una dopo l'altra, come se non avessero nient'altro da fare al mondo. Uno dei due agenti aprì un thermos di caffè. L'altro tirò fuori il telefono e guardò l'ora.
+
+Qualche isolato più in là, sul gradino di una ferramenta, un uomo enorme con un cappellino al contrario apriva la seconda busta di onion rings, gusto rosmarino, con gli occhi fissi su un portone dove nessuno sarebbe tornato.
 
 [pause 1.5]
-
-Nel prossimo episodio, alle tre, un meeting in presenza, un pennarello e una telecamera che può scattare solo sette foto.
