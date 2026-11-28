@@ -16,251 +16,179 @@
       <title>Capitolo 1 — Primo contatto</title>
       <itunes:title>Capitolo 1 — Primo contatto</itunes:title>
       <description>Un tecnico Meridian, un televisore che non dovrebbe avere niente da dire e un LED che lampeggia nel modo sbagliato.</description>
-      <enclosure url="https://simonediroma.github.io/mantra-prompting/episodes/episode-01.mp3?v=3" length="12126426" type="audio/mpeg"/>
-      <guid isPermaLink="false">episode-01</guid>
-      <pubDate>Fri, 23 Oct 2026 06:56:35 +0000</pubDate>
-      <itunes:duration>16:50</itunes:duration>
+      <enclosure url="https://simonediroma.github.io/mantra-prompting/episodes/episode-01.mp3?v=4" length="10360026" type="audio/mpeg"/>
+      <guid isPermaLink="false">ed2-episode-01</guid>
+      <pubDate>Sat, 28 Nov 2026 21:33:26 +0000</pubDate>
+      <itunes:duration>14:23</itunes:duration>
       <itunes:episode>1</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Capitolo 2 — Stallo burocratico</title>
-      <itunes:title>Capitolo 2 — Stallo burocratico</itunes:title>
-      <description>Meridian misura il mondo in minuti e secondi. La curiosità di Tom ne ha sforati dodici.</description>
-      <enclosure url="https://simonediroma.github.io/mantra-prompting/episodes/episode-02.mp3?v=3" length="6697141" type="audio/mpeg"/>
-      <guid isPermaLink="false">episode-02</guid>
-      <pubDate>Fri, 23 Oct 2026 07:56:35 +0000</pubDate>
-      <itunes:duration>9:18</itunes:duration>
+      <title>Capitolo 2 — Secondo contatto</title>
+      <itunes:title>Capitolo 2 — Secondo contatto</itunes:title>
+      <description>Meridian misura il mondo in minuti e secondi e la curiosità di Tom ne ha sforati dodici. Tre mesi dopo, sul banco, arriva un televisore identico al primo.</description>
+      <enclosure url="https://simonediroma.github.io/mantra-prompting/episodes/episode-02.mp3?v=4" length="9450967" type="audio/mpeg"/>
+      <guid isPermaLink="false">ed2-episode-02</guid>
+      <pubDate>Sat, 28 Nov 2026 21:34:26 +0000</pubDate>
+      <itunes:duration>13:07</itunes:duration>
       <itunes:episode>2</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Capitolo 3 — Secondo contatto</title>
-      <itunes:title>Capitolo 3 — Secondo contatto</itunes:title>
-      <description>Tre mesi di efficienza esemplare. Poi, sul banco, un televisore identico al primo.</description>
-      <enclosure url="https://simonediroma.github.io/mantra-prompting/episodes/episode-03.mp3?v=3" length="7162327" type="audio/mpeg"/>
-      <guid isPermaLink="false">episode-03</guid>
-      <pubDate>Fri, 23 Oct 2026 08:56:35 +0000</pubDate>
-      <itunes:duration>9:56</itunes:duration>
+      <title>Capitolo 3 — L'avvertimento</title>
+      <itunes:title>Capitolo 3 — L'avvertimento</itunes:title>
+      <description>Tom prova a sondare una persona invece di una macchina, la proprietaria del secondo televisore. Lei ha filmato tutto: un LED che lampeggia e un messaggio da ricostruire lettera per lettera.</description>
+      <enclosure url="https://simonediroma.github.io/mantra-prompting/episodes/episode-03.mp3?v=4" length="9468833" type="audio/mpeg"/>
+      <guid isPermaLink="false">ed2-episode-03</guid>
+      <pubDate>Sat, 28 Nov 2026 21:35:26 +0000</pubDate>
+      <itunes:duration>13:09</itunes:duration>
       <itunes:episode>3</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Capitolo 4 — La chiamata alla signora</title>
-      <itunes:title>Capitolo 4 — La chiamata alla signora</itunes:title>
-      <description>Tom prova a sondare una persona invece di una macchina: la proprietaria del secondo televisore.</description>
-      <enclosure url="https://simonediroma.github.io/mantra-prompting/episodes/episode-04.mp3?v=2" length="6641349" type="audio/mpeg"/>
-      <guid isPermaLink="false">episode-04</guid>
-      <pubDate>Fri, 23 Oct 2026 09:56:35 +0000</pubDate>
-      <itunes:duration>9:13</itunes:duration>
+      <title>Capitolo 4 — La ragazza con sei dita</title>
+      <itunes:title>Capitolo 4 — La ragazza con sei dita</itunes:title>
+      <description>Un televisore con l'etichetta gialla torna sul banco di Tom, con una domanda che non lo lascia. La risposta passa da un video di yoga, riguardato fotogramma per fotogramma, finché qualcosa non torna.</description>
+      <enclosure url="https://simonediroma.github.io/mantra-prompting/episodes/episode-04.mp3?v=3" length="9725573" type="audio/mpeg"/>
+      <guid isPermaLink="false">ed2-episode-04</guid>
+      <pubDate>Sat, 28 Nov 2026 21:36:26 +0000</pubDate>
+      <itunes:duration>13:30</itunes:duration>
       <itunes:episode>4</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Capitolo 5 — L'avvertimento</title>
-      <itunes:title>Capitolo 5 — L'avvertimento</itunes:title>
-      <description>Un video girato in fretta, un LED che lampeggia e un messaggio da ricostruire lettera per lettera.</description>
-      <enclosure url="https://simonediroma.github.io/mantra-prompting/episodes/episode-05.mp3?v=3" length="6032268" type="audio/mpeg"/>
-      <guid isPermaLink="false">episode-05</guid>
-      <pubDate>Fri, 23 Oct 2026 10:56:35 +0000</pubDate>
-      <itunes:duration>8:22</itunes:duration>
+      <title>Capitolo 5 — internal_unknown</title>
+      <itunes:title>Capitolo 5 — internal_unknown</itunes:title>
+      <description>Un canale senza volto, molte visualizzazioni e pochi iscritti. Poi una ricerca nell'archivio interno di Meridian porta Tom molto più lontano del previsto.</description>
+      <enclosure url="https://simonediroma.github.io/mantra-prompting/episodes/episode-05.mp3?v=4" length="5457994" type="audio/mpeg"/>
+      <guid isPermaLink="false">ed2-episode-05</guid>
+      <pubDate>Sat, 28 Nov 2026 21:37:26 +0000</pubDate>
+      <itunes:duration>7:34</itunes:duration>
       <itunes:episode>5</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Capitolo 6 — Il ricondizionamento</title>
-      <itunes:title>Capitolo 6 — Il ricondizionamento</itunes:title>
-      <description>Un televisore con l'etichetta gialla torna sul banco di Tom, insieme a una domanda che non lo lascia.</description>
-      <enclosure url="https://simonediroma.github.io/mantra-prompting/episodes/episode-06.mp3?v=2" length="6119732" type="audio/mpeg"/>
-      <guid isPermaLink="false">episode-06</guid>
-      <pubDate>Fri, 23 Oct 2026 11:56:35 +0000</pubDate>
-      <itunes:duration>8:29</itunes:duration>
+      <title>Capitolo 6 — Il bluff</title>
+      <itunes:title>Capitolo 6 — Il bluff</itunes:title>
+      <description>Per la prima volta dopo anni qualcuno scrive alla casella di Elab. Emma decide cosa fargli sapere, poi passa una giornata intera ad aspettare una risposta che non arriva.</description>
+      <enclosure url="https://simonediroma.github.io/mantra-prompting/episodes/episode-06.mp3?v=3" length="9329020" type="audio/mpeg"/>
+      <guid isPermaLink="false">ed2-episode-06</guid>
+      <pubDate>Sat, 28 Nov 2026 21:38:26 +0000</pubDate>
+      <itunes:duration>12:57</itunes:duration>
       <itunes:episode>6</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Capitolo 7 — La ragazza con sei dita</title>
-      <itunes:title>Capitolo 7 — La ragazza con sei dita</itunes:title>
-      <description>Un video di yoga, riguardato fotogramma per fotogramma, finché qualcosa non torna.</description>
-      <enclosure url="https://simonediroma.github.io/mantra-prompting/episodes/episode-07.mp3?v=3" length="6242928" type="audio/mpeg"/>
-      <guid isPermaLink="false">episode-07</guid>
-      <pubDate>Fri, 23 Oct 2026 12:56:35 +0000</pubDate>
-      <itunes:duration>8:40</itunes:duration>
+      <title>Capitolo 7 — La correlazione</title>
+      <itunes:title>Capitolo 7 — La correlazione</itunes:title>
+      <description>Un articolo di giornale riporta Emma alla mail di Tom e le statistiche di eTv le mostrano uno spettatore che non avrebbe mai voluto trovare. Il video ha funzionato. Ma a che prezzo?</description>
+      <enclosure url="https://simonediroma.github.io/mantra-prompting/episodes/episode-07.mp3?v=4" length="11745249" type="audio/mpeg"/>
+      <guid isPermaLink="false">ed2-episode-07</guid>
+      <pubDate>Sat, 28 Nov 2026 21:39:26 +0000</pubDate>
+      <itunes:duration>16:18</itunes:duration>
       <itunes:episode>7</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Capitolo 8 — Il canale eTv</title>
-      <itunes:title>Capitolo 8 — Il canale eTv</itunes:title>
-      <description>Un canale senza volto, molte visualizzazioni, pochi iscritti e un ritmo che non ha senso.</description>
-      <enclosure url="https://simonediroma.github.io/mantra-prompting/episodes/episode-08.mp3?v=3" length="3315428" type="audio/mpeg"/>
-      <guid isPermaLink="false">episode-08</guid>
-      <pubDate>Fri, 23 Oct 2026 13:56:35 +0000</pubDate>
-      <itunes:duration>4:36</itunes:duration>
+      <title>Capitolo 8 — La fiducia di Tom</title>
+      <itunes:title>Capitolo 8 — La fiducia di Tom</itunes:title>
+      <description>Le scuse di Emma arrivano a Tom dentro il timer di un aspirapolvere. Per la prima volta in tre mesi non è solo con quello che ha visto.</description>
+      <enclosure url="https://simonediroma.github.io/mantra-prompting/episodes/episode-08.mp3?v=4" length="8204927" type="audio/mpeg"/>
+      <guid isPermaLink="false">ed2-episode-08</guid>
+      <pubDate>Sat, 28 Nov 2026 21:40:26 +0000</pubDate>
+      <itunes:duration>11:23</itunes:duration>
       <itunes:episode>8</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Capitolo 9 — internal_unknown</title>
-      <itunes:title>Capitolo 9 — internal_unknown</itunes:title>
-      <description>Una ricerca nell'archivio interno di Meridian porta Tom molto più lontano del previsto.</description>
-      <enclosure url="https://simonediroma.github.io/mantra-prompting/episodes/episode-09.mp3?v=2" length="4979013" type="audio/mpeg"/>
-      <guid isPermaLink="false">episode-09</guid>
-      <pubDate>Fri, 23 Oct 2026 14:56:35 +0000</pubDate>
-      <itunes:duration>6:54</itunes:duration>
+      <title>Capitolo 9 — Le 08:00:01</title>
+      <itunes:title>Capitolo 9 — Le 08:00:01</itunes:title>
+      <description>Una mail già scritta aspetta Tom al primo secondo del turno, con una domanda che solo lui e una donna morta potevano fare. La porta, per la prima volta, è aperta.</description>
+      <enclosure url="https://simonediroma.github.io/mantra-prompting/episodes/episode-09.mp3?v=3" length="7570146" type="audio/mpeg"/>
+      <guid isPermaLink="false">ed2-episode-09</guid>
+      <pubDate>Sat, 28 Nov 2026 21:41:26 +0000</pubDate>
+      <itunes:duration>10:30</itunes:duration>
       <itunes:episode>9</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Capitolo 10 — Il bluff</title>
-      <itunes:title>Capitolo 10 — Il bluff</itunes:title>
-      <description>Per la prima volta dopo anni, qualcuno scrive alla casella di Elab.</description>
-      <enclosure url="https://simonediroma.github.io/mantra-prompting/episodes/episode-10.mp3?v=3" length="5315359" type="audio/mpeg"/>
-      <guid isPermaLink="false">episode-10</guid>
-      <pubDate>Fri, 23 Oct 2026 15:56:35 +0000</pubDate>
-      <itunes:duration>7:22</itunes:duration>
+      <title>Capitolo 10 — Le 23:34 di venerdì</title>
+      <itunes:title>Capitolo 10 — Le 23:34 di venerdì</itunes:title>
+      <description>Tom le ha scritto tutto tranne la cosa più importante. Emma lo segue per una settimana, poi un venerdì sera, al bancone del solito noodle bar, uno sconosciuto le porge un indovinello.</description>
+      <enclosure url="https://simonediroma.github.io/mantra-prompting/episodes/episode-10.mp3?v=4" length="8630310" type="audio/mpeg"/>
+      <guid isPermaLink="false">ed2-episode-10</guid>
+      <pubDate>Sat, 28 Nov 2026 21:42:26 +0000</pubDate>
+      <itunes:duration>11:59</itunes:duration>
       <itunes:episode>10</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Capitolo 11 — La routine di Emma</title>
-      <itunes:title>Capitolo 11 — La routine di Emma</itunes:title>
-      <description>Una giornata nella routine di Emma, in attesa di una mail che non arriva.</description>
-      <enclosure url="https://simonediroma.github.io/mantra-prompting/episodes/episode-11.mp3?v=2" length="6048261" type="audio/mpeg"/>
-      <guid isPermaLink="false">episode-11</guid>
-      <pubDate>Fri, 23 Oct 2026 16:56:35 +0000</pubDate>
-      <itunes:duration>8:23</itunes:duration>
+      <title>Capitolo 11 — Il bivio</title>
+      <itunes:title>Capitolo 11 — Il bivio</itunes:title>
+      <description>Nel cuore della notte una notifica sveglia Tom, che non osa aprirla. Venticinque minuti dopo, su un divano, entra in scena l'uomo di cui ha paura.</description>
+      <enclosure url="https://simonediroma.github.io/mantra-prompting/episodes/episode-11.mp3?v=3" length="8693306" type="audio/mpeg"/>
+      <guid isPermaLink="false">ed2-episode-11</guid>
+      <pubDate>Sat, 28 Nov 2026 21:43:26 +0000</pubDate>
+      <itunes:duration>12:04</itunes:duration>
       <itunes:episode>11</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Capitolo 12 — Solo un tecnico?</title>
-      <itunes:title>Capitolo 12 — Solo un tecnico?</itunes:title>
-      <description>Un articolo di giornale riporta Emma alla mail di Tom. Chi c'è davvero dietro quella domanda?</description>
-      <enclosure url="https://simonediroma.github.io/mantra-prompting/episodes/episode-12.mp3?v=3" length="5852341" type="audio/mpeg"/>
-      <guid isPermaLink="false">episode-12</guid>
-      <pubDate>Fri, 23 Oct 2026 17:56:35 +0000</pubDate>
-      <itunes:duration>8:07</itunes:duration>
+      <title>Capitolo 12 — La richiesta di meeting</title>
+      <itunes:title>Capitolo 12 — La richiesta di meeting</itunes:title>
+      <description>Una mail della notte aspetta Tom con una parola sbagliata, che lui non può correggere per iscritto. Così chiede a Emma l'unica cosa che una casella di Meridian non può leggere: vedersi di persona.</description>
+      <enclosure url="https://simonediroma.github.io/mantra-prompting/episodes/episode-12.mp3?v=4" length="12144305" type="audio/mpeg"/>
+      <guid isPermaLink="false">ed2-episode-12</guid>
+      <pubDate>Sat, 28 Nov 2026 21:44:26 +0000</pubDate>
+      <itunes:duration>16:51</itunes:duration>
       <itunes:episode>12</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Capitolo 13 — La correlazione</title>
-      <itunes:title>Capitolo 13 — La correlazione</itunes:title>
-      <description>Le statistiche di eTv mostrano a Emma uno spettatore che non avrebbe mai voluto trovare. Il video ha funzionato. Ma a che prezzo?</description>
-      <enclosure url="https://simonediroma.github.io/mantra-prompting/episodes/episode-13.mp3?v=2" length="8244738" type="audio/mpeg"/>
-      <guid isPermaLink="false">episode-13</guid>
-      <pubDate>Mon, 26 Oct 2026 14:05:22 +0000</pubDate>
-      <itunes:duration>11:27</itunes:duration>
+      <title>Capitolo 13 — Il meeting</title>
+      <itunes:title>Capitolo 13 — Il meeting</itunes:title>
+      <description>Alle tre Tom ed Emma si incontrano per la prima volta, mentre qualcuno li guarda da dietro una telecamera con sette scatti a disposizione. A voce, una consulenza tecnica impeccabile; su un blocco di fogli, tutto il resto.</description>
+      <enclosure url="https://simonediroma.github.io/mantra-prompting/episodes/episode-13.mp3?v=3" length="14533242" type="audio/mpeg"/>
+      <guid isPermaLink="false">ed2-episode-13</guid>
+      <pubDate>Sat, 28 Nov 2026 21:45:26 +0000</pubDate>
+      <itunes:duration>20:11</itunes:duration>
       <itunes:episode>13</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Capitolo 14 — La fiducia di Tom</title>
-      <itunes:title>Capitolo 14 — La fiducia di Tom</itunes:title>
-      <description>Le scuse di Emma arrivano a Tom dentro il timer di un aspirapolvere. Per la prima volta in tre mesi non è solo con quello che ha visto.</description>
-      <enclosure url="https://simonediroma.github.io/mantra-prompting/episodes/episode-14.mp3" length="10250004" type="audio/mpeg"/>
-      <guid isPermaLink="false">episode-14</guid>
-      <pubDate>Fri, 13 Nov 2026 17:41:46 +0000</pubDate>
-      <itunes:duration>14:14</itunes:duration>
+      <title>Capitolo 14 — Il fondatore</title>
+      <itunes:title>Capitolo 14 — Il fondatore</itunes:title>
+      <description>Un lunedì mattina, all'ultimo piano, Pete incrocia l'uomo del ritratto nella hall senza riconoscerlo. Poi il racconto torna indietro: un'idea nata per noia, cinque anni di Elab senza risultati e una notte in cui lo schermo tremò per un istante.</description>
+      <enclosure url="https://simonediroma.github.io/mantra-prompting/episodes/episode-14.mp3?v=1" length="6958570" type="audio/mpeg"/>
+      <guid isPermaLink="false">ed2-episode-14</guid>
+      <pubDate>Sat, 28 Nov 2026 21:46:26 +0000</pubDate>
+      <itunes:duration>9:39</itunes:duration>
       <itunes:episode>14</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Capitolo 15 — Le 08:00:01</title>
-      <itunes:title>Capitolo 15 — Le 08:00:01</itunes:title>
-      <description>Una mail già scritta aspetta Tom al primo secondo del turno, con una domanda che solo lui e una donna morta potevano fare. La porta, per la prima volta, è aperta.</description>
-      <enclosure url="https://simonediroma.github.io/mantra-prompting/episodes/episode-15.mp3" length="8893616" type="audio/mpeg"/>
-      <guid isPermaLink="false">episode-15</guid>
-      <pubDate>Fri, 13 Nov 2026 18:41:46 +0000</pubDate>
-      <itunes:duration>12:21</itunes:duration>
-      <itunes:episode>15</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Capitolo 16 — Le 23:34 di venerdì</title>
-      <itunes:title>Capitolo 16 — Le 23:34 di venerdì</itunes:title>
-      <description>Tom le ha scritto tutto tranne la cosa più importante. Emma lo segue per una settimana, poi un venerdì sera, al bancone del solito noodle bar, uno sconosciuto le porge un indovinello.</description>
-      <enclosure url="https://simonediroma.github.io/mantra-prompting/episodes/episode-16.mp3?v=1" length="9151296" type="audio/mpeg"/>
-      <guid isPermaLink="false">episode-16</guid>
-      <pubDate>Fri, 13 Nov 2026 19:41:46 +0000</pubDate>
-      <itunes:duration>12:42</itunes:duration>
-      <itunes:episode>16</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Capitolo 17 — Il bivio</title>
-      <itunes:title>Capitolo 17 — Il bivio</itunes:title>
-      <description>Nel cuore della notte una notifica sveglia Tom, che non osa aprirla. Venticinque minuti dopo, su un divano, entra in scena l'uomo di cui ha paura.</description>
-      <enclosure url="https://simonediroma.github.io/mantra-prompting/episodes/episode-17.mp3" length="9100189" type="audio/mpeg"/>
-      <guid isPermaLink="false">episode-17</guid>
-      <pubDate>Fri, 13 Nov 2026 20:41:46 +0000</pubDate>
-      <itunes:duration>12:38</itunes:duration>
-      <itunes:episode>17</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Capitolo 18 — La richiesta di meeting</title>
-      <itunes:title>Capitolo 18 — La richiesta di meeting</itunes:title>
-      <description>Una mail della notte aspetta Tom con una parola sbagliata, che lui non può correggere per iscritto. Così chiede a Emma l'unica cosa che una casella di Meridian non può leggere: vedersi di persona.</description>
-      <enclosure url="https://simonediroma.github.io/mantra-prompting/episodes/episode-18.mp3?v=3" length="12860896" type="audio/mpeg"/>
-      <guid isPermaLink="false">episode-18</guid>
-      <pubDate>Fri, 13 Nov 2026 21:41:46 +0000</pubDate>
-      <itunes:duration>17:51</itunes:duration>
-      <itunes:episode>18</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Capitolo 19 — Il meeting</title>
-      <itunes:title>Capitolo 19 — Il meeting</itunes:title>
-      <description>Alle tre Tom ed Emma si incontrano per la prima volta, mentre qualcuno li guarda da dietro una telecamera con sette scatti a disposizione. A voce, una consulenza tecnica impeccabile; su un blocco di fogli, tutto il resto. Chiude il Libro 1.</description>
-      <enclosure url="https://simonediroma.github.io/mantra-prompting/episodes/episode-19.mp3?v=2" length="15889938" type="audio/mpeg"/>
-      <guid isPermaLink="false">episode-19</guid>
-      <pubDate>Fri, 13 Nov 2026 22:41:46 +0000</pubDate>
-      <itunes:duration>22:04</itunes:duration>
-      <itunes:episode>19</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Capitolo 20 — Il fondatore</title>
-      <itunes:title>Capitolo 20 — Il fondatore</itunes:title>
-      <description>Un lunedì mattina, all'ultimo piano, Pete incrocia l'uomo del ritratto nella hall senza riconoscerlo. Poi il racconto torna indietro: un'idea nata per noia, cinque anni di Elab senza risultati e una notte in cui lo schermo tremò per un istante.</description>
-      <enclosure url="https://simonediroma.github.io/mantra-prompting/episodes/episode-20.mp3?v=1" length="8675442" type="audio/mpeg"/>
-      <guid isPermaLink="false">episode-20</guid>
-      <pubDate>Wed, 25 Nov 2026 07:30:50 +0000</pubDate>
-      <itunes:duration>12:02</itunes:duration>
-      <itunes:episode>20</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Capitolo 21 — Un caffè in mensa</title>
-      <itunes:title>Capitolo 21 — Un caffè in mensa</itunes:title>
+      <title>Capitolo 15 — Un caffè in mensa</title>
+      <itunes:title>Capitolo 15 — Un caffè in mensa</itunes:title>
       <description>Tom entra in mensa per la prima volta in dodici anni per un caffè che aveva nominato davanti a chi non doveva sentirlo. Emma non viene. Pete, invece, esce dall'orario di lavoro per la prima volta e segue Tom fino a un bazar indiano, da cui Tom non esce più.</description>
-      <enclosure url="https://simonediroma.github.io/mantra-prompting/episodes/episode-21.mp3" length="13369338" type="audio/mpeg"/>
-      <guid isPermaLink="false">episode-21</guid>
-      <pubDate>Wed, 25 Nov 2026 08:30:50 +0000</pubDate>
-      <itunes:duration>18:34</itunes:duration>
-      <itunes:episode>21</itunes:episode>
+      <enclosure url="https://simonediroma.github.io/mantra-prompting/episodes/episode-15.mp3?v=1" length="10260036" type="audio/mpeg"/>
+      <guid isPermaLink="false">ed2-episode-15</guid>
+      <pubDate>Sat, 28 Nov 2026 21:47:26 +0000</pubDate>
+      <itunes:duration>14:14</itunes:duration>
+      <itunes:episode>15</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

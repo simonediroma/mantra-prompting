@@ -32,12 +32,12 @@ def puntate():
     durate = json.loads((ROOT / "podcast" / "episodes.json").read_text(encoding="utf-8"))
     out = []
     for f in sorted((ROOT / "podcast" / "scripts").glob("episode-*.md")):
-        if not (DOCS / "episodes" / (f.stem + ".mp3")).exists():
-            continue
+        if f.stem not in durate or not (DOCS / "episodes" / (f.stem + ".mp3")).exists():
+            continue   # solo le puntate pubblicate nel feed (podcast/episodes.json)
         testa = f.read_text(encoding="utf-8").split("---")[1]
         meta = yaml.safe_load(testa)
         sec = durate.get(f.stem, {}).get("seconds", 0)
-        out.append({"file": f"episodes/{f.stem}.mp3", "titolo": meta.get("title", f.stem),
+        out.append({"file": f"episodes/{f.stem}.mp3?v={durate[f.stem].get('rev') or 1}", "titolo": meta.get("title", f.stem),
                     "testo": meta.get("description", ""), "minuti": round(sec / 60)})
     return out
 

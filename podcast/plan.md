@@ -5,26 +5,26 @@ Fonte: `chapters/` (tutti `complete`). I copioni si rigenerano dai capitoli con 
 
 | Ep | Capitolo | Parole | Caratteri | Durata | Stato |
 |---|---|---|---|---|---|
-| 1 | Primo contatto | 1.909 | 11.746 | ~14 min | copione da rifare dopo la fusione (2026-11-28) |
-| 2 | Secondo contatto | 1.716 | 10.910 | ~12 min | copione da rifare dopo la fusione (2026-11-28) |
-| 3 | L'avvertimento | 1.850 | 11.061 | ~13 min | copione da rifare dopo la fusione (2026-11-28) |
-| 4 | La ragazza con sei dita | 1.881 | 11.475 | ~13 min | copione da rifare dopo la fusione (2026-11-28) |
-| 5 | internal_unknown | 948 | 5.940 | ~7 min | copione da rifare dopo la fusione (2026-11-28) |
-| 6 | Il bluff | 1.832 | 11.255 | ~13 min | copione da rifare dopo la fusione (2026-11-28) |
-| 7 | La correlazione | 2.343 | 14.126 | ~17 min | copione da rifare dopo la fusione (2026-11-28) |
-| 8 | La fiducia di Tom | 1.651 | 9.824 | ~12 min | copione da rifare dopo la fusione (2026-11-28) |
-| 9 | Le 08:00:01 | 1.505 | 8.880 | ~11 min | copione da rifare dopo la fusione (2026-11-28) |
-| 10 | Le 23:34 di venerdì | 1.721 | 10.208 | ~12 min | copione da rifare dopo la fusione (2026-11-28) |
-| 11 | Il bivio | 1.738 | 10.371 | ~12 min | copione da rifare dopo la fusione (2026-11-28) |
-| 12 | La richiesta di meeting | 2.475 | 14.672 | ~18 min | copione da rifare dopo la fusione (2026-11-28) |
-| 13 | Il meeting | 3.033 | 17.910 | ~22 min | copione da rifare dopo la fusione (2026-11-28) |
-| 14 | Il fondatore | 1.372 | 8.190 | ~10 min | copione da rifare dopo la fusione (2026-11-28) |
-| 15 | Un caffè in mensa | 2.147 | 12.271 | ~15 min | copione da rifare dopo la fusione (2026-11-28) |
-| 16 | Mattia | 4.918 | 28.560 | ~35 min | copione da rifare dopo la fusione (2026-11-28) |
-| 17 | La vellutata di zucca | 3.764 | 22.199 | ~27 min | copione da rifare dopo la fusione (2026-11-28) |
-| 18 | Il foglio | 2.762 | 16.035 | ~20 min | copione da rifare dopo la fusione (2026-11-28) |
-| 19 | Riciclaggio | 1.393 | 8.087 | ~10 min | copione da rifare dopo la fusione (2026-11-28) |
-| 20 | Fa male | 549 | 3.245 | ~4 min | copione da rifare dopo la fusione (2026-11-28) |
+| 1 | Primo contatto | 1.909 | 11.746 | ~14 min | audio rigenerato e pubblicato nel feed (2026-11-28), da ascoltare |
+| 2 | Secondo contatto | 1.716 | 10.910 | ~13 min | audio rigenerato e pubblicato nel feed (2026-11-28), da ascoltare |
+| 3 | L'avvertimento | 1.850 | 11.061 | ~13 min | audio rigenerato e pubblicato nel feed (2026-11-28), da ascoltare |
+| 4 | La ragazza con sei dita | 1.881 | 11.475 | ~14 min | audio rigenerato e pubblicato nel feed (2026-11-28), da ascoltare |
+| 5 | internal_unknown | 948 | 5.940 | ~8 min | audio rigenerato e pubblicato nel feed (2026-11-28), da ascoltare |
+| 6 | Il bluff | 1.832 | 11.255 | ~13 min | audio rigenerato e pubblicato nel feed (2026-11-28), da ascoltare |
+| 7 | La correlazione | 2.343 | 14.126 | ~16 min | audio rigenerato e pubblicato nel feed (2026-11-28), da ascoltare |
+| 8 | La fiducia di Tom | 1.651 | 9.824 | ~11 min | audio rigenerato e pubblicato nel feed (2026-11-28), da ascoltare |
+| 9 | Le 08:00:01 | 1.505 | 8.880 | ~10 min | audio rigenerato e pubblicato nel feed (2026-11-28), da ascoltare |
+| 10 | Le 23:34 di venerdì | 1.721 | 10.208 | ~12 min | audio rigenerato e pubblicato nel feed (2026-11-28), da ascoltare |
+| 11 | Il bivio | 1.738 | 10.371 | ~12 min | audio rigenerato e pubblicato nel feed (2026-11-28), da ascoltare |
+| 12 | La richiesta di meeting | 2.475 | 14.672 | ~17 min | audio rigenerato e pubblicato nel feed (2026-11-28), da ascoltare |
+| 13 | Il meeting | 3.033 | 17.910 | ~20 min | audio rigenerato e pubblicato nel feed (2026-11-28), da ascoltare |
+| 14 | Il fondatore | 1.372 | 8.190 | ~10 min | audio rigenerato e pubblicato nel feed (2026-11-28), da ascoltare |
+| 15 | Un caffè in mensa | 2.147 | 12.271 | ~14 min | audio rigenerato e pubblicato nel feed (2026-11-28), da ascoltare |
+| 16 | Mattia | 4.918 | 28.560 | ~35 min | copione rigenerato, audio da fare (fuori dal feed) |
+| 17 | La vellutata di zucca | 3.764 | 22.199 | ~27 min | copione rigenerato, audio da fare (fuori dal feed) |
+| 18 | Il foglio | 2.762 | 16.035 | ~20 min | copione rigenerato, audio da fare (fuori dal feed) |
+| 19 | Riciclaggio | 1.393 | 8.087 | ~10 min | copione rigenerato, audio da fare (fuori dal feed) |
+| 20 | Fa male | 549 | 3.245 | ~4 min | copione rigenerato, audio da fare (fuori dal feed) |
 
 ## Pronunciation
 
@@ -61,6 +61,10 @@ Con ElevenLabs i termini inglesi restano come nel libro: valgono solo le regole 
 ## Annunci di apertura e chiusura
 
 Gli annunci di chiusura non citano più il titolo del capitolo successivo (due su tredici si erano rotti per rinominazioni): solo la frase di gancio, senza spoiler. Testi in `teaser:` nel frontmatter di ogni copione; il riassunto iniziale in `recap:`.
+
+## Stato audio (2026-11-28, seconda edizione)
+
+Dopo la fusione dei capitoli (26 → 20) gli episodi 1-15 sono stati rigenerati e pubblicati come seconda edizione: GUID `ed2-episode-NN` (`podcast.guid_prefix` in `book.config.json`), URL sempre con `?v=` (versione = vecchia più uno), date di pubblicazione nuove. Il registro della prima edizione è in `podcast/episodes-ed1.json`. Gli episodi 16-20 hanno il copione allineato ma niente audio: restano fuori dal feed e dal sito finché non si generano. Gli MP3 vecchi `docs/episodes/episode-16..21.mp3` (vecchi cap. 16-21) non sono più nel feed né nel sito. La cache ElevenLabs è in git come FLAC senza perdita (`podcast/cache/elevenlabs/*.flac`): in una sessione nuova `build` ricostruisce il PCM dal FLAC senza consumare crediti.
 
 ## Stato audio (2026-10-31)
 
