@@ -119,17 +119,15 @@ Restarono così per un po', uno accanto all'altra, con uno sgabello in mezzo che
 
 Era la frase del meeting, con la voce delle mail delle otto, ma senza la trascrizione in ascolto suonava come una domanda vera.
 
-Tom si era sempre sentito l'eletto. Da ragazzo, smontando la prima radio sul tavolo della cucina, si era convinto di essere venuto al mondo per un compito che prima o poi lo avrebbe trovato. Fino a quella sera la vita gli aveva dimostrato con precisione il contrario, con dodici anni di nastro, quarantasette minuti di sanzione e un giradischi che piaceva solo agli scandinavi. Adesso il compito era arrivato, aveva una voce e gli chiedeva aiuto.
-
 «Per questo sono venuto» disse.
 
 «Allora ti chiederò un gesto forte, un atto di fede. Ti sembrerà strano, forse più di tutto quello che ti ho detto stasera, ma non te lo dico stasera. Prima voglio che tu ci dorma sopra almeno una notte e decida se seguirmi oppure no. Se domani non torni, va bene lo stesso.» Si fermò, come chi ha appena chiesto troppo e lo sa. «Se torni, ti lascerò un messaggio. Per riceverlo porta con te il simbolo di una mela, dove vuoi, purché si veda. È la chiave. Stasera avevi uno sgabello riservato e il tuo nome bastava. Domani alla Mela Morsicata non ti aspetta nessuno sgabello.»
 
 Non gli disse quale gesto. Tom, che non aveva mai chiuso un intervento senza sapere cosa ci fosse dentro l'apparecchio, si accorse che non gli importava.
 
-«Ciao, Mattia, a presto» disse il cameriere, quando Tom si tolse il visore.
+«Ciao, Mattia, a presto» disse il cameriere.
 
-La cella era la stessa, con le lampadine appese al cavo e il ronzio degli aghi. Il ragazzo della postazione accanto muoveva ancora le labbra. La tatuatrice aveva finito con l'uomo a pancia in giù e si sfilava i guanti, mentre lui si guardava la schiena in uno specchio appoggiato al muro, girando la testa più di quanto una testa dovrebbe girare. Tom si tirò su a sedere e sentì i jeans bagnati e freddi sulle cosce. Abbassò gli occhi. A un certo punto, tra il mantra prompting e il frigorifero dei cinque gradi, se l'era fatta addosso senza accorgersene, come gli apparecchi che perdono acqua da una guarnizione mentre tutti guardano il display.
+Tom si tolse il visore e le cuffie, le appoggiò alla sedia e si mise in piedi. La tatuatrice aveva finito con l'uomo a pancia in giù e si sfilava i guanti, mentre lui si guardava la schiena in uno specchio appoggiato al muro, girando la testa più di quanto una testa dovrebbe girare. Fu allora che Tom sentì i jeans bagnati e freddi sulle cosce. Abbassò gli occhi. A un certo punto, tra il mantra prompting e il frigorifero dei cinque gradi, se l'era fatta addosso senza accorgersene, come gli apparecchi che perdono acqua da una guarnizione mentre tutti guardano il display.
 
 La tatuatrice buttò i guanti in un secchio e si girò verso di lui. Guardò i jeans, poi la faccia, con la stessa attenzione.
 
@@ -141,7 +139,9 @@ Tom annuì, rosso fino alle orecchie. Guardò la fila di segni piccoli tra le sc
 
 «Visore» disse Tom. «Per adesso.»
 
-Rimise il visore sul gancio. Sopra la sedia il cartello a LED si spense lettera dopo lettera, dalla M alla A, finché la postazione non tornò di nessuno. Tom uscì dalla cella camminando un po' largo, senza voltarsi.
+Sopra la sedia il cartello a LED si spense lettera dopo lettera, dalla M alla A, finché la postazione non tornò di nessuno. La ragazza con i capelli verdi gli indicò la direzione, perché non tornasse da dove era venuto.
+
+Camminando un po' largo per quel corridoio di tufo, Tom sentiva dentro di sé un'emozione che non provava da quando aveva buttato giù la prima versione del suo giradischi intelligente. Tutto quello che Emma gli aveva detto gli sembrava inevitabile, non come una spada di Damocle che gli cadeva sulla testa ma come la resurrezione di Cristo, perché senza quell'evento la sua vita sarebbe stata inutile. Aveva aspettato quel momento più o meno da quando aveva memoria. Per gran parte della vita era stato convinto che sarebbe arrivato, finché da un numero considerevole di anni non aveva etichettato quel pensiero come un'illusione. Emma gli aveva chiesto di scegliere, ma lui aveva già scelto, non davanti a lei. Aveva scelto di tornare lì fin da bambino, da quando nelle sue fantasie era l'eletto, il prescelto.
 
 Dietro una vetrata spessa, di quelle doppie, con il bordo di gomma tutto intorno, suonava un gruppo punk, in tre, senza nessuno davanti, a parte una telecamera su un treppiede con la lucina rossa accesa. Il chitarrista aveva una giacca da cameriere con le maniche tagliate e urlava in un microfono troppo alto per lui, il bassista saltava sul posto in canottiera e cravatta, mentre il batterista, a torso nudo sotto un cappello da pescatore, picchiava sulla batteria. Nel corridoio non arrivava niente. Erano gli stessi del televisore sopra le pentole. Tom pensò che era la prima volta che vedeva un gruppo suonare dal vivo per un locale che esisteva solo in rete.
 
@@ -163,6 +163,7 @@ Sorrise, contento di quello che sentiva, poi si avviò verso la fermata dell'aut
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
+| Il risveglio e l'eletto | character / structure | integrated | Paragrafo dell'autore adattato alla voce narrante (visore e cuffie sulla sedia, la ragazza con i capelli verdi che indica la direzione per non tornare da dove era venuto, l'emozione della prima versione del giradischi, inevitabile come la resurrezione e non come la spada di Damocle, la scelta fatta da bambino, l'eletto). Restano la scoperta dei jeans bagnati e lo scambio con la tatuatrice, che servono ai cap. 17-20. Tolto il paragrafo dell'eletto al bancone, per non dire lo stesso fatto due volte (R12): Tom risponde «Per questo sono venuto» subito dopo «Puoi aiutarmi, collega?» (autore, 2026-11-29). |
 | Ventilatori mai presentati, citati tre volte | continuity (R12) | integrated | Tolti: resta il ronzio degli aghi (autore, 2026-11-29). |
 | La ragazza indica la sedia di Mattia | scene | integrated | Paragrafo dell'autore (il cenno della mano, il cartello a LED che si accende con MATTIA, il visore preso dal gancio senza chiedere spiegazioni); restano le cuffie; tolto «Calibra l'audio, sono qui» (autore). Tolti "il suo nome nuovo scritto con dei LED" e "la poltrona più comoda di qualunque sedia"; schienale e striscia di LED → cartello a LED anche nel resto del capitolo (autore, 2026-11-29). |
 | Arrivo alle postazioni: nessuno accoglieva Tom | scene | integrated | Paragrafo dell'autore: il ronzio come l'avvitatore, la ragazza con i capelli verdi (canottiera di pelle color petrolio, minigonna viola, coniglietto sulla scapola destra) che legge il foglietto e dice «Seguimi», le celle con le sedie da dentista e i cartelli a LED. Il vecchio del bazar ora dà la ricevuta a Tom invece di infilzarla sul chiodo. Toccati ortografia, punteggiatura e numeri in lettere (autore, 2026-11-29). |
