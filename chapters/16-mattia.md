@@ -31,9 +31,9 @@ Tom imboccò il corridoio, lungo il quale si susseguivano celle di circa quindic
 
 Cominciò a sentire un ronzio che gli ricordava l'avvitatore che usava al lavoro per smontare gli apparecchi, quando una ragazza con i capelli verdi, una canottiera di pelle color petrolio e una minigonna viola gli venne incontro e gli chiese chi fosse. Lui rispose «Mattia» e le diede il foglietto che aveva in mano. Lei lo aprì e gli disse: «Seguimi.» Si girò e Tom poté vedere il tatuaggio di un coniglietto sulla sua scapola destra. Passo dopo passo si susseguivano celle con quattro sedie da dentista, dove persone sdraiate a farsi tatuare si alternavano a persone con il visore. Ogni sedia aveva un cartello a LED con sopra scritto un nome.
 
-Nell'ultima cella del corridoio le postazioni erano quattro. Su una un ragazzo con il visore muoveva appena le labbra. Su un'altra, a pancia in giù, c'era un uomo con la schiena nuda e una tatuatrice che gli disegnava tra le scapole una fila lunghissima di segni piccoli, tutti uguali, che da lontano sembravano una cucitura. Sopra la terza, sullo schienale vuoto, la striscia di LED diceva MATTIA, con due t. Accanto, appeso a un gancio, c'era un visore nero con il cavo che spariva in una presa nella roccia.
+Nell'ultima cella del corridoio le postazioni erano quattro. Su una un ragazzo con il visore muoveva appena le labbra. Su un'altra, a pancia in giù, c'era un uomo con la schiena nuda e una tatuatrice che gli disegnava tra le scapole una fila lunghissima di segni piccoli, tutti uguali, che da lontano sembravano una cucitura.
 
-Tom guardò il suo nome nuovo scritto con dei LED che per una volta non lampeggiavano, poi si sdraiò. La poltrona era più comoda di qualunque sedia avesse mai avuto in Meridian. Si mise il visore, con le cuffie a cancellazione del rumore che riconobbe dal soffio che fecero accendendosi, finché il ronzio degli aghi sparì insieme ai ventilatori. Prima di vedere qualunque cosa disse a mezza voce «Calibra l'audio, sono qui», come diceva al giradischi.
+La ragazza si fermò e con un cenno della mano gli indicò una sedia libera, sopra la quale campeggiava un cartello a LED che si accese con la scritta MATTIA. Tom ringraziò e si sedette, prese il visore appoggiato a uno dei ganci della sedia e se lo mise senza chiedere spiegazioni. Le cuffie a cancellazione del rumore si accesero con un soffio, finché il ronzio degli aghi sparì insieme ai ventilatori. Prima di vedere qualunque cosa disse a mezza voce «Calibra l'audio, sono qui», come diceva al giradischi.
 
 Si ritrovò seduto al bancone, accanto a Emma.
 
@@ -137,11 +137,11 @@ La tatuatrice buttò i guanti in un secchio e si girò verso di lui. Guardò i j
 
 Tom annuì, rosso fino alle orecchie. Guardò la fila di segni piccoli tra le scapole dello sconosciuto nello specchio e pensò alla propria schiena, larga, che sabato aveva coperto un banco intero perché nessuno vedesse cosa ci scriveva sopra.
 
-«La prossima volta, Mattia» disse la tatuatrice, leggendo lo schienale. «Visore o ago?»
+«La prossima volta, Mattia» disse la tatuatrice, leggendo il cartello. «Visore o ago?»
 
 «Visore» disse Tom. «Per adesso.»
 
-Rimise il visore sul gancio. Sopra lo schienale la striscia di LED si spense lettera dopo lettera, dalla M alla A, finché la postazione non tornò di nessuno. Tom uscì dalla cella camminando un po' largo, senza voltarsi.
+Rimise il visore sul gancio. Sopra la sedia il cartello a LED si spense lettera dopo lettera, dalla M alla A, finché la postazione non tornò di nessuno. Tom uscì dalla cella camminando un po' largo, senza voltarsi.
 
 Dietro una vetrata spessa, di quelle doppie, con il bordo di gomma tutto intorno, suonava un gruppo punk, in tre, senza nessuno davanti, a parte una telecamera su un treppiede con la lucina rossa accesa. Il chitarrista aveva una giacca da cameriere con le maniche tagliate e urlava in un microfono troppo alto per lui, il bassista saltava sul posto in canottiera e cravatta, mentre il batterista, a torso nudo sotto un cappello da pescatore, picchiava sulla batteria. Nel corridoio non arrivava niente. Erano gli stessi del televisore sopra le pentole. Tom pensò che era la prima volta che vedeva un gruppo suonare dal vivo per un locale che esisteva solo in rete.
 
@@ -163,6 +163,7 @@ Sorrise, contento di quello che sentiva, poi si avviò verso la fermata dell'aut
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
+| La ragazza indica la sedia di Mattia | scene | integrated | Paragrafo dell'autore (il cenno della mano, il cartello a LED che si accende con MATTIA, il visore preso dal gancio senza chiedere spiegazioni); restano le cuffie e «Calibra l'audio, sono qui». Tolti "il suo nome nuovo scritto con dei LED" e "la poltrona più comoda di qualunque sedia"; schienale e striscia di LED → cartello a LED anche nel resto del capitolo (autore, 2026-11-29). |
 | Arrivo alle postazioni: nessuno accoglieva Tom | scene | integrated | Paragrafo dell'autore: il ronzio come l'avvitatore, la ragazza con i capelli verdi (canottiera di pelle color petrolio, minigonna viola, coniglietto sulla scapola destra) che legge il foglietto e dice «Seguimi», le celle con le sedie da dentista e i cartelli a LED. Il vecchio del bazar ora dà la ricevuta a Tom invece di infilzarla sul chiodo. Toccati ortografia, punteggiatura e numeri in lettere (autore, 2026-11-29). |
 | La cella *Dalla Mela* con la stampante sta all'uscita, non all'andata | world | integrated | Spostata sul percorso dell'USCITA, ultima cella prima della scala della lavanderia (autore, 2026-11-29). |
 | Cella *What if* troppo spiegata (MiroFish, gruppo antinucleare, mappa con le luci di Natale) | scope | integrated | Paragrafo dell'autore come prima cella del corridoio (proiettore, cartello *What if…?*, quattro sedie da dentista, la simulazione, la domanda su Chernobyl); toccati "mondo vero" per non ripetere "reale" e il congiuntivo ("non fosse mai esplosa"). Tolti MiroFish e i terroristi; all'uscita la cella non c'è più (autore, 2026-11-29). |
