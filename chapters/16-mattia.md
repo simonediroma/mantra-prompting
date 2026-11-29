@@ -131,9 +131,9 @@ Non gli disse quale gesto. Tom, che non aveva mai chiuso un intervento senza sap
 
 Tom si tolse il visore e le cuffie, le appoggiò alla sedia e si mise in piedi. La ragazza con i capelli verdi aveva finito con l'uomo a pancia in giù e si sfilava i guanti, mentre lui si guardava la schiena in uno specchio appoggiato al muro, girando la testa più di quanto una testa dovrebbe girare. Fu allora che Tom sentì i jeans bagnati e freddi sulle cosce. Abbassò gli occhi. A un certo punto, tra il mantra prompting e il frigorifero dei cinque gradi, se l'era fatta addosso senza accorgersene, come gli apparecchi che perdono acqua da una guarnizione mentre tutti guardano il display.
 
-La ragazza buttò i guanti in un secchio e si girò verso di lui. Guardò i jeans, poi la faccia, con la stessa attenzione.
+La ragazza buttò i guanti in un secchio e si girò verso di lui, fissando la chiazza di pipì sui jeans.
 
-«Prima volta?» chiese. «È normale. Quando esci puoi cambiarti.»
+«Capita spesso, la prima volta» disse. «Quando esci puoi cambiarti.»
 
 Tom annuì, rosso fino alle orecchie. Guardò la fila di segni piccoli tra le scapole dello sconosciuto nello specchio e pensò alla propria schiena, larga, che sabato aveva coperto un banco intero perché nessuno vedesse cosa ci scriveva sopra.
 
@@ -151,7 +151,7 @@ Per tornare su non riprese la scala del bagno. Seguì un cartello con una frecci
 
 La scala era di roccia, più stretta dell'altra, con in cima una porta di ferro che dava dentro una lavanderia.
 
-Non era una lavanderia a gettoni. Dietro un bancone c'era un inserviente con il grembiule, alle sue spalle scaffali di vestiti puliti, piegati e divisi per taglia, mentre dall'altra parte giravano le lavatrici senza chip, di quelle che si rompono e basta. Un cartello scritto a mano sul bancone spiegava il resto. Lasciavi i vestiti sporchi, prendevi quelli puliti che ti servivano e i tuoi li lavavano per il prossimo che fosse salito da quella scala nelle tue condizioni. L'inserviente guardò i jeans di Tom con la stessa attenzione della ragazza, poi indicò gli scaffali con il mento.
+Non era una lavanderia a gettoni. Dietro un bancone c'era un inserviente con il grembiule, alle sue spalle scaffali di vestiti puliti, piegati e divisi per taglia, mentre dall'altra parte giravano le lavatrici senza chip, di quelle che si rompono e basta. Un cartello scritto a mano sul bancone spiegava il resto. Lasciavi i vestiti sporchi, prendevi quelli puliti che ti servivano e i tuoi li lavavano per il prossimo che fosse salito da quella scala nelle tue condizioni. L'inserviente fissò la chiazza sui jeans di Tom come aveva fatto la ragazza, poi indicò gli scaffali con il mento.
 
 Tom prese un paio di mutande bianche e un paio di jeans neri, gli unici della sua lunghezza, poi si cambiò dietro una tenda. Lasciò i suoi all'inserviente, che li mise in un sacco con un numero e li buttò nel cesto senza guardarli.
 
