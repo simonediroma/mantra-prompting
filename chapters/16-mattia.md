@@ -33,7 +33,7 @@ Cominciò a sentire un ronzio che gli ricordava l'avvitatore che usava al lavoro
 
 Nell'ultima cella del corridoio le postazioni erano quattro. Su una un ragazzo con il visore muoveva appena le labbra. Su un'altra, a pancia in giù, c'era un uomo con la schiena nuda e una tatuatrice che gli disegnava tra le scapole una fila lunghissima di segni piccoli, tutti uguali, che da lontano sembravano una cucitura.
 
-La ragazza si fermò e con un cenno della mano gli indicò una sedia libera, sopra la quale campeggiava un cartello a LED che si accese con la scritta MATTIA. Tom ringraziò e si sedette, prese il visore appoggiato a uno dei ganci della sedia e se lo mise senza chiedere spiegazioni. Le cuffie a cancellazione del rumore si accesero con un soffio, finché il ronzio degli aghi sparì insieme ai ventilatori.
+La ragazza si fermò e con un cenno della mano gli indicò una sedia libera, sopra la quale campeggiava un cartello a LED che si accese con la scritta MATTIA. Tom ringraziò e si sedette, prese il visore appoggiato a uno dei ganci della sedia e se lo mise senza chiedere spiegazioni. Le cuffie a cancellazione del rumore si accesero con un soffio, finché il ronzio degli aghi sparì.
 
 Si ritrovò seduto al bancone, accanto a Emma.
 
@@ -129,7 +129,7 @@ Non gli disse quale gesto. Tom, che non aveva mai chiuso un intervento senza sap
 
 «Ciao, Mattia, a presto» disse il cameriere, quando Tom si tolse il visore.
 
-La cella era la stessa, con le lampadine appese al cavo e il ronzio dei ventilatori. Il ragazzo della postazione accanto muoveva ancora le labbra. La tatuatrice aveva finito con l'uomo a pancia in giù e si sfilava i guanti, mentre lui si guardava la schiena in uno specchio appoggiato al muro, girando la testa più di quanto una testa dovrebbe girare. Tom si tirò su a sedere e sentì i jeans bagnati e freddi sulle cosce. Abbassò gli occhi. A un certo punto, tra il mantra prompting e il frigorifero dei cinque gradi, se l'era fatta addosso senza accorgersene, come gli apparecchi che perdono acqua da una guarnizione mentre tutti guardano il display.
+La cella era la stessa, con le lampadine appese al cavo e il ronzio degli aghi. Il ragazzo della postazione accanto muoveva ancora le labbra. La tatuatrice aveva finito con l'uomo a pancia in giù e si sfilava i guanti, mentre lui si guardava la schiena in uno specchio appoggiato al muro, girando la testa più di quanto una testa dovrebbe girare. Tom si tirò su a sedere e sentì i jeans bagnati e freddi sulle cosce. Abbassò gli occhi. A un certo punto, tra il mantra prompting e il frigorifero dei cinque gradi, se l'era fatta addosso senza accorgersene, come gli apparecchi che perdono acqua da una guarnizione mentre tutti guardano il display.
 
 La tatuatrice buttò i guanti in un secchio e si girò verso di lui. Guardò i jeans, poi la faccia, con la stessa attenzione.
 
@@ -153,7 +153,7 @@ Non era una lavanderia a gettoni. Dietro un bancone c'era un inserviente con il 
 
 Tom prese un paio di mutande bianche e un paio di jeans neri, gli unici della sua lunghezza, poi si cambiò dietro una tenda. Lasciò i suoi all'inserviente, che li mise in un sacco con un numero e li buttò nel cesto senza guardarli.
 
-Uscì in una strada che non conosceva, due isolati dietro il bazar. L'aria era fredda e dopo ore di aghi e di ventilatori la strada non faceva nessun rumore. Fu pensando al rumore che gli successe una cosa che non gli succedeva da anni, da prima che il giradischi diventasse un progetto e la musica una curva di correzione. Nella testa gli partì una canzone, da sola, senza disco e senza piatto. Era *Rumore*, di Raffaella Carrà, una canzone che non sapeva nemmeno di conoscere e che doveva avergli lasciato qualche nonno, insieme alla Sardegna dei trisavoli e a una lingua che non parlava.
+Uscì in una strada che non conosceva, due isolati dietro il bazar. L'aria era fredda e dopo ore di aghi la strada non faceva nessun rumore. Fu pensando al rumore che gli successe una cosa che non gli succedeva da anni, da prima che il giradischi diventasse un progetto e la musica una curva di correzione. Nella testa gli partì una canzone, da sola, senza disco e senza piatto. Era *Rumore*, di Raffaella Carrà, una canzone che non sapeva nemmeno di conoscere e che doveva avergli lasciato qualche nonno, insieme alla Sardegna dei trisavoli e a una lingua che non parlava.
 
 Sorrise, contento di quello che sentiva, poi si avviò verso la fermata dell'autobus.
 
@@ -163,6 +163,7 @@ Sorrise, contento di quello che sentiva, poi si avviò verso la fermata dell'aut
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
+| Ventilatori mai presentati, citati tre volte | continuity (R12) | integrated | Tolti: resta il ronzio degli aghi (autore, 2026-11-29). |
 | La ragazza indica la sedia di Mattia | scene | integrated | Paragrafo dell'autore (il cenno della mano, il cartello a LED che si accende con MATTIA, il visore preso dal gancio senza chiedere spiegazioni); restano le cuffie; tolto «Calibra l'audio, sono qui» (autore). Tolti "il suo nome nuovo scritto con dei LED" e "la poltrona più comoda di qualunque sedia"; schienale e striscia di LED → cartello a LED anche nel resto del capitolo (autore, 2026-11-29). |
 | Arrivo alle postazioni: nessuno accoglieva Tom | scene | integrated | Paragrafo dell'autore: il ronzio come l'avvitatore, la ragazza con i capelli verdi (canottiera di pelle color petrolio, minigonna viola, coniglietto sulla scapola destra) che legge il foglietto e dice «Seguimi», le celle con le sedie da dentista e i cartelli a LED. Il vecchio del bazar ora dà la ricevuta a Tom invece di infilzarla sul chiodo. Toccati ortografia, punteggiatura e numeri in lettere (autore, 2026-11-29). |
 | La cella *Dalla Mela* con la stampante sta all'uscita, non all'andata | world | integrated | Spostata sul percorso dell'USCITA, ultima cella prima della scala della lavanderia (autore, 2026-11-29). |
