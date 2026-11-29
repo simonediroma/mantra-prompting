@@ -309,7 +309,7 @@ Vedi i profili completi in `characters/`: `emma.md`, `tom.md`, `pete.md`, `il-fo
 
 ### Capitolo 15 — Un caffè in mensa
 **POV**: Pete → Tom → Pete → Tom → Pete → Tom → Pete
-**Obiettivo di scena**: Pete e Walter (il supervisore delle polpette) nel quarto d'ora dei supervisori; Tom in mensa per la prima volta, solo un caffè lungo, aspetta Emma che non viene. La berlina di Pete alla fermata; Pete sotto casa di Tom (anagrafica). Tom legge sul forum il messaggio di E. (Tango, lato A; la Mela Morsicata; il bazar in via dei Tigli dodici; un nome non proprio; «scusate se oggi a pranzo non sono passata»). Uscendo fa il conto: fuori da Meridian Pete è innocuo fino a prova contraria. Pete lo segue fino al Ganesh Bazar e aspetta: Tom non esce.
+**Obiettivo di scena**: Pete e Walter (il supervisore delle polpette) nel quarto d'ora dei supervisori; Tom in mensa per la prima volta, solo un caffè lungo, aspetta Emma che non viene. La berlina di Pete alla fermata; Pete sotto casa di Tom (anagrafica). Tom legge sul forum il messaggio di E. (Tango, lato A; la Mela Morsicata; il bazar in Car Street tredici; un nome non proprio; «scusate se oggi a pranzo non sono passata»). Uscendo fa il conto: fuori da Meridian Pete è innocuo fino a prova contraria. Pete lo segue fino al Ganesh Bazar e aspetta: Tom non esce.
 **Stato**: `complete` (v1.2)
 **File**: `chapters/21-un-caffe-in-mensa.md`
 

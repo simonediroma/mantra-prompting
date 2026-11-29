@@ -73,7 +73,7 @@ Tirò fuori il telefono di lavoro, lo schermo al minimo, coperto con la mano com
 >
 > Tredici giorni fa il dipendente ha scritto per la prima volta all'indirizzo elab@meridian.com, laboratorio Elab, con cui non aveva mai avuto contatti e che non rientra nelle sue mansioni. Da allora intrattiene uno scambio continuativo con una dipendente di Elab mai vista in azienda, culminato in un meeting di nove minuti con trascrizione formalmente regolare durante il quale il dipendente ha armeggiato con supporti cartacei e un pennarello, coprendoli con il corpo alla vista della sorveglianza.
 >
-> In data odierna, fuori dall'orario di lavoro, il dipendente è entrato nell'esercizio commerciale Ganesh Bazar, al numero dodici di via dei Tigli, angolo viale, alle ore 18:07, senza uscirne dall'ingresso principale. È rientrato al proprio domicilio alle 22:47 con un abbigliamento diverso da quello con cui era uscito. Si ritiene necessario un intervento ispettivo.
+> In data odierna, fuori dall'orario di lavoro, il dipendente è entrato nell'esercizio commerciale Ganesh Bazar, al numero tredici di Car Street, angolo viale, alle ore 18:07, senza uscirne dall'ingresso principale. È rientrato al proprio domicilio alle 22:47 con un abbigliamento diverso da quello con cui era uscito. Si ritiene necessario un intervento ispettivo.
 >
 > Pete, Supervisore, Divisione Assistenza Tecnica
 
@@ -132,6 +132,12 @@ Maurice rise. «Le tue regole.»
 Chiuse la chiamata e rimase un momento a guardare la segnalazione di Pete, aperta sullo schermo, con l'avviso fuori orario in fondo. La archiviò senza inoltrarla a nessun ispettore. Il supervisore della Divisione Assistenza Tecnica, quella notte, aveva fatto un ottimo lavoro, ma il capo supremo aveva deciso che non doveva saperlo mai.
 
 ## Demolition Log
+
+### Indirizzo del bazar — 2026-11-29
+
+| Issue | Category | Status | Resolution |
+|---|---|---|---|
+| Indirizzo del bazar: via dei Tigli dodici, inventato senza motivo | world / gioco | integrated | → Car Street tredici, come il Ganesh Bazar vero di Mangalore (Car Street, civico 13/2/113): chi cerca il nome trova la città del libro senza che il libro la dica (autore, 2026-11-29). |
 
 ### Cycle 1 — 2026-11-23
 

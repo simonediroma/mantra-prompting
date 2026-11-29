@@ -71,9 +71,9 @@ Tom si era fermato un attimo sul portone a guardare la strada, perché la berlin
 
 Intanto ripassava il messaggio a memoria, come ripassava i numeri di serie degli apparecchi che lo avevano colpito.
 
-*Ciao a tutti. Ho ereditato il giradischi di mia nonna, insieme all'impianto hi-fi che mio nonno aveva comprato negli anni Novanta e montato nel loro salotto. Non l'ho ancora provato per bene: finora ci ho ascoltato solo Tango dei Matia Bazar, il disco preferito del nonno. Se qualcuno ha un consiglio da darmi, qui o di persona, stasera sono alla Mela Morsicata. C'è un bazar che resta aperto fino a tardi, in via dei Tigli dodici, all'angolo con il viale. Al banco basta dire che si ha un appuntamento alla Mela Morsicata e lasciare un nome. Non il proprio, lì nessuno usa il proprio. Scusate se oggi a pranzo non sono passata. E.*
+*Ciao a tutti. Ho ereditato il giradischi di mia nonna, insieme all'impianto hi-fi che mio nonno aveva comprato negli anni Novanta e montato nel loro salotto. Non l'ho ancora provato per bene: finora ci ho ascoltato solo Tango dei Matia Bazar, il disco preferito del nonno. Se qualcuno ha un consiglio da darmi, qui o di persona, stasera sono alla Mela Morsicata. C'è un bazar che resta aperto fino a tardi, in Car Street tredici, all'angolo con il viale. Al banco basta dire che si ha un appuntamento alla Mela Morsicata e lasciare un nome. Non il proprio, lì nessuno usa il proprio. Scusate se oggi a pranzo non sono passata. E.*
 
-Per chiunque altro sul forum era il messaggio di una principiante che aveva ereditato un impianto più grande di lei. Per lui *Tango* era l'ultimo disco che aveva messo sul piatto, la sera in cui aveva cominciato a cercare il video della ragazza, mentre via dei Tigli era a tre isolati dal suo portone. Che Emma sapesse dove abitava non lo spaventò quanto avrebbe dovuto, perché quel "scusate se oggi a pranzo non sono passata" lo occupava molto di più. Non era venuta, ma gli aveva scritto dove nessuno di Meridian guardava, in un posto che era suo, con le parole che usava lui.
+Per chiunque altro sul forum era il messaggio di una principiante che aveva ereditato un impianto più grande di lei. Per lui *Tango* era l'ultimo disco che aveva messo sul piatto, la sera in cui aveva cominciato a cercare il video della ragazza, mentre Car Street era a tre isolati dal suo portone. Che Emma sapesse dove abitava non lo spaventò quanto avrebbe dovuto, perché quel "scusate se oggi a pranzo non sono passata" lo occupava molto di più. Non era venuta, ma gli aveva scritto dove nessuno di Meridian guardava, in un posto che era suo, con le parole che usava lui.
 
 All'angolo c'era il bazar. Tom ci era passato davanti centinaia di volte senza entrarci, perché era un alimentari indiano e lui di sera non cucinava. L'insegna era gialla, con un elefante dipinto a mano e una scritta in lettere rosse, GANESH BAZAR, che di notte si accendeva a metà, con la seconda parola sola. In vetrina c'erano sacchi di riso, piramidi di barattoli di ceci e un cartello scritto a pennarello che diceva *aperto fino a tardi*, senza specificare fino a quanto. Tom spinse la porta e un campanello suonò sopra la sua testa.
 
@@ -89,11 +89,17 @@ Pete tornò dietro il furgone e restò lì. Per Pete un dipendente che entrava d
 
 ## Demolition Log
 
+### Indirizzo del bazar — 2026-11-29
+
+| Issue | Category | Status | Resolution |
+|---|---|---|---|
+| Indirizzo del bazar: via dei Tigli dodici, inventato senza motivo | world / gioco | integrated | → Car Street tredici, come il Ganesh Bazar vero di Mangalore (Car Street, civico 13/2/113): chi cerca il nome trova la città del libro senza che il libro la dica (autore, 2026-11-29). |
+
 ### Messaggio del forum — 2026-11-28 (v1.4)
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
-| Il messaggio di Emma sul forum (giradischi da tarare con un disco solo, la stanza piccola, chi ascolta a destra del banco) la faceva sembrare stupida più che principiante | character / voice | integrated (v1.4) | Nuovo testo dell'autore, ripulito perché Emma scrive bene anche quando ha l'ansia: giradischi ereditato dalla nonna, impianto high fidelity comprato dal nonno negli anni Novanta, per ora solo *Tango* dei Matia Bazar, dritte qui o dal vivo; indicazioni per il bazar invariate. Il paragrafo dopo, in cui Tom decifra il messaggio, perde la stanza piccola e la destra del banco: per gli altri è il messaggio di una principiante, per lui *Tango* e via dei Tigli. Coerente con il cap. 16 (Emma: Tango tra i dischi preferiti di Tom, l'input per «Mattia»). |
+| Il messaggio di Emma sul forum (giradischi da tarare con un disco solo, la stanza piccola, chi ascolta a destra del banco) la faceva sembrare stupida più che principiante | character / voice | integrated (v1.4) | Nuovo testo dell'autore, ripulito perché Emma scrive bene anche quando ha l'ansia: giradischi ereditato dalla nonna, impianto high fidelity comprato dal nonno negli anni Novanta, per ora solo *Tango* dei Matia Bazar, dritte qui o dal vivo; indicazioni per il bazar invariate. Il paragrafo dopo, in cui Tom decifra il messaggio, perde la stanza piccola e la destra del banco: per gli altri è il messaggio di una principiante, per lui *Tango* e l'indirizzo. Coerente con il cap. 16 (Emma: Tango tra i dischi preferiti di Tom, l'input per «Mattia»). |
 
 ### Cycle 1 — 2026-11-23
 

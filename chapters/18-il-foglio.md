@@ -77,7 +77,7 @@ Scrisse la seconda mail in piedi, contro il furgone, più in fretta della prima.
 >
 > Faccio seguito alla segnalazione di questa notte, ore 00:41, a cui non ho ricevuto riscontro.
 >
-> In data odierna il dipendente si è assentato dal lavoro per malattia, per la prima volta in dodici anni. Alle ore 7:30, in piena fascia di reperibilità, è uscito dal proprio domicilio simulando di recarsi al lavoro e si ritiene sia entrato di nuovo nell'esercizio commerciale Ganesh Bazar, al numero dodici di via dei Tigli, dove si trova tuttora. Il comportamento conferma il quadro già segnalato. Si ritiene necessario un intervento ispettivo immediato.
+> In data odierna il dipendente si è assentato dal lavoro per malattia, per la prima volta in dodici anni. Alle ore 7:30, in piena fascia di reperibilità, è uscito dal proprio domicilio simulando di recarsi al lavoro e si ritiene sia entrato di nuovo nell'esercizio commerciale Ganesh Bazar, al numero tredici di Car Street, dove si trova tuttora. Il comportamento conferma il quadro già segnalato. Si ritiene necessario un intervento ispettivo immediato.
 >
 > Pete, Supervisore, Divisione Assistenza Tecnica
 
@@ -126,6 +126,12 @@ Due agenti in borghese arrivarono davanti alla lavanderia poco dopo le sei, in u
 Qualche isolato più in là, sul gradino di una ferramenta, un uomo enorme con un cappellino al contrario apriva la seconda busta di onion rings, gusto rosmarino, con gli occhi fissi su un portone dove nessuno sarebbe tornato.
 
 ## Demolition Log
+
+### Indirizzo del bazar — 2026-11-29
+
+| Issue | Category | Status | Resolution |
+|---|---|---|---|
+| Indirizzo del bazar: via dei Tigli dodici, inventato senza motivo | world / gioco | integrated | → Car Street tredici, come il Ganesh Bazar vero di Mangalore (Car Street, civico 13/2/113): chi cerca il nome trova la città del libro senza che il libro la dica (autore, 2026-11-29). |
 
 ### Cycle 1 — 2026-11-23
 
