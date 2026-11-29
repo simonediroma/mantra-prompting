@@ -153,7 +153,7 @@ Non era una lavanderia a gettoni. Dietro un bancone c'era un inserviente con il 
 
 Tom prese un paio di mutande bianche e un paio di jeans neri, gli unici della sua lunghezza, poi si cambiò dietro una tenda. Lasciò i suoi all'inserviente, che li mise in un sacco con un numero e li buttò nel cesto senza guardarli.
 
-Uscì in una strada che non conosceva, due isolati dietro il bazar. L'aria era fredda e dopo ore di aghi la strada non faceva nessun rumore. Fu pensando al rumore che gli successe una cosa che non gli succedeva da anni, da prima che il giradischi diventasse un progetto e la musica una curva di correzione. Nella testa gli partì una canzone, da sola, senza disco e senza piatto. Era *Rumore*, di Raffaella Carrà, una canzone che non sapeva nemmeno di conoscere e che doveva avergli lasciato qualche nonno, insieme alla Sardegna dei trisavoli e a una lingua che non parlava.
+Uscì in una strada che non conosceva, due isolati dietro il bazar. L'aria era fredda e dopo ore di aghi la strada non faceva nessun rumore. Fu pensando al rumore che gli successe una cosa che non gli succedeva da anni, da quando aveva smesso di ascoltare musica e il giradischi aveva cominciato a prendere polvere. Nella testa gli partì una canzone, da sola, senza disco e senza piatto. Era *Rumore*, di Raffaella Carrà, una canzone che non sapeva nemmeno di conoscere e che doveva avergli lasciato qualche nonno, insieme alla Sardegna dei trisavoli e a una lingua che non parlava.
 
 Sorrise, contento di quello che sentiva, poi si avviò verso la fermata dell'autobus.
 
@@ -163,6 +163,7 @@ Sorrise, contento di quello che sentiva, poi si avviò verso la fermata dell'aut
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
+| *Rumore*: da quando Tom non sente musica | continuity | integrated | Non da prima del progetto del giradischi ma da quando ha smesso di ascoltare e il giradischi ha preso polvere (cap. 4) (autore, 2026-11-29). |
 | Il risveglio e l'eletto | character / structure | integrated | Paragrafo dell'autore adattato alla voce narrante (visore e cuffie sulla sedia, la ragazza con i capelli verdi che indica la direzione per non tornare da dove era venuto, l'emozione della prima versione del giradischi, inevitabile come la resurrezione e non come la spada di Damocle, la scelta fatta da bambino, l'eletto). Restano la scoperta dei jeans bagnati e lo scambio con la tatuatrice, che servono ai cap. 17-20. Tolto il paragrafo dell'eletto al bancone, per non dire lo stesso fatto due volte (R12): Tom risponde «Per questo sono venuto» subito dopo «Puoi aiutarmi, collega?» (autore, 2026-11-29). |
 | Ventilatori mai presentati, citati tre volte | continuity (R12) | integrated | Tolti: resta il ronzio degli aghi (autore, 2026-11-29). |
 | La ragazza indica la sedia di Mattia | scene | integrated | Paragrafo dell'autore (il cenno della mano, il cartello a LED che si accende con MATTIA, il visore preso dal gancio senza chiedere spiegazioni); restano le cuffie; tolto «Calibra l'audio, sono qui» (autore). Tolti "il suo nome nuovo scritto con dei LED" e "la poltrona più comoda di qualunque sedia"; schienale e striscia di LED → cartello a LED anche nel resto del capitolo (autore, 2026-11-29). |
