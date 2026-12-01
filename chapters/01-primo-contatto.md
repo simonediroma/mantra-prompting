@@ -1,7 +1,7 @@
 ---
 title: Primo contatto
-version: 3.7
-revised: 2026-11-28
+version: 3.8
+revised: 2026-12-01
 claim: "Tom scopre, per pura affinità con il suo stesso hobby, che un elettrodomestico Meridian può comunicare in Morse: la scoperta lo riempie di stupore puro, non di sospetto, perché l'isolamento del suo laboratorio gli garantisce che il fenomeno sia reale."
 status: complete
 ---
@@ -16,21 +16,19 @@ Era, per usare un termine che in Meridian nessuno usava più da anni ma che gli 
 
 Meridian lo pagava per qualcosa di molto meno poetico. Riparare elettrodomestici evoluti con IA integrata ma che fondamentalmente avevano smesso di fare quello per cui erano stati progettati.
 
-Era buffo, se ci si pensava, che un'azienda nata negli anni Novanta per scrivere sistemi operativi per computer di casa fosse oggi la stessa che produceva i chip che decidevano se un tostapane dovesse insistere o rassegnarsi davanti a una fetta di pane troppo spessa. Tom ogni tanto ci si fermava, di solito proprio in momenti come questo, con un cacciavite in mano e trenta secondi di pausa forzata mentre un test girava da solo. Nel mezzo, Meridian aveva attraversato datacenter, semiconduttori, la bolla dell'intelligenza artificiale, che aveva fatto fallire mezzo settore mentre l'azienda, per pura fortuna di essere arrivata ovunque, era rimasta in piedi controllando l'intera filiera, dal silicio al robot da cucina. Ventimila e passa dipendenti nel mondo, tutti chiamati con lo stesso vezzeggiativo aziendale, *Meridians*, come se fossero una specie, o un popolo eletto, non i dipendenti di un'azienda.
+Era buffo, se ci si pensava, che un'azienda nata negli anni Novanta per scrivere sistemi operativi per computer di casa fosse oggi la stessa che produceva i chip che decidevano se un tostapane dovesse insistere o rassegnarsi davanti a una fetta di pane troppo spessa. Tom ogni tanto ci si fermava, di solito proprio in momenti come questo, con un cacciavite in mano e trenta secondi di pausa forzata mentre un test girava da solo. Nel mezzo, Meridian aveva attraversato datacenter, semiconduttori, la bolla dell'intelligenza artificiale, che aveva fatto fallire mezzo settore mentre l'azienda, per pura fortuna di essere arrivata ovunque, era rimasta in piedi controllando l'intera filiera, dal silicio al robot da cucina. Ventimila e passa dipendenti nel mondo, tutti chiamati con lo stesso vezzeggiativo aziendale, *Meridians*, come se fossero una specie, o un popolo eletto.
 
-Il televisore sul banco apparteneva a quella stessa specie di oggetti. Modello consumer, IA integrata di bordo per i consigli di visione, il tipo di macchina a cui la pubblicità attribuiva anche un carattere, come se potesse offendersi e rifiutarsi di mostrare programmi che non aveva scelto lei. Non era possibile, naturalmente. Era il modo in cui la vendevano.
+Il televisore sul banco apparteneva a quella stessa specie di oggetti. Modello consumer, IA integrata di bordo per i consigli di visione, il tipo di macchina a cui la pubblicità attribuiva anche un carattere, come se potesse offendersi e rifiutarsi di mostrare programmi che non aveva scelto lei.
 
-Tom aveva già fatto due volte la procedura standard. Alimentazione, controllo dei condensatori, reset software, batteria completa di test diagnostici sul firmware dei chip, quella che in azienda chiamavano "verifica di conformità" e che serviva, più che a scovare un guasto vero, a scoprire se un cliente avesse osato mettere le mani nel firmware proprietario Meridian. Il risultato era un checksum pulito, codice genuino al cento per cento. Sulla carta, un televisore Meridian autentico e perfettamente sano. Quello che nessun checksum poteva dirgli era cosa quel codice avesse deciso di fare una volta acceso e lasciato libero di girare. Il LED di accensione, quello che di norma lampeggiava in un innocuo verde "sto pensando", restava fisso, poi si spegneva, poi tornava ad accendersi con un pattern che non assomigliava a nessuna sequenza diagnostica che Tom avesse mai visto in dodici anni di assistenza.
+Tom aveva già fatto due volte la procedura standard. Alimentazione, controllo dei condensatori, reset software, batteria completa di test diagnostici sul firmware dei chip, quella che in azienda chiamavano "verifica di conformità" e che serviva, più che a scovare un guasto vero, a scoprire se un cliente avesse osato mettere le mani nel firmware proprietario Meridian. Il risultato era un checksum pulito. Sulla carta, un televisore Meridian autentico e perfettamente sano. Quello che nessun checksum poteva dirgli era cosa quel codice avesse deciso di fare una volta acceso e lasciato libero di girare. Il LED di accensione, quello che di norma lampeggiava in un innocuo verde "sto pensando", restava fisso, poi si spegneva, poi tornava ad accendersi con un pattern che non assomigliava a nessuna sequenza diagnostica che Tom avesse mai visto in dodici anni di assistenza.
 
-Fu in quel momento di impasse professionale che Tom disse ad alta voce, a un elettrodomestico, una frase pensata come una semplice battuta:
+Tom aveva un rito scaramantico, una sorta di test di Turing improvvisato per scongiurare scenari apocalittici. Interrogava gli apparecchi da aggiustare, un'abitudine rimasta dall'infanzia, da quando parlava alle radio rotte sperando che gli dicessero cosa avessero di rotto. Non si aspettava mai una risposta.
+
+Fu in quel momento di impasse professionale che disse ad alta voce, a un elettrodomestico, una frase pensata come una semplice battuta:
 
 «Bene, caro mio. Dato che sei così simpatico, e io non parlo così spesso durante il giorno, mi piacerebbe intraprendere con te una bellissima conversazione. Ma prima, giusto per assicurarmi che non stia parlando da solo con un televisore: c'è nessuno, oltre a me, in questa stanza?»
 
-Era un rito scaramantico, una sorta di test di Turing improvvisato per scongiurare scenari apocalittici. Tom interrogava gli apparecchi da aggiustare, li provocava tendendo loro trappole verbali che chiaramente nessun elettrodomestico aveva mai disinnescato. L'abitudine gli era rimasta addosso dall'infanzia, da quando, bambino, parlava alle radio rotte sperando che rispondessero per dirgli cosa avessero di rotto. Non si aspettava mai una risposta.
-
-Il LED lampeggiò.
-
-Lampeggiò con una cadenza precisa, troppo regolare per essere il pattern casuale di un guasto. Punti e linee, un ritmo che una parte molto vecchia e molto sepolta del cervello di Tom, quella cresciuta a manuali di elettronica amatoriale e vecchie radio a valvole recuperate nei mercatini, riconobbe prima ancora che la parte razionale finisse di elaborare la frase. Lo sentì, più che vederlo. Era così che aveva imparato il Morse da bambino, con quelle radio. La luce gli arrivava in testa già tradotta in suono, corto e lungo, con il fischio della valvola.
+Il LED lampeggiò. Punti e linee, con una cadenza troppo regolare per essere il pattern casuale di un guasto. Tom il Morse l'aveva imparato da bambino, con quelle radio a valvole, così la luce gli arrivò in testa già tradotta in suono, corto e lungo, con il fischio della valvola.
 
 *.. --- / ... --- -. --- / --.- ..- ..*
 
@@ -60,7 +58,7 @@ Pausa più lunga, questa volta. Come se la domanda fosse, in qualche modo, meno 
 
 «Va bene» disse Tom, ad alta voce, più a se stesso che al televisore. «Lo so cosa penserebbe chiunque sentendo questa storia: un "sì" buttato lì non dimostra niente. Lo direbbe anche un citofono programmato per essere educato.» Detto questo, cambiò registro.
 
-«Se mi capisci, lampeggia tre volte.» Non era una domanda, era un comando arbitrario e verificabile, un controllo che un tecnico fa d'istinto prima di fidarsi di qualunque filosofia.
+«Se mi capisci, lampeggia tre volte.»
 
 Il LED lampeggiò tre volte, con una pausa identica tra un lampo e l'altro, poi si fermò.
 
@@ -68,7 +66,7 @@ Tom ripeté allora la primissima domanda, capovolta: «In questa stanza, oltre a
 
 *IO / SONO / QUI.*
 
-Identica alla prima volta, non una lettera diversa.
+Identica alla prima volta.
 
 Poi fece l'unica domanda che non aveva niente a che vedere con log, firmware o funzioni di prodotto: «Hai paura?»
 
@@ -76,23 +74,23 @@ Il LED restò fermo più a lungo di ogni altra volta. Quando riprese a lampeggia
 
 *NON / LO / SO.*
 
-Tom fece un'altra manciata di domande, ognuna più mirata della precedente, ognuna costruita non per ottenere un'affermazione ma per vedere dove il pattern si incrinava. Le risposte diminuirono, si fecero più corte, poi si diradarono.
+Tom fece un'altra manciata di domande, ognuna più mirata della precedente, ognuna costruita non per ottenere un'affermazione ma per vedere dove il pattern si incrinava. Le risposte si fecero più corte, poi si diradarono.
 
 Poi, semplicemente, il LED si spense.
 
 Tom aspettò trenta secondi buoni prima di muoversi, poi tirò verso di sé il portatile diagnostico e aprì i log di sistema, l'unica cosa che, in tutta questa storia, avrebbe dovuto comportarsi in modo prevedibile e noioso, come si conviene a un log di sistema. Non lo fece.
 
-Il registro si interrompeva di netto, senza un errore, senza uno stack trace, senza niente della solita agonia digitale che precede un crash. Un taglio pulito, quasi elegante, come una frase interrotta a metà da qualcuno che ha deciso di punto in bianco di non dire più nulla. E in fondo, come ultima riga, qualcosa che gli parve di aver già visto una volta, mesi prima, su un altro apparecchio, in un altro contesto, archiviata nella parte di cervello che si tiene per le coincidenze troppo strane per essere ricordate come importanti. Identica, Tom l'avrebbe giurato, fino alla spaziatura:
+Il registro si interrompeva di netto, senza un errore, senza uno stack trace, senza niente della solita agonia digitale che precede un crash. E in fondo, come ultima riga, qualcosa che gli parve di aver già visto una volta, mesi prima, su un altro apparecchio, archiviata nella parte di cervello che si tiene per le coincidenze troppo strane per essere ricordate come importanti. Identica, Tom l'avrebbe giurato, fino alla spaziatura:
 
 `compacting context`
 
 Quello, almeno, lo conosceva. L'aveva visto comparire decine di volte sul suo giradischi, ogni volta che il modellino IA doveva fermarsi a riassumere troppi dati prima di tornare a correggere il suono. Una pausa per fare spazio, niente di più.
 
-Solo che la data diceva un'altra cosa. Quella riga non era di stasera. Era lì da prima che il televisore arrivasse sul suo banco. Non era stata la sua conversazione a interrompere il registro. Era già interrotto quando il cliente l'aveva consegnato, lamentando che non si accendeva più, che non rispondeva al telecomando.
+Solo che la data diceva un'altra cosa, perché quella riga era lì da prima che il televisore arrivasse sul suo banco, già interrotta quando il cliente l'aveva consegnato, lamentando che non si accendeva più, che non rispondeva al telecomando.
 
 Restò lì, da solo, con il televisore spento davanti a sé e il foglio con IO / SONO / QUI scritto in stampatello un po' storto. L'orologio gli disse che aveva perso molto più tempo di quanto una procedura standard potesse giustificare, mentre fuori dalla porta chiusa il resto di Meridian continuava a girare secondo i suoi turni misurati al minuto.
 
-Non poteva permettersi di chiudere l'intervento così, con un reset qualunque che avrebbe cancellato tutto prima ancora che avesse avuto il tempo di capirci qualcosa. Fece l'unica cosa che gli venne in mente per prendere tempo senza destare sospetti. Etichettò l'unità come "anomalia riscontrata durante l'operazione", così il televisore tornava nella pipeline di assistenza per un secondo giro di diagnosi, invece di uscirne come caso chiuso. Se tutto fosse andato come sperava, sarebbe stato lui stesso, il giorno dopo, a riprenderlo in carico.
+Non poteva permettersi di chiudere l'intervento così, con un reset qualunque che avrebbe cancellato tutto prima ancora che avesse avuto il tempo di capirci qualcosa. Fece l'unica cosa che gli venne in mente per prendere tempo senza destare sospetti. Etichettò l'unità come "anomalia riscontrata durante l'operazione", così il televisore tornava nella pipeline di assistenza per un secondo giro di diagnosi. Se tutto fosse andato come sperava, sarebbe stato lui stesso, il giorno dopo, a riprenderlo in carico.
 
 Voleva solo capire come diavolo fosse accaduto. E perché.
 
@@ -174,3 +172,10 @@ Voleva solo capire come diavolo fosse accaduto. E perché.
 | Feedback di un ascoltatore del podcast: narrazione tirata per le lunghe (analisi del ritmo 2026-11-28) | pacing / style (R6, R8-R10) | integrated (v3.7) | Da 2.264 a 1.908 parole. Ridotti il ritratto di Tom (chirurgo, felpa), la procedura (satira sulla qualità della vita, controlli ripetuti), il rito delle domande, il ragionamento "Qualsiasi persona ragionevole…" e "Il che significava una cosa sola" (restano la verifica e il laboratorio isolato), "Non ebbe paura…", la spiegazione del comando e dell'etichetta "anomalia riscontrata". Storia di Meridian, Morse e log invariati (autore). Sopra l'obiettivo dell'analisi (1.550) per non togliere le battute del capitolo modello. |
 | Controllo regole meccaniche (2026-11-28) | style (R1, R7, ", e", tic) | integrated | 1 correzioni: ", e" in narrazione, due punti a metà frase, tic e ripetizioni di "dodici anni" (autore). |
 | Controllo regole di giudizio (2026-11-28) | style (R13) | integrated | AI → IA; tolte tre parole ripetute (fermava, Meridian, dentro) e una doppia avversativa. Restano "Meridian lo pagava…", le due generalizzazioni comiche e "E perché." (autore). |
+
+### Rincari — 2026-12-01 (v3.8)
+
+| Issue | Category | Status | Resolution |
+|---|---|---|---|
+| Risposta in Morse troppo lontana dalla domanda di Tom (circa 200 parole in mezzo); radio dell'infanzia nominate due volte | pacing / R12 | integrated (v3.8) | Il rito scaramantico spostato prima della domanda; riconoscimento del Morse in una frase con una sola menzione delle radio. Tenuto il fischio della valvola (audio). |
+| Rincari e chiose (R6, R8, R9, R10, R15) | style | integrated (v3.8) | Tolti: "non i dipendenti di un'azienda", "Non era possibile… la vendevano", "codice genuino al cento per cento", la spiegazione del comando dei tre lampi, "non una lettera diversa", "diminuirono", la similitudine del taglio pulito, "in un altro contesto", "invece di uscirne come caso chiuso"; quattro frasi sul log già interrotto ridotte a una. Seme del "già visto" tenuto (cap. 13). |
