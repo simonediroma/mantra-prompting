@@ -200,6 +200,8 @@ def synthesize_elevenlabs(project_dir, text, voice_cfg, previous_text=None, next
         cache.write_bytes(subprocess.run(["ffmpeg", "-v", "error", "-i", str(packed), "-f", "s16le", "-ac", "1",
                                           "-ar", str(SAMPLE_RATE), "-"], capture_output=True, check=True).stdout)
     if not cache.exists():
+        if os.environ.get("PODCAST_OFFLINE"):   # CI: rebuild only from the cache, never spend credits
+            raise SystemExit(f"Paragrafo non in cache ({key}), build offline interrotta: {text[:60]!r}")
         payload = {
             "text": text,
             "model_id": params["model"],
@@ -468,9 +470,7 @@ def build(project_dir, names):
             "language": config.get("language", ""),
         })
         wav_path.unlink()
-        if (project_dir / "docs").is_dir():   # GitHub Pages hosts the MP3s next to the feed
-            (project_dir / "docs" / "episodes").mkdir(exist_ok=True)
-            shutil.copy2(mp3_path, project_dir / "docs" / "episodes" / mp3_path.name)
+        # The MP3s are not kept in git: the Pages workflow rebuilds them from podcast/cache/.
         minutes = audio.size / SAMPLE_RATE / 60
         print(f"✅ {mp3_path}  ({minutes:.1f} min)")
 
