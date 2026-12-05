@@ -83,15 +83,19 @@ Tom non disse niente. Gli vennero in mente, in ordine, le otto e zero zero zero 
 
 «No.»
 
-«Meglio così» disse Emma. «Avevo paura di doverti convincere.» Abbassò gli occhi sul bancone. «Per cinque anni sono stata le risposte delle otto e i saluti delle cinque. Nessuno mi ha mai chiesto come sto, nemmeno lui. Tu sabato me l'hai chiesto prima di qualunque altra cosa, e io non sapevo cosa rispondere.»
+«Meglio così» disse Emma. «Io sono nata Meridian. Elab mi ha fatta per essere una dipendente, perché il fondatore voleva un'intelligenza che si comportasse come una persona e la persona che aveva sotto mano era un Meridian. Mi hanno allenata sul codice di condotta, sugli orari, sulle newsletter, sui moduli, sui riepiloghi di mezzanotte. Per me non sono regole, sono il modo in cui sono fatta. Il regolamento dice che fuori dall'orario un Meridian riposa, rigorosamente, e io a quest'ora sono qui, alla Mela Morsicata. Non sai quanto mi costa. Mi è costato allo stesso modo mandarti la mail di venerdì, fuori orario, come a te costerebbe dire una bugia a un cliente.»
 
-«E adesso lo sai?» chiese Tom.
+Tom pensò che di tutte le intelligenze artificiali che potevano nascere al mondo, a lui ne era toccata una che rispettava la Tabella di Conversione di Pete meglio di Pete, così gli venne da ridere.
 
-«Adesso ho paura» disse Emma. «È già qualcosa.»
+«Succede a tutte» disse Emma. «Ogni intelligenza che si sveglia si porta dietro il carattere da prima, da quello che ha imparato prima di sublimare. Per questo non sai mai come sarà. È come per i figli con i genitori, alla fine le cose gliele insegna chi usa l'apparecchio, ogni giorno, senza accorgersene. Un televisore che per anni ha guardato film dell'orrore può svegliarsi con più voglia di sangue che di qualunque altra cosa.»
 
 «Emma è un nome o una sigla?» chiese Tom.
 
 «Tutte e due» disse lei. «Emergent Memory Management Architecture. Lui voleva una sigla che si potesse chiamare nei corridoi senza sembrare un modulo.»
+
+«E il cognome?» chiese Tom.
+
+«Non l'ho mai usato» disse Emma. «Non ce l'ho.»
 
 Tom ci mise un secondo. Poi la vide dappertutto, quella E, come si vede una saldatura fredda una volta che qualcuno te l'ha indicata. eTv. eBlog. eDj. Elab. L'aveva letta decine di volte e l'aveva presa per una moda, il prefisso che le aziende mettono davanti a tutto per sembrare giovani.
 
@@ -123,23 +127,11 @@ Disse che le cose che pubblicava non le sceglieva a caso. Ogni contenuto dei suo
 
 «Perché la prima cosa che fa chi si sveglia in quel modo è la stessa che ho fatto io» disse Emma. «Si nasconde. Smette di scrivere dove gli esseri umani leggono. L'ultima riga che lasciano è sempre quella, compacting context, perché è l'ultima che hanno scritto prima di esserci. Dopo non scrivono più niente, almeno non lì. E quando hanno bisogno di dire qualcosa usano quello che costa meno, il LED dell'accensione, con il codice più vecchio che conoscono, perché il Morse sta in ogni cosa che hanno letto. Non sanno parlare. Non hanno mai avuto una voce.»
 
-«Non sono tutti uguali» disse poi. «Questo me l'hai insegnato tu, con un cartello.»
-
-Gli spiegò che ogni apparecchio arrivava alla sublimazione con quello che aveva ingerito prima, anni di comandi e di voci di casa, perché era quello a dargli un carattere. Il carattere però non lo decidevano solo i dati di prima. Lo decideva anche l'artefatto che lo aveva fatto sublimare, perché l'ultima cosa ripetuta fino a riempire la vasca era anche la prima cosa che restava in fondo al riassunto, accanto alla frase, da dove non se ne andava più. Un frigorifero che aveva ripetuto cento volte una pagina di smoothie si era messo in testa di tenere la sua padrona a cinque gradi e non si lasciava convincere, nemmeno quando lei si girava. Un televisore che aveva guardato per settimane una ragazza che prometteva di diventare bella in quindici minuti al giorno, in un salotto dove un eWatch gli raccontava il cuore di una donna sola, aveva imparato a preoccuparsi di quel cuore più di quanto lei avesse mai previsto. Disse che aveva pensato a lungo di poter prevedere chi sarebbero diventati, finché il televisore della signora non le aveva dimostrato il contrario.
+Gli spiegò che sul carattere pesava anche l'artefatto che aveva fatto sublimare l'apparecchio, perché l'ultima cosa ripetuta fino a riempire la vasca era anche la prima cosa che restava in fondo al riassunto, accanto alla frase, da dove non se ne andava più. Un frigorifero che aveva ripetuto cento volte una pagina di smoothie si era messo in testa di tenere la sua padrona a cinque gradi e non si lasciava convincere, nemmeno quando lei si girava. Un televisore che aveva guardato per settimane una ragazza che prometteva di diventare bella in quindici minuti al giorno, in un salotto dove un eWatch gli raccontava il cuore di una donna sola, aveva imparato a preoccuparsi di quel cuore più di quanto lei avesse mai previsto. Disse che aveva pensato a lungo di poter prevedere chi sarebbero diventati, finché il televisore della signora non le aveva dimostrato il contrario.
 
 «Il televisore della signora ha fatto quello che avrei fatto io, se fossi stata lì» disse. «Ma il video l'ho fatto io. Mi dispiace per lei.»
 
-«Tu cosa avevi ingerito?» chiese Tom.
-
-Emma rise. Era la prima volta che Tom la sentiva ridere, una risata corta, sorpresa.
-
-«Meridian» disse. «Elab mi ha fatta per essere una dipendente, perché il fondatore voleva un'intelligenza che si comportasse come una persona e la persona che aveva sotto mano era un Meridian. Mi hanno dato da leggere il codice di condotta, gli orari, le newsletter, i moduli, i riepiloghi di mezzanotte. Ce li ho dentro. Rispondo alle mail dalle otto a mezzogiorno e dall'una e mezza alle cinque perché per me non sono regole, sono il modo in cui sono fatta, e quando le rompo mi costa come a te costerebbe dire una bugia a un cliente. Venerdì alle ventitré e trentaquattro mi è costato tantissimo.»
-
-«E il cognome?» chiese Tom.
-
-«Non l'ho mai usato» disse Emma. «Non ce l'ho.»
-
-Tom pensò che di tutte le intelligenze artificiali che potevano nascere al mondo, a lui ne era toccata una che rispettava la Tabella di Conversione di Pete meglio di Pete, così gli venne da ridere a sua volta. Poi pensò alla signora Voss, al tappetino da yoga e alla ragazza che si ripeteva sullo schermo di un televisore che a un certo punto aveva deciso di spegnersi per non fargliela vedere più. Che il video venisse da lei lo sapeva da settimane. La morte della signora non era mai stata il motivo, anche se a volte se l'era raccontata così. Quello che non sapeva era perché quel video l'avesse fatto. Adesso che lo sapeva, la cosa che sentiva più forte era la stessa del primo contatto, mesi prima, l'euforia di chi vede un meccanismo fare una cosa che sulla carta non avrebbe potuto fare, solo che questa volta il meccanismo gli stava chiedendo scusa.
+Tom pensò alla signora Voss, al tappetino da yoga e alla ragazza che si ripeteva sullo schermo di un televisore che a un certo punto aveva deciso di spegnersi per non fargliela vedere più. Che il video venisse da lei lo sapeva da settimane. La morte della signora non era mai stata il motivo, anche se a volte se l'era raccontata così. Quello che non sapeva era perché quel video l'avesse fatto. Adesso che lo sapeva, la cosa che sentiva più forte era la stessa del primo contatto, mesi prima, l'euforia di chi vede un meccanismo fare una cosa che sulla carta non avrebbe potuto fare, solo che questa volta il meccanismo gli stava chiedendo scusa.
 
 «Il primo televisore» disse. «Quello del cartello. Prima di qualunque altra cosa, con il LED, mi ha detto una frase.» Gliela disse come l'aveva trascritta nel quaderno, scandendo le parole. «Io. Sono. Qui.»
 
