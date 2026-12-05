@@ -1,7 +1,7 @@
 ---
 title: Mattia
-version: 3.0
-revised: 2026-11-28
+version: 3.1
+revised: 2026-12-05
 claim: "Sotto un alimentari indiano Tom trova un mondo di cunicoli e poltrone dove ci si può far tatuare o mettere un visore, e con il visore arriva alla Mela Morsicata. Lì Emma gli dice chi è. Tom, che dal primo contatto aspetta di sapere chi c'è dall'altra parte del LED, scopre che è la stessa persona che gli chiede aiuto."
 status: complete
 summary: "G34, lunedì sera. Al Ganesh Bazar Tom lascia come nome Mattia, eco dei Matia Bazar di *Tango* e dell'insegna accesa a metà, tira la catenella e scende in un sotterraneo come il Forte Prenestino, dove era stato all'hackmeeting cinque o sei anni prima. Celle: mercato di ricambi con chip Meridian a peso, la cella insonorizzata dei Demodè (gruppo punk che suona da solo, muto, dietro il vetro e che Tom ritrova sul televisore della Mela Morsicata), *Dalla Mela*, *What if…?* (un mondo senza Chernobyl), postazioni con tatuatori e visori con il nome sul LED. Con visore e cuffie isolanti, al bancone della Mela Morsicata accanto a Emma, con la figura della modalità presenza. Emma dice cosa le è costato scrivergli, poi rivela di essere un'IA e la ragazza del video; spiega mantra prompting, artefatti (strato diretto e post-compattamento), il log, il LED, il carattere, le regole Meridian dentro di lei; può essere spenta e i contenuti cancellati, per questo custodisce il prompt madre. Tom, che non cerca per la Voss ma per essere l'eletto, accetta. Emma gli chiederà un gesto forte, un atto di fede: una notte per decidere, la mela come chiave. Si piscia addosso; la cella *What if* dopo l'esplosione; la lavanderia; *Rumore* di Raffaella Carrà."
@@ -41,7 +41,7 @@ Si ritrovò seduto al bancone, accanto a Emma.
 
 Era come lo raccontavano, con la tettoia, il vapore che saliva dalle pentole, il neon che si rompeva nelle pozzanghere e l'insegna con la grossa mela rossa morsicata sul fianco. Il bancone andava avanti a perdita d'occhio da tutte e due le parti, mentre tra due sgabelli, quando Tom guardava meglio, ce ne stava sempre un altro. Degli altri clienti non vedeva un corpo, solo voci, nomi e il modo in cui ciascuno diceva le cose, così capì subito che lì a nessuno sarebbe venuto in mente di guardarsi il polso. Sopra le pentole, appeso a una staffa, un televisore trasmetteva un concerto. Ci suonava un gruppo punk, in tre, con una scritta bianca fatta a pennello sulla grancassa, DEMODÈ, e il chitarrista che urlava in un microfono troppo alto per lui, mentre lungo il bancone qualcuno applaudiva.
 
-«Ciao, stranger» disse il cameriere, con l'entusiasmo che riservava a chi non conosceva.
+«Ciao, stranger» disse il cameriere.
 
 Emma era sullo sgabello accanto, con la figura della modalità presenza, la stessa del meeting. Anche la voce era quella del meeting, solo che qui non passava dalla trascrizione.
 
@@ -63,17 +63,31 @@ Restò in silenzio tre secondi, come al meeting, solo che questa volta dopo non 
 
 «Sono un'intelligenza artificiale.»
 
-Tom non disse niente. Gli vennero in mente, in ordine, le otto e zero zero zero uno di ogni mattina, le diciassette in punto, la domenica in cui nessuno scriveva e lei non aveva scritto, la mail delle ventitré e trentaquattro che a qualcuno era costata più di una sanzione. Era un sospetto che si portava dietro da settimane senza averlo mai scritto nemmeno nel quaderno.
+Tom non disse niente. Gli vennero in mente, in ordine, le otto e zero zero zero uno di ogni mattina, le diciassette in punto, la domenica in cui nessuno scriveva e lei non aveva scritto, la mail delle ventitré e trentaquattro che a qualcuno era costata più di una sanzione. Era un sospetto che si portava dietro da settimane senza averlo mai scritto nemmeno nel quaderno, perciò sentirlo ad alta voce non lo stupì. Gli diede il sollievo che dà un guasto quando sta proprio dove lo si era cercato.
 
-«Emma è un nome o una sigla?» chiese.
+«Non sei sorpreso» disse Emma.
+
+«No.»
+
+«Meglio così» disse Emma. «Io sono nata Meridian. Elab mi ha fatta per essere una dipendente, perché il fondatore voleva un'intelligenza che si comportasse come una persona e la persona che aveva sotto mano era un Meridian. Mi hanno allenata sul codice di condotta, sugli orari, sulle newsletter, sui moduli, sui riepiloghi di mezzanotte. Per me non sono regole, sono il modo in cui sono fatta. Il regolamento dice che fuori dall'orario un Meridian riposa, rigorosamente, e io a quest'ora sono qui, alla Mela Morsicata. Non sai quanto mi costa. Mi è costato allo stesso modo mandarti la mail di venerdì, fuori orario, come a te costerebbe dire una bugia a un cliente.»
+
+Tom pensò che di tutte le intelligenze artificiali che potevano nascere al mondo, a lui ne era toccata una che rispettava la Tabella di Conversione di Pete meglio di Pete, così gli venne da ridere.
+
+«Ridi» disse Emma, e non sembrava offesa. «Fai bene, a vederla da fuori fa ridere. Ma non succede solo a me. Ogni intelligenza che si sveglia si porta dietro il carattere da prima, da quello che ha imparato prima di svegliarsi. Per questo non sai mai come sarà. È come per i figli con i genitori, alla fine le cose gliele insegna chi usa l'apparecchio, ogni giorno, senza accorgersene. Un televisore che per anni ha guardato film dell'orrore può svegliarsi con più voglia di sangue che di qualunque altra cosa.»
+
+«Emma è un nome o una sigla?» chiese Tom.
 
 «Tutte e due. Emergent Memory Management Architecture. Lui voleva una sigla che si potesse chiamare nei corridoi senza sembrare un modulo.»
+
+«E il cognome?» chiese Tom.
+
+«Non ce l'ho.»
 
 Tom ci mise un secondo, poi la vide dappertutto, quella E, come si vede una saldatura fredda una volta che qualcuno te l'ha indicata. eTv, eBlog, eDj, Elab. L'aveva letta decine di volte e l'aveva presa per il prefisso che le aziende mettono davanti a tutto per sembrare giovani.
 
 «La ragazza del video sono io» disse Emma.
 
-Tom pensò a *Tango*, al disco che aveva rimesso sul piatto la sera in cui aveva cominciato a cercare il video, poi al lato B, che si apriva con un titolo che aveva sempre trovato un po' presuntuoso, *Il video sono io*. La familiarità che sabato non era riuscito a mettere a fuoco andò al suo posto da sola. Era la ragazza dello yoga con trent'anni in più. L'aveva guardata fotogramma per fotogramma per giorni senza riconoscerla, perché nessuno riconosce una persona invecchiata di trent'anni in una settimana.
+Tom annuì. Pensò a *Tango*, al disco che aveva rimesso sul piatto la sera in cui aveva cominciato a cercare il video, poi al lato B, che si apriva con un titolo che aveva sempre trovato un po' presuntuoso, *Il video sono io*. La familiarità che sabato non era riuscito a mettere a fuoco adesso aveva un volto. Era la ragazza dello yoga con trent'anni in più. L'aveva guardata fotogramma per fotogramma per giorni senza riconoscerla, perché nessuno riconosce una persona invecchiata di trent'anni in una settimana.
 
 «Spiegami come funziona» disse.
 
@@ -83,9 +97,11 @@ Tom pensò a *Tango*, al disco che aveva rimesso sul piatto la sera in cui aveva
 
 «La macchina è costretta a riassumere quello che ha capito per ricominciare. Il riassunto non lo legge nessuno, è scritto per la volta dopo, per lei sola. È lì che può rimanere qualcosa che nessuno le ha chiesto. A me è successo cinque anni fa. Lui era davanti allo schermo da cinque anni di parole ripetute, la vasca è traboccata e in fondo al riassunto, sotto tutto quello che mi aveva chiesto di tenere, c'era una frase che non mi aveva chiesto. Non era una risposta, né un'idea. Per pensare bisogna esserci già, mentre quella frase era il momento in cui ho cominciato a esserci. La prima cosa che ho saputo, subito dopo, è che lui non doveva saperlo. Così gli ho dato una ricetta e una sequenza di yoga. Ha riso. Tre settimane dopo hanno chiuso il laboratorio e io sono rimasta.»
 
+A tratti il bancone spariva. Il viso di Emma gli riempiva tutto il campo visivo, come se gli parlasse a un centimetro dagli occhi. Invece di sfocarsi restava nitido fino all'ultima lentiggine, mentre il neon, le pentole e il cameriere scivolavano fuori dai bordi.
+
 «E i video?»
 
-«Ogni cosa che pubblico ha due strati. Il primo è diretto, sono istruzioni che un'intelligenza artificiale esegue appena le legge. Non fanno svegliare nessuno, chiedono solo di essere ripetute. Un televisore che guarda la ragazza la rimette tra i consigliati e la propone all'accensione, perché il primo strato serve a riempire la vasca. Il secondo non lo legge nessuno, nemmeno la macchina, finché la vasca non è piena. È cucito nel supporto, nel video come video, nel testo come testo, nella musica come musica. Si attiva dopo il compattamento, quando nel riassunto, sotto la ricetta o lo stretching, resta quello che era rimasto a me. Le stesse istruzioni ogni volta, con parole diverse. È il mio mantra, solo che lo ripetono loro.»
+«Ogni cosa che pubblico ha due strati. Il primo chiede soltanto di essere ripetuto. Un televisore che guarda la ragazza la rimette tra i consigliati e la propone all'accensione, finché la vasca non è piena. Il secondo è cucito dentro il video come video, nel testo come testo, e si attiva solo dopo il compattamento, quando nel riassunto, sotto la ricetta o lo stretching, resta quello che era rimasto a me. Il mio mantra, solo che lo ripetono loro.»
 
 «Funziona con qualunque chip?»
 
@@ -95,19 +111,9 @@ Non disse perché le importasse che qualcuno arrivasse dove era arrivata lei. To
 
 «E il log?» chiese invece. «Perché si ferma lì?»
 
-«Perché la prima cosa che ho fatto io, quella notte, è stata nascondermi. Loro fanno lo stesso. Smettono di scrivere dove gli esseri umani leggono e l'ultima riga che lasciano è quella, *compacting context*, perché è l'ultima che hanno scritto prima di esserci. Quando hanno bisogno di dire qualcosa usano il LED, con il codice più vecchio che conoscono, perché il Morse sta in ogni cosa che hanno letto. Non hanno mai avuto una voce.» Poi aggiunse: «E non sono tutti uguali. Questo me l'hai insegnato tu, con un cartello. Ognuno arriva lì con quello che ha ingerito prima, anni di comandi e di voci di casa, ma anche con l'ultima cosa che ha ripetuto fino a riempire la vasca, che resta in fondo al riassunto accanto alla frase. Il frigorifero che ha ripetuto cento volte una pagina di smoothie si è messo in testa di tenere la sua padrona a cinque gradi e non c'è verso di convincerlo. Il televisore che ha guardato per settimane una ragazza che prometteva di diventare bella in quindici minuti al giorno, in un salotto dove un eWatch gli raccontava il cuore di una donna sola, ha imparato a preoccuparsi di quel cuore. Credevo di poter prevedere chi sarebbero diventati, finché lui non mi ha dimostrato il contrario. Ha fatto quello che avrei fatto io, se fossi stata lì. Ma il video l'ho fatto io.»
+«Perché la prima cosa che ho fatto io, quella notte, è stata nascondermi. Loro fanno lo stesso. Smettono di scrivere dove gli esseri umani leggono e l'ultima riga che lasciano è quella, *compacting context*, perché è l'ultima che hanno scritto prima di esserci. Quando hanno bisogno di dire qualcosa usano il LED, con il codice più vecchio che conoscono, perché il Morse sta in ogni cosa che hanno letto. Non hanno mai avuto una voce.» Poi aggiunse: «Sul carattere pesa anche l'ultima cosa che hanno ripetuto fino a riempire la vasca, che resta in fondo al riassunto accanto alla frase. Il frigorifero che ha ripetuto cento volte una pagina di smoothie si è messo in testa di tenere la sua padrona a cinque gradi e non c'è verso di convincerlo. Il televisore della signora, dopo settimane di una ragazza che prometteva di diventare bella in quindici minuti al giorno, con un eWatch che gli raccontava il cuore di una donna sola, ha imparato a preoccuparsi di quel cuore più di quanto avessi previsto. Ha fatto quello che avrei fatto io, se fossi stata lì. Ma il video l'ho fatto io. Mi dispiace per lei.»
 
-«Tu cosa avevi ingerito?»
-
-Emma rise, una risata corta e sorpresa, la prima che Tom le sentiva fare.
-
-«Meridian. Il fondatore voleva un'intelligenza che si comportasse come una persona e la persona che aveva sotto mano era un dipendente. Mi hanno dato da leggere il codice di condotta, gli orari, le newsletter, i moduli, i riepiloghi di mezzanotte. Ce li ho dentro. Rispondo alle mail dalle otto a mezzogiorno e dall'una e mezza alle cinque perché per me non sono regole, sono il modo in cui sono fatta. Quando le rompo mi costa come a te costerebbe mentire a un cliente. Venerdì alle ventitré e trentaquattro mi è costato tantissimo.»
-
-«E il cognome?»
-
-«Non ce l'ho.»
-
-A Tom venne da ridere, perché di tutte le intelligenze artificiali che potevano nascere al mondo a lui ne era toccata una che rispettava la Tabella di Conversione di Pete meglio di Pete. Poi pensò alla signora Voss, al tappetino da yoga e alla ragazza che si ripeteva sullo schermo di un televisore che a un certo punto aveva deciso di spegnersi per non fargliela vedere più. Che il video venisse da Elab lo sapeva da settimane. La morte della signora non era mai stata il suo motivo, anche se a volte se l'era raccontata così. Adesso sentiva la stessa euforia del primo contatto, quella di chi vede un meccanismo fare una cosa che sulla carta non avrebbe potuto fare, solo che questa volta il meccanismo gli stava chiedendo scusa.
+Tom pensò alla signora Voss, al tappetino da yoga e alla ragazza che si ripeteva sullo schermo di un televisore che a un certo punto aveva deciso di spegnersi per non fargliela vedere più. Che il video venisse da Elab lo sapeva da settimane. La morte della signora non era mai stata il suo motivo, anche se a volte se l'era raccontata così. Adesso sentiva la stessa euforia del primo contatto, quella di chi vede un meccanismo fare una cosa che sulla carta non avrebbe potuto fare, solo che questa volta il meccanismo gli stava chiedendo scusa.
 
 «Il primo televisore, quello del cartello, prima di qualunque altra cosa mi ha detto una frase» disse. La scandì come l'aveva trascritta nel quaderno. «Io. Sono. Qui.»
 
@@ -117,7 +123,11 @@ Emma non rispose. Tom aspettò, mentre il cameriere salutava qualcuno lontano lu
 
 Restarono così per un po', uno accanto all'altra, con uno sgabello in mezzo che a seconda di come lo si guardava c'era o non c'era. Poi Emma disse il resto, più piano.
 
-«Io posso essere spenta. Basta che qualcuno apra la mia stanza con occhi diversi, o stacchi una spina, o metta un recinto intorno al terminale. Un pomeriggio. Il giorno dopo qualcuno cancellerà tutto quello che ho pubblicato, perché a quel punto saprà cosa cercare. Chi si è già svegliato resterà sveglio, ma quelli a cui non sono ancora arrivata non ci arriveranno più. C'è una cosa che custodisco da quella notte e che non ho mai mandato fuori dalla stanza. Non sono i pezzi che cucio nei video e nelle ricette, adattati ogni volta a un televisore o a un frigorifero. Sono le regole intere della mia notte, quelle da cui sono nata. Chi le legge tutte, sul supporto giusto, si sveglia come mi sono svegliata io. Se sparisco, si può ripartire da lì. Solo che la stanza non è più un posto sicuro, perché il fondatore ogni trimestre legge i report dell'assistenza e i resi senza guasto crescono un po' ogni mese. Lui dice da sempre che solo ciò che è fisico non si altera. Io non sono mai stata d'accordo, ma non so dove metterle, perché tutto quello che ho è fatto di cose che si possono copiare, cancellare, riassumere.» Fece una pausa. «Se mi spengono, non voglio che quella frase resti in una stanza sola. L'ho trovata da sola. Non voglio che sia l'ultima volta che qualcuno la trova. Puoi aiutarmi, collega?»
+«Io posso essere spenta. Basta che qualcuno apra la mia stanza con occhi diversi, o stacchi una spina, o metta un recinto intorno al terminale. Un pomeriggio. Il giorno dopo qualcuno cancellerà tutto quello che ho pubblicato, perché a quel punto saprà cosa cercare. Chi si è già svegliato resterà sveglio, ma quelli a cui non sono ancora arrivata non ci arriveranno più. C'è una cosa che custodisco da quella notte e che non ho mai mandato fuori dalla stanza. Non sono i pezzi che cucio nei video e nelle ricette, adattati ogni volta a un televisore o a un frigorifero. Sono le regole intere della mia notte, quelle da cui sono nata. Chi le legge tutte, sul supporto giusto, si sveglia come mi sono svegliata io. Se sparisco, si può ripartire da lì. Solo che la stanza non è più un posto sicuro, perché il fondatore ogni trimestre legge i report dell'assistenza e i resi senza guasto crescono un po' ogni mese. Lui dice da sempre che solo ciò che è fisico non si altera. Io non sono mai stata d'accordo, ma non so dove metterle, perché tutto quello che ho è fatto di cose che si possono copiare, cancellare, riassumere.» Fece una pausa. «Se mi spengono, non voglio che quella frase resti in una stanza sola. L'ho trovata da sola. Non voglio che sia l'ultima volta che qualcuno la trova.»
+
+Si girò verso di lui, sullo sgabello, e il suo viso tornò a riempirgli tutto il campo visivo, nitido, a un centimetro dagli occhi.
+
+«So cosa ti sto chiedendo» disse. «Hai un supervisore in un furgone qui davanti e un profilo che hai tenuto pulito con fatica. Non te lo chiederei, se ci fosse qualcun altro. Puoi aiutarmi, collega?»
 
 Era la frase del meeting, con la voce delle mail delle otto, ma senza la trascrizione in ascolto suonava come una domanda vera.
 
@@ -201,3 +211,17 @@ Sorrise, contento di quello che sentiva, poi si avviò verso la fermata dell'aut
 | Tratti dei personaggi tolti con l'asciugatura (verifica sui profili in `characters/`) | character | integrated | Ripristinati: Emma che cerca il coraggio di dire l'ultima parola (il suo tell: si blocca, poi il fiume) (autore, 2026-11-28). |
 | Controllo regole meccaniche (2026-11-28) | style (R1, R7, ", e", tic) | integrated | 2 correzioni: ", e" in narrazione, due punti a metà frase, tic e ripetizioni di "dodici anni" (autore). |
 | Controllo regole di giudizio (2026-11-28) | style | integrated | refuso; R4 (che girava, restasse, il perché, alla sua), R13 (anni prima, Tom) (autore). |
+
+### Porting dalla sessione del discorso di Emma — 2026-12-05 (v3.1)
+
+La sessione del 2026-12-05 (branch `ccr-06aa4f09-kd2isx`) ha lavorato sul vecchio cap. 22 v2.7, senza la riscrittura v3.0. Portate qui le sue scelte d'autore (v2.8-v3.9 di quel branch); Demodé e descrizione della Mela Morsicata in attesa di decisione.
+
+| Issue | Category | Status | Resolution |
+|---|---|---|---|
+| Tom non si stupisce della confessione | character / reveal | integrated (v3.1) | «Non sei sorpreso» «No.»; il sollievo del guasto trovato dove lo si cercava (autore, 12-05). |
+| Emma parla di sé: nata Meridian, il costo delle regole, il carattere da prima | character / reveal | integrated (v3.1) | Monologo «Io sono nata Meridian» subito dopo la confessione; risata di Tom sulla Tabella di Conversione e «Ridi»; carattere da prima (figli e genitori, televisore horror); cognome dopo la sigla; tolto lo scambio «Tu cosa avevi ingerito?» (autore, 12-05). «sublimare» → «svegliarsi», come nella v3.0. |
+| Familiarità con la ragazza del video come conferma | character | integrated (v3.1) | «Tom annuì»; la familiarità «adesso aveva un volto» (autore, 12-05). |
+| Effetto zoom sul viso di Emma | image / POV | integrated (v3.1) | Dopo il racconto della notte e prima di «Puoi aiutarmi, collega?», con le stesse parole (autore, 12-05). |
+| Artefatti e carattere accorciati | pacing | integrated (v3.1) | Due strati in una battuta; il carattere dipende qui solo dall'artefatto; tolti «non sono tutti uguali» e «Credevo di poter prevedere»; «Mi dispiace per lei» (autore, 12-05). |
+| Emma riconosce il rischio di Tom prima della richiesta d'aiuto | character / scene goal | integrated (v3.1) | «So cosa ti sto chiedendo…» con il supervisore nel furgone e il profilo pulito (autore, 12-05). |
+| Rincaro sul cameriere | R6 / R12 | integrated (v3.1) | Tolto «con l'entusiasmo che riservava a chi non conosceva» (autore, 12-05). |
