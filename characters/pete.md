@@ -55,6 +55,8 @@ Antagonista "banale nel suo essere cattivo" per scelta esplicita del materiale o
 
 ## La "Tabella di Conversione" — dispetti liceali ↔ sanzioni Meridian
 
+> **Privata (autore, 2026-12-05):** la Tabella la conosce solo Pete. Nessun altro personaggio la nomina né ci allude; nel testo compare solo dal POV di Pete.
+
 **Unità di misura base: la Smutandata = 15 minuti di decurtazione dello stipendio.**
 
 ### Sanzioni comminabili da un supervisore (tetto massimo: 60 minuti)

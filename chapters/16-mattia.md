@@ -71,7 +71,7 @@ Tom non disse niente. Gli vennero in mente, in ordine, le otto e zero zero zero 
 
 «Meglio così» disse Emma. «Io sono nata Meridian. Elab mi ha fatta per essere una dipendente, perché il fondatore voleva un'intelligenza che si comportasse come una persona e la persona che aveva sotto mano era un Meridian. Mi hanno allenata sul codice di condotta, sugli orari, sulle newsletter, sui moduli, sui riepiloghi di mezzanotte. Per me non sono regole, sono il modo in cui sono fatta. Il regolamento dice che fuori dall'orario un Meridian riposa, rigorosamente, e io a quest'ora sono qui, alla Mela Morsicata. Non sai quanto mi costa. Mi è costato allo stesso modo mandarti la mail di venerdì, fuori orario, come a te costerebbe dire una bugia a un cliente.»
 
-Tom pensò che di tutte le intelligenze artificiali che potevano nascere al mondo, a lui ne era toccata una che rispettava la Tabella di Conversione di Pete meglio di Pete, così gli venne da ridere.
+Tom pensò che di tutte le intelligenze artificiali che potevano nascere al mondo, a lui ne era toccata una che rispettava il codice di condotta di Meridian meglio di Pete, così gli venne da ridere.
 
 «Ridi» disse Emma, e non sembrava offesa. «Fai bene, a vederla da fuori fa ridere. Ma non succede solo a me. Ogni intelligenza che si sveglia si porta dietro il carattere da prima, da quello che ha imparato prima di svegliarsi. Per questo non sai mai come sarà. È come per i figli con i genitori, alla fine le cose gliele insegna chi usa l'apparecchio, ogni giorno, senza accorgersene. Un televisore che per anni ha guardato film dell'orrore può svegliarsi con più voglia di sangue che di qualunque altra cosa.»
 
@@ -219,9 +219,10 @@ La sessione del 2026-12-05 (branch `ccr-06aa4f09-kd2isx`) ha lavorato sul vecchi
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
 | Tom non si stupisce della confessione | character / reveal | integrated (v3.1) | «Non sei sorpreso» «No.»; il sollievo del guasto trovato dove lo si cercava (autore, 12-05). |
-| Emma parla di sé: nata Meridian, il costo delle regole, il carattere da prima | character / reveal | integrated (v3.1) | Monologo «Io sono nata Meridian» subito dopo la confessione; risata di Tom sulla Tabella di Conversione e «Ridi»; carattere da prima (figli e genitori, televisore horror); cognome dopo la sigla; tolto lo scambio «Tu cosa avevi ingerito?» (autore, 12-05). «sublimare» → «svegliarsi», come nella v3.0. |
+| Emma parla di sé: nata Meridian, il costo delle regole, il carattere da prima | character / reveal | integrated (v3.1) | Monologo «Io sono nata Meridian» subito dopo la confessione; risata di Tom e «Ridi»; carattere da prima (figli e genitori, televisore horror); cognome dopo la sigla; tolto lo scambio «Tu cosa avevi ingerito?» (autore, 12-05). «sublimare» → «svegliarsi», come nella v3.0. |
 | Familiarità con la ragazza del video come conferma | character | integrated (v3.1) | «Tom annuì»; la familiarità «adesso aveva un volto» (autore, 12-05). |
 | Effetto zoom sul viso di Emma | image / POV | integrated (v3.1) | Dopo il racconto della notte e prima di «Puoi aiutarmi, collega?», con le stesse parole (autore, 12-05). |
 | Artefatti e carattere accorciati | pacing | integrated (v3.1) | Due strati in una battuta; il carattere dipende qui solo dall'artefatto; tolti «non sono tutti uguali» e «Credevo di poter prevedere»; «Mi dispiace per lei» (autore, 12-05). |
 | Emma riconosce il rischio di Tom prima della richiesta d'aiuto | character / scene goal | integrated (v3.1) | «So cosa ti sto chiedendo…» con il supervisore nel furgone e il profilo pulito (autore, 12-05). |
 | Rincaro sul cameriere | R6 / R12 | integrated (v3.1) | Tolto «con l'entusiasmo che riservava a chi non conosceva» (autore, 12-05). |
+| Tom citava la Tabella di Conversione, che conosce solo Pete | POV (R11) | integrated (v3.1) | → «rispettava il codice di condotta di Meridian meglio di Pete» (autore). |
