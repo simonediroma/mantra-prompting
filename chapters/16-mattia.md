@@ -35,7 +35,7 @@ Cominciò a sentire un ronzio che gli ricordava l'avvitatore che usava al lavoro
 
 Nell'ultima cella del corridoio le postazioni erano quattro. Su una un ragazzo con il visore muoveva appena le labbra. Su un'altra, a pancia in giù, aspettava un uomo con la schiena nuda, con tra le scapole una fila lunghissima di segni piccoli, tutti uguali, che da lontano sembravano una cucitura lasciata a metà.
 
-La ragazza si fermò e con un cenno della mano gli indicò una sedia libera, sopra la quale campeggiava un cartello a LED che si accese con la scritta MATTIA. Tom ringraziò e si sedette, prese il visore appoggiato a uno dei ganci della sedia e se lo mise senza chiedere spiegazioni, mentre la ragazza tornava dall'uomo a pancia in giù e riprendeva l'ago. Le cuffie a cancellazione del rumore si accesero con un soffio, finché il ronzio degli aghi sparì.
+La ragazza si fermò e con un cenno della mano gli indicò una sedia libera, sopra la quale campeggiava un cartello a LED che si accese con la scritta MATTIA. Tom ringraziò e si sedette, prese il visore e le cuffie appoggiati a uno dei ganci della sedia e se li mise senza chiedere spiegazioni, mentre la ragazza tornava dall'uomo a pancia in giù e riprendeva l'ago. Le cuffie a cancellazione del rumore si accesero con un soffio, finché il ronzio degli aghi sparì.
 
 Si ritrovò seduto al bancone, accanto a Emma.
 
