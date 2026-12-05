@@ -51,7 +51,7 @@ Tom rimase un attimo a guardare il suo nome nuovo scritto con dei LED, che per u
 
 Si ritrovò seduto al bancone, accanto a Emma.
 
-«Ciao, stranger» disse il cameriere, con l'entusiasmo che riservava a chi non conosceva.
+«Ciao, stranger» disse il cameriere.
 
 Sul televisore appeso sopra il bancone passava un concerto punk, con un ragazzo dalla cresta verde che si buttava dal palco sulla folla.
 
