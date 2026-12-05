@@ -39,8 +39,6 @@ La ragazza si fermò e con un cenno della mano gli indicò una sedia libera, sop
 
 Si ritrovò seduto su uno sgabello accanto a Emma, a un bancone che, girando il capo a destra e a sinistra, proseguiva a perdita d'occhio. Nelle orecchie cominciò a sentire forte una canzone punk. Alzò la testa e vide un televisore sopra il bancone che proiettava il concerto di tre ragazzi con dei cappelli da pescatore, che suonavano con una gran foga. Sulla grancassa era scritto a pennello il nome del gruppo: Demodè.
 
-C'erano la tettoia, il vapore che saliva dalle pentole, il neon che si rompeva nelle pozzanghere e l'insegna con la grossa mela rossa morsicata sul fianco. Tra due sgabelli, quando Tom guardava meglio, ce ne stava sempre un altro. Degli altri clienti non vedeva un corpo, solo voci, nomi e il modo in cui ciascuno diceva le cose, così capì subito che lì a nessuno sarebbe venuto in mente di guardarsi il polso.
-
 Il cameriere si rivolse a lui. «Ciao, stranger.»
 
 «Ciao, sono Mattia» rispose Tom, senza accorgersene.
