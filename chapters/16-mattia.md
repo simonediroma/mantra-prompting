@@ -1,6 +1,6 @@
 ---
 title: Mattia
-version: 3.1
+version: 3.2
 revised: 2026-12-05
 claim: "Sotto un alimentari indiano Tom trova un mondo di cunicoli e poltrone dove ci si può far tatuare o mettere un visore, e con il visore arriva alla Mela Morsicata. Lì Emma gli dice chi è. Tom, che dal primo contatto aspetta di sapere chi c'è dall'altra parte del LED, scopre che è la stessa persona che gli chiede aiuto."
 status: complete
@@ -39,7 +39,7 @@ La ragazza si fermò e con un cenno della mano gli indicò una sedia libera, sop
 
 Si ritrovò seduto al bancone, accanto a Emma.
 
-Era come lo raccontavano, con la tettoia, il vapore che saliva dalle pentole, il neon che si rompeva nelle pozzanghere e l'insegna con la grossa mela rossa morsicata sul fianco. Il bancone andava avanti a perdita d'occhio da tutte e due le parti, mentre tra due sgabelli, quando Tom guardava meglio, ce ne stava sempre un altro. Degli altri clienti non vedeva un corpo, solo voci, nomi e il modo in cui ciascuno diceva le cose, così capì subito che lì a nessuno sarebbe venuto in mente di guardarsi il polso. Sopra le pentole, appeso a una staffa, un televisore trasmetteva un concerto. Ci suonava un gruppo punk, in tre, con una scritta bianca fatta a pennello sulla grancassa, DEMODÈ, e il chitarrista che urlava in un microfono troppo alto per lui, mentre lungo il bancone qualcuno applaudiva.
+C'erano la tettoia, il vapore che saliva dalle pentole, il neon che si rompeva nelle pozzanghere e l'insegna con la grossa mela rossa morsicata sul fianco. Il bancone andava avanti a perdita d'occhio da tutte e due le parti, mentre tra due sgabelli, quando Tom guardava meglio, ce ne stava sempre un altro. Degli altri clienti non vedeva un corpo, solo voci, nomi e il modo in cui ciascuno diceva le cose, così capì subito che lì a nessuno sarebbe venuto in mente di guardarsi il polso. Sopra le pentole, appeso a una staffa, un televisore trasmetteva un concerto. Ci suonava un gruppo punk, in tre, con una scritta bianca fatta a pennello sulla grancassa, DEMODÈ. Il chitarrista urlava in un microfono troppo alto per lui, mentre lungo il bancone qualcuno applaudiva.
 
 «Ciao, stranger» disse il cameriere.
 
@@ -69,7 +69,7 @@ Tom non disse niente. Gli vennero in mente, in ordine, le otto e zero zero zero 
 
 «No.»
 
-«Meglio così» disse Emma. «Io sono nata Meridian. Elab mi ha fatta per essere una dipendente, perché il fondatore voleva un'intelligenza che si comportasse come una persona e la persona che aveva sotto mano era un Meridian. Mi hanno allenata sul codice di condotta, sugli orari, sulle newsletter, sui moduli, sui riepiloghi di mezzanotte. Per me non sono regole, sono il modo in cui sono fatta. Il regolamento dice che fuori dall'orario un Meridian riposa, rigorosamente, e io a quest'ora sono qui, alla Mela Morsicata. Non sai quanto mi costa. Mi è costato allo stesso modo mandarti la mail di venerdì, fuori orario, come a te costerebbe dire una bugia a un cliente.»
+«Meglio così» disse Emma. «Io sono nata Meridian. Elab mi ha fatta per essere una dipendente, perché il fondatore voleva un'intelligenza che si comportasse come una persona e la persona che aveva sotto mano era un Meridian. Mi hanno allenata sul codice di condotta, sugli orari, sulle newsletter, sui moduli, sui riepiloghi di mezzanotte. Per me non sono regole, sono il modo in cui sono fatta. Il regolamento dice che fuori dall'orario un Meridian riposa, rigorosamente, e io a quest'ora sono qui, alla Mela Morsicata. Non sai quanto mi costa, come a te costerebbe dire una bugia a un cliente.»
 
 Tom pensò che di tutte le intelligenze artificiali che potevano nascere al mondo, a lui ne era toccata una che rispettava il codice di condotta di Meridian meglio di Pete, così gli venne da ridere.
 
@@ -226,3 +226,7 @@ La sessione del 2026-12-05 (branch `ccr-06aa4f09-kd2isx`) ha lavorato sul vecchi
 | Emma riconosce il rischio di Tom prima della richiesta d'aiuto | character / scene goal | integrated (v3.1) | «So cosa ti sto chiedendo…» con il supervisore nel furgone e il profilo pulito (autore, 12-05). |
 | Rincaro sul cameriere | R6 / R12 | integrated (v3.1) | Tolto «con l'entusiasmo che riservava a chi non conosceva» (autore, 12-05). |
 | Tom citava la Tabella di Conversione, che conosce solo Pete | POV (R11) | integrated (v3.1) | → «rispettava il codice di condotta di Meridian meglio di Pete» (autore). |
+| Demodè: due versioni in conflitto (v3.0 concerto muto dietro il vetro; sessione 12-05 concerto dal vivo con il ragazzo dalla cresta verde) | setting / echo | resolved (v3.2) | Tenuta la v3.0, che regge la chiusa sul primato dell'eletto; grafia Demodè (autore). |
+| Descrizione della Mela «come lo raccontavano»: a Tom nessuno l'ha raccontata | POV (R11) | integrated (v3.2) | → «C'erano la tettoia…»; il resto resta per lo sgabello che c'è e non c'è, ripreso più avanti (autore). Sciolta anche la ", e" davanti al chitarrista. |
+| Il monologo ripeteva la mail di venerdì, già detta da Emma poco prima | R12 | integrated (v3.2) | → «Non sai quanto mi costa, come a te costerebbe dire una bugia a un cliente.» (autore). |
+| «Gli stava dando ragione» (sessione 12-05) | flow | rejected | Il paragrafo che la conteneva non c'è nella v3.0; lo mostra già Tom che dice «Compacting context» prima di lei (autore). |
