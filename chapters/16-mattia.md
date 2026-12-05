@@ -41,11 +41,11 @@ Si ritrovò seduto su uno sgabello accanto a Emma, a un bancone che, girando il 
 
 C'erano la tettoia, il vapore che saliva dalle pentole, il neon che si rompeva nelle pozzanghere e l'insegna con la grossa mela rossa morsicata sul fianco. Tra due sgabelli, quando Tom guardava meglio, ce ne stava sempre un altro. Degli altri clienti non vedeva un corpo, solo voci, nomi e il modo in cui ciascuno diceva le cose, così capì subito che lì a nessuno sarebbe venuto in mente di guardarsi il polso.
 
-«Ciao, stranger» disse il cameriere.
+Il cameriere si rivolse a lui. «Ciao, stranger.»
 
-Emma era sullo sgabello accanto, con la figura della modalità presenza, la stessa del meeting. Anche la voce era quella del meeting, solo che qui non passava dalla trascrizione.
+«Ciao, sono Mattia» rispose Tom, senza accorgersene.
 
-«Ciao, Mattia» disse. «Con due t.»
+Aveva appena finito di parlare che Emma attaccò: «Ciao, Mattia. Con due t.»
 
 «Non parlo italiano» disse Tom.
 
