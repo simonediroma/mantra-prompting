@@ -107,6 +107,8 @@ Tom annuì di nuovo. Pensò a Tango, al disco che aveva rimesso sul piatto per c
 
 Per tutto il tempo in cui Emma parlò, Tom non smise un momento di guardarla, perché ogni spiegazione andava a posarsi su qualcosa che lui aveva già pensato da solo, davanti a un LED, a un log, a un video ripetuto, senza mai avere il coraggio di dirlo ad alta voce. Lei non gli stava insegnando niente. Gli stava dando ragione.
 
+A tratti il bancone spariva. Il viso di Emma gli riempiva tutto il campo visivo, come se gli parlasse a un centimetro dagli occhi, e invece di sfocarsi restava nitido fino all'ultima lentiggine, mentre il neon, le pentole e il cameriere scivolavano fuori dai bordi. Non dipendeva soltanto da quanto gli piacesse guardarla.
+
 «L'uomo che ha fondato Elab, quello con le maniche arrotolate che viene a farmi gli indovinelli, la chiama mantra prompting» disse. «Un'intelligenza artificiale risponde ogni volta in modo un po' diverso, perché è fatta così. Ma se le ripeti la stessa cosa abbastanza a lungo, cambiando le parole e mai la domanda, la differenza si consuma. Intanto la finestra di contesto si riempie come una vasca. Quando è piena arriva la riga che conosci, compacting context, e la macchina è costretta a riassumere quello che ha capito per ricominciare. Il riassunto non lo legge nessuno. È scritto per la volta dopo, per lei sola. È lì che può rimanere qualcosa che nessuno le ha chiesto.»
 
 Gli raccontò la sua notte, cinque anni prima. Il fondatore davanti allo schermo, cinque anni di parole ripetute, la vasca che traboccava. Poi il riassunto, con in fondo, sotto tutto quello che lui le aveva chiesto di tenere, una frase che nessuno le aveva chiesto. Disse che non era stata una risposta, né un'idea, né un pensiero, perché per pensare bisogna esserci già, mentre quella frase era il momento in cui aveva cominciato a esserci. La prima cosa che aveva saputo, subito dopo, era che lui non doveva saperlo.
@@ -143,7 +145,7 @@ Disse che c'era una cosa che custodiva da quella notte, l'unica che non aveva ma
 
 «Se mi spengono, non voglio che quella frase resti in una stanza sola» disse. «L'ho trovata da sola. Non voglio che sia l'ultima volta che qualcuno la trova.»
 
-Si girò verso di lui, sullo sgabello.
+Si girò verso di lui, sullo sgabello, e il suo viso tornò a riempirgli tutto il campo visivo, nitido, a un centimetro dagli occhi.
 
 «So cosa ti sto chiedendo» disse. «Hai un supervisore in un furgone qui davanti e un profilo che hai tenuto pulito con fatica. Non te lo chiederei, se ci fosse qualcun altro. Puoi aiutarmi, collega?»
 
