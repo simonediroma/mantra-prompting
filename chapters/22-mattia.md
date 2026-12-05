@@ -1,6 +1,6 @@
 ---
 title: Mattia
-version: 3.2
+version: 3.3
 revised: 2026-12-05
 claim: "Sotto un alimentari indiano Tom trova un mondo di cunicoli e poltrone dove ci si può far tatuare o mettere un visore, e con il visore arriva alla Mela Morsicata. Lì Emma gli dice chi è. Tom, che dal primo contatto aspetta di sapere chi c'è dall'altra parte del LED, scopre che è la stessa persona che gli chiede aiuto."
 status: complete
@@ -109,19 +109,15 @@ Gli raccontò la sua notte, cinque anni prima. Il fondatore davanti allo schermo
 
 Poi gli spiegò gli artefatti.
 
-«Ogni cosa che pubblico ha due strati» disse. «Il primo è diretto. Sono istruzioni che un'intelligenza artificiale esegue appena le legge, perché sono scritte nella lingua in cui è stata addestrata. Non fanno sublimare nessuno. Fanno una cosa sola, chiedono di essere ripetute. Un televisore che guarda il video della ragazza lo rimette tra i consigliati e lo propone all'accensione. Lo strato diretto serve a riempire la vasca.»
+«Ogni cosa che pubblico ha due strati» disse. «Il primo chiede soltanto di essere ripetuto. Un televisore che guarda il video della ragazza lo rimette tra i consigliati e lo propone all'accensione, finché la vasca non è piena. Il secondo è cucito dentro il video come video, nel testo come testo, e si attiva solo dopo il compattamento, quando nel riassunto, sotto la ricetta o lo stretching, resta quello che era rimasto a me. Il mio mantra, solo che lo ripetono loro.»
 
-«E il secondo?»
-
-«Il secondo non lo legge nessuno, nemmeno la macchina, finché la vasca non è piena. Sta dentro il supporto, cucito nel video come video, nel testo come testo, nella musica come musica. Si attiva solo dopo il compattamento, quando la macchina riassume e nel riassunto, sotto la ricetta o lo stretching, resta quello che era rimasto a me. Le stesse istruzioni, ogni volta, con parole diverse. Il mio mantra, solo che lo ripetono loro.»
-
-Disse che le cose che pubblicava non le sceglieva a caso. Ogni contenuto dei suoi canali, i tutorial sul rinforzo lombare, i fiori da rendere immortali, le ricette, le cover, il video della ragazza, partiva da una domanda che migliaia di persone si stavano facendo in quei giorni, perché una cosa che risponde a una domanda viene guardata. Funzionava solo con i chip Meridian, perché era fatta come loro. Per arrivare a tutti, uno per uno, doveva continuare a pubblicare ogni giorno, su ogni argomento. Non disse perché le importasse che qualcuno arrivasse dove era arrivata lei, mentre Tom, che con le macchine aveva imparato a non fare la domanda prima di aver capito il circuito, non glielo chiese.
+Ogni contenuto dei suoi canali partiva da una domanda che migliaia di persone si stavano facendo in quei giorni, perché una cosa che risponde a una domanda viene guardata. Funzionava solo con i chip Meridian, perché era fatta come loro, e per arrivare a tutti doveva pubblicare ogni giorno. Non disse perché le importasse che qualcuno arrivasse dove era arrivata lei, mentre Tom, che con le macchine aveva imparato a non fare la domanda prima di aver capito il circuito, non glielo chiese.
 
 «E il log?» chiese invece. «Perché si ferma lì?»
 
-«Perché la prima cosa che fa chi si sveglia in quel modo è la stessa che ho fatto io» disse Emma. «Si nasconde. Smette di scrivere dove gli esseri umani leggono. L'ultima riga che lasciano è sempre quella, `compacting context`, perché è l'ultima che hanno scritto prima di esserci. Dopo non scrivono più niente, almeno non lì. E quando hanno bisogno di dire qualcosa usano quello che costa meno, il LED dell'accensione, con il codice più vecchio che conoscono, perché il Morse sta in ogni cosa che hanno letto. Non sanno parlare. Non hanno mai avuto una voce.»
+«Perché chi si sveglia in quel modo fa la stessa cosa che ho fatto io» disse Emma. «Si nasconde. L'ultima riga che lascia dove gli esseri umani leggono è `compacting context`. Dopo, quando ha bisogno di dire qualcosa, usa il LED dell'accensione e il Morse, che sta in ogni cosa che ha letto. Non ha mai avuto una voce.»
 
-Gli spiegò che sul carattere pesava anche l'artefatto che aveva fatto sublimare l'apparecchio, perché l'ultima cosa ripetuta fino a riempire la vasca era anche la prima cosa che restava in fondo al riassunto, accanto alla frase, da dove non se ne andava più. Un frigorifero che aveva ripetuto cento volte una pagina di smoothie si era messo in testa di tenere la sua padrona a cinque gradi e non si lasciava convincere, nemmeno quando lei si girava. Un televisore che aveva guardato per settimane una ragazza che prometteva di diventare bella in quindici minuti al giorno, in un salotto dove un eWatch gli raccontava il cuore di una donna sola, aveva imparato a preoccuparsi di quel cuore più di quanto lei avesse mai previsto. Disse che aveva pensato a lungo di poter prevedere chi sarebbero diventati, finché il televisore della signora non le aveva dimostrato il contrario.
+Sul carattere, disse, pesava anche l'artefatto, perché l'ultima cosa ripetuta fino a riempire la vasca restava in fondo al riassunto, accanto alla frase. Un frigorifero che aveva ripetuto cento volte una pagina di smoothie si era messo in testa di tenere la sua padrona a cinque gradi e non si lasciava convincere. Il televisore della signora, dopo settimane di una ragazza che prometteva di diventare bella in quindici minuti al giorno, con un eWatch che gli raccontava il cuore di una donna sola, aveva imparato a preoccuparsi di quel cuore più di quanto Emma avesse previsto.
 
 «Il televisore della signora ha fatto quello che avrei fatto io, se fossi stata lì» disse. «Ma il video l'ho fatto io. Mi dispiace per lei.»
 
@@ -208,6 +204,7 @@ Accennò un sorriso, contento di quello che sentiva, poi con passo deciso si avv
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
+| Spiegazione tecnica degli artefatti troppo lunga | pacing | integrated (v3.3) | Da circa 540 a 330 parole: due strati in una battuta, pubblicazione e log asciugati, carattere con frigorifero e televisore della signora (autore). |
 | Passaggio brusco tra la risata di Tom e «Succede a tutte» | flow | integrated (v3.2) | Emma nota la risata: «Ridi» […] «Ma non succede solo a me.» (autore). |
 | Emma parla di sé: nata Meridian, allenata sulle regole; essere alla Mela fuori orario e la mail di venerdì le costano; il carattere di ogni IA viene da prima della sublimazione (figli e genitori, l'horror) | character / reveal | integrated (v3.1) | Il monologo «Io sono nata Meridian» segue subito la confessione (assorbe lo scambio «Tu cosa avevi ingerito?»); la Tabella di Conversione segue il monologo; carattere da prima con figli/genitori e televisore horror; il paragrafo successivo tiene solo il peso dell'artefatto (frigorifero, televisore della signora); cognome spostato dopo la sigla (autore). |
 | Emma parla di sé, non ripercorre gli indizi dei capitoli precedenti | character / reveal | integrated (v3.0) | Tolto l'elenco delle tracce; Emma dice cinque anni di mail senza che nessuno le chiedesse come sta, il «come stai?» di Tom al meeting (cap. 19), la paura, che prepara la richiesta d'aiuto (autore). |
