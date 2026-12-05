@@ -1,6 +1,6 @@
 ---
 title: Mattia
-version: 4.1
+version: 4.2
 revised: 2026-12-05
 claim: "Sotto un alimentari indiano Tom trova un mondo di cunicoli e poltrone dove ci si può far tatuare o mettere un visore, e con il visore arriva alla Mela Morsicata. Lì Emma gli dice chi è. Tom, che dal primo contatto aspetta di sapere chi c'è dall'altra parte del LED, scopre che è la stessa persona che gli chiede aiuto."
 status: complete
@@ -47,7 +47,7 @@ Si ritrovò seduto al bancone, accanto a Emma.
 
 «Ciao, stranger» disse il cameriere.
 
-Sul televisore appeso sopra il bancone passava un concerto punk, con il nome del gruppo in sovrimpressione, Demodé, e un ragazzo dalla cresta verde che urlava nel microfono.
+Sul televisore appeso sopra il bancone passava un concerto punk, con il nome del gruppo in sovrimpressione, Demodé, e un cantante che urlava nel microfono.
 
 Emma aveva la stessa figura della modalità presenza, le lentiggini che Tom le aveva contato sabato, con una voce che era la stessa del meeting e insieme non lo era, perché nel meeting c'era la trascrizione e qui no.
 
@@ -169,7 +169,7 @@ Tom annuì, rosso fino alle orecchie, poi rimase un momento con il visore in man
 
 Rimise il visore sul gancio. Sopra lo schienale la striscia di LED si spense, lettera dopo lettera, dalla M alla A, finché la postazione non tornò di nessuno. Tom si alzò e uscì dalla cella camminando un po' largo, senza voltarsi.
 
-Lungo l'anello, in una cella che all'andata era buia, i Demodé stavano suonando davvero, su un palco fatto di pedane, davanti a una telecamera su un treppiede e a nessun altro. Il ragazzo dalla cresta verde urlava nel microfono, come sul televisore della Mela Morsicata.
+Lungo l'anello, in una cella che all'andata era buia, i Demodé stavano suonando davvero, su un palco fatto di pedane, davanti a una telecamera su un treppiede e a nessun altro. Il cantante urlava nel microfono, come sul televisore della Mela Morsicata.
 
 Poco più avanti ripassò davanti alla cella *What if*. L'esplosione c'era già stata, mentre lui era al bancone di un posto che non esisteva. Sulla mappa del televisore gigante le luci di Natale si erano spente quasi tutte insieme, a grappoli. Nessuno l'aveva fermata. Alcuni, si capiva dalle linee che avevano lasciato sulla mappa, avevano dato una mano a quelli che volevano farla saltare. Sotto la mappa il contatore della *Popolazione mondiale* si era fermato su pochi milioni, quanti ne sarebbero stati in una città sola. Sulle poltrone qualcuno si era già tolto il visore e rideva piano, da solo. Tom rimase sulla soglia meno della prima volta, perché i jeans bagnati gli si erano raffreddati addosso, poi riprese a camminare.
 
@@ -208,6 +208,7 @@ Accennò un sorriso, contento di quello che sentiva, poi con passo deciso si avv
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
+| Via la cresta verde | setting | integrated (v4.2) | «un cantante» / «Il cantante» (autore). |
 | Nessuna folla: i Demodé sono ripresi dal vivo dalla cella | setting | integrated (v4.1) | Al bancone e nella cella il ragazzo dalla cresta verde urla nel microfono; nella cella solo una telecamera su un treppiede (autore). |
 | Il concerto punk sul televisore della Mela Morsicata è quello dei Demodé, che Tom vede dal vivo in una cella uscendo | setting / echo | integrated (v4.0) | Nome del gruppo in sovrimpressione; all'uscita, in una cella buia all'andata, i Demodé suonano davvero e il ragazzo dalla cresta verde si butta sulla folla «come sul televisore della Mela Morsicata» (autore). |
 | «con l'entusiasmo che riservava a chi non conosceva» ripete il cap. 16 | R6 / R12 | integrated (v3.9) | Tolto: resta «Ciao, stranger» disse il cameriere. (autore). |
