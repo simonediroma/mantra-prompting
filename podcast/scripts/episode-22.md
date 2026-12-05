@@ -53,6 +53,8 @@ Si ritrovò seduto al bancone, accanto a Emma.
 
 «Ciao, stranger» disse il cameriere, con l'entusiasmo che riservava a chi non conosceva.
 
+Sul televisore appeso sopra il bancone passava un concerto punk, con un ragazzo dalla cresta verde che si buttava dal palco sulla folla.
+
 Emma aveva la stessa figura della modalità presenza, le lentiggini che Tom le aveva contato sabato, con una voce che era la stessa del meeting e insieme non lo era, perché nel meeting c'era la trascrizione e qui no.
 
 «Ciao, Mattia» disse lei. «Con due t.»
