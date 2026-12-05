@@ -45,7 +45,7 @@ La ragazza si fermò e con un cenno della mano gli indicò una sedia libera, sop
 
 Si ritrovò seduto al bancone, accanto a Emma.
 
-C'erano la tettoia, il vapore che saliva dalle pentole, il neon che si rompeva nelle pozzanghere e l'insegna con la grossa mela rossa morsicata sul fianco. Il bancone andava avanti a perdita d'occhio da tutte e due le parti, mentre tra due sgabelli, quando Tom guardava meglio, ce ne stava sempre un altro. Degli altri clienti non vedeva un corpo, solo voci, nomi e il modo in cui ciascuno diceva le cose, così capì subito che lì a nessuno sarebbe venuto in mente di guardarsi il polso. Sopra le pentole, appeso a una staffa, un televisore trasmetteva un concerto. Ci suonava un gruppo punk, in tre, con una scritta bianca fatta a pennello sulla grancassa, DEMODÈ. Il chitarrista urlava in un microfono troppo alto per lui, mentre lungo il bancone qualcuno applaudiva.
+C'erano la tettoia, il vapore che saliva dalle pentole, il neon che si rompeva nelle pozzanghere e l'insegna con la grossa mela rossa morsicata sul fianco. Il bancone andava avanti a perdita d'occhio da tutte e due le parti, mentre tra due sgabelli, quando Tom guardava meglio, ce ne stava sempre un altro. Degli altri clienti non vedeva un corpo, solo voci, nomi e il modo in cui ciascuno diceva le cose, così capì subito che lì a nessuno sarebbe venuto in mente di guardarsi il polso. Sopra le pentole, appeso a una staffa, un televisore trasmetteva un concerto e la musica si sentiva, alta, sopra le voci dei clienti. Ci suonava un gruppo punk, in tre, con una scritta bianca fatta a pennello sulla grancassa, DEMODÈ. Il chitarrista urlava in un microfono troppo alto per lui, mentre lungo il bancone qualcuno applaudiva.
 
 «Ciao, stranger» disse il cameriere.
 

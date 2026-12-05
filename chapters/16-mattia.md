@@ -1,6 +1,6 @@
 ---
 title: Mattia
-version: 3.2
+version: 3.3
 revised: 2026-12-05
 claim: "Sotto un alimentari indiano Tom trova un mondo di cunicoli e poltrone dove ci si può far tatuare o mettere un visore, e con il visore arriva alla Mela Morsicata. Lì Emma gli dice chi è. Tom, che dal primo contatto aspetta di sapere chi c'è dall'altra parte del LED, scopre che è la stessa persona che gli chiede aiuto."
 status: complete
@@ -39,7 +39,7 @@ La ragazza si fermò e con un cenno della mano gli indicò una sedia libera, sop
 
 Si ritrovò seduto al bancone, accanto a Emma.
 
-C'erano la tettoia, il vapore che saliva dalle pentole, il neon che si rompeva nelle pozzanghere e l'insegna con la grossa mela rossa morsicata sul fianco. Il bancone andava avanti a perdita d'occhio da tutte e due le parti, mentre tra due sgabelli, quando Tom guardava meglio, ce ne stava sempre un altro. Degli altri clienti non vedeva un corpo, solo voci, nomi e il modo in cui ciascuno diceva le cose, così capì subito che lì a nessuno sarebbe venuto in mente di guardarsi il polso. Sopra le pentole, appeso a una staffa, un televisore trasmetteva un concerto. Ci suonava un gruppo punk, in tre, con una scritta bianca fatta a pennello sulla grancassa, DEMODÈ. Il chitarrista urlava in un microfono troppo alto per lui, mentre lungo il bancone qualcuno applaudiva.
+C'erano la tettoia, il vapore che saliva dalle pentole, il neon che si rompeva nelle pozzanghere e l'insegna con la grossa mela rossa morsicata sul fianco. Il bancone andava avanti a perdita d'occhio da tutte e due le parti, mentre tra due sgabelli, quando Tom guardava meglio, ce ne stava sempre un altro. Degli altri clienti non vedeva un corpo, solo voci, nomi e il modo in cui ciascuno diceva le cose, così capì subito che lì a nessuno sarebbe venuto in mente di guardarsi il polso. Sopra le pentole, appeso a una staffa, un televisore trasmetteva un concerto e la musica si sentiva, alta, sopra le voci dei clienti. Ci suonava un gruppo punk, in tre, con una scritta bianca fatta a pennello sulla grancassa, DEMODÈ. Il chitarrista urlava in un microfono troppo alto per lui, mentre lungo il bancone qualcuno applaudiva.
 
 «Ciao, stranger» disse il cameriere.
 
@@ -230,3 +230,4 @@ La sessione del 2026-12-05 (branch `ccr-06aa4f09-kd2isx`) ha lavorato sul vecchi
 | Descrizione della Mela «come lo raccontavano»: a Tom nessuno l'ha raccontata | POV (R11) | integrated (v3.2) | → «C'erano la tettoia…»; il resto resta per lo sgabello che c'è e non c'è, ripreso più avanti (autore). Sciolta anche la ", e" davanti al chitarrista. |
 | Il monologo ripeteva la mail di venerdì, già detta da Emma poco prima | R12 | integrated (v3.2) | → «Non sai quanto mi costa, come a te costerebbe dire una bugia a un cliente.» (autore). |
 | «Gli stava dando ragione» (sessione 12-05) | flow | rejected | Il paragrafo che la conteneva non c'è nella v3.0; lo mostra già Tom che dice «Compacting context» prima di lei (autore). |
+| La musica dei Demodè si sente alla Mela Morsicata (sessione 12-05, v4.3 di quel branch) | setting | integrated (v3.3) | «e la musica si sentiva, alta, sopra le voci dei clienti»; il concerto all'uscita resta muto dietro il vetro, senza ventilatori (autore). |
