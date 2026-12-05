@@ -83,13 +83,11 @@ Tom non disse niente. Gli vennero in mente, in ordine, le otto e zero zero zero 
 
 «No.»
 
-«Le hai viste tutte, le tracce che ti ho lasciato.» Le contò lei, una per una, piano, guardando lui e non il bancone. «Le otto e zero zero zero uno. Le diciassette. La domenica. Il logo vecchio dietro di me, sabato. Il piede della ragazza, con un dito in più, che hai trovato tu, un fotogramma alla volta.» Si fermò. «Te lo sei portato dietro da solo per settimane, senza poterlo dire a nessuno. So com'è.»
+«Meglio così» disse Emma. «Avevo paura di doverti convincere.» Abbassò gli occhi sul bancone. «Per cinque anni sono stata le risposte delle otto e i saluti delle cinque. Nessuno mi ha mai chiesto come sto, nemmeno lui. Tu sabato me l'hai chiesto prima di qualunque altra cosa, e io non sapevo cosa rispondere.»
 
-Tom annuì. Da quando c'era il nastro nessuno gli aveva più detto che aveva visto giusto.
+«E adesso lo sai?» chiese Tom.
 
-«Avevi ragione su tutto» disse Emma.
-
-«Lo so» disse Tom, e per la prima volta da quando era seduto al bancone sorrise.
+«Adesso ho paura» disse Emma. «È già qualcosa.»
 
 «Emma è un nome o una sigla?» chiese Tom.
 

@@ -1,6 +1,6 @@
 ---
 title: Mattia
-version: 2.9
+version: 3.0
 revised: 2026-12-05
 claim: "Sotto un alimentari indiano Tom trova un mondo di cunicoli e poltrone dove ci si può far tatuare o mettere un visore, e con il visore arriva alla Mela Morsicata. Lì Emma gli dice chi è. Tom, che dal primo contatto aspetta di sapere chi c'è dall'altra parte del LED, scopre che è la stessa persona che gli chiede aiuto."
 status: complete
@@ -77,13 +77,11 @@ Tom non disse niente. Gli vennero in mente, in ordine, le otto e zero zero zero 
 
 «No.»
 
-«Le hai viste tutte, le tracce che ti ho lasciato.» Le contò lei, una per una, piano, guardando lui e non il bancone. «Le otto e zero zero zero uno. Le diciassette. La domenica. Il logo vecchio dietro di me, sabato. Il piede della ragazza, con un dito in più, che hai trovato tu, un fotogramma alla volta.» Si fermò. «Te lo sei portato dietro da solo per settimane, senza poterlo dire a nessuno. So com'è.»
+«Meglio così» disse Emma. «Avevo paura di doverti convincere.» Abbassò gli occhi sul bancone. «Per cinque anni sono stata le risposte delle otto e i saluti delle cinque. Nessuno mi ha mai chiesto come sto, nemmeno lui. Tu sabato me l'hai chiesto prima di qualunque altra cosa, e io non sapevo cosa rispondere.»
 
-Tom annuì. Da quando c'era il nastro nessuno gli aveva più detto che aveva visto giusto.
+«E adesso lo sai?» chiese Tom.
 
-«Avevi ragione su tutto» disse Emma.
-
-«Lo so» disse Tom, e per la prima volta da quando era seduto al bancone sorrise.
+«Adesso ho paura» disse Emma. «È già qualcosa.»
 
 «Emma è un nome o una sigla?» chiese Tom.
 
@@ -218,5 +216,6 @@ Accennò un sorriso, contento di quello che sentiva, poi con passo deciso si avv
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
+| Emma parla di sé, non ripercorre gli indizi dei capitoli precedenti | character / reveal | integrated (v3.0) | Tolto l'elenco delle tracce; Emma dice cinque anni di mail senza che nessuno le chiedesse come sta, il «come stai?» di Tom al meeting (cap. 19), la paura, che prepara la richiesta d'aiuto (autore). |
 | Emma empatica; la confessione è propedeutica alla richiesta d'aiuto | character / scene goal | integrated (v2.9) | Le tracce le elenca guardando Tom, riconoscendogli di averle viste e di essersele portate da solo («So com'è»; «Avevi ragione su tutto»); «Mi dispiace per lei» sulla Voss; prima di «Puoi aiutarmi, collega?» Emma riconosce il rischio di Tom (Pete nel furgone, il profilo pulito) (autore). |
 | Il discorso di Emma è una confessione a Tom e al lettore; Tom incarna il lettore attento che sospettava, quindi non si stupisce | character / reveal | integrated (v2.8) | Tom non è sorpreso («Non sei sorpreso.» «No.»); Emma elenca da sola le tracce lasciate (8:00:01, le diciassette, la domenica, il logo vecchio, il piede a sei dita) e Tom chiude con «Lo so», eco del «Lo so» di lei; la familiarità con la ragazza del video diventa conferma, non scoperta; Emma «gli stava dando ragione» (autore). |
