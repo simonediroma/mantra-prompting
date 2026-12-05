@@ -79,7 +79,7 @@ Segnalo un comportamento compatibile con una possibile esfiltrazione di dati sen
 .
 Tredici giorni fa il dipendente ha scritto per la prima volta all'indirizzo elab@meridian.com, laboratorio Elab, con cui non aveva mai avuto contatti e che non rientra nelle sue mansioni. Da allora intrattiene uno scambio continuativo con una dipendente di Elab mai vista in azienda, culminato in un meeting di nove minuti con trascrizione formalmente regolare durante il quale il dipendente ha armeggiato con supporti cartacei e un pennarello, coprendoli con il corpo alla vista della sorveglianza.
 .
-In data odierna, fuori dall'orario di lavoro, il dipendente è entrato nell'esercizio commerciale Ganesh Bazar, al numero dodici di via dei Tigli, angolo viale, alle ore diciotto e sette, senza uscirne dall'ingresso principale. È rientrato al proprio domicilio alle ventidue e quarantasette con un abbigliamento diverso da quello con cui era uscito. Si ritiene necessario un intervento ispettivo.
+In data odierna, fuori dall'orario di lavoro, il dipendente è entrato nell'esercizio commerciale Ganesh Bazar, al numero tredici di Car Street, angolo viale, alle ore diciotto e sette, senza uscirne dall'ingresso principale. È rientrato al proprio domicilio alle ventidue e quarantasette con un abbigliamento diverso da quello con cui era uscito. Si ritiene necessario un intervento ispettivo.
 .
 Pete, Supervisore, Divisione Assistenza Tecnica.
 
@@ -95,7 +95,7 @@ Pete lo coprì con la manica e tornò a guardare il portone.
 
 La mail arrivò alle zero e quarantuno e alle zero e quarantadue era già stata letta.
 
-La casella delle segnalazioni urgenti degli ispettori interni, di notte, non la leggeva un ispettore di turno, perché gli ispettori, come tutti i Meridians, di notte dormivano, nel rispetto del codice di condotta. La leggeva un uomo solo, che il codice di condotta l'aveva scritto. Era Pankow, che dei quattro fondatori era sempre stato il più bravo con le persone, o almeno con il modo di metterle in fila. Era stato lui a inventare il corpo degli ispettori interni, la Tabella delle sanzioni da cui un supervisore di nome Pete aveva ricavato la sua Tabella di Conversione, il divieto di scrivere mail fuori orario e i sette scatti a meeting, otto no. Per l'azienda era l'uomo delle regole. Per i ventimila dipendenti era un nome che stava in fondo alle circolari.
+La casella delle segnalazioni urgenti degli ispettori interni, di notte, non la leggeva un ispettore di turno, perché gli ispettori, come tutti i Meridians, di notte dormivano, nel rispetto del codice di condotta. La leggeva un uomo solo, che il codice di condotta l'aveva scritto. Era Pankow, che dei quattro fondatori era sempre stato il più bravo con le persone, o almeno con il modo di metterle in fila. Era stato lui a inventare il corpo degli ispettori interni, la tabella delle sanzioni, il divieto di scrivere mail fuori orario e i sette scatti a meeting, otto no. Per l'azienda era l'uomo delle regole. Per i ventimila dipendenti era un nome che stava in fondo alle circolari.
 
 Non dormiva quasi mai, perché sosteneva che un sistema di controllo ha senso solo se qualcuno controlla anche di notte, mentre quel qualcuno, per coerenza, doveva essere chi le regole le aveva fatte. Lesse l'oggetto, *Possibile esfiltrazione di dati sensibili*, come leggeva ogni notte decine di segnalazioni di supervisori che avevano scambiato una stampante inceppata per un complotto. Lesse il nome del tecnico, che non gli diceva niente. Poi lesse la seconda riga e si tirò su a sedere.
 
