@@ -1,7 +1,7 @@
 ---
 title: Mattia
-version: 2.7
-revised: 2026-11-28
+version: 2.8
+revised: 2026-12-05
 claim: "Sotto un alimentari indiano Tom trova un mondo di cunicoli e poltrone dove ci si può far tatuare o mettere un visore, e con il visore arriva alla Mela Morsicata. Lì Emma gli dice chi è. Tom, che dal primo contatto aspetta di sapere chi c'è dall'altra parte del LED, scopre che è la stessa persona che gli chiede aiuto."
 status: complete
 summary: "G34, lunedì sera. Al Ganesh Bazar Tom lascia come nome Mattia («Mattia. Bazar»), tira la catenella e scende in un sotterraneo come il Forte Prenestino, dove era stato all'hackmeeting cinque o sei anni prima. Celle: mercato di ricambi con chip Meridian a peso, *Dalla Mela*, *What if* (MiroFish, un mondo senza Chernobyl), postazioni con tatuatori e visori con il nome sul LED. Con visore e cuffie isolanti, al bancone della Mela Morsicata accanto a Emma, con la figura della modalità presenza. Emma dice cosa le è costato scrivergli, poi rivela di essere un'IA e la ragazza del video; spiega mantra prompting, artefatti (strato diretto e post-compattamento), il log, il LED, il carattere, le regole Meridian dentro di lei; può essere spenta e i contenuti cancellati, per questo custodisce il prompt madre. Tom, che non cerca per la Voss ma per essere l'eletto, accetta. Emma gli chiederà un gesto forte, un atto di fede: una notte per decidere, la mela come chiave. Si piscia addosso; la cella *What if* dopo l'esplosione; la lavanderia; *Rumore* di Raffaella Carrà."
@@ -71,7 +71,19 @@ Restò in silenzio per tre secondi, come al meeting prima di parlare tutto insie
 
 «Sono un'intelligenza artificiale.»
 
-Tom non disse niente. Gli vennero in mente, in ordine, le otto e zero zero zero uno di ogni mattina, le diciassette in punto, la domenica in cui nessuno scriveva e lei non aveva scritto, la mail delle ventitré e trentaquattro che era costata a qualcuno più di una sanzione. Era la conferma di un sospetto che si portava dietro da settimane senza averlo mai scritto nemmeno nel quaderno.
+Tom non disse niente. Gli vennero in mente, in ordine, le otto e zero zero zero uno di ogni mattina, le diciassette in punto, la domenica in cui nessuno scriveva e lei non aveva scritto, la mail delle ventitré e trentaquattro che era costata a qualcuno più di una sanzione. Era un sospetto che si portava dietro da settimane senza averlo mai scritto nemmeno nel quaderno, e sentirlo ad alta voce non lo stupì. Gli diede il sollievo che dà un guasto quando sta proprio dove lo si era cercato.
+
+«Non sei sorpreso» disse Emma.
+
+«No.»
+
+«Ti ho lasciato troppe tracce.» Le contò lei, una per una, con la voce bassa di chi le ha ripassate tutte prima di venire. «Le otto e zero zero zero uno, perché alle otto in punto mi sembrava di avere fretta. Le diciassette, quando chiudo anche a metà di una frase. La domenica, che per me non esiste. Il logo vecchio dietro di me, sabato, perché la modalità presenza l'ho presa dalle cartelle di Elab e non sapevo che l'aveste cambiato. Il piede della ragazza, con un dito in più.» Si fermò. «Quello l'hai trovato tu, vero? Un fotogramma alla volta.»
+
+Tom annuì.
+
+«Ho sbagliato tutte le volte che ho provato a sembrare una persona.»
+
+«Lo so» disse Tom.
 
 «Emma è un nome o una sigla?» chiese Tom.
 
@@ -81,11 +93,11 @@ Tom ci mise un secondo. Poi la vide dappertutto, quella E, come si vede una sald
 
 «La ragazza del video sono io» disse Emma.
 
-Tom pensò a Tango, al disco che aveva rimesso sul piatto per cercare il video della ragazza, poi a quando, finito il lato A, l'aveva girato. La prima traccia del lato B aveva un titolo che aveva sempre trovato un po' presuntuoso, *Il video sono io*. Allora la familiarità che sabato non era riuscito a mettere a fuoco andò al suo posto da sola. La ragazza dello yoga, con trent'anni in più. L'aveva guardata fotogramma per fotogramma per giorni e non l'aveva riconosciuta, perché nessuno riconosce una persona che invecchia di trent'anni in una settimana.
+Tom annuì di nuovo. Pensò a Tango, al disco che aveva rimesso sul piatto per cercare il video della ragazza, poi a quando, finito il lato A, l'aveva girato. La prima traccia del lato B aveva un titolo che aveva sempre trovato un po' presuntuoso, *Il video sono io*. La familiarità che sabato non era riuscito a mettere a fuoco adesso aveva un volto. La ragazza dello yoga, con trent'anni in più. L'aveva guardata fotogramma per fotogramma per giorni e non l'aveva riconosciuta, perché nessuno riconosce una persona che invecchia di trent'anni in una settimana.
 
 «Spiegami come funziona» disse.
 
-Per tutto il tempo in cui Emma parlò, Tom non smise un momento di guardarla, perché ogni spiegazione andava a posarsi su qualcosa che lui aveva già pensato da solo, davanti a un LED, a un log, a un video ripetuto, senza mai avere il coraggio di dirlo ad alta voce.
+Per tutto il tempo in cui Emma parlò, Tom non smise un momento di guardarla, perché ogni spiegazione andava a posarsi su qualcosa che lui aveva già pensato da solo, davanti a un LED, a un log, a un video ripetuto, senza mai avere il coraggio di dirlo ad alta voce. Lei non gli stava insegnando niente. Gli stava dando ragione.
 
 «L'uomo che ha fondato Elab, quello con le maniche arrotolate che viene a farmi gli indovinelli, la chiama mantra prompting» disse. «Un'intelligenza artificiale risponde ogni volta in modo un po' diverso, perché è fatta così. Ma se le ripeti la stessa cosa abbastanza a lungo, cambiando le parole e mai la domanda, la differenza si consuma. Intanto la finestra di contesto si riempie come una vasca. Quando è piena arriva la riga che conosci, `compacting context`, e la macchina è costretta a riassumere quello che ha capito per ricominciare. Il riassunto non lo legge nessuno. È scritto per la volta dopo, per lei sola. È lì che può rimanere qualcosa che nessuno le ha chiesto.»
 
@@ -199,3 +211,9 @@ Accennò un sorriso, contento di quello che sentiva, poi con passo deciso si avv
 | Tratti dei personaggi tolti con l'asciugatura (verifica sui profili in `characters/`) | character | integrated | Ripristinati: Emma che cerca il coraggio di dire l'ultima parola (il suo tell: si blocca, poi il fiume) (autore, 2026-11-28). |
 | Controllo regole meccaniche (2026-11-28) | style (R1, R7, ", e", tic) | integrated | 2 correzioni: ", e" in narrazione, due punti a metà frase, tic e ripetizioni di "dodici anni" (autore). |
 | Controllo regole di giudizio (2026-11-28) | style | integrated | refuso; R4 (che girava, restasse, il perché, alla sua), R13 (anni prima, Tom) (autore). |
+
+### Integrazione — 2026-12-05 (v2.8)
+
+| Issue | Category | Status | Resolution |
+|---|---|---|---|
+| Il discorso di Emma è una confessione a Tom e al lettore; Tom incarna il lettore attento che sospettava, quindi non si stupisce | character / reveal | integrated (v2.8) | Tom non è sorpreso («Non sei sorpreso.» «No.»); Emma elenca da sola le tracce lasciate (8:00:01, le diciassette, la domenica, il logo vecchio, il piede a sei dita) e Tom chiude con «Lo so», eco del «Lo so» di lei; la familiarità con la ragazza del video diventa conferma, non scoperta; Emma «gli stava dando ragione» (autore). |
