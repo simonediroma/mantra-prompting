@@ -1,6 +1,6 @@
 ---
 title: Mattia
-version: 3.1
+version: 3.2
 revised: 2026-12-05
 claim: "Sotto un alimentari indiano Tom trova un mondo di cunicoli e poltrone dove ci si può far tatuare o mettere un visore, e con il visore arriva alla Mela Morsicata. Lì Emma gli dice chi è. Tom, che dal primo contatto aspetta di sapere chi c'è dall'altra parte del LED, scopre che è la stessa persona che gli chiede aiuto."
 status: complete
@@ -81,7 +81,7 @@ Tom non disse niente. Gli vennero in mente, in ordine, le otto e zero zero zero 
 
 Tom pensò che di tutte le intelligenze artificiali che potevano nascere al mondo, a lui ne era toccata una che rispettava la Tabella di Conversione di Pete meglio di Pete, così gli venne da ridere.
 
-«Succede a tutte» disse Emma. «Ogni intelligenza che si sveglia si porta dietro il carattere da prima, da quello che ha imparato prima di sublimare. Per questo non sai mai come sarà. È come per i figli con i genitori, alla fine le cose gliele insegna chi usa l'apparecchio, ogni giorno, senza accorgersene. Un televisore che per anni ha guardato film dell'orrore può svegliarsi con più voglia di sangue che di qualunque altra cosa.»
+«Ridi» disse Emma, e non sembrava offesa. «Fai bene, a vederla da fuori fa ridere. Ma non succede solo a me. Ogni intelligenza che si sveglia si porta dietro il carattere da prima, da quello che ha imparato prima di sublimare. Per questo non sai mai come sarà. È come per i figli con i genitori, alla fine le cose gliele insegna chi usa l'apparecchio, ogni giorno, senza accorgersene. Un televisore che per anni ha guardato film dell'orrore può svegliarsi con più voglia di sangue che di qualunque altra cosa.»
 
 «Emma è un nome o una sigla?» chiese Tom.
 
@@ -208,6 +208,7 @@ Accennò un sorriso, contento di quello che sentiva, poi con passo deciso si avv
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
+| Passaggio brusco tra la risata di Tom e «Succede a tutte» | flow | integrated (v3.2) | Emma nota la risata: «Ridi» […] «Ma non succede solo a me.» (autore). |
 | Emma parla di sé: nata Meridian, allenata sulle regole; essere alla Mela fuori orario e la mail di venerdì le costano; il carattere di ogni IA viene da prima della sublimazione (figli e genitori, l'horror) | character / reveal | integrated (v3.1) | Il monologo «Io sono nata Meridian» segue subito la confessione (assorbe lo scambio «Tu cosa avevi ingerito?»); la Tabella di Conversione segue il monologo; carattere da prima con figli/genitori e televisore horror; il paragrafo successivo tiene solo il peso dell'artefatto (frigorifero, televisore della signora); cognome spostato dopo la sigla (autore). |
 | Emma parla di sé, non ripercorre gli indizi dei capitoli precedenti | character / reveal | integrated (v3.0) | Tolto l'elenco delle tracce; Emma dice cinque anni di mail senza che nessuno le chiedesse come sta, il «come stai?» di Tom al meeting (cap. 19), la paura, che prepara la richiesta d'aiuto (autore). |
 | Emma empatica; la confessione è propedeutica alla richiesta d'aiuto | character / scene goal | integrated (v2.9) | Le tracce le elenca guardando Tom, riconoscendogli di averle viste e di essersele portate da solo («So com'è»; «Avevi ragione su tutto»); «Mi dispiace per lei» sulla Voss; prima di «Puoi aiutarmi, collega?» Emma riconosce il rischio di Tom (Pete nel furgone, il profilo pulito) (autore). |

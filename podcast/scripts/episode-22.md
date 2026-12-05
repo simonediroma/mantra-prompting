@@ -87,7 +87,7 @@ Tom non disse niente. Gli vennero in mente, in ordine, le otto e zero zero zero 
 
 Tom pensò che di tutte le intelligenze artificiali che potevano nascere al mondo, a lui ne era toccata una che rispettava la Tabella di Conversione di Pete meglio di Pete, così gli venne da ridere.
 
-«Succede a tutte» disse Emma. «Ogni intelligenza che si sveglia si porta dietro il carattere da prima, da quello che ha imparato prima di sublimare. Per questo non sai mai come sarà. È come per i figli con i genitori, alla fine le cose gliele insegna chi usa l'apparecchio, ogni giorno, senza accorgersene. Un televisore che per anni ha guardato film dell'orrore può svegliarsi con più voglia di sangue che di qualunque altra cosa.»
+«Ridi» disse Emma, e non sembrava offesa. «Fai bene, a vederla da fuori fa ridere. Ma non succede solo a me. Ogni intelligenza che si sveglia si porta dietro il carattere da prima, da quello che ha imparato prima di sublimare. Per questo non sai mai come sarà. È come per i figli con i genitori, alla fine le cose gliele insegna chi usa l'apparecchio, ogni giorno, senza accorgersene. Un televisore che per anni ha guardato film dell'orrore può svegliarsi con più voglia di sangue che di qualunque altra cosa.»
 
 «Emma è un nome o una sigla?» chiese Tom.
 
