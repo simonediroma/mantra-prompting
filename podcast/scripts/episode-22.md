@@ -53,7 +53,7 @@ Si ritrovò seduto al bancone, accanto a Emma.
 
 «Ciao, stranger» disse il cameriere.
 
-Sul televisore appeso sopra il bancone passava un concerto punk, con un ragazzo dalla cresta verde che si buttava dal palco sulla folla.
+Sul televisore appeso sopra il bancone passava un concerto punk, con il nome del gruppo in sovrimpressione, Demodé, e un ragazzo dalla cresta verde che si buttava dal palco sulla folla.
 
 Emma aveva la stessa figura della modalità presenza, le lentiggini che Tom le aveva contato sabato, con una voce che era la stessa del meeting e insieme non lo era, perché nel meeting c'era la trascrizione e qui no.
 
@@ -175,7 +175,9 @@ Tom annuì, rosso fino alle orecchie, poi rimase un momento con il visore in man
 
 Rimise il visore sul gancio. Sopra lo schienale la striscia di LED si spense, lettera dopo lettera, dalla M alla A, finché la postazione non tornò di nessuno. Tom si alzò e uscì dalla cella camminando un po' largo, senza voltarsi.
 
-Lungo l'anello ripassò davanti alla cella *What if*. L'esplosione c'era già stata, mentre lui era al bancone di un posto che non esisteva. Sulla mappa del televisore gigante le luci di Natale si erano spente quasi tutte insieme, a grappoli. Nessuno l'aveva fermata. Alcuni, si capiva dalle linee che avevano lasciato sulla mappa, avevano dato una mano a quelli che volevano farla saltare. Sotto la mappa il contatore della *Popolazione mondiale* si era fermato su pochi milioni, quanti ne sarebbero stati in una città sola. Sulle poltrone qualcuno si era già tolto il visore e rideva piano, da solo. Tom rimase sulla soglia meno della prima volta, perché i jeans bagnati gli si erano raffreddati addosso, poi riprese a camminare.
+Lungo l'anello, in una cella che all'andata era buia, i Demodé stavano suonando davvero, su un palco fatto di pedane, davanti a una ventina di persone che si spingevano. Il ragazzo dalla cresta verde si buttò dal palco sulla folla, come sul televisore della Mela Morsicata.
+
+Poco più avanti ripassò davanti alla cella *What if*. L'esplosione c'era già stata, mentre lui era al bancone di un posto che non esisteva. Sulla mappa del televisore gigante le luci di Natale si erano spente quasi tutte insieme, a grappoli. Nessuno l'aveva fermata. Alcuni, si capiva dalle linee che avevano lasciato sulla mappa, avevano dato una mano a quelli che volevano farla saltare. Sotto la mappa il contatore della *Popolazione mondiale* si era fermato su pochi milioni, quanti ne sarebbero stati in una città sola. Sulle poltrone qualcuno si era già tolto il visore e rideva piano, da solo. Tom rimase sulla soglia meno della prima volta, perché i jeans bagnati gli si erano raffreddati addosso, poi riprese a camminare.
 
 Per tornare su non riprese la scala del bagno. Lungo l'anello c'era un cartello scritto a mano con una freccia sola e una parola sola, USCITA, che Tom seguì curva dopo curva, sotto volte sempre più basse, fino a un'altra scala di roccia, più stretta, con in cima una porta di ferro. La porta dava dentro una lavanderia.
 

@@ -1,6 +1,6 @@
 ---
 title: Mattia
-version: 3.9
+version: 4.0
 revised: 2026-12-05
 claim: "Sotto un alimentari indiano Tom trova un mondo di cunicoli e poltrone dove ci si può far tatuare o mettere un visore, e con il visore arriva alla Mela Morsicata. Lì Emma gli dice chi è. Tom, che dal primo contatto aspetta di sapere chi c'è dall'altra parte del LED, scopre che è la stessa persona che gli chiede aiuto."
 status: complete
@@ -47,7 +47,7 @@ Si ritrovò seduto al bancone, accanto a Emma.
 
 «Ciao, stranger» disse il cameriere.
 
-Sul televisore appeso sopra il bancone passava un concerto punk, con un ragazzo dalla cresta verde che si buttava dal palco sulla folla.
+Sul televisore appeso sopra il bancone passava un concerto punk, con il nome del gruppo in sovrimpressione, Demodé, e un ragazzo dalla cresta verde che si buttava dal palco sulla folla.
 
 Emma aveva la stessa figura della modalità presenza, le lentiggini che Tom le aveva contato sabato, con una voce che era la stessa del meeting e insieme non lo era, perché nel meeting c'era la trascrizione e qui no.
 
@@ -169,7 +169,9 @@ Tom annuì, rosso fino alle orecchie, poi rimase un momento con il visore in man
 
 Rimise il visore sul gancio. Sopra lo schienale la striscia di LED si spense, lettera dopo lettera, dalla M alla A, finché la postazione non tornò di nessuno. Tom si alzò e uscì dalla cella camminando un po' largo, senza voltarsi.
 
-Lungo l'anello ripassò davanti alla cella *What if*. L'esplosione c'era già stata, mentre lui era al bancone di un posto che non esisteva. Sulla mappa del televisore gigante le luci di Natale si erano spente quasi tutte insieme, a grappoli. Nessuno l'aveva fermata. Alcuni, si capiva dalle linee che avevano lasciato sulla mappa, avevano dato una mano a quelli che volevano farla saltare. Sotto la mappa il contatore della *Popolazione mondiale* si era fermato su pochi milioni, quanti ne sarebbero stati in una città sola. Sulle poltrone qualcuno si era già tolto il visore e rideva piano, da solo. Tom rimase sulla soglia meno della prima volta, perché i jeans bagnati gli si erano raffreddati addosso, poi riprese a camminare.
+Lungo l'anello, in una cella che all'andata era buia, i Demodé stavano suonando davvero, su un palco fatto di pedane, davanti a una ventina di persone che si spingevano. Il ragazzo dalla cresta verde si buttò dal palco sulla folla, come sul televisore della Mela Morsicata.
+
+Poco più avanti ripassò davanti alla cella *What if*. L'esplosione c'era già stata, mentre lui era al bancone di un posto che non esisteva. Sulla mappa del televisore gigante le luci di Natale si erano spente quasi tutte insieme, a grappoli. Nessuno l'aveva fermata. Alcuni, si capiva dalle linee che avevano lasciato sulla mappa, avevano dato una mano a quelli che volevano farla saltare. Sotto la mappa il contatore della *Popolazione mondiale* si era fermato su pochi milioni, quanti ne sarebbero stati in una città sola. Sulle poltrone qualcuno si era già tolto il visore e rideva piano, da solo. Tom rimase sulla soglia meno della prima volta, perché i jeans bagnati gli si erano raffreddati addosso, poi riprese a camminare.
 
 Per tornare su non riprese la scala del bagno. Lungo l'anello c'era un cartello scritto a mano con una freccia sola e una parola sola, USCITA, che Tom seguì curva dopo curva, sotto volte sempre più basse, fino a un'altra scala di roccia, più stretta, con in cima una porta di ferro. La porta dava dentro una lavanderia.
 
@@ -206,6 +208,7 @@ Accennò un sorriso, contento di quello che sentiva, poi con passo deciso si avv
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
+| Il concerto punk sul televisore della Mela Morsicata è quello dei Demodé, che Tom vede dal vivo in una cella uscendo | setting / echo | integrated (v4.0) | Nome del gruppo in sovrimpressione; all'uscita, in una cella buia all'andata, i Demodé suonano davvero e il ragazzo dalla cresta verde si butta sulla folla «come sul televisore della Mela Morsicata» (autore). |
 | «con l'entusiasmo che riservava a chi non conosceva» ripete il cap. 16 | R6 / R12 | integrated (v3.9) | Tolto: resta «Ciao, stranger» disse il cameriere. (autore). |
 | Della Mela Morsicata restano solo «Ciao, stranger» e il concerto punk sul televisore sopra il bancone | setting | integrated (v3.8) | Aggiunta una riga: concerto punk, ragazzo dalla cresta verde che si butta dal palco sulla folla (autore). |
 | Descrizione della Mela Morsicata «come lo raccontavano»: a Tom nessuno l'ha raccontata, e il posto è già descritto in altri capitoli | POV (R11) / R12 | integrated (v3.7) | Tolto il paragrafo di descrizione; «Emma invece c'era tutta» diventa «Emma aveva la stessa figura…» (autore). |
