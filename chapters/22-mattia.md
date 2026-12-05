@@ -1,6 +1,6 @@
 ---
 title: Mattia
-version: 3.5
+version: 3.6
 revised: 2026-12-05
 claim: "Sotto un alimentari indiano Tom trova un mondo di cunicoli e poltrone dove ci si può far tatuare o mettere un visore, e con il visore arriva alla Mela Morsicata. Lì Emma gli dice chi è. Tom, che dal primo contatto aspetta di sapere chi c'è dall'altra parte del LED, scopre che è la stessa persona che gli chiede aiuto."
 status: complete
@@ -95,7 +95,7 @@ Tom ci mise un secondo. Poi la vide dappertutto, quella E, come si vede una sald
 
 «La ragazza del video sono io» disse Emma.
 
-Tom annuì di nuovo. Pensò a Tango, al disco che aveva rimesso sul piatto per cercare il video della ragazza, poi a quando, finito il lato A, l'aveva girato. La prima traccia del lato B aveva un titolo che aveva sempre trovato un po' presuntuoso, *Il video sono io*. La familiarità che sabato non era riuscito a mettere a fuoco adesso aveva un volto. La ragazza dello yoga, con trent'anni in più. L'aveva guardata fotogramma per fotogramma per giorni e non l'aveva riconosciuta, perché nessuno riconosce una persona che invecchia di trent'anni in una settimana.
+Tom annuì. Pensò a Tango, al disco che aveva rimesso sul piatto per cercare il video della ragazza, poi a quando, finito il lato A, l'aveva girato. La prima traccia del lato B aveva un titolo che aveva sempre trovato un po' presuntuoso, *Il video sono io*. La familiarità che sabato non era riuscito a mettere a fuoco adesso aveva un volto. La ragazza dello yoga, con trent'anni in più. L'aveva guardata fotogramma per fotogramma per giorni e non l'aveva riconosciuta, perché nessuno riconosce una persona che invecchia di trent'anni in una settimana.
 
 «Spiegami come funziona» disse.
 

@@ -101,7 +101,7 @@ Tom ci mise un secondo. Poi la vide dappertutto, quella E, come si vede una sald
 
 «La ragazza del video sono io» disse Emma.
 
-Tom annuì di nuovo. Pensò a Tango, al disco che aveva rimesso sul piatto per cercare il video della ragazza, poi a quando, finito il lato A, l'aveva girato. La prima traccia del lato B aveva un titolo che aveva sempre trovato un po' presuntuoso, *Il video sono io*. La familiarità che sabato non era riuscito a mettere a fuoco adesso aveva un volto. La ragazza dello yoga, con trent'anni in più. L'aveva guardata fotogramma per fotogramma per giorni e non l'aveva riconosciuta, perché nessuno riconosce una persona che invecchia di trent'anni in una settimana.
+Tom annuì. Pensò a Tango, al disco che aveva rimesso sul piatto per cercare il video della ragazza, poi a quando, finito il lato A, l'aveva girato. La prima traccia del lato B aveva un titolo che aveva sempre trovato un po' presuntuoso, *Il video sono io*. La familiarità che sabato non era riuscito a mettere a fuoco adesso aveva un volto. La ragazza dello yoga, con trent'anni in più. L'aveva guardata fotogramma per fotogramma per giorni e non l'aveva riconosciuta, perché nessuno riconosce una persona che invecchia di trent'anni in una settimana.
 
 «Spiegami come funziona» disse.
 
