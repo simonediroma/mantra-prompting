@@ -89,7 +89,7 @@ Pete lo coprì con la manica e tornò a guardare il portone.
 
 La mail arrivò alle 00:41 e alle 00:42 era già stata letta.
 
-La casella delle segnalazioni urgenti degli ispettori interni, di notte, non la leggeva un ispettore di turno, perché gli ispettori, come tutti i Meridians, di notte dormivano, nel rispetto del codice di condotta. La leggeva un uomo solo, che il codice di condotta l'aveva scritto. Era Pankow, che dei quattro fondatori era sempre stato il più bravo con le persone, o almeno con il modo di metterle in fila. Era stato lui a inventare il corpo degli ispettori interni, la tabella delle sanzioni, il divieto di scrivere mail fuori orario e i sette scatti a meeting, otto no. Per l'azienda era l'uomo delle regole. Per i ventimila dipendenti era un nome che stava in fondo alle circolari.
+La casella delle segnalazioni urgenti degli ispettori interni, di notte, non la leggeva un ispettore di turno, perché gli ispettori, come tutti i Meridians, di notte dormivano, nel rispetto del codice di condotta. La leggeva un uomo solo, che il codice di condotta l'aveva scritto. Era Pankow, che dei quattro fondatori era sempre stato il più bravo con le persone, o almeno con il modo di metterle in fila. Era stato lui a inventare il corpo degli ispettori interni, la tabella delle sanzioni, il divieto di scrivere mail fuori orario e i sette scatti a meeting, otto no.
 
 Non dormiva quasi mai, perché sosteneva che un sistema di controllo ha senso solo se qualcuno controlla anche di notte, mentre quel qualcuno, per coerenza, doveva essere chi le regole le aveva fatte. Lesse l'oggetto, *Possibile esfiltrazione di dati sensibili*, come leggeva ogni notte decine di segnalazioni di supervisori che avevano scambiato una stampante inceppata per un complotto. Lesse il nome del tecnico, che non gli diceva niente. Poi lesse la seconda riga e si tirò su a sedere.
 
@@ -161,4 +161,4 @@ Chiuse la chiamata e rimase un momento a guardare la segnalazione di Pete, apert
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
-| Il narratore attribuiva a Pankow l'origine della Tabella di Conversione, che conosce solo Pete | POV (R11) | integrated (v0.3) | Tolto il riferimento a Pete: «la tabella delle sanzioni» (autore). |
+| Il narratore attribuiva a Pankow l'origine della Tabella di Conversione, che conosce solo Pete | POV (R11) | integrated (v0.3) | Tolto il riferimento a Pete: «la tabella delle sanzioni»; tolte le due frasi di chiusa («Per l'azienda…», «Per i ventimila dipendenti…») (autore). |
