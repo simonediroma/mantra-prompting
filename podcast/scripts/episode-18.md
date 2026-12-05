@@ -85,7 +85,7 @@ Oggetto: SOLLECITO, URGENTE, Possibile esfiltrazione di dati sensibili, Tom, Div
 .
 Faccio seguito alla segnalazione di questa notte, ore zero e quarantuno, a cui non ho ricevuto riscontro.
 .
-In data odierna il dipendente si è assentato dal lavoro per malattia, per la prima volta in dodici anni. Alle ore sette e trenta, in piena fascia di reperibilità, è uscito dal proprio domicilio simulando di recarsi al lavoro e si ritiene sia entrato di nuovo nell'esercizio commerciale Ganesh Bazar, al numero dodici di via dei Tigli, dove si trova tuttora. Il comportamento conferma il quadro già segnalato. Si ritiene necessario un intervento ispettivo immediato.
+In data odierna il dipendente si è assentato dal lavoro per malattia, per la prima volta in dodici anni. Alle ore sette e trenta, in piena fascia di reperibilità, è uscito dal proprio domicilio simulando di recarsi al lavoro e si ritiene sia entrato di nuovo nell'esercizio commerciale Ganesh Bazar, al numero tredici di Car Street, dove si trova tuttora. Il comportamento conferma il quadro già segnalato. Si ritiene necessario un intervento ispettivo immediato.
 .
 Pete, Supervisore, Divisione Assistenza Tecnica.
 
