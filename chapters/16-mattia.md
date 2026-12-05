@@ -37,9 +37,9 @@ Nell'ultima cella del corridoio le postazioni erano quattro. Su una un ragazzo c
 
 La ragazza si fermò e con un cenno della mano gli indicò una sedia libera, sopra la quale campeggiava un cartello a LED che si accese con la scritta MATTIA. Tom ringraziò e si sedette, prese il visore e le cuffie appoggiati a uno dei ganci della sedia e se li mise senza chiedere spiegazioni, mentre la ragazza tornava dall'uomo a pancia in giù e riprendeva l'ago. Le cuffie a cancellazione del rumore si accesero con un soffio, finché il ronzio degli aghi sparì.
 
-Si ritrovò seduto al bancone, accanto a Emma.
+Si ritrovò seduto su uno sgabello accanto a Emma, a un bancone che, girando il capo a destra e a sinistra, proseguiva a perdita d'occhio. Nelle orecchie cominciò a sentire forte una canzone punk. Alzò la testa e vide un televisore sopra il bancone che proiettava il concerto di tre ragazzi con dei cappelli da pescatore, che suonavano con una gran foga. Sulla grancassa era scritto a pennello il nome del gruppo: Demodè.
 
-C'erano la tettoia, il vapore che saliva dalle pentole, il neon che si rompeva nelle pozzanghere e l'insegna con la grossa mela rossa morsicata sul fianco. Il bancone andava avanti a perdita d'occhio da tutte e due le parti, mentre tra due sgabelli, quando Tom guardava meglio, ce ne stava sempre un altro. Degli altri clienti non vedeva un corpo, solo voci, nomi e il modo in cui ciascuno diceva le cose, così capì subito che lì a nessuno sarebbe venuto in mente di guardarsi il polso. Sopra le pentole, appeso a una staffa, un televisore trasmetteva un concerto e la musica si sentiva, alta, sopra le voci dei clienti. Ci suonava un gruppo punk, in tre, con una scritta bianca fatta a pennello sulla grancassa, DEMODÈ. Il chitarrista urlava in un microfono troppo alto per lui, mentre lungo il bancone qualcuno applaudiva.
+C'erano la tettoia, il vapore che saliva dalle pentole, il neon che si rompeva nelle pozzanghere e l'insegna con la grossa mela rossa morsicata sul fianco. Tra due sgabelli, quando Tom guardava meglio, ce ne stava sempre un altro. Degli altri clienti non vedeva un corpo, solo voci, nomi e il modo in cui ciascuno diceva le cose, così capì subito che lì a nessuno sarebbe venuto in mente di guardarsi il polso.
 
 «Ciao, stranger» disse il cameriere.
 
