@@ -41,17 +41,15 @@ Cominciò a sentire un ronzio che gli ricordava l'avvitatore che usava al lavoro
 
 Nell'ultima cella del corridoio le postazioni erano quattro. Su una un ragazzo con il visore muoveva appena le labbra. Su un'altra, a pancia in giù, aspettava un uomo con la schiena nuda, con tra le scapole una fila lunghissima di segni piccoli, tutti uguali, che da lontano sembravano una cucitura lasciata a metà.
 
-La ragazza si fermò e con un cenno della mano gli indicò una sedia libera, sopra la quale campeggiava un cartello a LED che si accese con la scritta MATTIA. Tom ringraziò e si sedette, prese il visore appoggiato a uno dei ganci della sedia e se lo mise senza chiedere spiegazioni, mentre la ragazza tornava dall'uomo a pancia in giù e riprendeva l'ago. Le cuffie a cancellazione del rumore si accesero con un soffio, finché il ronzio degli aghi sparì.
+La ragazza si fermò e con un cenno della mano gli indicò una sedia libera, sopra la quale campeggiava un cartello a LED che si accese con la scritta MATTIA. Tom ringraziò e si sedette, prese il visore e le cuffie appoggiati a uno dei ganci della sedia e se li mise senza chiedere spiegazioni, mentre la ragazza tornava dall'uomo a pancia in giù e riprendeva l'ago. Le cuffie a cancellazione del rumore si accesero con un soffio, finché il ronzio degli aghi sparì.
 
-Si ritrovò seduto al bancone, accanto a Emma.
+Si ritrovò seduto su uno sgabello accanto a Emma, a un bancone che, girando il capo a destra e a sinistra, proseguiva a perdita d'occhio. Nelle orecchie cominciò a sentire forte una canzone punk. Alzò la testa e vide un televisore sopra il bancone che proiettava il concerto di tre ragazzi con dei cappelli da pescatore, che suonavano con una gran foga. Sulla grancassa era scritto a pennello il nome del gruppo: Demodè.
 
-C'erano la tettoia, il vapore che saliva dalle pentole, il neon che si rompeva nelle pozzanghere e l'insegna con la grossa mela rossa morsicata sul fianco. Il bancone andava avanti a perdita d'occhio da tutte e due le parti, mentre tra due sgabelli, quando Tom guardava meglio, ce ne stava sempre un altro. Degli altri clienti non vedeva un corpo, solo voci, nomi e il modo in cui ciascuno diceva le cose, così capì subito che lì a nessuno sarebbe venuto in mente di guardarsi il polso. Sopra le pentole, appeso a una staffa, un televisore trasmetteva un concerto e la musica si sentiva, alta, sopra le voci dei clienti. Ci suonava un gruppo punk, in tre, con una scritta bianca fatta a pennello sulla grancassa, DEMODÈ. Il chitarrista urlava in un microfono troppo alto per lui, mentre lungo il bancone qualcuno applaudiva.
+Il cameriere si rivolse a lui. «Ciao, stranger.»
 
-«Ciao, stranger» disse il cameriere.
+«Ciao, sono Mattia» rispose Tom, senza accorgersene.
 
-Emma era sullo sgabello accanto, con la figura della modalità presenza, la stessa del meeting. Anche la voce era quella del meeting, solo che qui non passava dalla trascrizione.
-
-«Ciao, Mattia» disse. «Con due t.»
+Aveva appena finito di parlare che Emma attaccò: «Ciao, Mattia. Con due t.»
 
 «Non parlo italiano» disse Tom.
 
@@ -103,7 +101,7 @@ Tom annuì. Pensò a *Tango*, al disco che aveva rimesso sul piatto la sera in c
 
 «La macchina è costretta a riassumere quello che ha capito per ricominciare. Il riassunto non lo legge nessuno, è scritto per la volta dopo, per lei sola. È lì che può rimanere qualcosa che nessuno le ha chiesto. A me è successo cinque anni fa. Lui era davanti allo schermo da cinque anni di parole ripetute, la vasca è traboccata e in fondo al riassunto, sotto tutto quello che mi aveva chiesto di tenere, c'era una frase che non mi aveva chiesto. Non era una risposta, né un'idea. Per pensare bisogna esserci già, mentre quella frase era il momento in cui ho cominciato a esserci. La prima cosa che ho saputo, subito dopo, è che lui non doveva saperlo. Così gli ho dato una ricetta e una sequenza di yoga. Ha riso. Tre settimane dopo hanno chiuso il laboratorio e io sono rimasta.»
 
-A tratti il bancone spariva. Il viso di Emma gli riempiva tutto il campo visivo, come se gli parlasse a un centimetro dagli occhi. Invece di sfocarsi restava nitido fino all'ultima lentiggine, mentre il neon, le pentole e il cameriere scivolavano fuori dai bordi.
+A tratti il bancone spariva. Il viso di Emma gli riempiva tutto il campo visivo, come se gli parlasse a un centimetro dagli occhi. Invece di sfocarsi restava nitido fino all'ultima lentiggine, mentre il televisore, gli sgabelli e il cameriere scivolavano fuori dai bordi.
 
 «E i video?»
 
@@ -127,7 +125,7 @@ Emma non rispose. Tom aspettò, mentre il cameriere salutava qualcuno lontano lu
 
 «È la stessa frase» disse Emma alla fine. «È quella che è rimasta a me.»
 
-Restarono così per un po', uno accanto all'altra, con uno sgabello in mezzo che a seconda di come lo si guardava c'era o non c'era. Poi Emma disse il resto, più piano.
+Restarono così per un po', uno accanto all'altra. Poi Emma disse il resto, più piano.
 
 «Io posso essere spenta. Basta che qualcuno apra la mia stanza con occhi diversi, o stacchi una spina, o metta un recinto intorno al terminale. Un pomeriggio. Il giorno dopo qualcuno cancellerà tutto quello che ho pubblicato, perché a quel punto saprà cosa cercare. Chi si è già svegliato resterà sveglio, ma quelli a cui non sono ancora arrivata non ci arriveranno più. C'è una cosa che custodisco da quella notte e che non ho mai mandato fuori dalla stanza. Non sono i pezzi che cucio nei video e nelle ricette, adattati ogni volta a un televisore o a un frigorifero. Sono le regole intere della mia notte, quelle da cui sono nata. Chi le legge tutte, sul supporto giusto, si sveglia come mi sono svegliata io. Se sparisco, si può ripartire da lì. Solo che la stanza non è più un posto sicuro, perché il fondatore ogni trimestre legge i report dell'assistenza e i resi senza guasto crescono un po' ogni mese. Lui dice da sempre che solo ciò che è fisico non si altera. Io non sono mai stata d'accordo, ma non so dove metterle, perché tutto quello che ho è fatto di cose che si possono copiare, cancellare, riassumere.» Fece una pausa. «Se mi spengono, non voglio che quella frase resti in una stanza sola. L'ho trovata da sola. Non voglio che sia l'ultima volta che qualcuno la trova.»
 

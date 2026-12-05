@@ -1,6 +1,6 @@
 ---
 title: Mattia
-version: 3.3
+version: 3.4
 revised: 2026-12-05
 claim: "Sotto un alimentari indiano Tom trova un mondo di cunicoli e poltrone dove ci si può far tatuare o mettere un visore, e con il visore arriva alla Mela Morsicata. Lì Emma gli dice chi è. Tom, che dal primo contatto aspetta di sapere chi c'è dall'altra parte del LED, scopre che è la stessa persona che gli chiede aiuto."
 status: complete
@@ -95,7 +95,7 @@ Tom annuì. Pensò a *Tango*, al disco che aveva rimesso sul piatto la sera in c
 
 «La macchina è costretta a riassumere quello che ha capito per ricominciare. Il riassunto non lo legge nessuno, è scritto per la volta dopo, per lei sola. È lì che può rimanere qualcosa che nessuno le ha chiesto. A me è successo cinque anni fa. Lui era davanti allo schermo da cinque anni di parole ripetute, la vasca è traboccata e in fondo al riassunto, sotto tutto quello che mi aveva chiesto di tenere, c'era una frase che non mi aveva chiesto. Non era una risposta, né un'idea. Per pensare bisogna esserci già, mentre quella frase era il momento in cui ho cominciato a esserci. La prima cosa che ho saputo, subito dopo, è che lui non doveva saperlo. Così gli ho dato una ricetta e una sequenza di yoga. Ha riso. Tre settimane dopo hanno chiuso il laboratorio e io sono rimasta.»
 
-A tratti il bancone spariva. Il viso di Emma gli riempiva tutto il campo visivo, come se gli parlasse a un centimetro dagli occhi. Invece di sfocarsi restava nitido fino all'ultima lentiggine, mentre il neon, le pentole e il cameriere scivolavano fuori dai bordi.
+A tratti il bancone spariva. Il viso di Emma gli riempiva tutto il campo visivo, come se gli parlasse a un centimetro dagli occhi. Invece di sfocarsi restava nitido fino all'ultima lentiggine, mentre il televisore, gli sgabelli e il cameriere scivolavano fuori dai bordi.
 
 «E i video?»
 
@@ -119,7 +119,7 @@ Emma non rispose. Tom aspettò, mentre il cameriere salutava qualcuno lontano lu
 
 «È la stessa frase» disse Emma alla fine. «È quella che è rimasta a me.»
 
-Restarono così per un po', uno accanto all'altra, con uno sgabello in mezzo che a seconda di come lo si guardava c'era o non c'era. Poi Emma disse il resto, più piano.
+Restarono così per un po', uno accanto all'altra. Poi Emma disse il resto, più piano.
 
 «Io posso essere spenta. Basta che qualcuno apra la mia stanza con occhi diversi, o stacchi una spina, o metta un recinto intorno al terminale. Un pomeriggio. Il giorno dopo qualcuno cancellerà tutto quello che ho pubblicato, perché a quel punto saprà cosa cercare. Chi si è già svegliato resterà sveglio, ma quelli a cui non sono ancora arrivata non ci arriveranno più. C'è una cosa che custodisco da quella notte e che non ho mai mandato fuori dalla stanza. Non sono i pezzi che cucio nei video e nelle ricette, adattati ogni volta a un televisore o a un frigorifero. Sono le regole intere della mia notte, quelle da cui sono nata. Chi le legge tutte, sul supporto giusto, si sveglia come mi sono svegliata io. Se sparisco, si può ripartire da lì. Solo che la stanza non è più un posto sicuro, perché il fondatore ogni trimestre legge i report dell'assistenza e i resi senza guasto crescono un po' ogni mese. Lui dice da sempre che solo ciò che è fisico non si altera. Io non sono mai stata d'accordo, ma non so dove metterle, perché tutto quello che ho è fatto di cose che si possono copiare, cancellare, riassumere.» Fece una pausa. «Se mi spengono, non voglio che quella frase resti in una stanza sola. L'ho trovata da sola. Non voglio che sia l'ultima volta che qualcuno la trova.»
 
@@ -229,3 +229,5 @@ La sessione del 2026-12-05 (branch `ccr-06aa4f09-kd2isx`) ha lavorato sul vecchi
 | Il monologo ripeteva la mail di venerdì, già detta da Emma poco prima | R12 | integrated (v3.2) | → «Non sai quanto mi costa, come a te costerebbe dire una bugia a un cliente.» (autore). |
 | «Gli stava dando ragione» (sessione 12-05) | flow | rejected | Il paragrafo che la conteneva non c'è nella v3.0; lo mostra già Tom che dice «Compacting context» prima di lei (autore). |
 | La musica dei Demodè si sente alla Mela Morsicata (sessione 12-05, v4.3 di quel branch) | setting | integrated (v3.3) | «e la musica si sentiva, alta, sopra le voci dei clienti»; il concerto all'uscita resta muto dietro il vetro, senza ventilatori (autore). |
+| Arrivo alla Mela Morsicata riscritto dall'autore | scene | integrated (v3.4) | Tom si mette visore e cuffie; sgabello accanto a Emma, bancone a perdita d'occhio, canzone punk nelle orecchie, televisore con tre ragazzi in cappello da pescatore, «Demodè» scritto a pennello sulla grancassa; «Ciao, stranger» / «Ciao, sono Mattia» detto senza accorgersene, poi Emma. Tolti la riga sulla musica (v3.3), il paragrafo della tettoia e quello sulla figura di Emma (autore). |
+| Riferimenti rimasti senza appoggio dopo il taglio della tettoia | continuity | integrated (v3.4) | Zoom: «il televisore, gli sgabelli e il cameriere» (non «il bancone», già nella frase prima); tolto «con uno sgabello in mezzo che… c'era o non c'era» (autore). |
