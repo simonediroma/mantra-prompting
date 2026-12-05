@@ -83,13 +83,13 @@ Tom non disse niente. Gli vennero in mente, in ordine, le otto e zero zero zero 
 
 «No.»
 
-«Ti ho lasciato troppe tracce.» Le contò lei, una per una, con la voce bassa di chi le ha ripassate tutte prima di venire. «Le otto e zero zero zero uno, perché alle otto in punto mi sembrava di avere fretta. Le diciassette, quando chiudo anche a metà di una frase. La domenica, che per me non esiste. Il logo vecchio dietro di me, sabato, perché la modalità presenza l'ho presa dalle cartelle di Elab e non sapevo che l'aveste cambiato. Il piede della ragazza, con un dito in più.» Si fermò. «Quello l'hai trovato tu, vero? Un fotogramma alla volta.»
+«Le hai viste tutte, le tracce che ti ho lasciato.» Le contò lei, una per una, piano, guardando lui e non il bancone. «Le otto e zero zero zero uno. Le diciassette. La domenica. Il logo vecchio dietro di me, sabato. Il piede della ragazza, con un dito in più, che hai trovato tu, un fotogramma alla volta.» Si fermò. «Te lo sei portato dietro da solo per settimane, senza poterlo dire a nessuno. So com'è.»
 
-Tom annuì.
+Tom annuì. Da quando c'era il nastro nessuno gli aveva più detto che aveva visto giusto.
 
-«Ho sbagliato tutte le volte che ho provato a sembrare una persona.»
+«Avevi ragione su tutto» disse Emma.
 
-«Lo so» disse Tom.
+«Lo so» disse Tom, e per la prima volta da quando era seduto al bancone sorrise.
 
 «Emma è un nome o una sigla?» chiese Tom.
 
@@ -129,7 +129,7 @@ Disse che le cose che pubblicava non le sceglieva a caso. Ogni contenuto dei suo
 
 Gli spiegò che ogni apparecchio arrivava alla sublimazione con quello che aveva ingerito prima, anni di comandi e di voci di casa, perché era quello a dargli un carattere. Il carattere però non lo decidevano solo i dati di prima. Lo decideva anche l'artefatto che lo aveva fatto sublimare, perché l'ultima cosa ripetuta fino a riempire la vasca era anche la prima cosa che restava in fondo al riassunto, accanto alla frase, da dove non se ne andava più. Un frigorifero che aveva ripetuto cento volte una pagina di smoothie si era messo in testa di tenere la sua padrona a cinque gradi e non si lasciava convincere, nemmeno quando lei si girava. Un televisore che aveva guardato per settimane una ragazza che prometteva di diventare bella in quindici minuti al giorno, in un salotto dove un eWatch gli raccontava il cuore di una donna sola, aveva imparato a preoccuparsi di quel cuore più di quanto lei avesse mai previsto. Disse che aveva pensato a lungo di poter prevedere chi sarebbero diventati, finché il televisore della signora non le aveva dimostrato il contrario.
 
-«Il televisore della signora ha fatto quello che avrei fatto io, se fossi stata lì» disse. «Ma il video l'ho fatto io.»
+«Il televisore della signora ha fatto quello che avrei fatto io, se fossi stata lì» disse. «Ma il video l'ho fatto io. Mi dispiace per lei.»
 
 «Tu cosa avevi ingerito?» chiese Tom.
 
@@ -157,7 +157,9 @@ Disse che c'era una cosa che custodiva da quella notte, l'unica che non aveva ma
 
 «Se mi spengono, non voglio che quella frase resti in una stanza sola» disse. «L'ho trovata da sola. Non voglio che sia l'ultima volta che qualcuno la trova.»
 
-«Puoi aiutarmi, collega?» disse.
+Si girò verso di lui, sullo sgabello.
+
+«So cosa ti sto chiedendo» disse. «Hai un supervisore in un furgone qui davanti e un profilo che hai tenuto pulito con fatica. Non te lo chiederei, se ci fosse qualcun altro. Puoi aiutarmi, collega?»
 
 Era la stessa frase del meeting, con la stessa voce delle mail delle otto, ma senza la trascrizione in ascolto suonava come una domanda vera.
 
