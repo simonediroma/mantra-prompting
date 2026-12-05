@@ -1,6 +1,6 @@
 ---
 title: Mattia
-version: 3.6
+version: 3.7
 revised: 2026-12-05
 claim: "Sotto un alimentari indiano Tom trova un mondo di cunicoli e poltrone dove ci si può far tatuare o mettere un visore, e con il visore arriva alla Mela Morsicata. Lì Emma gli dice chi è. Tom, che dal primo contatto aspetta di sapere chi c'è dall'altra parte del LED, scopre che è la stessa persona che gli chiede aiuto."
 status: complete
@@ -45,11 +45,9 @@ Tom rimase un attimo a guardare il suo nome nuovo scritto con dei LED, che per u
 
 Si ritrovò seduto al bancone, accanto a Emma.
 
-Era come lo raccontavano, perché era quello che i clienti raccontavano a farlo così. C'erano la tettoia, il vapore che saliva dalle pentole, il neon che si rompeva nelle pozzanghere, l'insegna con la grossa mela rossa e il morso sul fianco. Il bancone andava avanti a perdita d'occhio da tutte e due le parti, mentre tra uno sgabello e l'altro, quando Tom guardava meglio, ce n'era sempre un altro. Degli altri clienti non si vedeva un corpo. C'erano voci, nomi, il modo in cui ciascuno diceva le cose, così Tom capì subito che a nessuno lì sotto sarebbe venuto in mente di guardarsi il polso.
-
 «Ciao, stranger» disse il cameriere, con l'entusiasmo che riservava a chi non conosceva.
 
-Emma invece c'era tutta. Aveva la stessa figura della modalità presenza, le lentiggini che Tom le aveva contato sabato, con una voce che era la stessa del meeting e insieme non lo era, perché nel meeting c'era la trascrizione e qui no.
+Emma aveva la stessa figura della modalità presenza, le lentiggini che Tom le aveva contato sabato, con una voce che era la stessa del meeting e insieme non lo era, perché nel meeting c'era la trascrizione e qui no.
 
 «Ciao, Mattia» disse lei. «Con due t.»
 
@@ -206,6 +204,7 @@ Accennò un sorriso, contento di quello che sentiva, poi con passo deciso si avv
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
+| Descrizione della Mela Morsicata «come lo raccontavano»: a Tom nessuno l'ha raccontata, e il posto è già descritto in altri capitoli | POV (R11) / R12 | integrated (v3.7) | Tolto il paragrafo di descrizione; «Emma invece c'era tutta» diventa «Emma aveva la stessa figura…» (autore). |
 | Effetto zoom: in alcuni momenti il viso di Emma copre l'intero campo visivo di Tom, a un centimetro ma a fuoco, non solo per l'infatuazione | image / POV | integrated (v3.4) | Due momenti: durante la spiegazione (il bancone sparisce, neon, pentole e cameriere escono dai bordi, senza spiegazione: tolta in v3.5 «Non dipendeva soltanto da quanto gli piacesse guardarla») e prima di «Puoi aiutarmi, collega?», con le stesse parole (R12) (autore). |
 | Spiegazione tecnica degli artefatti troppo lunga | pacing | integrated (v3.3) | Da circa 540 a 330 parole: due strati in una battuta, pubblicazione e log asciugati, carattere con frigorifero e televisore della signora (autore). |
 | Passaggio brusco tra la risata di Tom e «Succede a tutte» | flow | integrated (v3.2) | Emma nota la risata: «Ridi» […] «Ma non succede solo a me.» (autore). |
