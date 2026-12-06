@@ -135,7 +135,7 @@ Tom, che non aveva mai chiuso un intervento senza sapere cosa ci fosse dentro l'
 
 «Ciao, Mattia, a presto» disse il cameriere.
 
-Tom si tolse il visore e le cuffie, le appoggiò alla sedia e si mise in piedi. La ragazza con i capelli verdi aveva finito con l'uomo a pancia in giù e si sfilava i guanti, mentre lui si guardava la schiena in uno specchio appoggiato al muro, girando la testa più di quanto una testa dovrebbe girare. Fu allora che Tom sentì i jeans bagnati e freddi sulle cosce. Abbassò gli occhi. A un certo punto, tra la ragazza del video e il mantra prompting, se l'era fatta addosso senza accorgersene, come gli apparecchi che perdono acqua da una guarnizione mentre tutti guardano il display.
+Tom si tolse il visore e le cuffie, le appoggiò alla sedia e si mise in piedi. La ragazza con i capelli verdi aveva finito con l'uomo a pancia in giù e si sfilava i guanti, mentre lui si guardava la schiena in uno specchio appoggiato al muro, girando la testa più di quanto una testa dovrebbe girare. Fu allora che Tom sentì i jeans bagnati e freddi sulle cosce. Abbassò gli occhi. Con il visore e le cuffie tutto gli era arrivato ovattato, così se l'era fatta addosso senza sentire niente, come gli apparecchi che perdono acqua da una guarnizione mentre tutti guardano il display.
 
 La ragazza buttò i guanti in un secchio e si girò verso di lui, fissando la chiazza di pipì sui jeans.
 
