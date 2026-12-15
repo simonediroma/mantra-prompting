@@ -6,7 +6,7 @@
 Produce, nella radice del progetto:
   Mantra_Prompting_Capitoli_1-N.pdf   A5 (14,8 x 21 cm), font incorporati, margini a specchio:
                                       interno per la stampa su KDP (copertina morbida).
-  Mantra_Prompting_Capitoli_1-N.epub  EPUB 3 per l'eBook Kindle su KDP, con la copertina di docs/cover.jpg.
+  Mantra_Prompting_Capitoli_1-N.epub  EPUB 3 per l'eBook Kindle su KDP, con la copertina di copertina/ (export_copertina.py).
 
 Di ogni capitolo entra solo il testo narrativo (fino a "## Demolition Log").
 """
@@ -34,7 +34,7 @@ TITOLO, SOTTOTITOLO, AUTORE = "Mantra Prompting", "Incontrando Emma", "Simone Ra
 LICENZA = "CC BY-NC-ND 4.0"
 LICENZA_URL = "https://creativecommons.org/licenses/by-nc-nd/4.0/deed.it"
 CONTATTO = "simone.razzano@gmail.com"
-COPERTINA = ROOT / "docs" / "cover.jpg"  # copertina dell'EPUB (quella del sito e del podcast)
+COPERTINA = ROOT / "copertina" / "mantra-prompting-ebook-1600x2560.jpg"  # copertina dell'EPUB (export_copertina.py)
 NOTA_LICENZA = (f"Quest'opera è distribuita con licenza Creative Commons Attribuzione - Non commerciale - "
                 f"Non opere derivate 4.0 Internazionale ({LICENZA}): {LICENZA_URL}. "
                 f"Chi la condivide deve citare autore e titolo originale. "
@@ -245,14 +245,14 @@ def epub(caps, dest):
 
 
 def immagine_copertina():
-    """JPEG della copertina, ridotto a 1600 px di lato; None se il file manca."""
+    """JPEG della copertina, al massimo 1600 x 2560 px; None se il file manca."""
     if not COPERTINA.exists():
         return None
     try:
         from io import BytesIO
         from PIL import Image
         im = Image.open(COPERTINA).convert("RGB")
-        im.thumbnail((1600, 1600))
+        im.thumbnail((1600, 2560))
         buf = BytesIO()
         im.save(buf, "JPEG", quality=88)
         return buf.getvalue()
