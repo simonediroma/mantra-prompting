@@ -15,7 +15,7 @@ Controllo completo di "Mantra Prompting" dopo la chiusura del libro (sessione de
 2. **Note superate in `book-memory.md`** (allinea al testo, non il contrario):
    - Tom non si mette in malattia: semplicemente non va al lavoro (cap. 17).
    - La stampante *Dalla Mela* compare solo nel cap. 17; nel cap. 16 il sotterraneo non ha ventilatori, frecce, anello, né cella con le quattro poltrone.
-   - La rivelazione della cover di *Vacanze romane* (prevista nel cap. 16) è stata tolta: da decidere con l'autore se rinunciarci o spostarla.
+   - La rivelazione della cover di *Vacanze romane* non c'è più: l'autore ci ha rinunciato (la cover del cap. 6 resta un dettaglio).
    - La mail da autistici.org la tirano fuori gli agenti nel cap. 17; nel cap. 16 l'invito arriva da "una mailing list hacktivista".
    - "Calibra l'audio. Sono qui" vive solo nel cap. 17 (eco del cap. 1).
    - Il bazar è a pochi isolati da casa di Tom (a piedi), è maggio, la Tabella di Conversione è privata di Pete (`characters/pete.md`).
