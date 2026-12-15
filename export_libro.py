@@ -6,7 +6,7 @@
 Produce, nella radice del progetto:
   Mantra_Prompting_Capitoli_1-N.pdf   A5 (14,8 x 21 cm), font incorporati, margini a specchio:
                                       interno per la stampa su KDP (copertina morbida).
-  Mantra_Prompting_Capitoli_1-N.epub  EPUB 3 per l'eBook Kindle su KDP.
+  Mantra_Prompting_Capitoli_1-N.epub  EPUB 3 per l'eBook Kindle su KDP, con la copertina di docs/cover.jpg.
 
 Di ogni capitolo entra solo il testo narrativo (fino a "## Demolition Log").
 """
@@ -34,6 +34,7 @@ TITOLO, SOTTOTITOLO, AUTORE = "Mantra Prompting", "Incontrando Emma", "Simone Ra
 LICENZA = "CC BY-NC-ND 4.0"
 LICENZA_URL = "https://creativecommons.org/licenses/by-nc-nd/4.0/deed.it"
 CONTATTO = "simone.razzano@gmail.com"
+COPERTINA = ROOT / "docs" / "cover.jpg"  # copertina dell'EPUB (quella del sito e del podcast)
 NOTA_LICENZA = (f"Quest'opera è distribuita con licenza Creative Commons Attribuzione - Non commerciale - "
                 f"Non opere derivate 4.0 Internazionale ({LICENZA}): {LICENZA_URL}. "
                 f"Chi la condivide deve citare autore e titolo originale. "
@@ -185,6 +186,7 @@ p.citazione{text-indent:0;margin:.8em 1.3em;text-align:left}
 p.centro{text-indent:0;text-align:center;margin:.9em 0}
 p.modulo{text-indent:0;text-align:left;font-family:monospace;font-size:.82em;margin:.9em 0 .9em 1.2em;line-height:1.5}
 code{font-family:monospace;font-size:.9em}
+.copertina{margin:0;padding:0;text-align:center}.copertina img{max-width:100%;max-height:100%}
 .fronte{text-align:center;margin-top:30%}.fronte h1{font-size:2em;margin:0}.fronte p{text-indent:0;text-align:center}
 """
 XHTML = ('<?xml version="1.0" encoding="utf-8"?>\n<!DOCTYPE html>\n<html xmlns="http://www.w3.org/1999/xhtml" '
@@ -211,11 +213,18 @@ def epub(caps, dest):
     nav = "".join(f'<li><a href="{f}">{escape(t)}</a></li>' for f, t, _ in file[1:])
     manifest = "".join(f'<item id="f{k}" href="{f}" media-type="application/xhtml+xml"/>' for k, (f, _, _) in enumerate(file))
     spine = "".join(f'<itemref idref="f{k}"/>' for k in range(len(file)))
+    copertina = immagine_copertina()
+    meta_cop = ""
+    if copertina:
+        manifest = ('<item id="cover-image" href="cover.jpg" media-type="image/jpeg" properties="cover-image"/>'
+                    '<item id="cover" href="cover.xhtml" media-type="application/xhtml+xml"/>' + manifest)
+        spine = '<itemref idref="cover"/>' + spine
+        meta_cop = '<meta name="cover" content="cover-image"/>'
     opf = (f'<?xml version="1.0" encoding="utf-8"?>\n<package xmlns="http://www.idpf.org/2007/opf" version="3.0" '
            f'unique-identifier="id" xml:lang="it"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/">'
            f'<dc:identifier id="id">{uid}</dc:identifier><dc:title>{TITOLO}: {SOTTOTITOLO}</dc:title>'
            f'<dc:creator>{AUTORE}</dc:creator><dc:language>it</dc:language><dc:rights>{LICENZA} {LICENZA_URL}</dc:rights>'
-           f'<meta property="dcterms:modified">{date.today().isoformat()}T00:00:00Z</meta></metadata>'
+           f'<meta property="dcterms:modified">{date.today().isoformat()}T00:00:00Z</meta>{meta_cop}</metadata>'
            f'<manifest><item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>'
            f'<item id="css" href="stile.css" media-type="text/css"/>{manifest}</manifest><spine>{spine}</spine></package>')
     with zipfile.ZipFile(dest, "w") as z:
@@ -229,6 +238,26 @@ def epub(caps, dest):
         z.writestr("OEBPS/nav.xhtml", XHTML % ("Indice", f'<nav epub:type="toc"><h1>Indice</h1><ol>{nav}</ol></nav>'), d)
         for f, t, corpo in file:
             z.writestr("OEBPS/" + f, XHTML % (escape(t), corpo), d)
+        if copertina:
+            z.writestr("OEBPS/cover.jpg", copertina, zipfile.ZIP_STORED)
+            z.writestr("OEBPS/cover.xhtml", XHTML % ("Copertina", '<div class="copertina"><img src="cover.jpg" '
+                       f'alt="{TITOLO}: {SOTTOTITOLO}"/></div>'), d)
+
+
+def immagine_copertina():
+    """JPEG della copertina, ridotto a 1600 px di lato; None se il file manca."""
+    if not COPERTINA.exists():
+        return None
+    try:
+        from io import BytesIO
+        from PIL import Image
+        im = Image.open(COPERTINA).convert("RGB")
+        im.thumbnail((1600, 1600))
+        buf = BytesIO()
+        im.save(buf, "JPEG", quality=88)
+        return buf.getvalue()
+    except ImportError:
+        return COPERTINA.read_bytes()
 
 
 def main():
