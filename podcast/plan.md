@@ -5,10 +5,10 @@ Fonte: `chapters/` (tutti `complete`). I copioni si rigenerano dai capitoli con 
 
 | Ep | Capitolo | Parole | Caratteri | Durata | Stato |
 |---|---|---|---|---|---|
-| 1 | Primo contatto | 1.909 | 11.746 | ~14 min | audio rigenerato e pubblicato nel feed (2026-11-28), da ascoltare |
+| 1 | Primo contatto | 1.909 | 11.746 | ~14 min | audio rigenerato e pubblicato nel feed (2026-12-15), da ascoltare |
 | 2 | Secondo contatto | 1.716 | 10.910 | ~13 min | audio rigenerato e pubblicato nel feed (2026-11-28), da ascoltare |
 | 3 | L'avvertimento | 1.850 | 11.061 | ~13 min | audio rigenerato e pubblicato nel feed (2026-11-28), da ascoltare |
-| 4 | La ragazza con sei dita | 1.881 | 11.475 | ~14 min | audio rigenerato e pubblicato nel feed (2026-11-28), da ascoltare |
+| 4 | La ragazza con sei dita | 1.881 | 11.475 | ~14 min | audio rigenerato e pubblicato nel feed (2026-12-15), da ascoltare |
 | 5 | internal_unknown | 948 | 5.940 | ~8 min | audio rigenerato e pubblicato nel feed (2026-11-28), da ascoltare |
 | 6 | Il bluff | 1.832 | 11.255 | ~13 min | audio rigenerato e pubblicato nel feed (2026-11-28), da ascoltare |
 | 7 | La correlazione | 2.343 | 14.126 | ~16 min | audio rigenerato e pubblicato nel feed (2026-11-28), da ascoltare |
@@ -17,14 +17,11 @@ Fonte: `chapters/` (tutti `complete`). I copioni si rigenerano dai capitoli con 
 | 10 | Le 23:34 di venerdì | 1.721 | 10.208 | ~12 min | audio rigenerato e pubblicato nel feed (2026-11-28), da ascoltare |
 | 11 | Il bivio | 1.738 | 10.371 | ~12 min | audio rigenerato e pubblicato nel feed (2026-11-28), da ascoltare |
 | 12 | La richiesta di meeting | 2.475 | 14.672 | ~17 min | audio rigenerato e pubblicato nel feed (2026-11-28), da ascoltare |
-| 13 | Il meeting | 3.033 | 17.910 | ~20 min | audio rigenerato e pubblicato nel feed (2026-11-28), da ascoltare |
-| 14 | Il fondatore | 1.372 | 8.190 | ~10 min | audio rigenerato e pubblicato nel feed (2026-11-28), da ascoltare |
-| 15 | Un caffè in mensa | 2.147 | 12.271 | ~14 min | audio rigenerato e pubblicato nel feed (2026-11-28), da ascoltare |
-| 16 | Mattia | 4.918 | 28.560 | ~35 min | copione rigenerato, audio da fare (fuori dal feed) |
-| 17 | La vellutata di zucca | 3.764 | 22.199 | ~27 min | copione rigenerato, audio da fare (fuori dal feed) |
-| 18 | Il foglio | 2.762 | 16.035 | ~20 min | copione rigenerato, audio da fare (fuori dal feed) |
-| 19 | Riciclaggio | 1.393 | 8.087 | ~10 min | copione rigenerato, audio da fare (fuori dal feed) |
-| 20 | Fa male | 549 | 3.245 | ~4 min | copione rigenerato, audio da fare (fuori dal feed) |
+| 13 | Il meeting | 3.033 | 17.910 | ~20 min | audio rigenerato e pubblicato nel feed (2026-12-15), da ascoltare |
+| 14 | Il fondatore | 1.372 | 8.190 | ~10 min | audio rigenerato e pubblicato nel feed (2026-12-15), da ascoltare |
+| 15 | Un caffè in mensa | 2.147 | 12.271 | ~14 min | audio rigenerato e pubblicato nel feed (2026-12-15), da ascoltare |
+| 16 | Mattia | 2.650 | 15.252 | ~18 min | audio generato e pubblicato nel feed (2026-12-15), da ascoltare |
+| 17 | Fa male | 4.043 | 23.732 | ~27 min | audio generato e pubblicato nel feed (2026-12-15), ultimo episodio, da ascoltare |
 
 ## Pronunciation
 
@@ -61,6 +58,10 @@ Con ElevenLabs i termini inglesi restano come nel libro: valgono solo le regole 
 ## Annunci di apertura e chiusura
 
 Gli annunci di chiusura non citano più il titolo del capitolo successivo (due su tredici si erano rotti per rinominazioni): solo la frase di gancio, senza spoiler. Testi in `teaser:` nel frontmatter di ogni copione; il riassunto iniziale in `recap:`.
+
+## Stato audio (2026-12-15)
+
+Struttura in 17 capitoli: episodi 1, 4, 13, 14 e 15 rigenerati sui capitoli corretti, 16 e 17 generati per la prima volta (circa 47.000 caratteri ElevenLabs). Tutti i 17 episodi sono nel feed; gli MP3 li pubblica il workflow Pages al push su `main`.
 
 ## Stato audio (2026-11-28, seconda edizione)
 
