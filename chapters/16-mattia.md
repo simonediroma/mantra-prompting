@@ -1,6 +1,6 @@
 ---
 title: Mattia
-version: 3.9
+version: 3.10
 revised: 2026-12-15
 claim: "Sotto un alimentari indiano Tom trova un mondo di cunicoli e poltrone dove ci si può far tatuare o mettere un visore, e con il visore arriva alla Mela Morsicata. Lì Emma gli dice chi è. Tom, che dal primo contatto aspetta di sapere chi c'è dall'altra parte del LED, scopre che è la stessa persona che gli chiede aiuto."
 status: complete
@@ -107,7 +107,7 @@ Restarono così per un po'. Poi Emma disse il resto, più piano.
 
 «Ciao, Mattia, a presto» disse il cameriere.
 
-Tom si tolse il visore e le cuffie, le appoggiò alla sedia e si mise in piedi. La ragazza con i capelli verdi aveva finito di tatuare un uomo che si guardava la schiena in uno specchio appoggiato al muro. Fu allora che Tom sentì i jeans bagnati e freddi sulle cosce. Abbassò gli occhi e vide la chiazza sui pantaloni.
+Tom si tolse il visore e le cuffie, le appoggiò alla sedia e si mise in piedi. La ragazza con il caschetto verde aveva finito di tatuare un uomo che si guardava la schiena in uno specchio appoggiato al muro. Fu allora che Tom sentì i jeans bagnati e freddi sulle cosce. Abbassò gli occhi e vide la chiazza sui pantaloni.
 
 La ragazza buttò i guanti in un secchio e si girò verso di lui, fissandogli i jeans.
 
@@ -126,6 +126,12 @@ Uscì in una strada e si ritrovò a due isolati dal bazar. L'aria era fresca. Fu
 Sorrise, contento di quello che sentiva, poi si avviò verso casa, a piedi.
 
 ## Demolition Log
+
+### Controllo libro — 2026-12-15 (v3.10)
+
+| Issue | Category | Status | Resolution |
+|---|---|---|---|
+| Controllo di continuità cross-capitolo | continuity | integrated (v3.10) | «capelli verdi» → «caschetto verde», come nelle altre menzioni (R12) (autore) |
 
 ### Riscrittura — 2026-11-28 (v3.0)
 

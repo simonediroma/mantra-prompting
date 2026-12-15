@@ -1,13 +1,13 @@
 ---
 title: Il fondatore
-version: 2.3
+version: 2.4
 revised: 2026-11-28
 claim: "Il fondatore, l'uomo più potente di Meridian, ha costruito la sua carriera su quella che crede la sconfitta della sua vita. Il mantra prompting, l'idea di una sera, gli ha dato cinque anni di Elab senza risultati e una notte in cui lo schermo ha tremato per un istante: lui l'ha preso per un condensatore stanco, poi una ricetta e una sequenza di yoga, che ha stampato e archiviato come tutto, convinto che un giorno la carta fatta prima delle macchine sarà l'unica sicuramente vera."
 status: complete
 summary: "G34, lunedì. Alle dieci il carrello del caffè nell'ala dei capi; Pete, salito a chiedere il modulo per l'intervento ispettivo, dice «Anch'io un giorno avrò un carrello che mi porta il caffè» davanti a Bob, che riconosce solo in ascensore. I quattro fondatori: Bob (il creativo), Pankow (interventista), Maurice (pragmatico) e il quarto, nella foto ma non nella didascalia. Poi il capitolo va nel passato: come a Bob è venuta l'idea del mantra prompting dieci anni prima, i cinque anni di Elab senza risultati, la notte di cinque anni fa (`compacting context`, il glitch sul terminale preso per un condensatore stanco, lo smoothie e lo yoga stampati e archiviati), la lettera firmata da Pankow che lo mette da parte facendolo CEO. L'archivio di carta e la tesi sugli oggetti fisici."
 ---
 
-Alle dieci in punto, nell'ala dove lavoravano le persone che in Meridian non avevano bisogno di presentarsi, passò il carrello del caffè. Lo spingeva un ragazzo in gilet grigio, con le ruote che facevano *cri-cri* sul linoleum. Si fermava davanti a ogni porta chiusa, bussava con discrezione e ripartiva. Gli altri ventimila dipendenti il caffè andavano a prenderselo alle macchinette, la più lontana possibile, come suggeriva la newsletter del benessere dei Meridian nel numero sulla sedentarietà.
+Alle dieci in punto, nell'ala dove lavoravano le persone che in Meridian non avevano bisogno di presentarsi, passò il carrello del caffè. Lo spingeva un ragazzo in gilet grigio, con le ruote che facevano *cri-cri* sul linoleum. Si fermava davanti a quasi ogni porta chiusa, bussava con discrezione e ripartiva. Gli altri ventimila dipendenti il caffè andavano a prenderselo alle macchinette, la più lontana possibile, come suggeriva la newsletter del benessere dei Meridian nel numero sulla sedentarietà.
 
 Pete era lì da dieci minuti. Era salito all'ultimo piano per chiedere all'ufficio degli ispettori interni il modulo per la richiesta d'intervento ispettivo, con la giacca abbottonata e gli occhiali da sole nel taschino, perché un uomo che chiede un modulo agli ispettori deve sembrare uno che un giorno quel modulo lo riceverà. La segretaria gli aveva sorriso e gli aveva detto che il modulo era sulla intranet, nella sezione Moduli, sotto la voce Moduli, il che a Pete era sembrato un modo molto elegante di mandarlo via.
 
@@ -44,6 +44,12 @@ Tre settimane dopo era arrivata la lettera, con la firma di Pankow in fondo, che
 L'archivio adesso occupava tutta la parete dello stanzino in fondo al corridoio. Il raccoglitore di quella notte non era l'ultimo della fila. Dopo ne erano venuti molti altri, riempiti da amministratore delegato nelle sere in cui le riunioni finivano presto, un prompt ripetuto e un foglio stampato alla volta, anche se Elab non esisteva più. Quello di quella notte Bob non lo aprì più. Bevve il caffè freddo in un sorso solo e tornò alle sue riunioni.
 
 ## Demolition Log
+
+### Controllo libro — 2026-12-15 (v2.4)
+
+| Issue | Category | Status | Resolution |
+|---|---|---|---|
+| Controllo di continuità cross-capitolo | continuity | integrated (v2.4) | «ogni porta» → «quasi ogni porta»: davanti alla porta di Emma non si ferma mai (cap. 7) (autore) |
 
 ### Cycle 1 — 2026-11-23
 
