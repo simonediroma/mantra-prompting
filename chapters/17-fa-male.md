@@ -68,7 +68,7 @@ L'eWatch gli vibrò al polso. *Battito elevato. Prova a respirare con calma per 
 
 La mail arrivò a mezzanotte e quarantuno. Un minuto dopo era già stata letta.
 
-La casella delle segnalazioni urgenti degli ispettori interni, di notte, non la leggeva un ispettore di turno, perché gli ispettori, come tutti i Meridians, di notte dormivano, nel rispetto del codice di condotta. La leggeva un uomo solo, che il codice di condotta l'aveva scritto. Era Pankow, che dei quattro fondatori era sempre stato il più bravo con le persone, o almeno con il modo di metterle in fila. Era stato lui a inventare il corpo degli ispettori interni, la tabella delle sanzioni, il divieto di scrivere mail fuori orario e i sette scatti a meeting, otto no.
+La casella delle segnalazioni urgenti degli ispettori interni, di notte, non la leggeva un ispettore di turno, perché gli ispettori, come tutti i Meridians, di notte dormivano, nel rispetto del codice di condotta. La leggeva un uomo solo, che il codice di condotta l'aveva scritto. Era Pankow. Era stato lui a inventare il corpo degli ispettori interni, la tabella delle sanzioni, il divieto di scrivere mail fuori orario e i sette scatti a meeting, otto no.
 
 Lesse l'oggetto come leggeva ogni notte decine di segnalazioni di supervisori che avevano scambiato una stampante inceppata per un complotto. Poi lesse la seconda riga e si tirò su a sedere.
 
@@ -80,19 +80,17 @@ Elab aveva una dipendente sola, Emma, con un contratto regolare e cinque anni se
 
 Poi rilesse *Ganesh Bazar*. Quel bazar lo conosceva meglio di chi l'aveva segnalato. Chi ci entrava e non ne usciva era sceso. Da sotto si risaliva soltanto dalla lavanderia due isolati più in là. La Mela Morsicata l'aveva messa in piedi lui, anni prima, senza dirlo a nessuno tranne Maurice. Niente regole, niente registri, nemmeno per chi l'aveva costruita. Pankow non voleva controllare niente, voleva attirare, sicuro che prima o poi in un posto così sarebbe successo qualcosa di rilevanza storica e che qualcuno, da fuori, gliel'avrebbe segnalato. Quella notte era stato un supervisore con una mail fuori orario.
 
-Bob era un idealista. All'università aveva scritto un sistema operativo per una lavatrice in un fine settimana. Un uomo così, con le chiavi di tutta l'azienda in tasca, poteva fare danni enormi senza nemmeno volerlo.
-
-Prese il telefono personale, quello che non stava in nessun registro, poi chiamò Maurice. Dalla sua poltrona alla polizia telematica, Maurice aveva fatto in modo che ogni telecamera di ogni questura e di ogni camera di sicurezza girasse su un chip Meridian. Nessuno l'aveva trovato strano, perché nessuno ricordava più che i fondatori di Meridian erano stati quattro.
+Prese il telefono personale, quello che non stava in nessun registro, poi chiamò Maurice. Maurice aveva fatto in modo che ogni telecamera di ogni questura e di ogni camera di sicurezza girasse su un chip Meridian. Nessuno l'aveva trovato strano, perché nessuno ricordava più che i fondatori di Meridian erano stati quattro.
 
 «Abbiamo un possibile problema» disse Pankow. «Bob sta usando l'account di Elab.»
 
 «Credevo che l'avessi seppellito tu.»
 
-«Anch'io. Ha una dipendente che non esiste e da qualche settimana scrive a un tecnico dell'assistenza, che stasera è entrato nel mio bazar e non ne è uscito. Me l'ha segnalato il suo supervisore, a mezzanotte passata. Fuori orario.»
+«Anch'io. Ha una dipendente che non esiste e da qualche settimana scrive a un tecnico dell'assistenza, che stasera è sceso nel mio bazar ed è risalito dalla lavanderia con i vestiti cambiati. Me l'ha segnalato il suo supervisore, a mezzanotte passata. Fuori orario.»
 
 Maurice rise. «Le tue regole.»
 
-«Le mie regole. Non so cosa abbia in testa Bob, non lo sa mai nemmeno lui. Ma se sta portando fuori qualcosa, lo sta portando fuori con quel tecnico. Appena torna, prendetelo all'uscita della lavanderia e fategli il trattamento che riserviamo a chi va reso innocuo. A Bob ci penso io.»
+«Le mie regole. Non so cosa abbia in testa Bob, non lo sa mai nemmeno lui. Ma se sta portando fuori qualcosa, lo sta portando fuori con quel tecnico. Quando torna giù, prendetelo all'uscita della lavanderia e fategli il trattamento che riserviamo a chi va reso innocuo. A Bob ci penso io.»
 
 «Va bene» disse Maurice. Poi, quasi affettuoso: «Sai che non te l'ho mai detto? La Mela Morsicata è stata un'idea geniale. Tutti quelli che vogliono sparire vanno a sparire nello stesso posto, il tuo, e ci vanno contenti.»
 
@@ -332,3 +330,4 @@ In quel momento, in tutti i monitor del circuito chiuso, nella sala di controllo
 | Controllo regole di giudizio (2026-11-28) | style | integrated | R4 (disse il secondino), R13 (piegati/piegò, quella/quella), R11 (gli agenti visti da Tom); POV onnisciente del finale invariato, voluto (autore). |
 | Scena di Pete: tre massime (R15) | style | integrated (v1.1) | Tenuta solo «un uomo che in una sera diventa il solito di qualcuno non sta tenendo un profilo basso»; le altre due diventano un fatto o si tolgono (autore). |
 | Apertura della scena di Pete: il furgone del cap. 15 e il freddo a maggio | continuity | integrated (v1.1) | Pete riprende la macchina per gli onion rings di emergenza nel cassetto del cruscotto; tolti il furgone e il riscaldamento al massimo; il cappellino sta nello stesso cassetto, sotto la busta vuota (autore). |
+| Scena di Pankow: ripresentazioni del cap. 14 (R12) e telefonata incoerente con la mail di Pete | R12 / logic | integrated (v1.1) | Tolti il ritratto di Pankow, il paragrafo su Bob idealista e «Dalla sua poltrona alla polizia telematica» (restano le regole inventate da Pankow e le telecamere su chip Meridian); Tom «è sceso nel mio bazar ed è risalito dalla lavanderia con i vestiti cambiati», «Quando torna giù»; «mezzanotte e quarantuno» (autore). |
