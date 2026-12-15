@@ -226,13 +226,13 @@ Il secondino rimase a guardarla con il registro a mezz'aria. Aveva visto schiene
 
 «Deve far male» disse.
 
-Tom guardò le piastrelle bianche davanti a sé e, per la prima volta da quando l'avevano preso, sorrise.
-
-«Fa male come un parto gemellare» disse.
+«Fa male come un parto gemellare» rispose Tom.
 
 [sfx neon under]
 Nell'angolo sopra la porta la telecamera si mosse con uno *zzz* corto. L'obiettivo si allungò finché lo zoom non si fermò sulla schiena di Tom, riga dopo riga, come un occhio che legge.
 
-In quel momento tutti i monitor del circuito chiuso si incrinarono insieme, attraversati dalla stessa interferenza.
+In quel momento tutti i monitor del circuito chiuso si incrinarono insieme, attraversati dalla stessa interferenza, poi tornarono a funzionare.
+
+Tom guardò le piastrelle bianche davanti a sé e, per la prima volta da quando l'avevano preso, sorrise.
 
 [pause 1.5]

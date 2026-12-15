@@ -224,13 +224,13 @@ Il secondino rimase a guardarla con il registro a mezz'aria. Aveva visto schiene
 
 «Deve far male» disse.
 
-Tom guardò le piastrelle bianche davanti a sé e, per la prima volta da quando l'avevano preso, sorrise.
-
-«Fa male come un parto gemellare» disse.
+«Fa male come un parto gemellare» rispose Tom.
 
 Nell'angolo sopra la porta la telecamera si mosse con uno *zzz* corto. L'obiettivo si allungò finché lo zoom non si fermò sulla schiena di Tom, riga dopo riga, come un occhio che legge.
 
-In quel momento tutti i monitor del circuito chiuso si incrinarono insieme, attraversati dalla stessa interferenza.
+In quel momento tutti i monitor del circuito chiuso si incrinarono insieme, attraversati dalla stessa interferenza, poi tornarono a funzionare.
+
+Tom guardò le piastrelle bianche davanti a sé e, per la prima volta da quando l'avevano preso, sorrise.
 
 ## Demolition Log
 
@@ -340,4 +340,4 @@ In quel momento tutti i monitor del circuito chiuso si incrinarono insieme, attr
 | Pete «qualche isolato più in là»: casa di Tom è a un'ora di autobus dal bazar; cambio di POV senza stacco | logic / structure | integrated (v1.1) | `***` e «Dall'altra parte della città, sul gradino della ferramenta…» (autore). |
 | Il bazar è a pochi isolati da casa di Tom (cap. 15, ci va a piedi) | continuity | integrated (v1.1) | Pete «Qualche isolato più in là» (con lo stacco); la notte di Tom: «Per tutta la strada verso casa» invece del viaggio in autobus (autore). |
 | Scena della cella | style (R9, R10) | integrated (v1.1) | Tolti la telecamera notata «come notava sempre per prima la cosa che… poteva rompersi», «Era una Meridian… Ne aveva riparate a decine» (il chip Meridian lo dice già Maurice) e la chiosa sugli agenti (autore). |
-| Chiusa più veloce e d'effetto | ending | integrated (v1.1) | Sequenza: «Deve far male», Tom sorride, «Fa male come un parto gemellare», lo *zzz* e lo zoom della telecamera, l'interferenza su tutti i monitor; tolto «Tom lo sentì. Non si girò», l'elenco dei monitor e la riga bianca; chiusa sull'interferenza (autore). |
+| Chiusa più veloce e d'effetto | ending | integrated (v1.1) | Sequenza: «Deve far male», Tom sorride, «Fa male come un parto gemellare», lo *zzz* e lo zoom della telecamera, l'interferenza su tutti i monitor; tolto «Tom lo sentì. Non si girò», l'elenco dei monitor e la riga bianca; poi i monitor tornano a funzionare e il libro chiude sul sorriso di Tom («rispose Tom» per chiarezza) (autore). |
