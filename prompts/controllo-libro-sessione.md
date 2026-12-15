@@ -11,17 +11,10 @@ Controllo completo di "Mantra Prompting" dopo la chiusura del libro (sessione de
 
 ## Da fare
 
-1. **Rimandi alla vecchia numerazione**: aggiorna "cap. 18", "cap. 19", "cap. 20" (e i vecchi titoli Il foglio, Riciclaggio, La vellutata di zucca) in `outline.md`, `book-memory.md`, `mappa-eventi.md`, `characters/*.md`, `style-guide.md`, `voice-sample.md`, `grafo/`. Cerca con grep `cap\. 1[789]|cap\. 20|Ch\. 2[2-6]`.
-2. **Note superate in `book-memory.md`** (allinea al testo, non il contrario):
-   - Tom non si mette in malattia: semplicemente non va al lavoro (cap. 17).
-   - La stampante *Dalla Mela* compare solo nel cap. 17; nel cap. 16 il sotterraneo non ha ventilatori, frecce, anello, né cella con le quattro poltrone.
-   - La rivelazione della cover di *Vacanze romane* non c'è più: l'autore ci ha rinunciato (la cover del cap. 6 resta un dettaglio).
-   - La mail da autistici.org la tirano fuori gli agenti nel cap. 17; nel cap. 16 l'invito arriva da "una mailing list hacktivista".
-   - "Calibra l'audio. Sono qui" vive solo nel cap. 17 (eco del cap. 1).
-   - Il bazar è a pochi isolati da casa di Tom (a piedi), è maggio, la Tabella di Conversione è privata di Pete (`characters/pete.md`).
+1. **Già fatto il 2026-12-15**: rimandi alla vecchia numerazione e note superate in `outline.md`, `book-memory.md`, `characters/`, `style-guide.md`, `voice-sample.md`, `mappa-eventi.md` (restano con la numerazione dell'epoca solo i diari di sessione e le voci datate). Decisioni dell'autore: niente rivelazione di *Vacanze romane*; il mantra prompting resta detto per immagine nel cap. 14 e in termini tecnici nel cap. 16. Verifica soltanto che non sia sfuggito niente (grep `cap\. 1[89]|cap\. 2[0-6]|Ch\. 2[2-6]` fuori dai diari).
+2. **Grafo**: copre i cap. 1-13; il cap. 1 è cambiato (v3.8), quindi `python3 grafo/build_grafo.py` segnalerà le schede da riverificare. Estenderlo ai cap. 14-17 solo se l'autore lo chiede.
 3. **Controllo cross-capitolo** (`/ghost-writer:consistency-check` o `revise` sul libro intero): continuità di oggetti, luoghi, orari e nomi tra i cap. 1-17; regole R1-R16, nessuna ", e" in narrazione, nessun trattino lungo, numeri in lettere, "mail" e mai "email".
-4. **Eco da valutare con l'autore**: il cap. 14 spiega il mantra prompting con "la differenza si consuma", il cap. 16 ora con "le risposte iniziano a convergere, fino a collassare e diventare deterministiche".
-5. **Podcast**: i copioni in `podcast/scripts/` sono allineati ai capitoli; gli episodi 1 e 15 pubblicati vanno rigenerati (circa 5.400 caratteri nuovi su ElevenLabs), i 16-17 non sono mai stati generati. Non rigenerare senza il via dell'autore. Il workflow Pages rimonta gli audio pubblicati da `podcast/published/` (vedi `podcast/plan.md`).
+4. **Podcast**: i copioni in `podcast/scripts/` sono allineati ai capitoli; gli episodi 1 e 15 pubblicati vanno rigenerati (circa 5.400 caratteri nuovi su ElevenLabs), i 16-17 non sono mai stati generati. Non rigenerare senza il via dell'autore. Il workflow Pages rimonta gli audio pubblicati da `podcast/published/` (vedi `podcast/plan.md`).
 
 ## Regole
 
