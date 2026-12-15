@@ -66,7 +66,7 @@ L'eWatch gli vibrò al polso. *Battito elevato. Prova a respirare con calma per 
 
 ***
 
-Alle zero e quarantuno la mail arrivò, alle zero e quarantadue era già stata letta.
+La mail arrivò a mezzanotte e quarantuno. Un minuto dopo era già stata letta.
 
 La casella delle segnalazioni urgenti degli ispettori interni, di notte, non la leggeva un ispettore di turno, perché gli ispettori, come tutti i Meridians, di notte dormivano, nel rispetto del codice di condotta. La leggeva un uomo solo, che il codice di condotta l'aveva scritto. Era Pankow, che dei quattro fondatori era sempre stato il più bravo con le persone, o almeno con il modo di metterle in fila. Era stato lui a inventare il corpo degli ispettori interni, la tabella delle sanzioni, il divieto di scrivere mail fuori orario e i sette scatti a meeting, otto no.
 
