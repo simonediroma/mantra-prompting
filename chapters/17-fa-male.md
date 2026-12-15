@@ -212,7 +212,7 @@ Qualche isolato più in là, sul gradino della ferramenta, davanti a un portone 
 
 ***
 
-Lo portarono dritto alle camere di sicurezza, quella notte stessa, senza passare da nessuna scrivania. La stanza della perquisizione aveva le piastrelle bianche fino a metà muro, una panca di metallo avvitata al pavimento e, nell'angolo in alto, sopra la porta, una telecamera con il LED rosso acceso. Il secondino era un uomo stanco, con la camicia azzurra stirata male e un registro sotto il braccio. I due agenti erano rimasti sulla porta, appoggiati allo stipite, come se quella parte del fermo fosse la sola che non volevano perdersi. Sulla panca, piegata, c'era una tuta arancione, di quelle che nei telegiornali mettono addosso ai terroristi.
+Lo portarono dritto alle camere di sicurezza, quella notte stessa, senza passare da nessuna scrivania. La stanza della perquisizione aveva le piastrelle bianche fino a metà muro, una panca di metallo avvitata al pavimento e, nell'angolo in alto, sopra la porta, una telecamera con il LED rosso acceso. Il secondino era un uomo stanco, con la camicia azzurra stirata male e un registro sotto il braccio. I due agenti erano rimasti sulla porta, appoggiati allo stipite. Sulla panca, piegata, c'era una tuta arancione, di quelle che nei telegiornali mettono addosso ai terroristi.
 
 «Spogliati» disse il secondino. «Tutto. I vestiti sulla panca.»
 
@@ -339,3 +339,4 @@ In quel momento, in tutti i monitor del circuito chiuso, nella sala di controllo
 | Scena di Pankow e degli agenti | logic / R10 | integrated (v1.1) | Tolti «davvero» e «perché un uomo che non andava al lavoro… sapeva di essere guardato»; gli agenti arrivano a metà mattina, «il primo thermos di caffè della giornata» (autore). |
 | Pete «qualche isolato più in là»: casa di Tom è a un'ora di autobus dal bazar; cambio di POV senza stacco | logic / structure | integrated (v1.1) | `***` e «Dall'altra parte della città, sul gradino della ferramenta…» (autore). |
 | Il bazar è a pochi isolati da casa di Tom (cap. 15, ci va a piedi) | continuity | integrated (v1.1) | Pete «Qualche isolato più in là» (con lo stacco); la notte di Tom: «Per tutta la strada verso casa» invece del viaggio in autobus (autore). |
+| Scena della cella | style (R9, R10) | integrated (v1.1) | Tolti la telecamera notata «come notava sempre per prima la cosa che… poteva rompersi», «Era una Meridian… Ne aveva riparate a decine» (il chip Meridian lo dice già Maurice) e la chiosa sugli agenti (autore). |
