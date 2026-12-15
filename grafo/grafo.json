@@ -332,14 +332,6 @@
    ]
   },
   {
-   "id": "carrello-del-ricondizionamento",
-   "tipo": "oggetto",
-   "nome": "Carrello del ricondizionamento",
-   "capitoli": [
-    4
-   ]
-  },
-  {
    "id": "carrello-delle-pulizie",
    "tipo": "oggetto",
    "nome": "Carrello delle pulizie",
@@ -421,14 +413,6 @@
    "id": "edj",
    "tipo": "oggetto",
    "nome": "eDj (profilo Mixcloud)",
-   "capitoli": [
-    6
-   ]
-  },
-  {
-   "id": "estories",
-   "tipo": "oggetto",
-   "nome": "eStories (podcast)",
    "capitoli": [
     6
    ]
@@ -3011,13 +2995,6 @@
    "tipo": "passa davanti a",
    "nota": "",
    "fonte": "c7:65"
-  },
-  {
-   "da": "carrello-del-ricondizionamento",
-   "a": "sede-assistenza",
-   "tipo": "si trova in",
-   "nota": "",
-   "fonte": ""
   },
   {
    "da": "carrello-delle-pulizie",

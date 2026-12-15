@@ -4,19 +4,19 @@ Generato da `build_grafo.py`. Non modificare: le sorgenti sono in `schede/`.
 
 ## Capitoli analizzati
 
-- [Cap. 1 — Primo contatto](vista/capitoli/01.md) (v3.6)
-- [Cap. 2 — Secondo contatto](vista/capitoli/02.md) (v3.6 (vecchio cap. 2) + 3.9 (vecchio cap. 3))
-- [Cap. 3 — L'avvertimento](vista/capitoli/03.md) (v3.6 (vecchio cap. 4) + 3.7 (vecchio cap. 5))
-- [Cap. 4 — La ragazza con sei dita](vista/capitoli/04.md) (v4.6 (vecchio cap. 6) + 5.5 (vecchio cap. 7))
-- [Cap. 5 — internal_unknown](vista/capitoli/05.md) (v4.4 (vecchio cap. 8) + 5.0 (vecchio cap. 9))
-- [Cap. 6 — Il bluff](vista/capitoli/06.md) (v5.1 (vecchio cap. 10) + 4.4 (vecchio cap. 11))
-- [Cap. 7 — La correlazione](vista/capitoli/07.md) (v7.1 (vecchio cap. 12) + 3.0 (vecchio cap. 13))
-- [Cap. 8 — La fiducia di Tom](vista/capitoli/08.md) (v3.0)
-- [Cap. 9 — Le 08:00:01](vista/capitoli/09.md) (v3.0)
-- [Cap. 10 — Le 23:34 di venerdì](vista/capitoli/10.md) (v5.23)
-- [Cap. 11 — Il bivio](vista/capitoli/11.md) (v1.18)
-- [Cap. 12 — La richiesta di meeting](vista/capitoli/12.md) (v5.5)
-- [Cap. 13 — Il meeting](vista/capitoli/13.md) (v3.12)
+- [Cap. 1 — Primo contatto](vista/capitoli/01.md) (v3.8)
+- [Cap. 2 — Secondo contatto](vista/capitoli/02.md) (v1.0)
+- [Cap. 3 — L'avvertimento](vista/capitoli/03.md) (v1.0)
+- [Cap. 4 — La ragazza con sei dita](vista/capitoli/04.md) (v1.1)
+- [Cap. 5 — internal_unknown](vista/capitoli/05.md) (v1.0)
+- [Cap. 6 — Il bluff](vista/capitoli/06.md) (v1.0)
+- [Cap. 7 — La correlazione](vista/capitoli/07.md) (v1.0)
+- [Cap. 8 — La fiducia di Tom](vista/capitoli/08.md) (v3.1)
+- [Cap. 9 — Le 08:00:01](vista/capitoli/09.md) (v3.1)
+- [Cap. 10 — Le 23:34 di venerdì](vista/capitoli/10.md) (v5.25)
+- [Cap. 11 — Il bivio](vista/capitoli/11.md) (v1.19)
+- [Cap. 12 — La richiesta di meeting](vista/capitoli/12.md) (v5.7)
+- [Cap. 13 — Il meeting](vista/capitoli/13.md) (v3.14)
 
 ## Personaggi (17)
 
@@ -47,10 +47,9 @@ Generato da `build_grafo.py`. Non modificare: le sorgenti sono in `schede/`.
 - [Meridian](vista/organizzazioni/meridian.md) — L'azienda. Nata negli anni Novanta scrivendo sistemi operativi, oggi controlla l'intera filiera dal silicio al robot da cucina.
 - [Ufficio HR](vista/organizzazioni/ufficio-hr.md) — Ha voluto l'accordo di tre note del terminale «per mettere il dipendente di buon umore».
 
-## Oggetti (68)
+## Oggetti (66)
 
 - [Archivio interno di catalogazione degli artefatti](vista/oggetti/archivio-artefatti.md) — Lo strumento Meridian che etichetta e indicizza ogni contenuto prodotto dai modelli dell'azienda. Tom ci trova la corrispondenza con il parlato del video.
-- [Carrello del ricondizionamento](vista/oggetti/carrello-del-ricondizionamento.md) — Porta al banco di Tom i lotti di apparecchi da ricondizionare.
 - [Carrello delle pulizie](vista/oggetti/carrello-delle-pulizie.md) — Entra nella stanza di Emma una volta a settimana, senza che nessuno le rivolga la parola.
 - [Cassetto della scrivania (laboratorio)](vista/oggetti/cassetto-della-scrivania.md) — Il cassetto dove Tom tiene il foglio. Si incastra a metà corsa e va convinto con il palmo.
 - [Cellulare di Tom](vista/oggetti/cellulare-di-tom.md) — Il telefono personale da cui Tom chiama la signora Voss. Lei ne conserva il numero e lo usa per WhatsApp.
@@ -60,7 +59,6 @@ Generato da `build_grafo.py`. Non modificare: le sorgenti sono in `schede/`.
 - [eBlog](vista/oggetti/eblog.md) — Il blog su cui Emma pubblica articoli generati.
 - [eDj (profilo Mixcloud)](vista/oggetti/edj.md) — Il profilo musicale su cui Emma pubblica cover generate.
 - [elab@meridian.com](vista/oggetti/indirizzo-elab.md) — L'indirizzo che l'archivio interno indica come contatto del contenuto corrispondente al video di yoga.
-- [eStories (podcast)](vista/oggetti/estories.md) — Il canale podcast di Emma, il più difficile da alimentare.
 - [eWatch](vista/oggetti/ewatch.md) — L'orologio che Meridian ha regalato a tutti i dipendenti quell'inverno, presto diventato obbligatorio. Tom ci cronometra ogni intervento.
 - [Foglio con l'avvertimento decifrato](vista/oggetti/foglio-avvertimento.md) — Il foglio su cui Tom ricompone, a casa, il messaggio del video della signora Voss.
 - [Foglio «IO / SONO / QUI»](vista/oggetti/foglio-io-sono-qui.md) — Il foglio su cui Tom trascrive a mano il primo messaggio. Finisce nel cassetto della scrivania del laboratorio.

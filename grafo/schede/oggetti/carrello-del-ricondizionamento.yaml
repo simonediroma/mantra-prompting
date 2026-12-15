@@ -1,7 +1,0 @@
-id: carrello-del-ricondizionamento
-nome: Carrello del ricondizionamento
-capitoli: [4]
-sintesi: "Porta al banco di Tom i lotti di apparecchi da ricondizionare."
-relazioni:
-  - {verso: sede-assistenza, tipo: "si trova in"}
-
