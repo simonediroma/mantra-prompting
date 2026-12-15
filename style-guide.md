@@ -215,7 +215,7 @@ Ogni scena, nelle prime righe, ha quattro cose: dove sta il corpo, che ora è e 
 - La sua frase è più breve di quella di Tom, ma non scattosa. **Modulato dal cap. 16**: la vecchia indicazione del giudizio editoriale ("Emma pensa per frasi brevi", B1.4) non autorizza periodi spezzati. I suoi ragionamenti si legano con perché, ma, finché, come tutti gli altri.
 - Il lessico ambiguo è ammesso e voluto ("elaborò", "registrarne", "le costò"), sempre leggibile in chiave umana.
 - Vietato il linguaggio di progettazione o attivazione ("da quando aveva iniziato a esistere").
-- **Trascendente (autore, 2026-11-13)**: niente riferimenti al suo corpo (mani sul tavolo, gesti). Se qualcosa reagisce fisicamente, è l'avatar. L'ansia si definisce per quello che significa, non con immagini spaziali (autore, cap. 19).
+- **Trascendente (autore, 2026-11-13)**: niente riferimenti al suo corpo (mani sul tavolo, gesti). Se qualcosa reagisce fisicamente, è l'avatar. L'ansia si definisce per quello che significa, non con immagini spaziali (autore, cap. 13).
 
 **Pete.** Patetico e grottesco, comico nella sua fame. Paragoni bassi, mai grandiosi.
 
@@ -235,14 +235,14 @@ Ogni scena, nelle prime righe, ha quattro cose: dove sta il corpo, che ora è e 
 
 ## 9. Il mistero e i tre livelli di lettura
 
-- **Il reveal arriva nel cap. 22 (Mattia).** Fino ad allora nessuna scena dal POV di Emma lo scioglie. Mai nominare sublimazione, Artefatto Generatore o percentuali del fenomeno: solo l'effetto osservabile.
+- **Il reveal arriva nel cap. 16 (Mattia).** Fino ad allora nessuna scena dal POV di Emma lo scioglie. Mai nominare sublimazione, Artefatto Generatore o percentuali del fenomeno: solo l'effetto osservabile.
 - **Ogni scena con un indizio ha tre letture** (decise con l'autore sulla Mela Morsicata):
   - Il lettore distratto vede la superficie: un ristorante, una donna sola.
   - Il lettore attento sospetta: è una chat? Emma non è umana?
   - Il lettore nerd sorride ai riferimenti (Blade Runner, Turing, il gioco dell'imitazione, «stranger», ping, quit, la cipolla di Tor) e resta nel dubbio.
 - **Contro la lettura sbagliata**, per esempio androidi tra gli umani, si mette un'àncora leggera: "ognuno era quello che diceva di essere".
 - **Regola per le scene alla Mela Morsicata**: niente affermazioni definitive (non "nessuno mangia", ma "il cibo era passato in secondo piano"). Nessuno ci sta controvoglia.
-- **Niente descrizioni fisiche dei personaggi alla Mela Morsicata** (autore, 2026-11-05): "quello che la gente diceva era tutto quello che c'era da vedere e da sentire". Ammessi solo gesti e comportamenti che valgono anche in una chat (girarsi verso qualcuno, la logorrea, il silenzio). L'aspetto di Emma compare solo con l'avatar dei cap. 18-19.
+- **Niente descrizioni fisiche dei personaggi alla Mela Morsicata** (autore, 2026-11-05): "quello che la gente diceva era tutto quello che c'era da vedere e da sentire". Ammessi solo gesti e comportamenti che valgono anche in una chat (girarsi verso qualcuno, la logorrea, il silenzio). L'aspetto di Emma compare solo con l'avatar dei cap. 12-13.
 
 ---
 

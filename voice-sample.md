@@ -1,6 +1,6 @@
 # Voice Sample
 
-> Estratto dal cap. 19 — Il meeting (v3.2). Aggiornato automaticamente a ogni capitolo nuovo.
+> Estratto dal cap. 13 — Il meeting (v3.2). Aggiornato automaticamente a ogni capitolo nuovo.
 
 ## Apertura
 

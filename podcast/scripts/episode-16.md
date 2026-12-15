@@ -25,7 +25,7 @@ Fuori dalla vetrina l'insegna gialla aveva la prima parola spenta e la seconda a
 
 Lo disse con tutte e due le t ben piantate, come lo pronunciavano i suoi nonni quando parlavano del disco. Il vecchio lo scrisse sul blocchetto, staccò la ricevuta e gliela mise in mano, poi indicò con il mento la tenda a fiori in fondo al negozio. «Il bagno è dietro. Tira l'acqua.»
 
-Il bagno era grande quanto un ripostiglio, con le piastrelle verdi, un lavandino con un rubinetto solo e un water di quelli vecchi, con la cassetta in alto vicino al soffitto e una catenella che finiva con un pomello di porcellana. Tom tirò la catenella. Dalla cassetta non venne giù niente. Dietro il muro scattò qualcosa di metallico, poi si sentì un rumore di contrappesi, mentre la parete delle piastrelle, lavandino compreso, ruotava di un quarto di giro. Dietro c'era una scala scavata nella roccia, con i gradini consumati al centro e una fila di lampadine appese a un cavo che scendeva con lei.
+Dietro la tenda c'era un corridoio corto, con una cassa di cipolle e una porticina con un cartello scritto a mano, *WC*. Tom entrò e chiuse la porticina dietro di sé. Il bagno era grande quanto un ripostiglio, con le piastrelle verdi, un lavandino con un rubinetto solo e un water di quelli vecchi, con la cassetta in alto vicino al soffitto e una catenella che finiva con un pomello di porcellana. Tom tirò la catenella. Dalla cassetta non venne giù niente. Dietro il muro scattò qualcosa di metallico, poi si sentì un rumore di contrappesi, mentre la parete delle piastrelle, lavandino compreso, ruotava di un quarto di giro. Dietro c'era una scala scavata nella roccia, con i gradini consumati al centro e una fila di lampadine appese a un cavo che scendeva con lei.
 
 Tom scese gli scalini lentamente, abbassando a poco a poco la testa per seguire il soffitto di quel corridoio scavato nella roccia. A ogni passo aumentava l'odore di chiuso e di umido, insieme a uno che conosceva bene, quello dello stagno fuso. L'ultimo gradino dava su una stanza circolare con una volta a botte che gli fece tirare un sospiro di sollievo, mentre si rimetteva con la schiena dritta.
 
@@ -127,8 +127,8 @@ Aprì una porta di ferro e si ritrovò dentro una lavanderia. Sul bancone un car
 
 Tom prese un paio di mutande bianche e un paio di jeans neri, gli unici della sua lunghezza, poi si cambiò dietro una tenda. Lasciò i suoi all'inserviente, che li mise in un sacco e gli diede in cambio un bigliettino con un numero.
 
-Uscì in una strada e si ritrovò a due isolati dal bazar. L'aria era fredda. Fu ripensando al rumore degli aghi nel sotterraneo che gli partì nella testa una canzone, senza preavviso, *Rumore* di Raffaella Carrà, un altro disco ereditato dai nonni. Non gli succedeva da anni, più o meno da quando aveva smesso di ascoltare musica e il giradischi aveva cominciato a prendere polvere.
+Uscì in una strada e si ritrovò a due isolati dal bazar. L'aria era fresca. Fu ripensando al rumore degli aghi nel sotterraneo che gli partì nella testa una canzone, senza preavviso, *Rumore* di Raffaella Carrà, un altro disco ereditato dai nonni. Non gli succedeva da anni, più o meno da quando aveva smesso di ascoltare musica e il giradischi aveva cominciato a prendere polvere.
 
-Sorrise, contento di quello che sentiva, poi si avviò verso la fermata dell'autobus.
+Sorrise, contento di quello che sentiva, poi si avviò verso casa, a piedi.
 
 [pause 1.5]

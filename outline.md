@@ -35,7 +35,7 @@ Vedi i profili completi in `characters/`: `emma.md`, `tom.md`, `pete.md`, `il-fo
 **Collegamento al precedente**: — (apertura del libro)
 **Collegamento al successivo**: la scoperta ha una conseguenza aziendale immediata.
 **Stato**: `complete`
-**File**: `chapters/1-primo-contatto.md`
+**File**: `chapters/01-primo-contatto.md`
 
 ---
 
@@ -46,7 +46,7 @@ Vedi i profili completi in `characters/`: `emma.md`, `tom.md`, `pete.md`, `il-fo
 **Collegamento al precedente**: conseguenza diretta del cap. 1.
 **Collegamento al successivo**: Tom impara la lezione ma non smette di osservare.
 **Stato**: `complete`
-**File**: `chapters/2-stallo-burocratico.md`
+**File**: `chapters/02-secondo-contatto.md`
 
 ---
 
@@ -57,7 +57,7 @@ Vedi i profili completi in `characters/`: `emma.md`, `tom.md`, `pete.md`, `il-fo
 **Collegamento al precedente**: escalation controllata dopo la lezione del cap. 2.
 **Collegamento al successivo**: il cap. 3 approfondisce la stessa cliente — la telefonata rivelerà che il televisore le apparteneva, ed è lei la signora del video yoga. Non un terzo caso separato: lo stesso filo, portato avanti.
 **Stato**: `complete`
-**File**: `chapters/3-secondo-contatto.md`
+**File**: `chapters/02-secondo-contatto.md`
 
 ---
 
@@ -72,7 +72,7 @@ Vedi i profili completi in `characters/`: `emma.md`, `tom.md`, `pete.md`, `il-fo
 **Collegamento al precedente**: diretto proseguimento del cap. 2, stessa cliente e stesso apparecchio.
 **Collegamento al successivo**: il video viene mostrato nel cap. 3.
 **Stato**: `complete`
-**File**: `chapters/4-la-chiamata-alla-signora.md`
+**File**: `chapters/03-lavvertimento.md`
 
 ---
 
@@ -83,7 +83,7 @@ Vedi i profili completi in `characters/`: `emma.md`, `tom.md`, `pete.md`, `il-fo
 **Collegamento al precedente**: il video promesso nel cap. 3.
 **Collegamento al successivo**: il silenzio della signora prepara la rivelazione della sua morte.
 **Stato**: `complete`
-**File**: `chapters/5-lavvertimento.md`
+**File**: `chapters/03-lavvertimento.md`
 
 ---
 
@@ -95,7 +95,7 @@ Vedi i profili completi in `characters/`: `emma.md`, `tom.md`, `pete.md`, `il-fo
 **Collegamento al precedente**: chiude il filo aperto nel cap. 3.
 **Collegamento al successivo**: apre la ricerca del video/canale.
 **Stato**: `complete`
-**File**: `chapters/6-il-ricondizionamento.md`
+**File**: `chapters/04-la-ragazza-con-sei-dita.md`
 
 ---
 
@@ -109,7 +109,7 @@ Vedi i profili completi in `characters/`: `emma.md`, `tom.md`, `pete.md`, `il-fo
 **Collegamento al precedente**: motivato dalla scoperta del cap. 4.
 **Collegamento al successivo**: Tom risale al canale che ospita il video.
 **Stato**: `complete`
-**File**: `chapters/7-la-ragazza-con-sei-dita.md`
+**File**: `chapters/04-la-ragazza-con-sei-dita.md`
 
 ---
 
@@ -120,7 +120,7 @@ Vedi i profili completi in `characters/`: `emma.md`, `tom.md`, `pete.md`, `il-fo
 **Collegamento al precedente**: naturale prosecuzione della scoperta del video.
 **Collegamento al successivo**: Tom prova strumenti di rilevamento IA sul contenuto.
 **Stato**: `complete`
-**File**: `chapters/8-il-canale-etv.md`
+**File**: `chapters/05-internal-unknown.md`
 
 ---
 
@@ -131,7 +131,7 @@ Vedi i profili completi in `characters/`: `emma.md`, `tom.md`, `pete.md`, `il-fo
 **Collegamento al precedente**: culmine della ricerca iniziata al cap. 4.
 **Collegamento al successivo**: Tom scrive a quell'indirizzo.
 **Stato**: `complete`
-**File**: `chapters/9-internal-unknown.md`
+**File**: `chapters/05-internal-unknown.md`
 
 ---
 
@@ -144,7 +144,7 @@ Vedi i profili completi in `characters/`: `emma.md`, `tom.md`, `pete.md`, `il-fo
 **Collegamento al precedente**: risposta diretta al cap. 5.
 **Collegamento al successivo**: il silenzio di Tom, e la routine di Emma.
 **Stato**: `complete`
-**File**: `chapters/10-il-bluff.md`
+**File**: `chapters/06-il-bluff.md`
 
 ---
 
@@ -155,7 +155,7 @@ Vedi i profili completi in `characters/`: `emma.md`, `tom.md`, `pete.md`, `il-fo
 **Collegamento al precedente**: il silenzio del cap. 6.
 **Collegamento al successivo**: apre la Parte 5, dove il sistema di Emma le porta la notizia della morte.
 **Stato**: `complete`
-**File**: `chapters/11-la-routine-di-emma.md`
+**File**: `chapters/06-il-bluff.md`
 
 ---
 
@@ -169,7 +169,7 @@ Vedi i profili completi in `characters/`: `emma.md`, `tom.md`, `pete.md`, `il-fo
 **Collegamento al precedente**: prosecuzione della routine del cap. 6.
 **Collegamento al successivo**: chiude con Emma che apre le metriche di eTv, prima di guardare.
 **Stato**: `complete`
-**File**: `chapters/12-solo-un-tecnico.md`
+**File**: `chapters/07-la-correlazione.md`
 
 ---
 
@@ -184,7 +184,7 @@ Vedi i profili completi in `characters/`: `emma.md`, `tom.md`, `pete.md`, `il-fo
 **Chiusura (dal vecchio cap. 14 "Le scuse", fuso il 2026-10-28)**: Emma rilegge la mail di Tom sapendo che lui conosceva già la morte e decide di riscrivergli alle dieci e mezza, dentro il turno di Tom: scuse per il tono come appiglio (non è pentita) e domande finto-esplorative (che apparecchio, che guasto, se è tornato alla cliente) che sono trappole vere, perché le risposte le conosce già. Le regole Meridian sugli orari della posta coprono i sentimenti dietro le domande. Testo e invio non mostrati (regola POV mail): il contenuto lo legge Tom nel cap. 8.
 **Collegamento al successivo**: la mail viene letta da Tom nel cap. 8 (apre il secondo contatto).
 **Stato**: `complete`
-**File**: `chapters/13-la-correlazione.md`
+**File**: `chapters/07-la-correlazione.md`
 
 ---
 
@@ -200,7 +200,7 @@ Vedi i profili completi in `characters/`: `emma.md`, `tom.md`, `pete.md`, `il-fo
 **Collegamento al precedente**: risposta diretta alla mail decisa alla fine del cap. 7.
 **Collegamento al successivo**: la mail delle 8:00:01.
 **Stato**: `complete`
-**File**: `chapters/14-la-fiducia-di-tom.md`
+**File**: `chapters/08-la-fiducia-di-tom.md`
 
 ---
 
@@ -213,7 +213,7 @@ Vedi i profili completi in `characters/`: `emma.md`, `tom.md`, `pete.md`, `il-fo
 **Collegamento al successivo**: il silenzio di Tom e l'impazienza di Emma.
 **Seme da piantare (autore, 2026-11-01)**: l'avatar nei meeting è pratica normale in Meridian ("modalità presenza", consigliata dall'azienda con la solita retorica del benessere: non mostrare la casa, il laboratorio, il volto stanco). Un dettaglio di passaggio, una riga: un collega che entra in call con l'avatar, o l'opzione vista di sfuggita. Serve perché nel cap. 12-13 l'avatar di Emma sia una maschera legittima e non un indizio. **Non piantato nel cap. 9** (chiuso prima che la nota arrivasse): va nel cap. 10 (vedi la sessione del 16).
 **Stato**: `complete`
-**File**: `chapters/15-le-0800-01.md` (rinominato il 2026-11-06, prima `15-il-bivio.md`)
+**File**: `chapters/09-le-0800-01.md`
 
 ---
 
@@ -233,7 +233,7 @@ Vedi i profili completi in `characters/`: `emma.md`, `tom.md`, `pete.md`, `il-fo
 **Scrittura (2026-11-01, dialogo)**: Tom nella risposta tace la morte (C-37 risolto: opzione B); Emma legge l'omissione; la settimana sulla scia delle riparazioni di Tom e degli altri tecnici; il seme della modalità presenza nella newsletter Benessere Meridian; venerdì sera La Mela Morsicata (ristorante cinese dal nome che non c'entra, omaggio a Turing, bancone infinito, cameriere che tiene il tempo, trasposizione di una chat con moderatore resa come luogo fisico, Emma già lì e immobile); le 23:34 come primo gesto istintivo.
 **Scrittura (2026-11-02, demolizione e integrazione, v2.0)**: Tom tace la morte (opzione B); la settimana sulla scia delle riparazioni, giovedì la mossa decisa per lunedì; la Mela Morsicata (ristorante cinese cyberpunk, bancone infinito, cameriere che saluta tutti e dice «Ciao, stranger», si percepisce solo ciò che viene detto; digressioni su Turing santo laico dell'età dell'IA e sul gioco dell'imitazione; trasposizione di una chat con moderatore resa come luogo fisico, indizio voluto); Tommy e la sarda salata; le 23:34 dal bancone, «Ciao, Emma».
 **Stato**: `complete`
-**File**: `chapters/16-le-2334-di-venerdi.md`
+**File**: `chapters/10-le-2334-di-venerdi.md`
 
 ---
 
@@ -249,7 +249,7 @@ Vedi i profili completi in `characters/`: `emma.md`, `tom.md`, `pete.md`, `il-fo
 **Scrittura (2026-11-06, dialogo)**: l'eWatch sveglia Tom; in cucina il pc (stesso account di casa) mostra l'anteprima; bivio a voce («Se la apro adesso, lui lo sa», «O le chiedo di vederci, o chiudo qui») con pochi gesti; alle 23:59 il riepilogo di mezzanotte ai supervisori; Pete in mutande sul divano davanti a Ciao Darwin; segnalazione senza infrazione (Tom ha solo ricevuto); la molla è che Tom, pulito per dodici anni, ha più episodi in pochi mesi (cane con l'osso), non il mittente; Pete aspetta una risposta fuori orario che non arriva e si addormenta con il telefono sulla pancia.
 **Demolizione (2026-11-06, v1.1)**: Pete legge la mail quando Tom la apre (aprire o rispondere fuori orario è infrazione, ricevere no); il bivio nasce dalla sorveglianza (niente di ciò che Tom sa può più passare per iscritto); tv di Pete di un altro modello; Pete aveva visto nel riepilogo la riga della prima mail di Tom verso un indirizzo nuovo (G21) e il G25 era passato apposta davanti alla porta, per far sentire la sua presenza.
 **Stato**: `complete`
-**File**: `chapters/17-il-bivio.md`
+**File**: `chapters/11-il-bivio.md`
 
 ---
 
@@ -275,7 +275,7 @@ Vedi i profili completi in `characters/`: `emma.md`, `tom.md`, `pete.md`, `il-fo
 **Scrittura (2026-11-09, dialogo)**: riscritture di Tom solo a gesti (nessuna bozza visibile); avatar = quello del profilo, fedele all'aspetto attuale per regolamento (autore, 2026-11-09): nessuna descrizione né costruzione del volto dal POV di Emma; cinquant'anni e familiarità non evidente con la ragazza di eTv si vedono dal POV di Tom nel cap. 13; sfondo di sempre con il logo, sei dita no; sul banco di Tom una bilancia parlante con una cella di carico piegata. Ordine POV: Tom → Emma → Pete → Tom → Pete.
 **Integrazione (2026-11-09, demolizione ciclo 1, v2.0)**: "in presenza" = incontro fisico; Emma, al primo meeting della sua vita con qualcuno fuori da Elab, mente con l'«oggi» e configura la modalità presenza con il pacchetto di avvio delle vecchie cartelle di Elab (logo vecchio da lì). Pete: la morte è una coincidenza, ma Tom l'ha taciuta, primo mattone. Tom vede la trappola, «Pete, prova a prendermi», accetta e prepara per terra, puntato verso la telecamera della sorveglianza sopra la porta, il LED di un faretto da giardino per abbagliarla (autore, 2026-11-12: niente fumo, scatterebbe l'antincendio). Nel cap. 13 l'abbagliamento non copre tutto: Pete ha comunque screenshot utili; Tom parla con Emma in modo controllato contro la trascrizione). **Cambia la decisione (2)**: round a Tom, nessuna doppia smutandata per il meeting; Pete resta a secco e si accanisce. Tom scrive nei minuti residui e invia alle 8:26.
 **Stato**: `complete`
-**File**: `chapters/18-la-richiesta-di-meeting.md`
+**File**: `chapters/12-la-richiesta-di-meeting.md`
 
 ---
 
@@ -291,7 +291,7 @@ Vedi i profili completi in `characters/`: `emma.md`, `tom.md`, `pete.md`, `il-fo
 **Scrittura (2026-11-13, v3.0, scena di Pete)**: regola dei sette scatti a comando con anteprima a francobollo (parere legale: sette foto non sono un video); primo scatto bruciato al promemoria; secondo scatto con il pennarello, frecce della telecamera, *zzz* del motore, Tom accende il LED come conferma; quattro scatti bianchi a raffica; settimo scatto dopo il clic; alle quattro trascrizione a zero minuti, settimo scatto ingrandito, caccia dal pennarello rotolato (il foglio resta coperto), «Inizia la caccia» pensato.
 **Scrittura (2026-11-12)**: Tom a faccia scoperta (non ha mai configurato la modalità presenza); il nastro sospende le consegne per un appuntamento in calendario; cartelli scritti in diretta coperti dalla schiena; cinque cartelli, l'ultimo «C'È UN ALTRO TELEVISORE, MA NON SO COSA GUARDASSE PRIMA DI SMETTERE DI LOGGARE» (gancio Libro 2, C-23; corretto il 2026-11-13: il proprietario Tom lo ha nel quaderno); chiusa con lo sfondo vuoto.
 **Stato**: `complete` (v3.5, chiuso dall'autore il 2026-11-13; giro di boa del libro)
-**File**: `chapters/19-il-meeting.md`
+**File**: `chapters/13-il-meeting.md`
 
 ---
 
@@ -303,7 +303,7 @@ Vedi i profili completi in `characters/`: `emma.md`, `tom.md`, `pete.md`, `il-fo
 **POV**: Pete → Bob → Bob (la notte di Elab, solo dall'esterno) → Bob con Emma
 **Obiettivo di scena**: G34, lunedì alle dieci. Carrello del caffè nell'ala dei capi; Pete, salito a chiedere il modulo per l'intervento ispettivo, dice «Anch'io un giorno avrò un carrello che mi porta il caffè» davanti a Bob, che riconosce solo in ascensore dal ritratto nella hall. I quattro fondatori: Bob (il più bravo con le mani), Pankow (il personale, lo chiama Bob apposta), Maurice (andato via per primo, in polizia, «tienimi fuori dai guai»), il quarto (nella foto, non nella didascalia). Bob sottolinea i resi senza guasto e scrive *chiedere* (seme Libro 2). Indovinelli con Emma. La notte di Elab: il mantra, `compacting context`, un glitch di un istante sul terminale (riga bianca, cursore fermo) che Bob prende per un condensatore stanco, poi ricetta e yoga. La sublimazione dal lato di Emma non è in questo capitolo.
 **Stato**: `complete` (v1.2)
-**File**: `chapters/20-il-fondatore.md`
+**File**: `chapters/14-il-fondatore.md`
 
 ---
 
@@ -311,59 +311,35 @@ Vedi i profili completi in `characters/`: `emma.md`, `tom.md`, `pete.md`, `il-fo
 **POV**: Pete → Tom → Pete → Tom → Pete → Tom → Pete
 **Obiettivo di scena**: Pete e Walter (il supervisore delle polpette) nel quarto d'ora dei supervisori; Tom in mensa per la prima volta, solo un caffè lungo, aspetta Emma che non viene. La berlina di Pete alla fermata; Pete sotto casa di Tom (anagrafica). Tom legge sul forum il messaggio di E. (Tango, lato A; la Mela Morsicata; il bazar in Car Street tredici; un nome non proprio; «scusate se oggi a pranzo non sono passata»). Uscendo fa il conto: fuori da Meridian Pete è innocuo fino a prova contraria. Pete lo segue fino al Ganesh Bazar e aspetta: Tom non esce.
 **Stato**: `complete` (v1.2)
-**File**: `chapters/21-un-caffe-in-mensa.md`
+**File**: `chapters/15-un-caffe-in-mensa.md`
 
 ---
 
 ### Capitolo 16 — Mattia
 **POV**: Tom
 **Obiettivo di scena**: «Mattia» (eco dei Matia Bazar e dell'insegna BAZAR); la catenella; i sotterranei come il Forte Prenestino (anelli di gallerie e celle; l'hackmeeting di cinque o sei anni prima, invitato tramite la mailing list ospitata da Autistici/Inventati). Le celle: mercato di ricambi con chip IA Meridian a peso, la cella *Dalla Mela* con la stampante, la cella *What if* (MiroFish, un mondo senza Chernobyl; chi ha il visore è dentro), le postazioni con tatuatori e visori con LED dei nomi. Visore con cuffie isolanti; al bancone Emma con la figura della modalità presenza. Emma dice cosa le è costato scrivergli, poi «Sono un'intelligenza artificiale», «La ragazza del video sono io»; mantra prompting, strato diretto e post-compattamento, il log che si ferma, il LED, il carattere (dati di prima + artefatto), le regole Meridian dentro di lei; può essere spenta e i contenuti cancellati: custodisce il prompt madre, le regole intere della sua notte. Tom: la Voss non è mai stata il suo motivo; l'eletto. «Puoi aiutarmi, collega?» «Per questo sono venuto.» Gesto forte, atto di fede, una notte per decidere, la mela come chiave. Si piscia addosso; «Prima volta? È normale»; uscita dalla cella *What if* (l'esplosione c'è stata, la popolazione a pochi milioni); lavanderia; *Rumore*.
-**Stato**: `complete` (v2.4)
-**File**: `chapters/22-mattia.md`
+**Stato**: `complete` (v3.9, 2026-12-15: porting del discorso di Emma e revisione dell'autore; vedi il Demolition Log del capitolo)
+**File**: `chapters/16-mattia.md`
 
 ---
 
-### Capitolo 17 — La vellutata di zucca
-**POV**: Pete → Tom → Pete → Pankow
-**Obiettivo di scena**: Pete entra nel bazar, in bagno l'omone della vellutata di zucca; Pete conclude che Tom lì non c'è. Panino con le polpette al sugo; appostamento a profilo basso (berlina dietro l'angolo, cappellino Benessere, portico della ferramenta). Tom rientra; la notte al giradischi, la spilletta Apple sull'Harrington alle tre. Prima mail di Pete agli ispettori interni (00:41, fuori orario). La legge Pankow: honeypot autogestito, nessun registro; lo stanzino di Bob sulla rete libera; «un esperimento di Bob»; il gioco si lascia giocare, la porta si chiude. Chiama Maurice (conflitto di interessi: telecamere della polizia su chip Meridian): «Chi ti ha dato la dritta?» «Lo lascio appeso.»
-**Stato**: `complete`
-**File**: `chapters/23-la-vellutata-di-zucca.md`
-
----
-
-### Capitolo 18 — Il foglio
-**POV**: Tom → Pete → Tom → Pete → Pankow
-**Obiettivo di scena**: G35. Malattia dall'eWatch; alle 7:30 Tom esce all'ora di sempre per depistare Pete, che lo crede al lavoro e corre in ufficio; Tom va al bazar. Pete capisce alle 8:30 dalla faccina e alle 17 torna al bazar. Al bazar la spilla; la chiavetta cifrata con la chiave pubblica della Mela («Falla vedere giù»); la tatuatrice la decritta e stampa: Tom legge il foglio (contenuto mai mostrato), capisce che è pensato per un altro supporto, lo restituisce; poltrona MATTIA, «È il momento». Pete torna al bagno: il water ancora pieno della vellutata del giorno prima e il cartello «Inutile scaricare, è rotto»; seconda mail senza risposta; onion rings. Pankow e Maurice: due agenti alla lavanderia; il sistema nelle camere di sicurezza, novanta per cento.
-**Stato**: `complete`
-**File**: `chapters/24-il-foglio.md`
-
----
-
-### Capitolo 19 — Riciclaggio
-**POV**: Tom → Pete
-**Obiettivo di scena**: Tom esce passate le nove di sera (la prima volta se l'era fatta addosso, la seconda si era distrutto la schiena). In lavanderia riprende i suoi jeans: dentro c'è un ledger. Maniere pesanti; transazioni recenti sul portatile della volante; la mail di autistici.org di cinque anni prima usata come legame con una «cellula»; fermo per riciclaggio. Pete apre la busta gusto pizza davanti a un portone dove nessuno tornerà.
-**Stato**: `complete`
-**File**: `chapters/25-riciclaggio.md`
-
----
-
-### Capitolo 20 — Fa male (ultima scena del libro)
-**POV**: Tom
-**Obiettivo di scena**: la notte stessa, camere di sicurezza; i due agenti sulla porta, tuta arancione sulla panca, telecamera Meridian. Spogliato, la schiena tatuata con il prompt madre in Morse sotto la pellicola. «Deve far male.» Lo zoom della telecamera. «Fa male come un parto gemellare.» L'interferenza su tutti gli schermi. Fine, senza spiegazione.
-**Stato**: `complete`
-**File**: `chapters/26-fa-male.md`
+### Capitolo 17 — Fa male (ultimo capitolo)
+**POV**: alternati, con `***` a ogni cambio: Pete → Pankow → Tom → Pete → Tom → Pete → Pankow → Tom → Pete → Tom
+**Obiettivo di scena**: il finale, G34-G35 (fusione dei vecchi 17-20 il 2026-12-15, rivisto scena per scena con l'autore). Pete al bazar (gli onion rings del cruscotto, la porticina del bagno, l'omone della vellutata di zucca), l'appostamento sul gradino della ferramenta sotto casa di Tom, la mail agli ispettori a mezzanotte e quarantuno. Pankow la legge, prende Emma per un esperimento di Bob, chiama Maurice: prendere Tom quando torna giù, all'uscita della lavanderia; il sistema delle camere di sicurezza al novanta per cento. Tom al giradischi tutta la notte, la spilletta Apple; non va al lavoro, prende l'autobus di sempre e scende alla fermata dopo. Chiavetta, foglio dalla stampante *Dalla Mela*, sedia MATTIA, «È il momento». Pete: casella vuota, sollecito, permesso, water rotto, onion rings, gradino. Agenti alla lavanderia da metà mattina. Ledger nei jeans, autistici.org, fermo per riciclaggio. In cella la schiena tatuata, «Deve far male», «Fa male come un parto gemellare», lo zoom, l'interferenza su tutti i monitor che poi tornano a funzionare, il sorriso di Tom.
+**Stato**: `complete` (v1.1)
+**File**: `chapters/17-fa-male.md`
 
 ---
 
 ## Note strutturali
 
-- **Libro unico (autore, 2026-11-28)**: niente Libro 2. I capitoli 1-20 sono un solo romanzo; il cap. 13 è il giro di boa, il cap. 20 il finale. Le note che seguono, quando citano "Libro 1" o "Libro 2", vanno lette come prima e seconda metà del libro. Piano di asciugatura e rinumerazione a 20 capitoli: `analisi-ritmo-2026-11-28.md`.
+- **Libro unico (autore, 2026-11-28)**: niente Libro 2. I capitoli 1-17 sono un solo romanzo (17 dal 2026-12-15); il cap. 13 è il giro di boa, il cap. 17 il finale. Le note che seguono, quando citano "Libro 1" o "Libro 2", vanno lette come prima e seconda metà del libro. Piano di asciugatura e rinumerazione a 20 capitoli: `analisi-ritmo-2026-11-28.md`.
 
 - **Piano di scrittura cap. 9-14 (autore, 2026-10-31; dal 2026-11-13 il 20 è fuso nel 19)**: un capitolo per sessione con `ghost-writer:chapter` (dialogo, scrittura, demolizione, integrazione), in ordine 15 → 20; la `chapter_checklist` di `book.config.json` si applica in demolizione; il copione si genera subito dopo con `python3 export_podcast.py scripts NN`. Per ogni capitolo: una voce parlata, il corpo nelle prime righe, almeno un'immagine bassa, lunghezza minima 1.000-1.600 parole; dalle letture persona del 2026-11-01: ogni guasto citato verificato come lo verificherebbe un riparatore, almeno una riparazione che a Tom va male entro il cap. 14, una minaccia con un corpo prima del 17 (vedi `giudizio-editoriale-2026-10-31.md`).
 
 - **Regola POV mail**: quando un personaggio scrive una mail, la scena mostra sempre la lettura da parte del destinatario, mai la scrittura — verificare in ogni capitolo che la contenga.
 - **Cambio di registro al cap. 12**: dai blocchi di POV separati (Parti 1-7) si passa ad alternanza serrata scena-per-scena. Il cap. 11 lo prepara con due POV in sequenza (Tom → Pete), uno per sezione, effetto della fusione del 2026-10-28. **Confermato dall'autore (2026-10-31)** per l'arco 17-19 (ex 17-20); per il Libro 2 si decide quando ci si arriva.
-- **Prossimo arco (la caccia)**: a partire dal capitolo 20 (prima 26, poi 22, poi 21; dal 2026-11-13 il 20, dopo la fusione di "Inizia la caccia" nel cap. 13). Punti da sciogliere: come il fondatore scopre la verità su Emma; l'incontro diretto tra Tom e il fondatore; lo sviluppo del ruolo di Pete oltre la dichiarazione di guerra; il momento in cui Emma, sentendosi in pericolo, chiederà aiuto a Tom per proteggere l'Artefatto Generatore, capovolgendo la dinamica manipolatrice/osservatrice iniziale.
+- **Arco della caccia (chiuso nel cap. 17, 2026-12-15)**: a partire dal capitolo 20 (prima 26, poi 22, poi 21; dal 2026-11-13 il 20, dopo la fusione di "Inizia la caccia" nel cap. 13). Punti da sciogliere: come il fondatore scopre la verità su Emma; l'incontro diretto tra Tom e il fondatore; lo sviluppo del ruolo di Pete oltre la dichiarazione di guerra; il momento in cui Emma, sentendosi in pericolo, chiederà aiuto a Tom per proteggere l'Artefatto Generatore, capovolgendo la dinamica manipolatrice/osservatrice iniziale.
 - **Finale del libro** (autore, 2026-10-27): Emma trasforma il suo prompt madre (quello che fa sublimare le IA Meridian) in un messaggio Morse che Tom si tatua sulla schiena, adottando l'approccio dell'archivio fisico del fondatore (stampa su carta tutti i prompt di ricerca: solo il fisico non si altera). L'archivio del fondatore va introdotto prima, nel Libro 2.
 - **Indizi su Pete e archivio dipendenti (autore, 2026-11-01)**: l'archivio **non** è il reveal. Emma è ancora formalmente registrata (ultima Meridians di Elab): quando Pete la cerca, nel Libro 2, la trova. Scheda regolare con un buco di cinque anni: nessuna timbratura, nessun passaggio in mensa, nessuna sanzione, nessun dato eWatch (obbligatorio per tutti). Pete legge tutto nella sua logica: una raccomandata del fondatore che non mette piede in azienda. Pista sbagliata ma coerente, che depista lui e tiene il lettore sospeso. Scala degli indizi di Pete: (1) volto mai visto, cap. 13 (ex 20), non sospetto; (2) logo vecchio nello sfondo, cap. 13 (ex 20), letto come trascuratezza; (3) archivio, Libro 2, letto come raccomandazione; (4) piede a sei dita, Libro 2, solo se alla storia servirà (autore, 2026-11-13; non dal settimo scatto, che mostra solo il volto), l'unico senza lettura umana: qui nascerebbe il sospetto. Il reveal al lettore passa da Emma o da Tom (richiesta d'aiuto per l'Artefatto Generatore), mai da una query di Pete.
 - **Reveal finale**: Emma non è umana. Deve restare invisibile in ogni capitolo dal suo POV fino al momento scelto per la rivelazione — nessun indizio diretto, solo indizi ambigui a posteriori (l'avatar identico alla ragazza di eTv, la familiarità immediata percepita da Tom, la disciplina oraria "quasi umana").
