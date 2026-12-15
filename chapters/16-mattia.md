@@ -1,6 +1,6 @@
 ---
 title: Mattia
-version: 3.7
+version: 3.8
 revised: 2026-12-15
 claim: "Sotto un alimentari indiano Tom trova un mondo di cunicoli e poltrone dove ci si può far tatuare o mettere un visore, e con il visore arriva alla Mela Morsicata. Lì Emma gli dice chi è. Tom, che dal primo contatto aspetta di sapere chi c'è dall'altra parte del LED, scopre che è la stessa persona che gli chiede aiuto."
 status: complete
@@ -31,7 +31,7 @@ Tom imboccò il corridoio, lungo il quale si susseguivano celle di circa quindic
 
 Cominciò a sentire un ronzio che gli ricordava l'avvitatore che usava al lavoro per smontare gli apparecchi, quando una ragazza con un caschetto verde, una canottiera di pelle color petrolio e una minigonna viola gli venne incontro e gli chiese chi fosse. Lui rispose «Mattia» e le diede il foglietto che aveva in mano. Lei lo aprì e gli disse: «Seguimi.» Si girò e Tom poté vedere il tatuaggio di un coniglietto sulla sua scapola destra. Passo dopo passo si susseguivano celle con quattro sedie da dentista, dove persone sdraiate a farsi tatuare si alternavano a persone con il visore. Ogni sedia aveva un cartello a LED con sopra scritto un nome.
 
-La ragazza si fermò e con un cenno della mano gli indicò una sedia libera, sulla quale era comparso il nome MATTIA. Tom ringraziò e si sedette, prese il visore e le cuffie appoggiati a uno dei ganci della sedia e se li mise senza chiedere spiegazioni, mentre la ragazza tornava dall'uomo a pancia in giù e riprendeva l'ago. Le cuffie a cancellazione del rumore si accesero con un soffio, finché il ronzio degli aghi sparì.
+La ragazza si fermò e con un cenno della mano gli indicò una sedia libera, sulla quale era comparso il nome MATTIA. Tom ringraziò e si sedette, prese il visore e le cuffie appoggiati a uno dei ganci della sedia e se li mise senza chiedere spiegazioni, mentre la ragazza tornava alla sua postazione e riprendeva l'ago. Le cuffie a cancellazione del rumore si accesero con un soffio, finché il ronzio degli aghi sparì.
 
 Si ritrovò seduto su uno sgabello accanto a Emma, a un bancone che, girando il capo a destra e a sinistra, proseguiva a perdita d'occhio. Nelle orecchie cominciò a sentire forte una canzone punk. Alzò la testa e vide un televisore sopra il bancone che proiettava il concerto di tre ragazzi con dei cappelli da pescatore, che suonavano con una gran foga. Sulla grancassa era scritto a pennello il nome del gruppo: Demodè.
 
@@ -105,23 +105,13 @@ Restarono così per un po'. Poi Emma disse il resto, più piano.
 
 «Allora ti chiederò un gesto forte, un atto di fede. Non te lo dico stasera. Prima voglio che tu ci dorma sopra almeno una notte e decida se seguirmi. Se domani non torni, va bene lo stesso.» Si fermò, come chi ha appena chiesto troppo e lo sa. «Se torni, ti lascerò un messaggio. Per riceverlo porta con te il simbolo di una mela, dove vuoi, purché si veda. È la chiave. Stasera avevi uno sgabello riservato. Domani alla Mela Morsicata non ti aspetta nessuno sgabello.»
 
-Tom, che non aveva mai chiuso un intervento senza sapere cosa ci fosse dentro l'apparecchio, si accorse che non gli importava.
-
 «Ciao, Mattia, a presto» disse il cameriere.
 
-Tom si tolse il visore e le cuffie, le appoggiò alla sedia e si mise in piedi. La ragazza con i capelli verdi aveva finito con l'uomo a pancia in giù e si sfilava i guanti, mentre lui si guardava la schiena in uno specchio appoggiato al muro, girando la testa più di quanto una testa dovrebbe girare. Fu allora che Tom sentì i jeans bagnati e freddi sulle cosce. Abbassò gli occhi e vide la chiazza sui pantaloni.
+Tom si tolse il visore e le cuffie, le appoggiò alla sedia e si mise in piedi. La ragazza con i capelli verdi aveva finito di tatuare un uomo che si guardava la schiena in uno specchio appoggiato al muro. Fu allora che Tom sentì i jeans bagnati e freddi sulle cosce. Abbassò gli occhi e vide la chiazza sui pantaloni.
 
 La ragazza buttò i guanti in un secchio e si girò verso di lui, fissandogli i jeans.
 
-«Capita spesso, la prima volta» disse. «Quando esci puoi cambiarti.»
-
-Tom annuì, rosso fino alle orecchie. Guardò la fila di segni piccoli tra le scapole dello sconosciuto nello specchio e pensò alla propria schiena, larga, che sabato aveva coperto un banco intero perché nessuno vedesse cosa ci scriveva sopra.
-
-«La prossima volta, Mattia» disse lei, leggendo il cartello. «Visore o ago?»
-
-«Visore» disse Tom. «Per adesso.»
-
-Sopra la sedia il cartello a LED si spense lettera dopo lettera, dalla M alla A, finché la postazione non tornò di nessuno. La ragazza gli indicò la direzione, perché non tornasse da dove era venuto.
+«Capita spesso, la prima volta» disse. «Quando esci puoi cambiarti.» Poi gli indicò la direzione, perché non tornasse da dove era venuto.
 
 Camminando un po' largo per quel corridoio di tufo, Tom sentiva dentro di sé un'emozione che non provava da quando aveva buttato giù la prima versione del suo giradischi intelligente. Tutto quello che Emma gli aveva detto gli sembrava inevitabile, non come una spada di Damocle che gli cadeva sulla testa ma come la resurrezione di Cristo, perché senza quell'evento la sua vita sarebbe stata inutile. Aveva aspettato quel momento più o meno da quando aveva memoria. Per gran parte della vita era stato convinto che sarebbe arrivato, finché da un numero considerevole di anni non aveva etichettato quel pensiero come un'illusione. Emma gli aveva chiesto di scegliere, ma lui aveva già scelto, non davanti a lei. Aveva scelto di tornare lì fin da bambino, da quando nelle sue fantasie era l'eletto, il prescelto.
 
@@ -210,3 +200,4 @@ La sessione del 2026-12-05 (branch `ccr-06aa4f09-kd2isx`) ha lavorato sul vecchi
 | Semi del finale (cap. 20) dopo i tagli: «solo ciò che è fisico non si altera», «si può copiare, cancellare, riassumere», i segni tra le scapole | foreshadowing | rejected | Bastano le sedie da tatuatore e il ronzio degli aghi; il cap. 14 (il fondatore) dà già al lettore quello che serve sugli artefatti fisici (autore). |
 | Secondo effetto zoom, prima di «So cosa ti sto chiedendo» | image | removed | Tolto anche questo (autore); entrambi annotati in `spunti-web-series.md`. |
 | «Era la frase del meeting… suonava come una domanda vera» | R9 | removed | Tolto (autore). |
+| Uscita dalla cella asciugata dall'autore | pacing | integrated (v3.8) | Tolti «Tom, che non aveva mai chiuso un intervento…», lo specchio con la testa girata, i segni tra le scapole e la schiena di Tom, «Visore o ago?», il cartello che si spegne; l'uomo tatuato compare solo all'uscita, quindi al §34 la ragazza «tornava alla sua postazione»; «Poi gli indicò la direzione» (autore). |
