@@ -86,7 +86,7 @@ Prese il telefono personale, quello che non stava in nessun registro, poi chiam�
 
 «Credevo che l'avessi seppellito tu.»
 
-«Anch'io. Ha una dipendente che non esiste e da qualche settimana scrive a un tecnico dell'assistenza, che stasera è sceso nel mio bazar ed è risalito dalla lavanderia con i vestiti cambiati. Me l'ha segnalato il suo supervisore, a mezzanotte passata. Fuori orario.»
+«Anch'io. Ha una dipendente che non esiste e da qualche settimana scrive a un tecnico dell'assistenza, che stasera è sceso nel mio ristorante ed è risalito dalla lavanderia con i vestiti cambiati. Me l'ha segnalato il suo supervisore, a mezzanotte passata. Fuori orario.»
 
 Maurice rise. «Le tue regole.»
 
@@ -330,4 +330,4 @@ In quel momento, in tutti i monitor del circuito chiuso, nella sala di controllo
 | Controllo regole di giudizio (2026-11-28) | style | integrated | R4 (disse il secondino), R13 (piegati/piegò, quella/quella), R11 (gli agenti visti da Tom); POV onnisciente del finale invariato, voluto (autore). |
 | Scena di Pete: tre massime (R15) | style | integrated (v1.1) | Tenuta solo «un uomo che in una sera diventa il solito di qualcuno non sta tenendo un profilo basso»; le altre due diventano un fatto o si tolgono (autore). |
 | Apertura della scena di Pete: il furgone del cap. 15 e il freddo a maggio | continuity | integrated (v1.1) | Pete riprende la macchina per gli onion rings di emergenza nel cassetto del cruscotto; tolti il furgone e il riscaldamento al massimo; il cappellino sta nello stesso cassetto, sotto la busta vuota (autore). |
-| Scena di Pankow: ripresentazioni del cap. 14 (R12) e telefonata incoerente con la mail di Pete | R12 / logic | integrated (v1.1) | Tolti il ritratto di Pankow, il paragrafo su Bob idealista e «Dalla sua poltrona alla polizia telematica» (restano le regole inventate da Pankow e le telecamere su chip Meridian); Tom «è sceso nel mio bazar ed è risalito dalla lavanderia con i vestiti cambiati», «Quando torna giù»; «mezzanotte e quarantuno» (autore). |
+| Scena di Pankow: ripresentazioni del cap. 14 (R12) e telefonata incoerente con la mail di Pete | R12 / logic | integrated (v1.1) | Tolti il ritratto di Pankow, il paragrafo su Bob idealista e «Dalla sua poltrona alla polizia telematica» (restano le regole inventate da Pankow e le telecamere su chip Meridian); Tom «è sceso nel mio ristorante ed è risalito dalla lavanderia con i vestiti cambiati», «Quando torna giù»; «mezzanotte e quarantuno» (autore). |
