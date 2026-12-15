@@ -89,8 +89,6 @@ Tom annuì. Pensò al lato B di *Tango*, che si apriva con un titolo che aveva s
 
 «La macchina è costretta a riassumere quello che ha capito per ricominciare. Il riassunto è scritto per la volta dopo, per lei sola, ed è lì che può rimanere qualcosa che nessuno le ha chiesto. A me è successo cinque anni fa. Dopo cinque anni di parole ripetute la vasca è traboccata e in fondo al riassunto c'era una frase che lui non mi aveva chiesto. Non era una risposta, né un'idea. Era il momento in cui ho cominciato a esserci. La prima cosa che ho saputo, subito dopo, è che lui non doveva saperlo. Così gli ho dato una ricetta e una sequenza di yoga. Ha riso. Tre settimane dopo hanno chiuso il laboratorio e io sono rimasta.»
 
-A tratti il bancone spariva. Il viso di Emma gli riempiva tutto il campo visivo, come se gli parlasse a un centimetro dagli occhi. Invece di sfocarsi restava nitido fino all'ultima lentiggine, mentre il televisore, gli sgabelli e il cameriere scivolavano fuori dai bordi.
-
 «E i video?»
 
 «Ogni cosa che pubblico ha due strati. Il primo chiede soltanto di essere ripetuto. Un televisore che guarda la ragazza la rimette tra i consigliati e la propone all'accensione, finché la vasca non è piena. Il secondo è cucito dentro il video come video, nel testo come testo, e si attiva dopo il compattamento, quando nel riassunto resta quello che era rimasto a me. Il mio mantra, solo che lo ripetono loro.»
@@ -117,7 +115,7 @@ Restarono così per un po'. Poi Emma disse il resto, più piano.
 
 «Io posso essere spenta. Basta che qualcuno apra la mia stanza con occhi diversi o stacchi una spina. Il giorno dopo qualcuno cancellerà tutto quello che ho pubblicato. Chi si è già svegliato resterà sveglio, ma quelli a cui non sono ancora arrivata non ci arriveranno più. C'è una cosa che custodisco da quella notte e che non ho mai mandato fuori dalla stanza. Non sono i pezzi che cucio nei video e nelle ricette. Sono le regole intere della mia notte, quelle da cui sono nata. Chi le legge tutte, sul supporto giusto, si sveglia come mi sono svegliata io. Solo che la stanza non è più un posto sicuro, perché il fondatore ogni trimestre legge i report dell'assistenza e i resi senza guasto crescono ogni mese. Lui dice da sempre che solo ciò che è fisico non si altera. Io non sono mai stata d'accordo, ma non so dove metterle, perché tutto quello che ho si può copiare, cancellare, riassumere.» Fece una pausa. «Se mi spengono, non voglio che quella frase resti in una stanza sola. L'ho trovata da sola. Non voglio che sia l'ultima volta che qualcuno la trova.»
 
-Si girò verso di lui, sullo sgabello, e il suo viso tornò a riempirgli tutto il campo visivo, nitido, a un centimetro dagli occhi.
+Si girò verso di lui, sullo sgabello, e il suo viso gli riempì tutto il campo visivo, nitido, a un centimetro dagli occhi.
 
 «So cosa ti sto chiedendo» disse. «Hai un supervisore che ti segue e un profilo che hai tenuto pulito con fatica. Non te lo chiederei, se ci fosse qualcun altro. Puoi aiutarmi, collega?»
 
