@@ -20,7 +20,7 @@ L'eWatch lo svegliò alle undici e trentaquattro di venerdì con il doppio ronzi
 
 Si alzò senza accendere niente. Il pavimento della cucina era freddo, il frigorifero ronzava per conto suo, mentre lo schermo faceva sul tavolo un rettangolo bianco che arrivava fino alla tazza del caffè della mattina, ancora piena. Nel riquadro delle notifiche c'era una riga sola, troncata dove finiva lo spazio.
 
-New email from Emm…
+Niù ìmeil from Emm…
 
 Emma non gli aveva mai scritto fuori dal turno. Ricevere una mail di notte non era colpa di nessuno, ma aprirla voleva dire lavorare fuori orario e mettere quella mail nella casella di un sottoposto di Pete, dove Pete poteva leggerla. Tom avvicinò la mano al touchpad.
 

@@ -68,7 +68,7 @@ Passò il turno con la testa altrove. Rimontava un motore di aspirapolvere e pen
 
 A casa aspettò ancora, fino a dopo cena. Si disse che era una precauzione, ma la ragione vera era molto più banale. Aveva fame. Prima di qualunque televisore consapevole, prima di qualunque avvertimento, veniva la cena.
 
-Dopo cena lavò il piatto, spense la luce della cucina e si sedette alla scrivania con la sola lampada accesa e il telefono appoggiato contro una pila di libri, per tenerlo fermo. Fece partire il file.
+Dopo cena lavò il piatto, spense la luce della cucina e si sedette alla scrivania con la sola lampada accesa e il telefono appoggiato contro una pila di libri, per tenerlo fermo. Fece partire il fàil.
 
 Il video era girato in prima persona dalla signora Voss stessa, il telefono tenuto a pochi centimetri dal televisore, ma con una mano tutt'altro che ferma. L'inquadratura sbandava ogni pochi secondi e mostrava, al posto del LED, pezzi di un salotto qualunque, un divano chiaro, un tappetino da yoga srotolato sul pavimento. Poi tornava sul LED di accensione, per perderlo di nuovo proprio nei momenti peggiori. Si sentiva la sua voce, con il tono paziente di chi lo ha già ripetuto altre volte quel giorno: «Dai, accenditi, e proiettami il video yoga di quella bella ragazza con cui mi alleno.» Il televisore restava spento. L'unico segno di vita che dava era una sequenza di lampeggiamenti del LED.
 

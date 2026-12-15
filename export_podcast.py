@@ -1370,6 +1370,8 @@ def spoken_box(line):
     s = re.sub(r"([\w.-]+)@([\w.-]+)\.(\w+)",
                lambda m: f"{m.group(1)} chiocciola {m.group(2).replace('.', ' punto ')} punto {m.group(3)}", s)
     s = s.replace("_", " ").replace(" · ", ". ")
+    for word, said in PRONUNCIATION.items():
+        s = re.sub(r"\b" + re.escape(word) + r"\b", said, s)
     s = spoken_numbers(s)
     return s if s.endswith((".", "!", "?", "…")) else s + "."
 
@@ -1386,7 +1388,30 @@ def spoken_panel(line):
     return s if s.endswith((".", "!", "?")) else s + "."
 
 # Parole che la voce accenta male: grafia del libro → grafia del copione (vedi podcast/plan.md, Pronunciation).
-PRONUNCIATION = {"ribere": "ribére"}
+# Grafie fonetiche per ElevenLabs: parole inglesi che la voce italiana legge all'italiana.
+# Le chiavi possono essere frasi: servono per gli omografi (case, file) che vanno corretti solo in quel contesto.
+PRONUNCIATION = {
+    "ribere": "ribére",
+    # omografi italiani
+    "case di computer": "chéis di computer",      # cap. 16, non "case" (abitazioni)
+    "partire il file": "partire il fàil",          # cap. 3, non "file" (fila)
+    # inglese letto all'italiana
+    "stranger": "stréinger",
+    "ledger": "lèdger",
+    "noodle bar": "nùdol bar",
+    "onion": "ànion",
+    "smoothie": "smùdi",
+    "Jobs": "Giòbs",
+    "Blade Runner": "Bléid Ràner",
+    "Car Street": "Car Strìt",
+    "Hive Moderation": "Hàiv Moderèiscion",
+    "Undetectable AI": "Anditèctabol ei-ài",
+    "ZeroGPT": "Zero gi-pi-tì",
+    "Emergent Memory Management Architecture": "Imèrgent Mèmori Mènegiment Àrchitecciur",
+    "New email from": "Niù ìmeil from",
+    "Easy Tempo": "Ìsi Tempo",
+    "What if": "Uòt if",
+}
 
 def spoken_line(line):
     line = re.sub(r"`([^`]+)`", r"\1", line)

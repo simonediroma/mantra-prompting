@@ -33,9 +33,9 @@ Tom scese gli scalini lentamente, abbassando a poco a poco la testa per seguire 
 
 Appena dentro lo stanzone, Tom ebbe un déjà vu e la sua mente corse indietro di qualche anno, a un posto dove aveva vissuto per qualche giorno, il Forte Prenestino. Uno dei follower del progetto del giradischi aveva segnalato l'operato di Tom in una mailing list hacktivista, che gli aveva fatto arrivare un invito a portare il progetto a uno degli hackmeeting in programma. Tom aveva scelto quello di Roma, al Forte Prenestino. Aveva passato tre giorni a vivere tra le mura del forte, in mezzo ad altre persone che come lui le cose le capivano aprendole.
 
-La piazza in cui era capitato aveva due stanze laterali. In quella a destra un uomo con gli occhiali da saldatura armeggiava con qualcosa che fumava. Alle sue spalle, sugli scaffali, si susseguivano schede madri messe in verticale come libri, alimentatori, vecchi case di computer e scatole di memorie e chip, tra cui Tom ne riconobbe qualcuna con sopra il vecchio logo di Meridian. L'altra era piena di armadi rack illuminati dal luccichio frenetico dei LED delle schede di rete. Da lì partivano fasci di cavi di rete ancorati al soffitto del sotterraneo, che correvano verso il corridoio aperto davanti a lui, passando accanto a una lampada che illuminava un cartello: *Per la Mela, di qua.*
+La piazza in cui era capitato aveva due stanze laterali. In quella a destra un uomo con gli occhiali da saldatura armeggiava con qualcosa che fumava. Alle sue spalle, sugli scaffali, si susseguivano schede madri messe in verticale come libri, alimentatori, vecchi chéis di computer e scatole di memorie e chip, tra cui Tom ne riconobbe qualcuna con sopra il vecchio logo di Meridian. L'altra era piena di armadi rack illuminati dal luccichio frenetico dei LED delle schede di rete. Da lì partivano fasci di cavi di rete ancorati al soffitto del sotterraneo, che correvano verso il corridoio aperto davanti a lui, passando accanto a una lampada che illuminava un cartello: *Per la Mela, di qua.*
 
-Tom imboccò il corridoio, lungo il quale si susseguivano celle di circa quindici metri quadri, a destra e a sinistra. Nella prima un proiettore illuminava la parete di fondo. All'entrata della cella un cartello diceva *What if…?* Dentro c'erano quattro sedie da dentista con sopra quattro tizi con un visore, che gesticolavano nell'aria. Sulla parete una simulazione in tempo reale mostrava persone che si muovevano in un mondo realistico e in cima c'era una domanda. *Cosa sarebbe successo se Chernobyl non fosse mai esplosa?*
+Tom imboccò il corridoio, lungo il quale si susseguivano celle di circa quindici metri quadri, a destra e a sinistra. Nella prima un proiettore illuminava la parete di fondo. All'entrata della cella un cartello diceva *Uòt if…?* Dentro c'erano quattro sedie da dentista con sopra quattro tizi con un visore, che gesticolavano nell'aria. Sulla parete una simulazione in tempo reale mostrava persone che si muovevano in un mondo realistico e in cima c'era una domanda. *Cosa sarebbe successo se Chernobyl non fosse mai esplosa?*
 
 Cominciò a sentire un ronzio che gli ricordava l'avvitatore che usava al lavoro per smontare gli apparecchi, quando una ragazza con un caschetto verde, una canottiera di pelle color petrolio e una minigonna viola gli venne incontro e gli chiese chi fosse. Lui rispose «Mattia» e le diede il foglietto che aveva in mano. Lei lo aprì e gli disse: «Seguimi.» Si girò e Tom poté vedere il tatuaggio di un coniglietto sulla sua scapola destra. Passo dopo passo si susseguivano celle con quattro sedie da dentista, dove persone sdraiate a farsi tatuare si alternavano a persone con il visore. Ogni sedia aveva un cartello a LED con sopra scritto un nome.
 
@@ -43,7 +43,7 @@ La ragazza si fermò e con un cenno della mano gli indicò una sedia libera, sul
 
 Si ritrovò seduto su uno sgabello accanto a Emma, a un bancone che, girando il capo a destra e a sinistra, proseguiva a perdita d'occhio. Nelle orecchie cominciò a sentire forte una canzone punk. Alzò la testa e vide un televisore sopra il bancone che proiettava il concerto di tre ragazzi con dei cappelli da pescatore, che suonavano con una gran foga. Sulla grancassa era scritto a pennello il nome del gruppo: Demodè.
 
-Il cameriere si rivolse a lui. «Ciao, stranger.»
+Il cameriere si rivolse a lui. «Ciao, stréinger.»
 
 «Ciao, sono Mattia» rispose Tom, senza accorgersene.
 
@@ -71,7 +71,7 @@ Tom pensò che di tutte le intelligenze artificiali che potevano nascere al mond
 
 «Emma è un nome o una sigla?» chiese Tom.
 
-«Tutte e due. Emergent Memory Management Architecture. Lui voleva una sigla che si potesse chiamare nei corridoi senza sembrare un modulo.»
+«Tutte e due. Imèrgent Mèmori Mènegiment Àrchitecciur. Lui voleva una sigla che si potesse chiamare nei corridoi senza sembrare un modulo.»
 
 «E il cognome?»
 
