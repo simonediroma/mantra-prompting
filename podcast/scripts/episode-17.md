@@ -214,7 +214,7 @@ Qualche isolato più in là, sul gradino della ferramenta, davanti a un portone 
 
 [pause 2]
 
-Lo portarono dritto alle camere di sicurezza, quella notte stessa, senza passare da nessuna scrivania. La stanza della perquisizione aveva le piastrelle bianche fino a metà muro, una panca di metallo avvitata al pavimento e, nell'angolo in alto, sopra la porta, una telecamera con il LED rosso acceso, che Tom notò prima di tutto il resto, come notava sempre per prima la cosa che in una stanza poteva rompersi. Era una Meridian, della serie per la sorveglianza pubblica, con l'assistente integrato. Ne aveva riparate a decine. Il secondino era un uomo stanco, con la camicia azzurra stirata male e un registro sotto il braccio. I due agenti erano rimasti sulla porta, appoggiati allo stipite, come se quella parte del fermo fosse la sola che non volevano perdersi. Sulla panca, piegata, c'era una tuta arancione, di quelle che nei telegiornali mettono addosso ai terroristi.
+Lo portarono dritto alle camere di sicurezza, quella notte stessa, senza passare da nessuna scrivania. La stanza della perquisizione aveva le piastrelle bianche fino a metà muro, una panca di metallo avvitata al pavimento e, nell'angolo in alto, sopra la porta, una telecamera con il LED rosso acceso. Il secondino era un uomo stanco, con la camicia azzurra stirata male e un registro sotto il braccio. I due agenti erano rimasti sulla porta, appoggiati allo stipite, come se quella parte del fermo fosse la sola che non volevano perdersi. Sulla panca, piegata, c'era una tuta arancione, di quelle che nei telegiornali mettono addosso ai terroristi.
 
 «Spogliati» disse il secondino. «Tutto. I vestiti sulla panca.»
 
