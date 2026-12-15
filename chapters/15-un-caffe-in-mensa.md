@@ -1,6 +1,6 @@
 ---
 title: Un caffè in mensa
-version: 1.5
+version: 1.6
 revised: 2026-11-28
 claim: "Il caffè in mensa che Tom ha nominato per la trascrizione diventa l'appuntamento di Pete più che il suo. Emma non viene, perché da una stanza non si esce, e risponde dove Pete non legge. Pete, che non ha mai avuto bisogno di uscire dalle regole per inseguire qualcuno, esce dall'orario per la prima volta e perde Tom dentro un negozio di spezie."
 status: complete
@@ -75,7 +75,7 @@ Intanto ripassava il messaggio a memoria, come ripassava i numeri di serie degli
 
 Per chiunque altro sul forum era il messaggio di una principiante che aveva ereditato un impianto più grande di lei. Per lui *Tango* era l'ultimo disco che aveva messo sul piatto, la sera in cui aveva cominciato a cercare il video della ragazza, mentre Car Street era a tre isolati dal suo portone. Che Emma sapesse dove abitava non lo spaventò quanto avrebbe dovuto, perché quel "scusate se oggi a pranzo non sono passata" lo occupava molto di più. Non era venuta, ma gli aveva scritto dove nessuno di Meridian guardava, in un posto che era suo, con le parole che usava lui.
 
-All'angolo c'era il bazar. Tom ci era passato davanti centinaia di volte senza entrarci, perché era un alimentari indiano e lui di sera non cucinava. L'insegna era gialla, con un elefante dipinto a mano e una scritta in lettere rosse, GANESH BAZAR, che di notte si accendeva a metà, con la seconda parola sola. In vetrina c'erano sacchi di riso, piramidi di barattoli di ceci e un cartello scritto a pennarello che diceva *aperto fino a tardi*, senza specificare fino a quanto. Tom spinse la porta e un campanello suonò sopra la sua testa.
+All'angolo c'era il bazar. Tom ci era passato davanti centinaia di volte senza entrarci. L'insegna era gialla, con un elefante dipinto a mano e una scritta in lettere rosse, GANESH BAZAR, che di notte si accendeva a metà, con la seconda parola sola. In vetrina c'erano sacchi di riso, piramidi di barattoli di ceci e un cartello scritto a pennarello che diceva *aperto fino a tardi*, senza specificare fino a quanto. Tom spinse la porta e un campanello suonò sopra la sua testa.
 
 Pete si fermò sul marciapiede di fronte, dietro un furgone, a guardare la porta chiudersi. Il nerd era riscappato di casa per un alimentari, a passo veloce, con il maglione buono. Prima o poi, pensò, da quell'alimentari il nerd sarebbe uscito.
 
@@ -88,6 +88,12 @@ Pete attraversò la strada e guardò dentro dalla vetrina, tra un sacco di riso 
 Pete tornò dietro il furgone e restò lì. Per Pete un dipendente che entrava da una porta e non usciva da nessuna parte non era un mistero, era un'infrazione che non aveva ancora trovato la sua riga.
 
 ## Demolition Log
+
+### Bazar — 2026-12-15 (v1.6)
+
+| Issue | Category | Status | Resolution |
+|---|---|---|---|
+| «perché era un alimentari indiano e lui di sera non cucinava»: motivo che non regge e spiega il gesto (R10) | style | integrated (v1.6) | Tolto: «Tom ci era passato davanti centinaia di volte senza entrarci.» (autore) |
 
 ### Controllo libro — 2026-12-15 (v1.5)
 
