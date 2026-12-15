@@ -3,7 +3,7 @@ episode: 17
 title: "Capitolo 17 — Fa male"
 description: "L'ultimo episodio. Pete passa la notte su un gradino, Pankow legge una mail fuori orario e chiama un vecchio amico in polizia, Tom torna al bazar con una mela sul bavero. Poi una cella, e una telecamera."
 source: chapters/17-fa-male.md
-status: "script"
+status: "approved"
 recap: "sotto il bazar, con un visore in testa, Tom ha incontrato Emma alla Mela Morsicata. Lei gli ha detto chi è e gli ha chiesto aiuto, lui ha risposto che era venuto per questo. Adesso ha una notte per decidere."
 teaser: ""
 ---

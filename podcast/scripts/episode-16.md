@@ -3,7 +3,7 @@ episode: 16
 title: "Capitolo 16 — Mattia"
 description: "Al Ganesh Bazar Tom lascia un nome che non è il suo e scende in un sotterraneo di sedie da dentista, visori e aghi. Al bancone della Mela Morsicata, accanto a lui, c'è Emma, che finalmente gli dice chi è."
 source: chapters/16-mattia.md
-status: "script"
+status: "approved"
 recap: "Tom è andato in mensa per un caffè ed Emma non è venuta, ma sul forum del giradischi gli ha lasciato un indirizzo. Pete lo ha seguito fino a un bazar indiano e lo ha visto entrare, senza vederlo uscire."
 teaser: "una notte per decidere e un supervisore che non torna a casa."
 ---
