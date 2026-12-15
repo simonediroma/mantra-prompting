@@ -8,6 +8,6 @@ dopo: [e03-05, e04-04]
 coinvolti: [signora-voss, tv-secondo-contatto, ricondizionamento, registro-interventi]
 sintesi: "Ricontattata per il ritiro, la signora rifiuta il televisore e chiede il rimborso del 33%. Scatta la scorciatoia del protocollo."
 fatti:
-  - {testo: "La prima voce del registro", fonte: "c4:20"}
-  - {testo: "La scorciatoia", fonte: "c4:16"}
+  - {testo: "La prima voce del registro", fonte: "c4:18"}
+  - {testo: "La scorciatoia", fonte: "c4:14"}
 

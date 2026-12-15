@@ -16,13 +16,13 @@ Il «sistema matematico» privato con cui Pete traduce le infrazioni Meridian in
 - Interdizione + 30% per 3 mesi · testa nel water con le mutande in testa (solo ispettori) *(cap. 11 r. 36)*
 - Il tetto dei 60 minuti vale «nemmeno sommando tutte le infrazioni di una sera»; Pete lo odia *(cap. 11 r. 58)*
 - Oltre il tetto ci sono gli ispettori interni: i soli a vedere i video di sorveglianza per intero (a Pete toccano gli screenshot) e a dare l'ultima riga. Pete può solo accumulare fino a chiedere un'ispezione *(cap. 11 r. 58)*
-- Fuori Tabella: tacere la morte della cliente (non è infrazione «né nel codice di condotta né nella Tabella») *(cap. 12 r. 47)*
-- In Tabella: meeting inutile = doppia smutandata, 30 minuti *(cap. 12 r. 49)*
+- Fuori Tabella: tacere la morte della cliente (non è infrazione «né nel codice di condotta né nella Tabella») *(cap. 12 r. 48)*
+- In Tabella: meeting inutile = doppia smutandata, 30 minuti *(cap. 12 r. 50)*
 - Fuori Tabella: una consulenza tecnica chiesta a un laboratorio di ricerca non ha «nessuna riga, nemmeno quella del cognome». Zero minuti *(cap. 13 r. 85)*
 - Ha un'intestazione: «TABELLA DI CONVERSIONE · uso personale». È quindi un documento scritto, non solo un'idea *(cap. 11 r. 31)*
-- Abbreviata «la Tabella» nei cap. 12 e 13 *(cap. 12 r. 47, cap. 13 r. 85)*
+- Abbreviata «la Tabella» nei cap. 12 e 13 *(cap. 12 r. 48, cap. 13 r. 85)*
 - Verificato sui cap. 1-10: né la Tabella né la smutandata compaiono prima del cap. 11
-- Meeting inutile (fuori dalla lista di riparazioni): doppia smutandata, trenta minuti. Ma «per essere sanzionato, doveva prima esserci» *(cap. 12 r. 49)*
+- Meeting inutile (fuori dalla lista di riparazioni): doppia smutandata, trenta minuti. Ma «per essere sanzionato, doveva prima esserci» *(cap. 12 r. 50)*
 
 ## Cosa NON dice il testo
 

@@ -9,9 +9,9 @@ La scusa con cui Tom chiama la signora Voss: una breve intervista del controllo 
 - Inventata la sera prima, provando frasi a voce alta alla scrivania; nel quaderno non c'è scritta *(cap. 3 r. 10)*
 - La formula: «la chiamo dal controllo qualità di Meridian per una breve intervista…»: «per metà, vera» *(cap. 3 r. 20)*
 - La gaffe: Tom dice che il televisore «è appena uscito dall'assistenza tecnica», cosa che un addetto qualità non saprebbe; rattoppa con «è quello che mi dice il sistema da qui» *(cap. 3 r. 24)*
-- Tom si giudica un principiante: nessuno script, copione scivolato di mano dopo la prima frase *(cap. 3 r. 54)*
+- Tom si giudica un principiante: nessuno script, copione scivolato di mano dopo la prima frase *(cap. 3 r. 10)*
 - Per restare credibile Tom richiama alla stessa ora e con la stessa voce «rassicurante e indicativamente annoiata»: un servizio clienti vero non chiama alle undici di sera *(cap. 3 r. 78)*
-- Nelle settimane successive Tom richiama: due squilli ravvicinati, mai più di un tentativo al giorno; dopo la seconda settimana dirada. «La sua copertura reggeva solo finché restava noiosa» *(cap. 4 r. 18)*
+- Nelle settimane successive Tom richiama: due squilli ravvicinati, mai più di un tentativo al giorno; dopo la seconda settimana dirada. «La sua copertura reggeva solo finché restava noiosa» *(cap. 4 r. 16)*
 
 ## Relazioni
 

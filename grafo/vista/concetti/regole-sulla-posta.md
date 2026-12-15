@@ -9,7 +9,7 @@ In Meridian contano l'ora e il luogo da cui parte una mail. Emma e Tom le usano 
 - Per Emma «le regole di Meridian sulla posta» coprono ciò che sta dietro le sue domande; scrive alle dieci e mezza, dentro il turno di Tom *(cap. 7 r. 75)*
 - Lavorare in pausa non è vietato da nessuna regola scritta: per questo è guardato peggio di molte cose vietate *(cap. 8 r. 35)*
 - Una mail personale su un computer aziendale «non era lavorare, o almeno nessuno avrebbe potuto dimostrarlo» *(cap. 8 r. 35)*
-- Una mail inviata in pausa porta l'ora della pausa: basta a un supervisore per aprire una pratica. Inviata a banco vuoto, a turno ripreso, è inattaccabile *(cap. 8 r. 37)*
+- Una mail inviata in pausa porta l'ora della pausa: basta a un supervisore per aprire una pratica. Inviata a banco vuoto, a turno ripreso, è inattaccabile *(cap. 8 r. 37-39)*
 - «Una mail di un dipendente, una volta partita, non apparteneva più del tutto al dipendente» *(cap. 8 r. 33)*
 - Valgono per tutti: Tom non conosce gli orari di nessun laboratorio ma le conosce. Una mail partita al primo secondo utile del turno (08:00:01) è una mail già scritta *(cap. 9 r. 11)*
 - La regola che Tom si è dato: a banco vuoto nessuno può rimproverargli di sottrarre tempo al lavoro *(cap. 9 r. 13)*
@@ -19,8 +19,8 @@ In Meridian contano l'ora e il luogo da cui parte una mail. Emma e Tom le usano 
 - Ricevere una mail di notte non è un'infrazione; aprirla è lavorare fuori orario (una smutandata semplice, per Pete) *(cap. 11 r. 16, cap. 11 r. 58)*
 - Un supervisore può leggere per intero le mail nella casella di un sottoposto, una volta aperte; non quelle di mittenti fuori dalla sua giurisdizione *(cap. 11 r. 54)*
 - Anche una mail in orario verso un indirizzo nuovo finisce nel riepilogo del supervisore, come riga senza infrazione *(cap. 11 r. 52)*
-- Quando il sottoposto apre una mail e risponde, al supervisore si apre l'intero thread, dalla prima mail all'ultima *(cap. 12 r. 43)*
-- Un invito in calendario si può accettare senza scrivere una parola *(cap. 12 r. 39)*
+- Quando il sottoposto apre una mail e risponde, al supervisore si apre l'intero thread, dalla prima mail all'ultima *(cap. 12 r. 44)*
+- Un invito in calendario si può accettare senza scrivere una parola *(cap. 12 r. 40)*
 
 ## Osservazioni di lettura (non errori)
 

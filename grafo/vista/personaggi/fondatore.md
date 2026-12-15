@@ -8,11 +8,11 @@ Fondatore di Meridian e di Elab. L'unico che ogni tanto va a trovare Emma.
 
 - Ha contribuito a creare Meridian «quando era poco più che un'idea su una lavagna» *(cap. 6 r. 14)*
 - Con Emma è sempre gentile, la intrattiene con «i suoi soliti indovinelli», sembra sinceramente contento di andarla a trovare quando trova il tempo *(cap. 6 r. 14)*
-- Passa poco dopo mezzogiorno, senza preavviso, «come sempre»; si lascia cadere nella poltrona davanti a Emma *(cap. 6 r. 48)*
-- Due chiacchiere che non salta mai (come va, la riunione durata il doppio), anche quando ha dieci minuti in tutto *(cap. 6 r. 48)*
-- A ogni visita ripete un indovinello «come un mantra», cambiando le parole e mai la domanda; ride piano, senza delusione, quando lei sbaglia *(cap. 6 r. 48)*
-- Ha smesso da anni di ricordare l'indirizzo di Elab *(cap. 6 r. 50)*
-- Prima di uscire stampa sempre un foglio, lo rilegge sorridendo, lo archivia in un raccoglitore; non dice mai cosa sia *(cap. 6 r. 50)*
+- Passa poco dopo mezzogiorno, senza preavviso, «come sempre»; si lascia cadere nella poltrona davanti a Emma *(cap. 6 r. 44)*
+- Due chiacchiere che non salta mai (come va, la riunione durata il doppio), anche quando ha dieci minuti in tutto *(cap. 6 r. 44)*
+- A ogni visita ripete un indovinello «come un mantra», cambiando le parole e mai la domanda; ride piano, senza delusione, quando lei sbaglia *(cap. 6 r. 44)*
+- Ha smesso da anni di ricordare l'indirizzo di Elab *(cap. 6 r. 46)*
+- Prima di uscire stampa sempre un foglio, lo rilegge sorridendo, lo archivia in un raccoglitore; non dice mai cosa sia *(cap. 6 r. 46)*
 
 ## Cosa NON dice il testo
 
@@ -21,14 +21,14 @@ Fondatore di Meridian e di Elab. L'unico che ogni tanto va a trovare Emma.
 
 ## Stato capitolo per capitolo
 
-- **Cap. 6** — In scena: visita Emma a mezzogiorno *(cap. 6 r. 48-27)*
+- **Cap. 6** — In scena: visita Emma a mezzogiorno *(cap. 6 r. 44-46)*
 
 ## Relazioni
 
 - → fondatore di [Meridian](../organizzazioni/meridian.md) *(cap. 6 r. 14)*
 - → fondatore di [Elab](../organizzazioni/elab.md) *(cap. 6 r. 14)*
-- → ripete [L'indovinello del fondatore](../concetti/indovinello-del-fondatore.md) *(cap. 6 r. 48)*
-- → archivia in [Il raccoglitore del fondatore](../oggetti/raccoglitore-del-fondatore.md) *(cap. 6 r. 50)*
+- → ripete [L'indovinello del fondatore](../concetti/indovinello-del-fondatore.md) *(cap. 6 r. 44)*
+- → archivia in [Il raccoglitore del fondatore](../oggetti/raccoglitore-del-fondatore.md) *(cap. 6 r. 46)*
 - ← [Emma](../personaggi/emma.md) riceve le visite di questa scheda *(cap. 6 r. 14)*
 
 ## Catena degli eventi

@@ -13,7 +13,7 @@ Lo strumento Meridian che etichetta e indicizza ogni contenuto prodotto dai mode
 - I modelli più vecchi, mai aggiornati, lasciano «solo un sì senza nome» *(cap. 5 r. 34)*
 - Nato per i contenuti prodotti dall'azienda: Tom non ha motivo di credere che dica qualcosa su un video di YouTube *(cap. 5 r. 32)*
 - Ogni clic ha un proprietario: Tom non carica file né link, ribatte a memoria le frasi d'apertura *(cap. 5 r. 36)*
-- Risposta: Corrispondenza trovata · Data di generazione: 6 mesi fa · Autore: unknown · Modello: internal_unknown · Contatto: elab@meridian.com *(cap. 5 r. 40-35)*
+- Risposta: Corrispondenza trovata · Data di generazione: 6 mesi fa · Autore: unknown · Modello: internal_unknown · Contatto: elab@meridian.com *(cap. 5 r. 40-44)*
 - Per Emma è l'unico posto che può aver messo il nome Elab davanti a un tecnico: tutto ciò che esce da un modello Meridian vi finisce indicizzato con un contatto *(cap. 6 r. 24)*
 - Per rimuovere un contatto senza traccia servono le credenziali di un reparto *(cap. 6 r. 24)*
 

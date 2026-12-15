@@ -9,8 +9,8 @@ L'orologio che Meridian ha regalato a tutti i dipendenti quell'inverno, presto d
 - Regalato «quell'inverno» a tutti i ventimila e passa dipendenti *(cap. 2 r. 50)*
 - Diventato un obbligo: parte dell'abbigliamento da lavoro, con la scusa del benessere del dipendente *(cap. 2 r. 50)*
 - Tom lo usa per cronometrare ogni intervento *(cap. 2 r. 50, cap. 2 r. 58)*
-- È un prodotto in vendita: «il modello che Meridian vendeva nei negozi da anni» *(cap. 4 r. 32)*
-- La signora Voss ne portava uno al polso *(cap. 4 r. 32)*
+- È un prodotto in vendita: «il modello che Meridian vendeva nei negozi da anni» *(cap. 4 r. 30)*
+- La signora Voss ne portava uno al polso *(cap. 4 r. 30)*
 - Al polso della signora Voss anche nella foto dell'articolo *(cap. 7 r. 13)*
 - Conta al polso i minuti dello slot «con la puntualità di un esattore» *(cap. 8 r. 13)*
 - Due vibrazioni diverse: «bzz bzz», due impulsi corti, per una nuova mail; «bzzzz», ronzio lungo, per il timer *(cap. 8 r. 13, cap. 8 r. 29)*
@@ -19,7 +19,7 @@ L'orologio che Meridian ha regalato a tutti i dipendenti quell'inverno, presto d
 - Mostra l'ora della notifica al secondo: 08:00:01 *(cap. 9 r. 11)*
 - È lo stesso modello venduto nei negozi e regalato ai dipendenti *(cap. 9 r. 27)*
 - Notifica le mail anche di notte, a casa; dopo tre secondi il quadrante si spegne *(cap. 11 r. 10)*
-- Notifica anche gli inviti in calendario («bzz bzz») *(cap. 12 r. 51)*
+- Notifica anche gli inviti in calendario («bzz bzz») *(cap. 12 r. 52)*
 
 ## Osservazioni di lettura (non errori)
 
@@ -28,11 +28,11 @@ L'orologio che Meridian ha regalato a tutti i dipendenti quell'inverno, presto d
 ## Relazioni
 
 - → al centro della [Come il televisore sapeva del cuore - l'ipotesi dell'eWatch](../concetti/ipotesi-ewatch.md) *(cap. 9 r. 27)*
-- ← [Signora Voss](../personaggi/signora-voss.md) indossa questa scheda *(cap. 4 r. 32)*
+- ← [Signora Voss](../personaggi/signora-voss.md) indossa questa scheda *(cap. 4 r. 30)*
 - ← [Tom](../personaggi/tom.md) indossa questa scheda — obbligatorio in orario di lavoro *(cap. 2 r. 50)*
 - ← [Meridian](../organizzazioni/meridian.md) ha distribuito questa scheda — a tutti i dipendenti, quell'inverno *(cap. 2 r. 50)*
 - ← [L'articolo commemorativo sulla signora Voss](../oggetti/articolo-commemorativo-voss.md) mostra questa scheda *(cap. 7 r. 13)*
-- ← [Post del fratello (con la foto della signora Voss)](../oggetti/post-del-fratello.md) mostra questa scheda *(cap. 4 r. 32)*
+- ← [Post del fratello (con la foto della signora Voss)](../oggetti/post-del-fratello.md) mostra questa scheda *(cap. 4 r. 30)*
 
 ## Catena degli eventi
 

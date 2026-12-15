@@ -9,14 +9,14 @@ Il LED dei televisori Meridian. Di norma lampeggia verde («sto pensando»); nei
 - Di norma lampeggia in un «innocuo verde sto pensando» *(cap. 1 r. 23)*
 - Nel caso zero: fisso, spento, poi un pattern che non è nessuna sequenza diagnostica nota *(cap. 1 r. 23)*
 - La presenza o assenza del «pattern anomalo sul LED» è un campo del quaderno *(cap. 2 r. 54)*
-- Resta alimentato anche a televisore spento, in standby: è il canale che costa meno energia *(cap. 3 r. 74)*
+- Resta alimentato anche a televisore spento, in standby: è il canale che costa meno energia *(cap. 3 r. 72)*
 
 ## Relazioni
 
-- → trasmette in [Codice Morse](../concetti/codice-morse.md) *(cap. 1 r. 33)*
+- → trasmette in [Codice Morse](../concetti/codice-morse.md) *(cap. 1 r. 31)*
 - ← [Televisore del primo contatto (caso zero)](../oggetti/tv-caso-zero.md) comunica tramite questa scheda *(cap. 1 r. 31)*
 - ← [Televisore del secondo contatto](../oggetti/tv-secondo-contatto.md) comunica tramite questa scheda *(cap. 2 r. 64)*
-- ← [Perché il LED - l'ipotesi del circuito di standby](../concetti/ipotesi-canale-standby.md) riguarda questa scheda *(cap. 3 r. 74)*
+- ← [Perché il LED - l'ipotesi del circuito di standby](../concetti/ipotesi-canale-standby.md) riguarda questa scheda *(cap. 3 r. 72)*
 
 ## Catena degli eventi
 

@@ -6,13 +6,13 @@ L'appuntamento privato che Pete si mette in calendario alle 15, alla stessa ora 
 
 ## Caratteristiche
 
-- Alle quindici, privato, senza invitati, chiamato «Doppia» (la doppia smutandata del meeting inutile); promemoria un minuto prima *(cap. 12 r. 70)*
+- Alle quindici, privato, senza invitati, chiamato «Doppia» (la doppia smutandata del meeting inutile); promemoria un minuto prima *(cap. 12 r. 71)*
 - Il promemoria vibra alle tre meno uno; Pete salva il settimo scatto in una cartella nuova chiamata come l'appuntamento *(cap. 13 r. 12, cap. 13 r. 93)*
 
 ## Relazioni
 
-- → prende il nome dalla [Smutandata](../termini/smutandata.md) *(cap. 12 r. 49)*
-- → ricalca l'orario di [L'invito di Emma (oggi, 15:00)](../oggetti/invito-di-emma.md) *(cap. 12 r. 62)*
+- → prende il nome dalla [Smutandata](../termini/smutandata.md) *(cap. 12 r. 50)*
+- → ricalca l'orario di [L'invito di Emma (oggi, 15:00)](../oggetti/invito-di-emma.md) *(cap. 12 r. 63)*
 
 ## Catena degli eventi
 

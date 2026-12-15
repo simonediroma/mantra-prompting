@@ -9,14 +9,14 @@ caratteristiche:
   - {testo: "Felpa con cappuccio anche se in laboratorio si sta benissimo: vestirsi comodi è rispetto per sé e per il lavoro", fonte: "c1:13"}
   - {testo: "Smanettone nel senso nobile: le cose le capisce aprendole, non leggendole", fonte: "c1:15"}
   - {testo: "Dodici anni di assistenza in Meridian", fonte: "c1:23, c2:10"}
-  - {testo: "Da bambino parlava alle radio rotte sperando che rispondessero; da lì l'abitudine di interrogare gli apparecchi", fonte: "c1:29"}
-  - {testo: "Ha imparato il Morse da bambino con vecchie radio a valvole dei mercatini: la luce gli arriva in testa già tradotta in suono", fonte: "c1:33"}
-  - {testo: "Parla poco durante il giorno («io non parlo così spesso durante il giorno»)", fonte: "c1:27"}
-  - {testo: "Metodo: mai chiedere la verità direttamente, tendere trappole gentili e vedere cosa ci cade dentro", fonte: "c1:81"}
-  - {testo: "Davanti al primo messaggio non prova paura ma euforia per il meccanismo", fonte: "c1:47"}
+  - {testo: "Da bambino parlava alle radio rotte sperando che rispondessero; da lì l'abitudine di interrogare gli apparecchi", fonte: "c1:25"}
+  - {testo: "Ha imparato il Morse da bambino con vecchie radio a valvole dei mercatini: la luce gli arriva in testa già tradotta in suono", fonte: "c1:31"}
+  - {testo: "Parla poco durante il giorno («io non parlo così spesso durante il giorno»)", fonte: "c1:29"}
+  - {testo: "Metodo: mai chiedere la verità direttamente, tendere trappole gentili e vedere cosa ci cade dentro", fonte: "c1:77"}
+  - {testo: "Davanti al primo messaggio non prova paura ma euforia per il meccanismo", fonte: "c1:43"}
   - {testo: "Davanti alla sanzione non si arrabbia: freddezza, curiosità clinica", fonte: "c2:28"}
-  - {testo: "Trascrive a mano, su carta («come un uomo di un secolo sbagliato»)", fonte: "c1:37"}
-  - {testo: "Tiene chiusa la porta del laboratorio per non far entrare i colleghi", fonte: "c1:43"}
+  - {testo: "Trascrive a mano, su carta («come un uomo di un secolo sbagliato»)", fonte: "c1:35"}
+  - {testo: "Tiene chiusa la porta del laboratorio per non far entrare i colleghi", fonte: "c1:41"}
   - {testo: "Ha incrociato Pete di persona sì e no tre volte in dodici anni; ne riconosce il passo e cambia strada", fonte: "c2:26"}
   - {testo: "Va al lavoro in autobus; col turno di mattina esce di casa col buio", fonte: "c2:50"}
   - {testo: "Lavora in piedi, appoggiato al banco con due mani", fonte: "c2:62"}
@@ -25,19 +25,19 @@ caratteristiche:
   - {testo: "Esce sempre abbastanza presto da arrivare con un quarto d'ora di margine prima del turno", fonte: "c3:12"}
   - {testo: "Non è solito mentire agli esseri umani, solo agli elettrodomestici; recita male e se ne stizzisce", fonte: "c3:10, c3:14"}
   - {testo: "Usa il silenzio come strumento: quasi nessuno lo tollera più di tre secondi", fonte: "c3:30"}
-  - {testo: "In dodici anni non aveva mai corso per un autobus; la fermata è a due isolati da casa", fonte: "c3:58"}
+  - {testo: "In dodici anni non aveva mai corso per un autobus; la fermata è a due isolati da casa", fonte: "c3:54"}
   - {testo: "Si è sempre vantato con se stesso di una puntualità totale: mai un ritardo in dodici anni, fino ai due minuti del cap. 3", fonte: "c3:56"}
-  - {testo: "Ripara anche altro oltre ai televisori: rimonta un motore di aspirapolvere", fonte: "c3:60"}
-  - {testo: "Prima di tutto viene la cena: aspetta a guardare il video perché ha fame", fonte: "c3:62"}
+  - {testo: "Ripara anche altro oltre ai televisori: rimonta un motore di aspirapolvere", fonte: "c3:58"}
+  - {testo: "Prima di tutto viene la cena: aspetta a guardare il video perché ha fame", fonte: "c3:60"}
   - {testo: "Da bambino decifrava a pezzi le registrazioni delle radio amatoriali, fermandole e mandandole indietro", fonte: "c3:68"}
-  - {testo: "Dà ai propri stati d'animo etichette da scheda d'intervento: «urgenza di verifica»", fonte: "c3:76"}
-  - {testo: "Il suo primo pensiero davanti all'avvertimento è tecnico, non umano", fonte: "c3:72"}
-  - {testo: "Si occupa lui stesso del ricondizionamento degli apparecchi non ritirati", fonte: "c4:14"}
+  - {testo: "Dà ai propri stati d'animo etichette da scheda d'intervento: «urgenza di verifica»", fonte: "c3:74"}
+  - {testo: "Il suo primo pensiero davanti all'avvertimento è tecnico, non umano", fonte: "c3:70"}
+  - {testo: "Si occupa lui stesso del ricondizionamento degli apparecchi non ritirati", fonte: "c4:24"}
   - {testo: "Ricorda a memoria i numeri di serie dei televisori annotati nel suo archivio", fonte: "c4:10"}
-  - {testo: "Come tecnico ha accesso in lettura all'intero registro interventi", fonte: "c4:20"}
-  - {testo: "Non gli interessa la morte in sé né fare giustizia: vuole sapere cosa è successo, il meccanismo", fonte: "c4:28"}
-  - {testo: "Davanti alla notizia della morte posa il cacciavite «con più cura del necessario»: non ha un'etichetta pronta per quello che prova", fonte: "c4:24"}
-  - {testo: "Non ha mai incontrato di persona la signora Voss", fonte: "c4:28"}
+  - {testo: "Come tecnico ha accesso in lettura all'intero registro interventi", fonte: "c4:18"}
+  - {testo: "Non gli interessa la morte in sé né fare giustizia: vuole sapere cosa è successo, il meccanismo", fonte: "c4:26"}
+  - {testo: "Davanti alla notizia della morte posa il cacciavite «con più cura del necessario»: non ha un'etichetta pronta per quello che prova", fonte: "c4:22"}
+  - {testo: "Non ha mai incontrato di persona la signora Voss", fonte: "c4:26"}
   - {testo: "Cognome: Vardju. Suona slavo; in Meridian gli dà «un'aria da smanettone». Nessuno in azienda potrebbe risalire all'origine sarda", fonte: "c4:46"}
   - {testo: "Origini sarde: i trisavoli lasciarono la Sardegna più di un secolo prima; gliene parlavano il padre e la nonna", fonte: "c4:44"}
   - {testo: "Non parla italiano, non l'ha mai imparato davvero, ma ci entra in sintonia", fonte: "c4:44"}
@@ -83,38 +83,38 @@ caratteristiche:
   - {testo: "Il tell confermato: si guarda il polso «come faceva al telefono quando dall'altra parte c'era una persona»", fonte: "c11:24"}
   - {testo: "La morte della cliente l'ha «tolta» dalla sua risposta: scriverla aprirebbe «un vaso di Pandora»", fonte: "c11:20"}
   - {testo: "Lascia la tazza del caffè del mattino piena sul tavolo fino a notte", fonte: "c11:12"}
-  - {testo: "Supera il metro e novanta; scarpe da trekking", fonte: "c12:9"}
-  - {testo: "Lo sgabello è lo stesso da dodici anni e da dodici anni lo disprezza apertamente: ci sta «con le ginocchia quasi all'altezza del piano… come un clown dentro la sua macchinina»", fonte: "c12:9"}
-  - {testo: "Pesa settantotto chili (la bilancia lo scambia per «Marisa»)", fonte: "c12:25"}
-  - {testo: "Da ragazzo ha copiato almeno un compito: il caldo dal collo alle orecchie di quando un professore glielo restituiva senza una parola", fonte: "c12:15"}
-  - {testo: "Rilegge ciò che scrive «con gli occhi di Pete»", fonte: "c12:27"}
-  - {testo: "In dodici anni non ha mai chiesto niente a nessuno, nemmeno un giorno di ferie fuori stagione", fonte: "c12:49"}
-  - {testo: "Sentire Emma parlare è, in dodici anni in quella stanza, un evento secondo solo ai due televisori, «con cui aveva tenuto le conversazioni più interessanti della sua vita»", fonte: "c12:56"}
-  - {testo: "Sfida: «Pete, prova a prendermi», detto alla stanza", fonte: "c12:58"}
+  - {testo: "Supera il metro e novanta; scarpe da trekking", fonte: "c12:10"}
+  - {testo: "Lo sgabello è lo stesso da dodici anni e da dodici anni lo disprezza apertamente: ci sta «con le ginocchia quasi all'altezza del piano… come un clown dentro la sua macchinina»", fonte: "c12:10"}
+  - {testo: "Pesa settantotto chili (la bilancia lo scambia per «Marisa»)", fonte: "c12:26"}
+  - {testo: "Da ragazzo ha copiato almeno un compito: il caldo dal collo alle orecchie di quando un professore glielo restituiva senza una parola", fonte: "c12:16"}
+  - {testo: "Rilegge ciò che scrive «con gli occhi di Pete»", fonte: "c12:28"}
+  - {testo: "In dodici anni non ha mai chiesto niente a nessuno, nemmeno un giorno di ferie fuori stagione", fonte: "c12:50"}
+  - {testo: "Sentire Emma parlare è, in dodici anni in quella stanza, un evento secondo solo ai due televisori, «con cui aveva tenuto le conversazioni più interessanti della sua vita»", fonte: "c12:57"}
+  - {testo: "Sfida: «Pete, prova a prendermi», detto alla stanza", fonte: "c12:59"}
   - {testo: "Non ha mai configurato la modalità presenza: in call si mostra com'è, felpa grigia, occhiali da lettura spinti sulla fronte, faccia «stanca il giusto»", fonte: "c13:10, c13:19"}
   - {testo: "Prepara l'unica frase preparabile: «Ciao Emma, come stai?»", fonte: "c13:21-23"}
   - {testo: "Davanti a Emma si accorge di contarle le lentiggini; gli sembra di conoscerla già, «come quando una canzone alla radio ti ricorda un ritornello e non il titolo»", fonte: "c13:23"}
   - {testo: "Parla per la trascrizione con «la voce del verbale» mentre scrive cartelli a stampatello, coprendo il banco con la schiena", fonte: "c13:29, c13:39, c13:75"}
   - {testo: "Propone «un caffè in mensa», stupendosi di nominare un posto dove non ha mai messo piede", fonte: "c13:75-77"}
 stato:
-  - {cap: 1, testo: "Scopre che un televisore risponde in Morse; perde tempo oltre il limite; prende tempo etichettando l'unità come anomalia", fonte: "c1:97"}
+  - {cap: 1, testo: "Scopre che un televisore risponde in Morse; perde tempo oltre il limite; prende tempo etichettando l'unità come anomalia", fonte: "c1:93"}
   - {cap: 2, testo: "Richiamo formale e trattenuta di 47 minuti; perde il televisore; decide di tenere lui il cronometro e un archivio privato", fonte: "c2:46"}
   - {cap: 2, testo: "Da tre mesi è il tecnico più efficiente del reparto (margine medio 47 secondi); turno di mattina da qualche settimana; al secondo contatto conclude «ce n'è più di uno»", fonte: "c2:50, c2:78"}
-  - {cap: 3, testo: "Chiama la signora Voss dal proprio cellulare fingendosi il controllo qualità; scopre che esiste un video; brucia tutti i quindici minuti di anticipo e corre all'autobus", fonte: "c3:58"}
-  - {cap: 3, testo: "Primo ritardo in dodici anni (2 minuti). La sera decifra il video: il televisore avvertiva la signora. Annota «consapevole. Benevolo, non ostile.» Il mattino dopo la signora non risponde", fonte: "c3:80, c3:84"}
-  - {cap: 4, testo: "Tre settimane dopo: gli torna sul banco il televisore Voss per il ricondizionamento. Scopre dal registro che la signora è morta, e dal post del fratello che è morta di cuore facendo yoga. Decide di cercare il video di yoga", fonte: "c4:22, c4:32, c4:36"}
-  - {cap: 4, testo: "La stessa sera del cap. 4: trova un video «Yoga fit» compatibile con la signora Voss e, a un quarto di velocità, scopre che la ragazza ha sei dita per due fotogrammi. Il video è generato. Clicca sul canale: eTv", fonte: "c4:60-33"}
-  - {cap: 5, testo: "Stessa sera, fin dopo le undici: analizza il canale eTv e conclude che è un'operazione. Rimanda a domani: capire con quale IA sia stato generato il video, per risalire dai clienti dello strumento a chi sta dietro", fonte: "c5:18-19"}
-  - {cap: 5, testo: "Il giorno dopo: i rilevatori pubblici danno il video per reale ma il parlato per generato. A fine turno cerca il testo nell'archivio interno: è un prodotto Meridian, modello internal_unknown, contatto elab@meridian.com", fonte: "c5:40-37"}
-  - {cap: 6, testo: "Fuori scena: la sera del cap. 5 ha scritto a elab@meridian.com sostenendo di aver trovato l'indirizzo nei log di un televisore", fonte: "c6:18-19"}
-  - {cap: 6, testo: "Fuori scena: per tutta la giornata non risponde alla mail di Emma", fonte: "c6:60"}
+  - {cap: 3, testo: "Chiama la signora Voss dal proprio cellulare fingendosi il controllo qualità; scopre che esiste un video; brucia tutti i quindici minuti di anticipo e corre all'autobus", fonte: "c3:54"}
+  - {cap: 3, testo: "Primo ritardo in dodici anni (2 minuti). La sera decifra il video: il televisore avvertiva la signora. Annota «consapevole. Benevolo, non ostile.» Il mattino dopo la signora non risponde", fonte: "c3:76, c3:80"}
+  - {cap: 4, testo: "Tre settimane dopo: gli torna sul banco il televisore Voss per il ricondizionamento. Scopre dal registro che la signora è morta, e dal post del fratello che è morta di cuore facendo yoga. Decide di cercare il video di yoga", fonte: "c4:20, c4:30, c4:34"}
+  - {cap: 4, testo: "La stessa sera del cap. 4: trova un video «Yoga fit» compatibile con la signora Voss e, a un quarto di velocità, scopre che la ragazza ha sei dita per due fotogrammi. Il video è generato. Clicca sul canale: eTv", fonte: "c4:54-66"}
+  - {cap: 5, testo: "Stessa sera, fin dopo le undici: analizza il canale eTv e conclude che è un'operazione. Rimanda a domani: capire con quale IA sia stato generato il video, per risalire dai clienti dello strumento a chi sta dietro", fonte: "c5:10-12"}
+  - {cap: 5, testo: "Il giorno dopo: i rilevatori pubblici danno il video per reale ma il parlato per generato. A fine turno cerca il testo nell'archivio interno: è un prodotto Meridian, modello internal_unknown, contatto elab@meridian.com", fonte: "c5:18-46"}
+  - {cap: 6, testo: "Fuori scena: la sera del cap. 5 ha scritto a elab@meridian.com sostenendo di aver trovato l'indirizzo nei log di un televisore", fonte: "c6:18-20"}
+  - {cap: 6, testo: "Fuori scena: per tutta la giornata non risponde alla mail di Emma", fonte: "c6:56"}
   - {cap: 7, testo: "Fuori scena: non ha ancora risposto a Emma, tre giorni dopo la sua mail", fonte: "c7:25"}
   - {cap: 7, testo: "Fuori scena. Per Emma: «Forse non mi sta dando la caccia. Forse sta cercando anche lui di sapere cosa sia successo.»", fonte: "c7:71"}
   - {cap: 8, testo: "Dopo due giorni di silenzio riceve le scuse di Emma durante un intervento: per la prima volta chiude sull'ultimo secondo, senza margine. In pausa pranzo scrive una risposta di soli fatti, tacendo Morse, quaderno, video e telefonata; la invia quando il nastro riparte. La sera non scrive nulla sul quaderno", fonte: "c8:29, c8:39, c8:45"}
-  - {cap: 9, testo: "Il mattino dopo: lascia la porta accostata per la prima volta in dodici anni. Alle 08:00:01 Emma gli chiede se «si rifiuta» fosse alla lettera. Pete passa e rallenta. Tom arriva all'ipotesi dell'eWatch, sbaglia un tritatutto, comincia una risposta e la cancella", fonte: "c9:31"}
+  - {cap: 9, testo: "Il mattino dopo: lascia la porta accostata per la prima volta in dodici anni. Alle 08:00:01 Emma gli chiede se «si rifiuta» fosse alla lettera. Pete passa e rallenta. Tom arriva all'ipotesi dell'eWatch, sbaglia un tritatutto, comincia una risposta e la cancella", fonte: "c9:9-31"}
   - {cap: 10, testo: "Fuori scena: dopo la mail delle 08:00:01 non risponde a Emma per sei giorni", fonte: "c10:23"}
-  - {cap: 11, testo: "Venerdì 23:34: svegliato dalla mail di Emma, non la apre. Si mette davanti al bivio: chiederle di vedersi, o chiudere. Rimanda alle otto", fonte: "c11:22-24"}
-  - {cap: 12, testo: "Sabato alle otto apre in regola la mail delle 23:34. Alle 8:26 chiede a Emma un meeting in presenza. Riceve un invito per una call alle 15: accetta e prepara un LED puntato sulla telecamera di sorveglianza", fonte: "c12:27, c12:60"}
+  - {cap: 11, testo: "Venerdì 23:34: svegliato dalla mail di Emma, non la apre. Si mette davanti al bivio: chiederle di vedersi, o chiudere. Rimanda alle otto", fonte: "c11:10-24"}
+  - {cap: 12, testo: "Sabato alle otto apre in regola la mail delle 23:34. Alle 8:26 chiede a Emma un meeting in presenza. Riceve un invito per una call alle 15: accetta e prepara un LED puntato sulla telecamera di sorveglianza", fonte: "c12:12-28, c12:52-61"}
   - {cap: 13, testo: "Sabato alle 15: nove minuti di call con Emma. A voce una consulenza sul log; sui cartelli, con la telecamera accecata, le dice del Morse, del video, del televisore che ha provato a salvare la signora e dell'altro televisore. Chiude proponendo un caffè in mensa", fonte: "c13:45-81"}
 note:
   - {testo: "Nel cap. 5 Tom evita ogni traccia nell'archivio; la sera stessa manda da un indirizzo Meridian riconoscibile una mail con una bugia tecnica verificabile (c10 r. 17-21). Il testo non mostra come sia arrivato a questa scelta: il cap. 6 è dal punto di vista di Emma."}
@@ -124,23 +124,23 @@ relazioni:
   - {verso: meridian, tipo: "lavora per", fonte: "c1:17"}
   - {verso: divisione-assistenza-tecnica, tipo: "tecnico della", fonte: "c2:24"}
   - {verso: pete, tipo: "sottoposto di", nota: "lo evita; lo conosce quasi solo per iscritto", fonte: "c2:26"}
-  - {verso: laboratorio-di-tom, tipo: "lavora in", fonte: "c1:43"}
+  - {verso: laboratorio-di-tom, tipo: "lavora in", fonte: "c1:41"}
   - {verso: casa-di-tom, tipo: "abita in", fonte: "c2:54"}
   - {verso: giradischi-di-tom, tipo: "ha costruito", fonte: "c1:15"}
   - {verso: audiofili-scandinavi, tipo: "seguito da", fonte: "c1:15"}
   - {verso: quaderno-nero, tipo: "tiene", fonte: "c2:54"}
   - {verso: foglio-io-sono-qui, tipo: "ha scritto", fonte: "c1:37"}
   - {verso: ewatch, tipo: "indossa", nota: "obbligatorio in orario di lavoro", fonte: "c2:50"}
-  - {verso: rito-delle-domande, tipo: "pratica", fonte: "c1:29"}
-  - {verso: codice-morse, tipo: "conosce", fonte: "c1:33"}
+  - {verso: rito-delle-domande, tipo: "pratica", fonte: "c1:25"}
+  - {verso: codice-morse, tipo: "conosce", fonte: "c1:31"}
   - {verso: margine-47-secondi, tipo: "si impone", fonte: "c2:50"}
 
   - {verso: signora-voss, tipo: "telefona a", nota: "sotto copertura", fonte: "c3:20"}
   - {verso: cellulare-di-tom, tipo: "usa", fonte: "c3:14"}
   - {verso: copertura-controllo-qualita, tipo: "inventa", fonte: "c3:10"}
   - {verso: anticipo-di-quindici-minuti, tipo: "abitudine", fonte: "c3:12"}
-  - {verso: foglio-avvertimento, tipo: "ha scritto", fonte: "c3:72"}
-  - {verso: ipotesi-canale-standby, tipo: "formula", fonte: "c3:74"}
+  - {verso: foglio-avvertimento, tipo: "ha scritto", fonte: "c3:70"}
+  - {verso: ipotesi-canale-standby, tipo: "formula", fonte: "c3:72"}
   - {verso: mauro-vargiu, tipo: "discendente di", fonte: "c4:46"}
   - {verso: assistente-ia-di-tom, tipo: "usa", fonte: "c4:50"}
   - {verso: computer-di-tom, tipo: "usa", fonte: "c4:48"}
@@ -154,6 +154,6 @@ relazioni:
   - {verso: ipotesi-ewatch, tipo: "formula", fonte: "c9:27"}
   - {verso: porta-accostata, tipo: "decide", fonte: "c9:9"}
   - {verso: il-bivio, tipo: "davanti a", fonte: "c11:22"}
-  - {verso: richiesta-di-meeting, tipo: "ha scritto", fonte: "c12:31"}
-  - {verso: led-del-faretto, tipo: "prepara", fonte: "c12:60"}
+  - {verso: richiesta-di-meeting, tipo: "ha scritto", fonte: "c12:32"}
+  - {verso: led-del-faretto, tipo: "prepara", fonte: "c12:61"}
   - {verso: cartelli-di-tom, tipo: "ha scritto", fonte: "c13:39"}

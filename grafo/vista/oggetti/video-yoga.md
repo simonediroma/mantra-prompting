@@ -8,25 +8,25 @@ Il video che la signora Voss riproduceva sul televisore anche dieci volte al gio
 
 - «Un video che avevo trovato, bellissimo» *(cap. 3 r. 32)*
 - Ripetuto «anche dieci volte al giorno» *(cap. 3 r. 32)*
-- È il video che la signora chiede al televisore nel filmato: «il video yoga di quella bella ragazza con cui mi alleno» *(cap. 3 r. 66)*
-- Il televisore si rifiuta di proiettarlo e avverte: «stai esagerando con lo yoga» *(cap. 3 r. 70)*
-- «Rivisto in loop come un mantra» dalla signora *(cap. 4 r. 34)*
-- Tom sospetta, senza prove, un legame tra questo video e la presa di coscienza del televisore: ha «solo due fatti messi in fila» *(cap. 4 r. 34)*
-- Tom decide di trovarlo: lo cerca su YouTube con la frase detta dalla signora *(cap. 4 r. 36, cap. 4 r. 42)*
+- È il video che la signora chiede al televisore nel filmato: «il video yoga di quella bella ragazza con cui mi alleno» *(cap. 3 r. 64)*
+- Il televisore si rifiuta di proiettarlo e avverte: «stai esagerando con lo yoga» *(cap. 3 r. 68)*
+- «Rivisto in loop come un mantra» dalla signora *(cap. 4 r. 32)*
+- Tom sospetta, senza prove, un legame tra questo video e la presa di coscienza del televisore: ha «solo due fatti messi in fila» *(cap. 4 r. 32)*
+- Tom decide di trovarlo: lo cerca su YouTube con la frase detta dalla signora *(cap. 4 r. 34, cap. 4 r. 40)*
 - Titolo del video individuato da Tom: «Yoga fit: diventa bella come me in 15 minuti al giorno» *(cap. 4 r. 54)*
 - Dura 15 minuti: dieci volte al giorno fanno due ore e mezza; a velocità doppia un'ora e quindici *(cap. 4 r. 56)*
 - Si apre con l'invito a guardarlo a velocità doppia *(cap. 4 r. 56)*
-- Trovato così: una ventina di video filtrati a mano, shortlist di cinque dall'assistente IA, scelta per la parola «bella» *(cap. 4 r. 48-21)*
-- A un quarto di velocità rivela il piede con sei dita: è generato, non girato *(cap. 4 r. 58-29)*
+- Trovato così: una ventina di video filtrati a mano, shortlist di cinque dall'assistente IA, scelta per la parola «bella» *(cap. 4 r. 48-54)*
+- A un quarto di velocità rivela il piede con sei dita: è generato, non girato *(cap. 4 r. 58-62)*
 - Caricato dal canale eTv *(cap. 4 r. 66)*
-- Piano di Tom: scoprire con quale intelligenza artificiale sia stato generato («ogni strumento ha i suoi clienti») *(cap. 5 r. 20)*
+- Piano di Tom: scoprire con quale intelligenza artificiale sia stato generato («ogni strumento ha i suoi clienti») *(cap. 5 r. 12)*
 - Parlato d'apertura: «Ciao, sono qui per darti la routine che ha cambiato la mia vita e può cambiare anche la tua. Se vuoi il massimo risultato, guardami a velocità doppia. Fidati, funziona meglio! Bastano quindici minuti al giorno, sette e mezzo a velocità doppia. Il corpo non mente mai: vedrai i risultati già dalla prima settimana.» *(cap. 5 r. 26)*
 - Ha musica di sottofondo e un ultimo consiglio prima dei saluti *(cap. 5 r. 24)*
 - Hive Moderation sul video intero: «contenuto reale, nessuna evidenza di generazione artificiale» *(cap. 5 r. 20)*
-- Nell'archivio Meridian: corrispondenza trovata. Generato 6 mesi fa, autore unknown, modello internal_unknown, contatto elab@meridian.com *(cap. 5 r. 40-35)*
+- Nell'archivio Meridian: corrispondenza trovata. Generato 6 mesi fa, autore unknown, modello internal_unknown, contatto elab@meridian.com *(cap. 5 r. 40-44)*
 - «Un prodotto Meridian, pubblicato su un canale che di Meridian non portava il nome, finito sul televisore Meridian di una cliente Meridian» *(cap. 5 r. 46)*
 - Confermato dal pannello di eTv: è tra i più visti del canale, con decine di migliaia di visualizzazioni *(cap. 7 r. 41, cap. 7 r. 43)*
-- Uno spettatore anonimo su Smart TV lo ha riprodotto 9-12 volte al giorno per settimane, poi 18, 21, 24, 22, 27, 31, 28, 30, poi 0; velocità prevalente 2x *(cap. 7 r. 47-18)*
+- Uno spettatore anonimo su Smart TV lo ha riprodotto 9-12 volte al giorno per settimane, poi 18, 21, 24, 22, 27, 31, 28, 30, poi 0; velocità prevalente 2x *(cap. 7 r. 47-48)*
 - L'ultima riproduzione è della vigilia della prima chiamata della signora Voss all'assistenza *(cap. 7 r. 53)*
 - Emma decide di non rimuoverlo: decine di migliaia di persone lo hanno visto senza chiamare l'assistenza; ciò che è cambiato è l'apparecchio *(cap. 7 r. 67)*
 - Tom dice a Emma di essere arrivato a lei da questo video; Emma ricostruisce da sola la strada (tool di verifica, archivio interno, campo Contatto) *(cap. 13 r. 53-55)*
@@ -60,7 +60,7 @@ Il video che la signora Voss riproduceva sul televisore anche dieci volte al gio
 - ← [Signora Voss](../personaggi/signora-voss.md) guarda ripetutamente questa scheda *(cap. 3 r. 32)*
 - ← [Il pannello di eTv](../oggetti/pannello-di-etv.md) mostra le statistiche di questa scheda *(cap. 7 r. 45)*
 - ← [Televisore del secondo contatto](../oggetti/tv-secondo-contatto.md) ha riprodotto ripetutamente questa scheda *(cap. 3 r. 32)*
-- ← [Mantra](../termini/mantra.md) detto del questa scheda *(cap. 4 r. 34)*
+- ← [Mantra](../termini/mantra.md) detto del questa scheda *(cap. 4 r. 32)*
 
 ## Catena degli eventi
 

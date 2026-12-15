@@ -6,7 +6,7 @@ I due nomi del primo televisore e dell'evento del cap. 1.
 
 ## Caratteristiche
 
-- «Il televisore del primo contatto» *(cap. 2 r. 50, cap. 2 r. 56)*
+- «Il televisore del primo contatto» *(cap. 2 r. 54, cap. 2 r. 56)*
 - «Il caso zero»: la prima voce del quaderno *(cap. 2 r. 56)*
 
 ## Relazioni

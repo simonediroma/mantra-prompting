@@ -8,12 +8,12 @@ L'hobby di Tom: un giradischi di ottant'anni fa a cui ha insegnato, con un model
 
 - Giradischi di ottant'anni fa *(cap. 1 r. 15)*
 - Corregge l'equalizzazione in base al peso del disco e alla posizione di chi ascolta rispetto agli speaker *(cap. 1 r. 15)*
-- Ha un «modellino IA» che ogni tanto si ferma a riassumere i dati: nel suo log compare «compacting context», visto da Tom decine di volte *(cap. 1 r. 91)*
+- Ha un «modellino IA» che ogni tanto si ferma a riassumere i dati: nel suo log compare «compacting context», visto da Tom decine di volte *(cap. 1 r. 87)*
 - Spiegato a una festa svuota la stanza in novanta secondi *(cap. 1 r. 15)*
 - Sta nella stanza unica di casa; coperto da uno strato di polvere «che si accumula solo quando qualcosa viene evitato apposta» *(cap. 4 r. 42)*
 - Comando vocale: «Calibra l'audio, sono qui.» Il sistema ottimizza l'equalizzazione sulla posizione di Tom *(cap. 4 r. 42)*
 - Costruito con l'aiuto di un assistente IA *(cap. 4 r. 50)*
-- Spento da Tom prima di andare a dormire *(cap. 5 r. 22)*
+- Spento da Tom prima di andare a dormire *(cap. 5 r. 14)*
 - È un progetto open source, con un sito e un forum attivi da anni *(cap. 7 r. 33-35)*
 
 ## Osservazioni di lettura (non errori)
@@ -22,7 +22,7 @@ L'hobby di Tom: un giradischi di ottant'anni fa a cui ha insegnato, con un model
 
 ## Relazioni
 
-- → mostra nel log [«compacting context»](../termini/compacting-context.md) *(cap. 1 r. 91)*
+- → mostra nel log [«compacting context»](../termini/compacting-context.md) *(cap. 1 r. 87)*
 - ← [Audiofili scandinavi](../personaggi/audiofili-scandinavi.md) seguono il progetto questa scheda *(cap. 1 r. 15)*
 - ← [Tom](../personaggi/tom.md) ha costruito questa scheda *(cap. 1 r. 15)*
 - ← [L'assistente IA di Tom](../oggetti/assistente-ia-di-tom.md) usato per costruire questa scheda *(cap. 4 r. 50)*

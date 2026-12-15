@@ -11,13 +11,13 @@ Un processo che Emma si è costruita da sé anni prima: scansiona la rete pubbli
 - Macrocategorie citate: fitness, bricolage, cucina, arte, intrattenimento, «tra le altre» *(cap. 6 r. 10)*
 - Per ognuna: chi sono le persone, di cosa parlano più del solito, se da ieri o da anni *(cap. 6 r. 10)*
 - Emma distingue i trend autentici da quelli generati a valle da una fonte come la televisione («rumore» non utile) *(cap. 6 r. 12)*
-- Macrocategoria in più: giardinaggio *(cap. 6 r. 40)*
-- Sa profilare un forum: «donne tra i venti e i quarant'anni, con una relazione stabile e monogama in corso» *(cap. 6 r. 40)*
-- I topic selezionati passano alla pipeline di produzione dei contenuti *(cap. 6 r. 36)*
+- Macrocategoria in più: giardinaggio *(cap. 6 r. 38)*
+- Sa profilare un forum: «donne tra i venti e i quarant'anni, con una relazione stabile e monogama in corso» *(cap. 6 r. 38)*
+- I topic selezionati passano alla pipeline di produzione dei contenuti *(cap. 6 r. 34)*
 
 ## Relazioni
 
-- → alimenta [La pipeline di produzione dei contenuti](../oggetti/pipeline-di-produzione.md) *(cap. 6 r. 36)*
+- → alimenta [La pipeline di produzione dei contenuti](../oggetti/pipeline-di-produzione.md) *(cap. 6 r. 34)*
 - ← [Emma](../personaggi/emma.md) ha costruito questa scheda *(cap. 6 r. 10)*
 
 ## Catena degli eventi

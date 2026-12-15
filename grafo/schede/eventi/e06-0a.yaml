@@ -8,5 +8,5 @@ dopo: [e05-05]
 coinvolti: [tom, signora-voss, cellulare-di-tom, copertura-controllo-qualita]
 sintesi: "Un tentativo al giorno, due squilli ravvicinati; dopo la seconda settimana Tom dirada. Mai una risposta."
 fatti:
-  - {testo: "I tentativi", fonte: "c4:18"}
+  - {testo: "I tentativi", fonte: "c4:16"}
 

@@ -8,8 +8,8 @@ Il vinile che Tom mette per concentrarsi la sera in cui cerca il video.
 
 - Non lo metteva da anni; parte con un «crr» di polvere *(cap. 4 r. 44, cap. 4 r. 48)*
 - Prima canzone: Vacanze romane *(cap. 4 r. 48)*
-- Terza traccia mentre Tom scorre il canale; il lato A finisce senza che se ne accorga («crr crr» a vuoto) *(cap. 5 r. 10, cap. 5 r. 22)*
-- Tom gira il disco e lascia partire «Il video sono io», poi spegne *(cap. 5 r. 22)*
+- Terza traccia mentre Tom scorre il canale; il lato A finisce senza che se ne accorga («crr crr» a vuoto) *(cap. 5 r. 10, cap. 5 r. 14)*
+- Tom gira il disco e lascia partire «Il video sono io», poi spegne *(cap. 5 r. 14)*
 
 ## Osservazioni di lettura (non errori)
 

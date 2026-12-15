@@ -9,8 +9,8 @@ Il livello sopra i supervisori nell'apparato di controllo di Meridian.
 - Gli unici a vedere per intero i video della sorveglianza; ai supervisori toccano gli screenshot *(cap. 11 r. 58)*
 - Gli unici a poter dare l'interdizione con il 30% per tre mesi *(cap. 11 r. 36, cap. 11 r. 58)*
 - Un supervisore può chiedere un'ispezione quando ha accumulato abbastanza *(cap. 11 r. 58)*
-- Hanno uffici propri, con una porta *(cap. 12 r. 41)*
-- «Video completo: riservato agli ispettori interni» *(cap. 12 r. 68)*
+- Hanno uffici propri, con una porta *(cap. 12 r. 42)*
+- «Video completo: riservato agli ispettori interni» *(cap. 12 r. 69)*
 
 ## Cosa NON dice il testo
 
@@ -20,7 +20,7 @@ Il livello sopra i supervisori nell'apparato di controllo di Meridian.
 
 - → parte di [Meridian](../organizzazioni/meridian.md)
 - ← [Pete](../personaggi/pete.md) aspira a diventare / invidia questa scheda *(cap. 11 r. 58)*
-- ← [La telecamera di sorveglianza e il suo pannello](../oggetti/telecamera-di-sorveglianza.md) video completo riservato a questa scheda *(cap. 12 r. 68)*
+- ← [La telecamera di sorveglianza e il suo pannello](../oggetti/telecamera-di-sorveglianza.md) video completo riservato a questa scheda *(cap. 12 r. 69)*
 
 ## Catena degli eventi
 

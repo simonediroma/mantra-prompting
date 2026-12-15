@@ -11,7 +11,7 @@ L'azienda. Nata negli anni Novanta scrivendo sistemi operativi, oggi controlla l
 - Ventimila e passa dipendenti nel mondo, chiamati «Meridians» *(cap. 1 r. 19, cap. 2 r. 50)*
 - Elettrodomestici con AI integrata; la pubblicità attribuisce loro un carattere *(cap. 1 r. 17, cap. 1 r. 21)*
 - Firmware proprietario: la verifica di conformità serve a scoprire manomissioni dei clienti *(cap. 1 r. 23)*
-- Turni misurati al minuto; retorica della «qualità della vita di tutti i Meridians» e dell'«equità di trattamento su scala globale» *(cap. 1 r. 95, cap. 2 r. 20)*
+- Turni misurati al minuto; retorica della «qualità della vita di tutti i Meridians» e dell'«equità di trattamento su scala globale» *(cap. 1 r. 91, cap. 2 r. 20)*
 - Non punisce la curiosità, punisce lo scostamento *(cap. 2 r. 28)*
 - Sa misurare i minuti ma non si accorge di un lavoro rimasto a metà: il modulo ha la casella «tempo eccedente», non «intervento mai terminato» *(cap. 2 r. 30)*
 - Controlli casuali al varco *(cap. 2 r. 54)*

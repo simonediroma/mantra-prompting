@@ -16,7 +16,7 @@
 
 - → provocato da [La mail delle 23:34 di venerdì](../oggetti/mail-delle-2334.md) *(cap. 11 r. 16)*
 - ← [Tom](../personaggi/tom.md) davanti a questa scheda *(cap. 11 r. 22)*
-- ← [La richiesta di meeting di Tom (8:26)](../oggetti/richiesta-di-meeting.md) scioglie questa scheda — Tom sceglie di chiederle di vedersi *(cap. 12 r. 31)*
+- ← [La richiesta di meeting di Tom (8:26)](../oggetti/richiesta-di-meeting.md) scioglie questa scheda — Tom sceglie di chiederle di vedersi *(cap. 12 r. 32)*
 
 ## Catena degli eventi
 

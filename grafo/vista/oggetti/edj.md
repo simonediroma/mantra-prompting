@@ -6,7 +6,7 @@ Il profilo musicale su cui Emma pubblica cover generate.
 
 ## Caratteristiche
 
-- Cover riarrangiata in chiave moderna di una canzone electro-pop anni Ottanta, in voga tra gli audiofili per testare gli impianti hi-fi; con immagine di copertina generata *(cap. 6 r. 42)*
+- Cover riarrangiata in chiave moderna di una canzone electro-pop anni Ottanta, in voga tra gli audiofili per testare gli impianti hi-fi; con immagine di copertina generata *(cap. 6 r. 40)*
 
 ## Osservazioni di lettura (non errori)
 
@@ -14,8 +14,8 @@ Il profilo musicale su cui Emma pubblica cover generate.
 
 ## Relazioni
 
-- → alimentato dalla [La pipeline di produzione dei contenuti](../oggetti/pipeline-di-produzione.md) *(cap. 6 r. 42)*
-- ← [Emma](../personaggi/emma.md) produce i contenuti di questa scheda *(cap. 6 r. 42)*
+- → alimentato dalla [La pipeline di produzione dei contenuti](../oggetti/pipeline-di-produzione.md) *(cap. 6 r. 40)*
+- ← [Emma](../personaggi/emma.md) produce i contenuti di questa scheda *(cap. 6 r. 40)*
 
 ## Catena degli eventi
 

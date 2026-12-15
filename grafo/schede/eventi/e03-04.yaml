@@ -9,6 +9,6 @@ coinvolti: [tom, tv-secondo-contatto, led-di-accensione, codice-morse, rito-dell
 sintesi: "Tom fa una sola domanda, due volte. Risposta identica. Lo colpisce la precisione: l'apparecchio sembra sapere con chi ha a che fare. Ipotesi: un microfono."
 fatti:
   - {testo: "La domanda, in piedi, appoggiato al banco", fonte: "c2:62"}
-  - {testo: "Le due risposte identiche", fonte: "c2:66-31"}
+  - {testo: "Le due risposte identiche", fonte: "c2:66-70"}
   - {testo: "La riflessione sul microfono", fonte: "c2:74"}
 

@@ -6,8 +6,8 @@ Proprietario senza nome del caso zero. Ha consegnato il televisore lamentando ch
 
 ## Caratteristiche
 
-- Lamentela: non si accende più, non risponde al telecomando *(cap. 1 r. 93)*
-- Tom non sa cosa guardasse sul televisore *(cap. 4 r. 34)*
+- Lamentela: non si accende più, non risponde al telecomando *(cap. 1 r. 89)*
+- Tom non sa cosa guardasse sul televisore *(cap. 4 r. 32)*
 - Per Emma: «qualcuno che guardava qualcosa», forse qualcosa di suo *(cap. 13 r. 69)*
 
 ## Cosa NON dice il testo
@@ -16,7 +16,7 @@ Proprietario senza nome del caso zero. Ha consegnato il televisore lamentando ch
 
 ## Relazioni
 
-- → proprietario di [Televisore del primo contatto (caso zero)](../oggetti/tv-caso-zero.md) *(cap. 1 r. 93)*
+- → proprietario di [Televisore del primo contatto (caso zero)](../oggetti/tv-caso-zero.md) *(cap. 1 r. 89)*
 
 ## Catena degli eventi
 

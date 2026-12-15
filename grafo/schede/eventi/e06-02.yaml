@@ -8,6 +8,6 @@ dopo: [e06-01, e06-0c]
 coinvolti: [tom, registro-interventi, signora-voss, tv-secondo-contatto]
 sintesi: "Due voci: rifiuto del ritiro con rimborso, poi «decesso cliente». Tom posa il cacciavite."
 fatti:
-  - {testo: "Le due voci", fonte: "c4:20-21"}
-  - {testo: "La reazione", fonte: "c4:24"}
+  - {testo: "Le due voci", fonte: "c4:18-20"}
+  - {testo: "La reazione", fonte: "c4:22"}
 

@@ -6,7 +6,7 @@ caratteristiche:
   - {testo: "Di norma lampeggia in un «innocuo verde sto pensando»", fonte: "c1:23"}
   - {testo: "Nel caso zero: fisso, spento, poi un pattern che non è nessuna sequenza diagnostica nota", fonte: "c1:23"}
   - {testo: "La presenza o assenza del «pattern anomalo sul LED» è un campo del quaderno", fonte: "c2:54"}
-  - {testo: "Resta alimentato anche a televisore spento, in standby: è il canale che costa meno energia", fonte: "c3:74"}
+  - {testo: "Resta alimentato anche a televisore spento, in standby: è il canale che costa meno energia", fonte: "c3:72"}
 relazioni:
-  - {verso: codice-morse, tipo: "trasmette in", fonte: "c1:33"}
+  - {verso: codice-morse, tipo: "trasmette in", fonte: "c1:31"}
 

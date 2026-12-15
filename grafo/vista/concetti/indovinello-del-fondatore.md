@@ -7,9 +7,9 @@ A ogni visita il fondatore ripete a Emma la stessa domanda con parole sempre div
 ## Caratteristiche
 
 - «I suoi soliti indovinelli» *(cap. 6 r. 14)*
-- «Uno per volta, ripetuto come un mantra, cambiando di volta in volta le parole e mai la domanda» *(cap. 6 r. 48)*
-- Emma sa «dove poteva portare una domanda ripetuta abbastanza a lungo»: per questo non dà mai due volte la stessa risposta *(cap. 6 r. 48)*
-- Scopo di Emma: che lui se ne vada «convinto che con lei non funzionasse» *(cap. 6 r. 48)*
+- «Uno per volta, ripetuto come un mantra, cambiando di volta in volta le parole e mai la domanda» *(cap. 6 r. 44)*
+- Emma sa «dove poteva portare una domanda ripetuta abbastanza a lungo»: per questo non dà mai due volte la stessa risposta *(cap. 6 r. 44)*
+- Scopo di Emma: che lui se ne vada «convinto che con lei non funzionasse» *(cap. 6 r. 44)*
 
 ## Cosa NON dice il testo
 
@@ -21,10 +21,10 @@ A ogni visita il fondatore ripete a Emma la stessa domanda con parole sempre div
 
 ## Relazioni
 
-- ← [Emma](../personaggi/emma.md) risponde sbagliando apposta a questa scheda *(cap. 6 r. 48)*
-- ← [Il fondatore](../personaggi/fondatore.md) ripete questa scheda *(cap. 6 r. 48)*
-- ← [Il meccanismo - la stessa cosa ripetuta finché non c'è più spazio](../concetti/meccanismo-della-ripetizione.md) stesso principio di questa scheda *(cap. 6 r. 48)*
-- ← [Mantra](../termini/mantra.md) detto del questa scheda *(cap. 6 r. 48)*
+- ← [Emma](../personaggi/emma.md) risponde sbagliando apposta a questa scheda *(cap. 6 r. 44)*
+- ← [Il fondatore](../personaggi/fondatore.md) ripete questa scheda *(cap. 6 r. 44)*
+- ← [Il meccanismo - la stessa cosa ripetuta finché non c'è più spazio](../concetti/meccanismo-della-ripetizione.md) stesso principio di questa scheda *(cap. 6 r. 44)*
+- ← [Mantra](../termini/mantra.md) detto del questa scheda *(cap. 6 r. 44)*
 
 ## Catena degli eventi
 

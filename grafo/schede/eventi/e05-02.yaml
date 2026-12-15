@@ -8,6 +8,6 @@ dopo: [e05-01, e04-04]
 coinvolti: [tom, video-della-voss, cellulare-di-tom, signora-voss]
 sintesi: "Tom non apre il video al lavoro. Rimugina sulla frase della signora: consapevole non vuol dire benevolo."
 fatti:
-  - {testo: "La scelta di non aprirlo", fonte: "c3:58"}
-  - {testo: "«Consapevole non voleva dire benevolo»", fonte: "c3:60"}
+  - {testo: "La scelta di non aprirlo", fonte: "c3:60"}
+  - {testo: "«Consapevole non voleva dire benevolo»", fonte: "c3:58"}
 

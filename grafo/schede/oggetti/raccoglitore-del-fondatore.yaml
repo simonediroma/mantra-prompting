@@ -3,10 +3,10 @@ nome: Il raccoglitore del fondatore
 capitoli: [6]
 sintesi: "Dove il fondatore archivia il foglio che stampa alla fine di ogni visita a Emma."
 caratteristiche:
-  - {testo: "A ogni visita: stampa un foglio, lo rilegge sorridendo, lo infila nel raccoglitore e lo rimette al suo posto", fonte: "c6:50"}
-  - {testo: "Non dice mai a Emma cosa sia", fonte: "c6:50"}
+  - {testo: "A ogni visita: stampa un foglio, lo rilegge sorridendo, lo infila nel raccoglitore e lo rimette al suo posto", fonte: "c6:46"}
+  - {testo: "Non dice mai a Emma cosa sia", fonte: "c6:46"}
 non_detto:
   - {testo: "Contenuto dei fogli: non detto."}
 relazioni:
-  - {verso: stanza-di-emma, tipo: "si trova in", fonte: "c6:50"}
+  - {verso: stanza-di-emma, tipo: "si trova in", fonte: "c6:46"}
 

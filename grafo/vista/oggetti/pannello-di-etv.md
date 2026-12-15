@@ -8,13 +8,13 @@ Il pannello di controllo del canale, con le statistiche per video e per spettato
 
 - Schermata di benvenuto: grafico in crescita, riepilogo settimanale, riquadro verde di complimenti *(cap. 7 r. 41)*
 - Concede delle persone solo «utenti senza nome divisi per tipo di dispositivo»; si possono ordinare per numero di riproduzioni e aprire il dettaglio giornaliero *(cap. 7 r. 43)*
-- Scheda dello spettatore: utente anonimo · Smart TV · riproduzioni giornaliere 9, 10, 10, 11, 9, 12, 10 … 18, 21, 24, 22, 27, 31, 28, 30, 0 · velocità prevalente 2x · «Questo video sta fidelizzando il tuo pubblico!» *(cap. 7 r. 45-19)*
+- Scheda dello spettatore: utente anonimo · Smart TV · riproduzioni giornaliere 9, 10, 10, 11, 9, 12, 10 … 18, 21, 24, 22, 27, 31, 28, 30, 0 · velocità prevalente 2x · «Questo video sta fidelizzando il tuo pubblico!» *(cap. 7 r. 45-49)*
 - La riga dello spettatore arriva fino a oggi con più di tre settimane di zeri; Emma taglia il periodo al giorno dopo l'ultima riproduzione *(cap. 7 r. 43)*
 - Lo spettatore è così lontano dal secondo che il grafico schiaccia tutti gli altri in una riga piatta *(cap. 7 r. 43)*
 
 ## Relazioni
 
-- → pannello di [Il canale eTv](../oggetti/canale-etv.md) *(cap. 7 r. 39)*
+- → pannello di [Il canale eTv](../oggetti/canale-etv.md) *(cap. 7 r. 41)*
 - → mostra le statistiche di [Il video di yoga («Yoga fit: diventa bella come me in 15 minuti al giorno»)](../oggetti/video-yoga.md) *(cap. 7 r. 45)*
 - ← [Emma](../personaggi/emma.md) consulta questa scheda *(cap. 7 r. 41)*
 

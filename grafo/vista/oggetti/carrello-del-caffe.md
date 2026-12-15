@@ -7,8 +7,8 @@ Passa in corridoio alle dieci e davanti alla porta di Emma non si ferma mai.
 ## Caratteristiche
 
 - «Cri-cri»; non si ferma mai davanti alla sua porta *(cap. 7 r. 65)*
-- Passa di nuovo alle dieci («cri-cri») mentre Emma manda l'invito *(cap. 12 r. 39)*
-- Alle «persone più importanti dell'azienda» lo snack arriva con il carrello: è ciò che Pete sogna *(cap. 12 r. 41)*
+- Passa di nuovo alle dieci («cri-cri») mentre Emma manda l'invito *(cap. 12 r. 40)*
+- Alle «persone più importanti dell'azienda» lo snack arriva con il carrello: è ciò che Pete sogna *(cap. 12 r. 42)*
 
 ## Osservazioni di lettura (non errori)
 

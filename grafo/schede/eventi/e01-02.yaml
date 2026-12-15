@@ -9,6 +9,6 @@ coinvolti: [tom, tv-caso-zero, led-di-accensione, codice-morse, rito-delle-doman
 sintesi: "Tom fa una battuta al televisore; il LED risponde in Morse. Tom trascrive a mano: IO / SONO / QUI. Conclude che il segnale è reale. Nessuna paura, euforia."
 fatti:
   - {testo: "La battuta di Tom", fonte: "c1:27"}
-  - {testo: "Trascrizione su carta", fonte: "c1:37-39"}
-  - {testo: "Esclude lo scherzo: laboratorio isolato, apparecchi fuori rete, verifica fatta due volte", fonte: "c1:43"}
+  - {testo: "Trascrizione su carta", fonte: "c1:35-37"}
+  - {testo: "Esclude lo scherzo: laboratorio isolato, apparecchi fuori rete, verifica fatta due volte", fonte: "c1:41"}
 

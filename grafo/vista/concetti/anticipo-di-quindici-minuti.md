@@ -7,12 +7,12 @@ Tom arriva sempre in azienda un quarto d'ora prima del turno. Nel cap. 3 li spen
 ## Caratteristiche
 
 - Servono a sistemarsi alla postazione con calma *(cap. 3 r. 12)*
-- Bruciati dalla telefonata fino all'ultimo secondo *(cap. 3 r. 58)*
+- Bruciati dalla telefonata fino all'ultimo secondo *(cap. 3 r. 54)*
 - Esito del cap. 3: Tom arriva con due minuti di ritardo *(cap. 3 r. 56)*
-- Il mattino dopo ha di nuovo il «consueto quarto d'ora», che si assottiglia per la seconda volta in due giorni *(cap. 3 r. 82, cap. 3 r. 88)*
+- Il mattino dopo ha di nuovo il «consueto quarto d'ora», che si assottiglia per la seconda volta in due giorni *(cap. 3 r. 78, cap. 3 r. 84)*
 - «Intoccabili come ogni mattina»: per avere tempo Tom anticipa la sveglia di un'ora, e esce comunque col solito quarto d'ora *(cap. 5 r. 18, cap. 5 r. 30)*
 - Scopo dichiarato: un quarto d'ora in cui non succede niente *(cap. 9 r. 9)*
-- Nei cap. 3 Tom sacrifica i quindici minuti per indagare (le due telefonate alla signora Voss): un'eccezione voluta, non una contraddizione con «intoccabili come ogni mattina» *(cap. 3 r. 12, cap. 3 r. 82, cap. 5 r. 18)*
+- Nei cap. 3 Tom sacrifica i quindici minuti per indagare (le due telefonate alla signora Voss): un'eccezione voluta, non una contraddizione con «intoccabili come ogni mattina» *(cap. 3 r. 12, cap. 3 r. 78, cap. 5 r. 18)*
 
 ## Cosa NON dice il testo
 

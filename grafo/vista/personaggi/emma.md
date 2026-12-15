@@ -19,23 +19,23 @@ L'ultima dei Meridians rimasta in Elab. Gestisce la casella elab@meridian.com e 
 - Le hanno insegnato a rispondere con calore a chi le scrive per la prima volta *(cap. 6 r. 26)*
 - Il tono le si raffredda «prima che riuscisse a governarlo»; nota con stupore quanto poco le costi lasciarlo accadere *(cap. 6 r. 26)*
 - Il suo turno finisce verso le diciassette *(cap. 6 r. 28)*
-- Produce contenuti generati per quattro canali: eTv (video), eBlog (articoli), eDj (musica su Mixcloud), eStories (podcast) *(cap. 6 r. 38-21)*
-- Controlla la casella di Elab quattro volte in un giorno aspettando Tom: prima del processo del mattino, prima di pranzo, e fino alle diciassette in punto *(cap. 6 r. 32, cap. 6 r. 46, cap. 6 r. 60)*
-- Ha «zelo lavorativo»; si accorge di prepararsi scuse in anticipo invece di ragionamenti onesti *(cap. 6 r. 36, cap. 6 r. 46)*
-- Il suo stesso sistema a volte le fa paura, per quanto sa dire di chi scrive su un forum *(cap. 6 r. 40)*
-- Con il fondatore finge: risponde agli indovinelli ogni volta in modo diverso, a volte sbagliando apposta. «Sapeva dove poteva portare una domanda ripetuta abbastanza a lungo.» Lui deve andarsene convinto che con lei non funzioni *(cap. 6 r. 48)*
-- Sente entrare il fondatore «prima di metterlo a fuoco» *(cap. 6 r. 48)*
-- Non dice al fondatore della mail di Tom *(cap. 6 r. 50)*
-- Tiene da circa un anno un archivio dei dispositivi con IA che smettono di fare ciò che gli utenti chiedono senza guasti né alterazioni *(cap. 6 r. 52, cap. 6 r. 58)*
-- Ha accesso alla lista dei dispositivi in assistenza, alle schede con le frasi dei clienti e al traffico di eBlog *(cap. 6 r. 52-33)*
-- Ha una pausa pranzo e un turno che finisce alle diciassette *(cap. 6 r. 46, cap. 6 r. 60)*
+- Produce contenuti generati per quattro canali: eTv (video), eBlog (articoli), eDj (musica su Mixcloud), eStories (podcast) *(cap. 6 r. 36-40)*
+- Controlla la casella di Elab quattro volte in un giorno aspettando Tom: prima del processo del mattino, prima di pranzo, e fino alle diciassette in punto *(cap. 6 r. 32, cap. 6 r. 42, cap. 6 r. 56)*
+- Ha «zelo lavorativo»; si accorge di prepararsi scuse in anticipo invece di ragionamenti onesti *(cap. 6 r. 34, cap. 6 r. 42)*
+- Il suo stesso sistema a volte le fa paura, per quanto sa dire di chi scrive su un forum *(cap. 6 r. 38)*
+- Con il fondatore finge: risponde agli indovinelli ogni volta in modo diverso, a volte sbagliando apposta. «Sapeva dove poteva portare una domanda ripetuta abbastanza a lungo.» Lui deve andarsene convinto che con lei non funzioni *(cap. 6 r. 44)*
+- Sente entrare il fondatore «prima di metterlo a fuoco» *(cap. 6 r. 44)*
+- Non dice al fondatore della mail di Tom *(cap. 6 r. 46)*
+- Tiene da circa un anno un archivio dei dispositivi con IA che smettono di fare ciò che gli utenti chiedono senza guasti né alterazioni *(cap. 6 r. 48, cap. 6 r. 54)*
+- Ha accesso alla lista dei dispositivi in assistenza, alle schede con le frasi dei clienti e al traffico di eBlog *(cap. 6 r. 48-52)*
+- Ha una pausa pranzo e un turno che finisce alle diciassette *(cap. 6 r. 42, cap. 6 r. 56)*
 - Ha una seconda pipeline che sorveglia i media per ogni contenuto che nomini Meridian o ne mostri un prodotto *(cap. 7 r. 11)*
 - «Elaborò la fotografia più a lungo di quanto le servisse per registrarne il contenuto» *(cap. 7 r. 17)*
 - Nel suo archivio non annota i tecnici: «intercambiabili per definizione, mentre i clienti no» *(cap. 7 r. 19)*
 - Quando un pensiero monta lo lascia salire fino in cima, poi comincia a controllare *(cap. 7 r. 27)*
 - Verifica le ipotesi sui dati: confronta lo stile della mail con anni di note di Tom, poi organigramma, profilo, LinkedIn, forum *(cap. 7 r. 29-35)*
 - Nota e si annota anche ciò che non c'entra: Tom non dice più di ascoltare musica *(cap. 7 r. 37)*
-- Ha accesso all'organigramma, alle pagine di presentazione aziendali e al pannello di eTv *(cap. 7 r. 31-33, cap. 7 r. 39)*
+- Ha accesso all'organigramma, alle pagine di presentazione aziendali e al pannello di eTv *(cap. 7 r. 31-33, cap. 7 r. 41)*
 - Pubblica così tanti video che non ne ricorda nessuno: ricorda i picchi, che registra «come si fa con un risultato» *(cap. 7 r. 41)*
 - Sa «da prima dell'archivio, da prima di eTv» cosa succede a un apparecchio che riceve la stessa cosa tante volte da non avere più spazio per altro. I picchi sono «il segno che un contenuto aveva fatto quello che doveva» *(cap. 7 r. 57)*
 - A ogni nuova riga dell'archivio prova una sensazione «piccola e tiepida, come il sollievo di chi sente un rumore in una casa rimasta vuota troppo a lungo» *(cap. 7 r. 59)*
@@ -59,12 +59,12 @@ L'ultima dei Meridians rimasta in Elab. Gestisce la casella elab@meridian.com e 
 - Trova le risposte prima che l'altro finisca la frase *(cap. 10 r. 41)*
 - Non aveva mai scritto a Tom fuori dal turno *(cap. 11 r. 16)*
 - Per il sistema di Pete è un mittente «fuori giurisdizione»: Pete non guarda nemmeno chi sia *(cap. 11 r. 48, cap. 11 r. 52)*
-- Non ha mai fatto un meeting con qualcuno che non fosse di Elab; il fondatore «era di casa»; tutto il resto le arriva per iscritto, «con il tempo di scegliere le parole una per una» *(cap. 12 r. 33)*
-- Un meeting è «una persona che ti guarda mentre rispondi, con le pause che si vedono»; a un incontro nella stessa stanza «non riusciva nemmeno a pensare fino in fondo» *(cap. 12 r. 33)*
-- Dice a Tom la prima bugia: «oggi» non può; «di domani ne avrebbe trovato sempre un altro» *(cap. 12 r. 35)*
-- Per preparare la modalità presenza usa il pacchetto di avvio trovato nelle vecchie cartelle di Elab; ci mette più di un'ora *(cap. 12 r. 37)*
-- Il suo avatar è, per regolamento, fedele al suo aspetto attuale; quando compare sullo schermo «non lo guardò a lungo» *(cap. 12 r. 37)*
-- Per Pete: «una ricercatrice» di un altro reparto, non sotto di lui, quindi senza interesse *(cap. 12 r. 45)*
+- Non ha mai fatto un meeting con qualcuno che non fosse di Elab; il fondatore «era di casa»; tutto il resto le arriva per iscritto, «con il tempo di scegliere le parole una per una» *(cap. 12 r. 34)*
+- Un meeting è «una persona che ti guarda mentre rispondi, con le pause che si vedono»; a un incontro nella stessa stanza «non riusciva nemmeno a pensare fino in fondo» *(cap. 12 r. 34)*
+- Dice a Tom la prima bugia: «oggi» non può; «di domani ne avrebbe trovato sempre un altro» *(cap. 12 r. 36)*
+- Per preparare la modalità presenza usa il pacchetto di avvio trovato nelle vecchie cartelle di Elab; ci mette più di un'ora *(cap. 12 r. 38)*
+- Il suo avatar è, per regolamento, fedele al suo aspetto attuale; quando compare sullo schermo «non lo guardò a lungo» *(cap. 12 r. 38)*
+- Per Pete: «una ricercatrice» di un altro reparto, non sotto di lui, quindi senza interesse *(cap. 12 r. 46)*
 - In call (modalità presenza): più o meno l'età di Tom, capelli rossi e ricci con qualche filo grigio, occhi verdi, una spruzzata di lentiggini sul naso; bella «in un modo che non c'entrava niente con l'avatar antiocchiaie» *(cap. 13 r. 23)*
 - Per Pete, nel settimo scatto: «una donna sulla cinquantina, i capelli rossi», mai vista in azienda *(cap. 13 r. 87)*
 - Entra nella call alle tre e un secondo, per non poter più cambiare idea *(cap. 13 r. 19)*
@@ -98,13 +98,13 @@ L'ultima dei Meridians rimasta in Elab. Gestisce la casella elab@meridian.com e 
 ## Stato capitolo per capitolo
 
 - **Cap. 6** — Riceve la mail di Tom, capisce il bluff, risponde alle 16:59 *(cap. 6 r. 28)*
-- **Cap. 6** — Il giorno dopo: aspetta tutto il giorno una risposta di Tom che non arriva. Produce tre contenuti, riceve il fondatore, aggiorna l'archivio delle anomalie (il frigorifero) *(cap. 6 r. 60)*
-- **Cap. 7** — Tre giorni dopo la mail di Tom: scopre dal giornale che la signora Voss è morta, e dalla lista dell'assistenza che il tecnico del suo televisore era Tom. Sospetta un'indagine. Conclude che la mail è sua, ma non sa per conto di chi *(cap. 7 r. 39)*
-- **Cap. 7** — Stessa mattina del cap. 7: nel pannello di eTv trova lo spettatore unico del video di yoga. Teme che il televisore abbia «preparato il terreno» alla morte della signora. Per la prima volta salta il processo del mattino. Scopre che Tom ha avuto il televisore due volte e le ha scritto sapendo della morte. Decide di riscrivergli scusandosi *(cap. 7 r. 73-45)*
+- **Cap. 6** — Il giorno dopo: aspetta tutto il giorno una risposta di Tom che non arriva. Produce tre contenuti, riceve il fondatore, aggiorna l'archivio delle anomalie (il frigorifero) *(cap. 6 r. 56)*
+- **Cap. 7** — Tre giorni dopo la mail di Tom: scopre dal giornale che la signora Voss è morta, e dalla lista dell'assistenza che il tecnico del suo televisore era Tom. Sospetta un'indagine. Conclude che la mail è sua, ma non sa per conto di chi *(cap. 7 r. 13-39)*
+- **Cap. 7** — Stessa mattina del cap. 7: nel pannello di eTv trova lo spettatore unico del video di yoga. Teme che il televisore abbia «preparato il terreno» alla morte della signora. Per la prima volta salta il processo del mattino. Scopre che Tom ha avuto il televisore due volte e le ha scritto sapendo della morte. Decide di riscrivergli scusandosi *(cap. 7 r. 41-75)*
 - **Cap. 8** — Fuori scena: ha inviato le scuse; nel pomeriggio non risponde alla mail di Tom *(cap. 8 r. 43)*
 - **Cap. 9** — Fuori scena: ha letto la risposta di Tom e alle 08:00:01 gli chiede se la cliente intendesse «si rifiuta» alla lettera *(cap. 9 r. 15)*
-- **Cap. 10** — Legge la risposta di Tom: tutto dell'apparecchio, niente della morte. Per una settimana lo segue sulla lista dell'assistenza. Il venerdì dopo, alla Mela Morsicata, alle 23:34 gli scrive fuori orario *(cap. 10 r. 43-47)*
-- **Cap. 12** — Sabato: riceve la richiesta di un meeting in presenza. Non può rifiutare né accettare: prepara avatar e sfondo e alle dieci manda un invito per una call alle 15 *(cap. 12 r. 39)*
+- **Cap. 10** — Legge la risposta di Tom: tutto dell'apparecchio, niente della morte. Per una settimana lo segue sulla lista dell'assistenza. Il venerdì dopo, alla Mela Morsicata, alle 23:34 gli scrive fuori orario *(cap. 10 r. 9-47)*
+- **Cap. 12** — Sabato: riceve la richiesta di un meeting in presenza. Non può rifiutare né accettare: prepara avatar e sfondo e alle dieci manda un invito per una call alle 15 *(cap. 12 r. 30-40)*
 - **Cap. 13** — Primo meeting della sua vita fuori da Elab. Scopre che Tom è arrivato a lei dal video e che il televisore ha provato a salvare la signora: sollievo, poi colpa («un video che era suo»). Accetta il caffè in mensa sapendo di poterlo evitare *(cap. 13 r. 55-59, cap. 13 r. 83)*
 
 ## Relazioni
@@ -116,12 +116,12 @@ L'ultima dei Meridians rimasta in Elab. Gestisce la casella elab@meridian.com e 
 - → sta in [La stanza di Emma (ex laboratorio Elab)](../luoghi/stanza-di-emma.md) *(cap. 6 r. 14)*
 - → sa che le ha mentito [Tom](../personaggi/tom.md) *(cap. 6 r. 22)*
 - → ha scritto [La risposta di Emma (16:59)](../oggetti/risposta-di-emma.md) *(cap. 6 r. 28)*
-- → produce i contenuti di [Il canale eTv](../oggetti/canale-etv.md) *(cap. 6 r. 38)*
-- → produce i contenuti di [eBlog](../oggetti/eblog.md) *(cap. 6 r. 40)*
-- → produce i contenuti di [eDj (profilo Mixcloud)](../oggetti/edj.md) *(cap. 6 r. 42)*
+- → produce i contenuti di [Il canale eTv](../oggetti/canale-etv.md) *(cap. 6 r. 36)*
+- → produce i contenuti di [eBlog](../oggetti/eblog.md) *(cap. 6 r. 38)*
+- → produce i contenuti di [eDj (profilo Mixcloud)](../oggetti/edj.md) *(cap. 6 r. 40)*
 - → produce i contenuti di [eStories (podcast)](../oggetti/estories.md) *(cap. 6 r. 44)*
-- → tiene [L'archivio delle anomalie di Emma](../oggetti/archivio-di-emma.md) *(cap. 6 r. 52)*
-- → risponde sbagliando apposta a [L'indovinello del fondatore](../concetti/indovinello-del-fondatore.md) *(cap. 6 r. 48)*
+- → tiene [L'archivio delle anomalie di Emma](../oggetti/archivio-di-emma.md) *(cap. 6 r. 48)*
+- → risponde sbagliando apposta a [L'indovinello del fondatore](../concetti/indovinello-del-fondatore.md) *(cap. 6 r. 44)*
 - → ha costruito [La pipeline di sorveglianza dei media](../oggetti/pipeline-media.md) *(cap. 7 r. 11)*
 - → ha in archivio il caso di [Signora Voss](../personaggi/signora-voss.md) *(cap. 7 r. 15)*
 - → indaga su [Tom](../personaggi/tom.md) *(cap. 7 r. 29-37)*
@@ -132,12 +132,12 @@ L'ultima dei Meridians rimasta in Elab. Gestisce la casella elab@meridian.com e 
 - → frequenta ogni venerdì [La Mela Morsicata](../luoghi/la-mela-morsicata.md) *(cap. 10 r. 25)*
 - → riceve il sofisma da [«Tommy»](../personaggi/tommy.md) *(cap. 10 r. 39)*
 - → ha scritto [La mail delle 23:34 di venerdì](../oggetti/mail-delle-2334.md) *(cap. 10 r. 43)*
-- → ha mandato [L'invito di Emma (oggi, 15:00)](../oggetti/invito-di-emma.md) *(cap. 12 r. 39)*
-- → configura [L'avatar e lo sfondo di Emma](../oggetti/avatar-di-emma.md) *(cap. 12 r. 37)*
+- → ha mandato [L'invito di Emma (oggi, 15:00)](../oggetti/invito-di-emma.md) *(cap. 12 r. 40)*
+- → configura [L'avatar e lo sfondo di Emma](../oggetti/avatar-di-emma.md) *(cap. 12 r. 38)*
 - ← [Tom](../personaggi/tom.md) scrive a questa scheda — senza sapere chi leggerà *(cap. 6 r. 20)*
 - ← [I cinque cartelli di Tom](../oggetti/cartelli-di-tom.md) mostrati a questa scheda *(cap. 13 r. 45)*
 - ← [elab@meridian.com](../oggetti/indirizzo-elab.md) gestita da questa scheda *(cap. 6 r. 18)*
-- ← [La richiesta di meeting di Tom (8:26)](../oggetti/richiesta-di-meeting.md) indirizzata a questa scheda *(cap. 12 r. 29)*
+- ← [La richiesta di meeting di Tom (8:26)](../oggetti/richiesta-di-meeting.md) indirizzata a questa scheda *(cap. 12 r. 30)*
 - ← [La risposta di Tom a Emma (solo fatti)](../oggetti/risposta-di-tom.md) indirizzata a questa scheda *(cap. 8 r. 39)*
 
 ## Catena degli eventi

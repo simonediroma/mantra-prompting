@@ -12,14 +12,14 @@ La mail che Emma scrive a Tom dalla Mela Morsicata, fuori orario: la prima regol
 - Nel riepilogo di Pete: «Segnalazione: mail fuori orario ricevuta · Destinatario: Tom · Ora di ricezione: 23:34 · Mittente: fuori giurisdizione · Contenuto: non disponibile · Infrazione: nessuna» *(cap. 11 r. 44-50)*
 - Sveglia Tom con l'eWatch; sul computer la notifica è troncata: «New email from Emm…» *(cap. 11 r. 10-14)*
 - Tom non la apre: aprirla di notte è lavorare fuori orario e la mette nella casella di un sottoposto di Pete, che potrebbe leggerla *(cap. 11 r. 16)*
-- Testo: «Tom, ti scrivo a quest'ora e so che non si fa. La signora del televisore è morta. L'ho letto nel registro interventi, come avrebbe potuto leggerlo chiunque in Meridian, e ho visto la sua foto nell'articolo che le hanno dedicato. Il televisore era lì, alle sue spalle. Tu lo sapevi quando mi hai risposto e credo di capire perché non l'hai scritto. Te lo chiedo lo stesso. Secondo te lei si sentiva minacciata da quell'apparecchio? Emma» *(cap. 12 r. 13)*
-- Tom la apre alle otto in punto di sabato, in regola; Pete la legge alle otto e un minuto, due volte, senza capirci quasi niente *(cap. 12 r. 11, cap. 12 r. 43)*
-- Contiene «una parola sbagliata»: minacciata. Il televisore aveva avvertito, e «chi minaccia non avverte». Tom lo sa da un mese, Emma no *(cap. 12 r. 15)*
+- Testo: «Tom, ti scrivo a quest'ora e so che non si fa. La signora del televisore è morta. L'ho letto nel registro interventi, come avrebbe potuto leggerlo chiunque in Meridian, e ho visto la sua foto nell'articolo che le hanno dedicato. Il televisore era lì, alle sue spalle. Tu lo sapevi quando mi hai risposto e credo di capire perché non l'hai scritto. Te lo chiedo lo stesso. Secondo te lei si sentiva minacciata da quell'apparecchio? Emma» *(cap. 12 r. 14)*
+- Tom la apre alle otto in punto di sabato, in regola; Pete la legge alle otto e un minuto, due volte, senza capirci quasi niente *(cap. 12 r. 12, cap. 12 r. 44)*
+- Contiene «una parola sbagliata»: minacciata. Il televisore aveva avvertito, e «chi minaccia non avverte». Tom lo sa da un mese, Emma no *(cap. 12 r. 16)*
 
 ## Stato capitolo per capitolo
 
 - **Cap. 11** — Ricevuta, non aperta. Tom la aprirà alle otto, in regola *(cap. 11 r. 24)*
-- **Cap. 12** — Aperta in orario: nessuna infrazione. Tom non risponde nel merito: chiede un meeting *(cap. 12 r. 31, cap. 12 r. 43)*
+- **Cap. 12** — Aperta in orario: nessuna infrazione. Tom non risponde nel merito: chiede un meeting *(cap. 12 r. 32, cap. 12 r. 44)*
 
 ## Relazioni
 
@@ -27,7 +27,7 @@ La mail che Emma scrive a Tom dalla Mela Morsicata, fuori orario: la prima regol
 - → segnalata a [Pete](../personaggi/pete.md) *(cap. 10 r. 45)*
 - → infrange [Le regole (scritte e non) su posta e pausa](../concetti/regole-sulla-posta.md) *(cap. 10 r. 45)*
 - ← [Emma](../personaggi/emma.md) ha scritto questa scheda *(cap. 10 r. 43)*
-- ← [La richiesta di meeting di Tom (8:26)](../oggetti/richiesta-di-meeting.md) risponde a questa scheda *(cap. 12 r. 27)*
+- ← [La richiesta di meeting di Tom (8:26)](../oggetti/richiesta-di-meeting.md) risponde a questa scheda *(cap. 12 r. 28)*
 - ← [Il riepilogo di mezzanotte](../oggetti/riepilogo-di-mezzanotte.md) segnala questa scheda *(cap. 11 r. 45)*
 - ← [Il bivio](../concetti/il-bivio.md) provocato da questa scheda *(cap. 11 r. 16)*
 

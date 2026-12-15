@@ -6,11 +6,11 @@ Il foglio su cui Tom ricompone, a casa, il messaggio del video della signora Vos
 
 ## Caratteristiche
 
-- Tom resta chino sul foglio fino a indolenzirsi il collo *(cap. 3 r. 72)*
-- Testo: STAI / ESAGERANDO / CON / LO / YOGA / IL / TUO / CUORE / NON / REGGE / PIU / FERMATI / O / RISCHI / LA / VITA *(cap. 3 r. 70)*
-- Tom lo ripiega *(cap. 3 r. 74)*
+- Tom resta chino sul foglio fino a indolenzirsi il collo *(cap. 3 r. 70)*
+- Testo: STAI / ESAGERANDO / CON / LO / YOGA / IL / TUO / CUORE / NON / REGGE / PIU / FERMATI / O / RISCHI / LA / VITA *(cap. 3 r. 68)*
+- Tom lo ripiega *(cap. 3 r. 72)*
 - Le prime due parole, STAI / ESAGERANDO, tornano in mente a Tom davanti ai titoli «yoga fit»: «nessuno esagera con lo yoga dolce» *(cap. 4 r. 52)*
-- Il messaggio è «l'unica volta in cui Tom l'aveva visto parlarle»; è ciò che smentisce la parola «minacciata» *(cap. 12 r. 15)*
+- Il messaggio è «l'unica volta in cui Tom l'aveva visto parlarle»; è ciò che smentisce la parola «minacciata» *(cap. 12 r. 16)*
 
 ## Cosa NON dice il testo
 
@@ -18,9 +18,9 @@ Il foglio su cui Tom ricompone, a casa, il messaggio del video della signora Vos
 
 ## Relazioni
 
-- → si trova in [Casa di Tom](../luoghi/casa-di-tom.md) *(cap. 3 r. 64)*
-- ← [Tom](../personaggi/tom.md) ha scritto questa scheda *(cap. 3 r. 72)*
-- ← [Il video girato dalla signora Voss](../oggetti/video-della-voss.md) trascritto su questa scheda *(cap. 3 r. 72)*
+- → si trova in [Casa di Tom](../luoghi/casa-di-tom.md) *(cap. 3 r. 62)*
+- ← [Tom](../personaggi/tom.md) ha scritto questa scheda *(cap. 3 r. 70)*
+- ← [Il video girato dalla signora Voss](../oggetti/video-della-voss.md) trascritto su questa scheda *(cap. 3 r. 70)*
 
 ## Catena degli eventi
 

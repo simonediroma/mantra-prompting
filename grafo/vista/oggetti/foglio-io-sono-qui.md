@@ -6,7 +6,7 @@ Il foglio su cui Tom trascrive a mano il primo messaggio. Finisce nel cassetto d
 
 ## Caratteristiche
 
-- Scritto a penna, in stampatello un po' storto *(cap. 1 r. 37, cap. 1 r. 95)*
+- Scritto a penna, in stampatello un po' storto *(cap. 1 r. 35, cap. 1 r. 91)*
 - Piegato in quattro *(cap. 2 r. 42)*
 - «La sola prova al mondo, ormai, che qualcosa fosse davvero successo in quella stanza» *(cap. 2 r. 42)*
 - Nel cap. 2 è «la sola prova al mondo, ormai» di ciò che è successo in quella stanza; dal cap. 3 a dare a Tom la certezza di non essersi inventato tutto è il quaderno *(cap. 2 r. 42, cap. 2 r. 54)*
@@ -17,13 +17,13 @@ Il foglio su cui Tom trascrive a mano il primo messaggio. Finisce nel cassetto d
 
 ## Stato capitolo per capitolo
 
-- **Cap. 1** — Sul banco, davanti a Tom *(cap. 1 r. 95)*
+- **Cap. 1** — Sul banco, davanti a Tom *(cap. 1 r. 91)*
 - **Cap. 2** — Nel cassetto della scrivania del laboratorio, sotto vecchi manuali tecnici e procedurali *(cap. 2 r. 44)*
 
 ## Relazioni
 
 - → conservato in [Cassetto della scrivania (laboratorio)](../oggetti/cassetto-della-scrivania.md) *(cap. 2 r. 44)*
-- → trascrive il messaggio di [Televisore del primo contatto (caso zero)](../oggetti/tv-caso-zero.md) *(cap. 1 r. 39)*
+- → trascrive il messaggio di [Televisore del primo contatto (caso zero)](../oggetti/tv-caso-zero.md) *(cap. 1 r. 35-37)*
 - ← [Tom](../personaggi/tom.md) ha scritto questa scheda *(cap. 1 r. 37)*
 
 ## Catena degli eventi

@@ -6,8 +6,8 @@ Parola ricorrente: il video della Voss «rivisto in loop come un mantra» (cap. 
 
 ## Caratteristiche
 
-- «Il video rivisto in loop come un mantra dalla signora Voss» *(cap. 4 r. 34)*
-- L'indovinello del fondatore: «uno per volta, ripetuto come un mantra, cambiando di volta in volta le parole e mai la domanda» *(cap. 6 r. 48)*
+- «Il video rivisto in loop come un mantra dalla signora Voss» *(cap. 4 r. 32)*
+- L'indovinello del fondatore: «uno per volta, ripetuto come un mantra, cambiando di volta in volta le parole e mai la domanda» *(cap. 6 r. 44)*
 
 ## Cosa NON dice il testo
 
@@ -15,8 +15,8 @@ Parola ricorrente: il video della Voss «rivisto in loop come un mantra» (cap. 
 
 ## Relazioni
 
-- → detto del [Il video di yoga («Yoga fit: diventa bella come me in 15 minuti al giorno»)](../oggetti/video-yoga.md) *(cap. 4 r. 34)*
-- → detto del [L'indovinello del fondatore](../concetti/indovinello-del-fondatore.md) *(cap. 6 r. 48)*
+- → detto del [Il video di yoga («Yoga fit: diventa bella come me in 15 minuti al giorno»)](../oggetti/video-yoga.md) *(cap. 4 r. 32)*
+- → detto del [L'indovinello del fondatore](../concetti/indovinello-del-fondatore.md) *(cap. 6 r. 44)*
 - ← [Il meccanismo - la stessa cosa ripetuta finché non c'è più spazio](../concetti/meccanismo-della-ripetizione.md) è la forma del questa scheda *(cap. 7 r. 57)*
 
 ## Catena degli eventi

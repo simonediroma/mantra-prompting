@@ -11,12 +11,12 @@ Dove Tom lavora al giradischi di notte e, dal cap. 2 in poi, trascrive ogni sera
 - Alle due di notte, con un saldatore in mano, lavora al giradischi *(cap. 1 r. 15)*
 - Collegata al lavoro da un autobus *(cap. 2 r. 50)*
 - Cucina con un tavolo; al mattino la luce entra di taglio *(cap. 3 r. 14)*
-- La fermata dell'autobus è a due isolati *(cap. 3 r. 58)*
-- Cena in cucina, lava il piatto, spegne la luce; poi scrivania, sola lampada accesa, una pila di libri *(cap. 3 r. 64)*
-- La sera della scoperta tiene la finestra aperta «per la prima volta da mesi» *(cap. 4 r. 32)*
+- La fermata dell'autobus è a due isolati *(cap. 3 r. 54)*
+- Cena in cucina, lava il piatto, spegne la luce; poi scrivania, sola lampada accesa, una pila di libri *(cap. 3 r. 62)*
+- La sera della scoperta tiene la finestra aperta «per la prima volta da mesi» *(cap. 4 r. 30)*
 - Una stanza sola che fa da studio, salotto e magazzino; ci stanno scrivania, giradischi, computer *(cap. 4 r. 42, cap. 4 r. 48)*
 - Libreria di dischi ben fornita: uno dei pochi oggetti che occupa più spazio dei manuali di elettronica *(cap. 4 r. 42)*
-- Dopo le undici di sera la stanza si è raffreddata *(cap. 5 r. 20)*
+- Dopo le undici di sera la stanza si è raffreddata *(cap. 5 r. 12)*
 - Al mattino presto è fredda: il riscaldamento «non ha ancora capito che qualcuno è sveglio» *(cap. 5 r. 18)*
 - Camera con comodino; cucina con pavimento freddo, frigorifero che ronza, lavello, tavolo col computer *(cap. 11 r. 10-12, cap. 11 r. 24)*
 
@@ -26,7 +26,7 @@ Dove Tom lavora al giradischi di notte e, dal cap. 2 in poi, trascrive ogni sera
 - → custodisce [Giradischi di Tom](../oggetti/giradischi-di-tom.md)
 - ← [Tom](../personaggi/tom.md) abita in questa scheda *(cap. 2 r. 54)*
 - ← [Computer di Tom (a casa)](../oggetti/computer-di-tom.md) si trova in questa scheda *(cap. 4 r. 48)*
-- ← [Foglio con l'avvertimento decifrato](../oggetti/foglio-avvertimento.md) si trova in questa scheda *(cap. 3 r. 64)*
+- ← [Foglio con l'avvertimento decifrato](../oggetti/foglio-avvertimento.md) si trova in questa scheda *(cap. 3 r. 62)*
 
 ## Catena degli eventi
 

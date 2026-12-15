@@ -8,6 +8,6 @@ dopo: [e18-01]
 coinvolti: [tom, bilancia-marisa, richiesta-di-meeting, il-bivio, pete, verifica-di-conformita]
 sintesi: "Una saldatura incrinata fa pesare fantasmi a una bilancia. Nei sei minuti che restano Tom scrive e cancella due volte, poi manda una sola frase."
 fatti:
-  - {testo: "La bilancia", fonte: "c12:17-25"}
-  - {testo: "Le riscritture e l'invio", fonte: "c12:27"}
+  - {testo: "La bilancia", fonte: "c12:18-26"}
+  - {testo: "Le riscritture e l'invio", fonte: "c12:28"}
 

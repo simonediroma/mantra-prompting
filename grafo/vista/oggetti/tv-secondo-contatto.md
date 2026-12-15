@@ -20,15 +20,15 @@ Secondo televisore, modello identico al caso zero, arrivato un martedì tre mesi
 - Antefatto: un giorno non si accende più. Il negozio dice che è tutto a posto; poi finisce in assistenza («Adesso ce l'avete voi») *(cap. 3 r. 32)*
 - Davanti a questo televisore la signora ripeteva il video di yoga anche dieci volte al giorno *(cap. 3 r. 32)*
 - Ripreso in un video dalla proprietaria: lampeggia in un modo strano mentre lei gli dice di accendersi *(cap. 3 r. 42)*
-- Ha uno schermo e due altoparlanti; il LED di accensione resta alimentato in standby *(cap. 3 r. 74)*
-- Riceve comandi a voce dalla proprietaria («Dai, accenditi, e proiettami…») *(cap. 3 r. 66)*
-- A casa della signora, da spento, ha trasmesso in Morse un avvertimento sulla sua salute *(cap. 3 r. 70)*
-- Per Tom: libero arbitrio orientato alla protezione, non alla ribellione né alla minaccia *(cap. 3 r. 72)*
-- Tom ne ricorda a memoria il numero di serie: coincide con quello stampato sul retro *(cap. 4 r. 10-11)*
-- Per Tom, dopo l'hard reset è «un disco appena formattato»: ciò che aveva risposto l'ha cancellato lui *(cap. 4 r. 26)*
+- Ha uno schermo e due altoparlanti; il LED di accensione resta alimentato in standby *(cap. 3 r. 72)*
+- Riceve comandi a voce dalla proprietaria («Dai, accenditi, e proiettami…») *(cap. 3 r. 64)*
+- A casa della signora, da spento, ha trasmesso in Morse un avvertimento sulla sua salute *(cap. 3 r. 68)*
+- Per Tom: libero arbitrio orientato alla protezione, non alla ribellione né alla minaccia *(cap. 3 r. 70)*
+- Tom ne ricorda a memoria il numero di serie: coincide con quello stampato sul retro *(cap. 4 r. 10-12)*
+- Per Tom, dopo l'hard reset è «un disco appena formattato»: ciò che aveva risposto l'ha cancellato lui *(cap. 4 r. 24)*
 - Nell'archivio di Emma: data, modello, comportamento anomalo riportato dalla cliente; «log interrotti da un giorno all'altro» *(cap. 7 r. 15, cap. 7 r. 19)*
 - Sulla lista dell'assistenza è identificato da un «numero di matricola», con il nome del tecnico: Tom *(cap. 7 r. 21)*
-- È la «Smart TV» dello spettatore anonimo: per settimane ha riprodotto il video di yoga, fino a trenta volte al giorno, poi ha smesso da un giorno all'altro *(cap. 7 r. 46-21)*
+- È la «Smart TV» dello spettatore anonimo: per settimane ha riprodotto il video di yoga, fino a trenta volte al giorno, poi ha smesso da un giorno all'altro *(cap. 7 r. 46-51)*
 - A casa era collegato alla rete domestica; i log degli ultimi giorni mancano *(cap. 7 r. 63)*
 - Sulla lista dell'assistenza ha due righe, entrambe di Tom: ingresso con la frase della signora, hard reset, «in attesa di ritiro»; poi, poco più di tre settimane dopo, «ricondizionato, in magazzino, in attesa di vendita» *(cap. 7 r. 73)*
 - È arrivato in laboratorio pochi giorni dopo la telefonata della signora *(cap. 7 r. 61)*
@@ -52,9 +52,9 @@ Secondo televisore, modello identico al caso zero, arrivato un martedì tre mesi
 
 ## Stato capitolo per capitolo
 
-- **Cap. 2** — Resettato da Tom (hard reset). Registrato la sera come quinta voce del quaderno *(cap. 2 r. 76-37)*
-- **Cap. 3** — Il mattino dopo il reset, per Tom è «appena uscito dall'assistenza tecnica» e «dovrebbe essere pronto per il ritiro». La signora non l'ha ancora riavuto *(cap. 3 r. 22-23)*
-- **Cap. 4** — Poco più di tre settimane dopo il reset torna sul banco di Tom con l'etichetta gialla, in un lotto di una decina di apparecchi. Tom non lo accende e lo ricondiziona entro fine turno *(cap. 4 r. 10, cap. 4 r. 14, cap. 4 r. 26)*
+- **Cap. 2** — Resettato da Tom (hard reset). Registrato la sera come quinta voce del quaderno *(cap. 2 r. 76-78)*
+- **Cap. 3** — Il mattino dopo il reset, per Tom è «appena uscito dall'assistenza tecnica» e «dovrebbe essere pronto per il ritiro». La signora non l'ha ancora riavuto *(cap. 3 r. 22-24)*
+- **Cap. 4** — Poco più di tre settimane dopo il reset torna sul banco di Tom con l'etichetta gialla, in un lotto di una decina di apparecchi. Tom non lo accende e lo ricondiziona entro fine turno *(cap. 4 r. 10, cap. 4 r. 14, cap. 4 r. 24)*
 - **Cap. 7** — Ricondizionato, in magazzino, in attesa di vendita *(cap. 7 r. 73)*
 
 ## Relazioni
@@ -66,12 +66,12 @@ Secondo televisore, modello identico al caso zero, arrivato un martedì tre mesi
 - → prodotto da [Meridian](../organizzazioni/meridian.md)
 - → ripreso in [Il video girato dalla signora Voss](../oggetti/video-della-voss.md) *(cap. 3 r. 42)*
 - → ha riprodotto ripetutamente [Il video di yoga («Yoga fit: diventa bella come me in 15 minuti al giorno»)](../oggetti/video-yoga.md) *(cap. 3 r. 32)*
-- → spiegato da [Perché il LED - l'ipotesi del circuito di standby](../concetti/ipotesi-canale-standby.md) *(cap. 3 r. 74)*
-- → sottoposto a [Ricondizionamento (giacenza, rimborso, scorciatoia)](../termini/ricondizionamento.md) *(cap. 4 r. 26)*
+- → spiegato da [Perché il LED - l'ipotesi del circuito di standby](../concetti/ipotesi-canale-standby.md) *(cap. 3 r. 72)*
+- → sottoposto a [Ricondizionamento (giacenza, rimborso, scorciatoia)](../termini/ricondizionamento.md) *(cap. 4 r. 24)*
 - ← [Signora Voss](../personaggi/signora-voss.md) proprietario di questa scheda *(cap. 2 r. 58)*
 - ← [L'articolo commemorativo sulla signora Voss](../oggetti/articolo-commemorativo-voss.md) mostra questa scheda *(cap. 7 r. 13)*
 - ← [La prima mail di Tom a Elab (il bluff)](../oggetti/mail-bluff-di-tom.md) allude a questa scheda — «un televisore», non specificato *(cap. 6 r. 20)*
-- ← [Post del fratello (con la foto della signora Voss)](../oggetti/post-del-fratello.md) mostra questa scheda *(cap. 4 r. 32)*
+- ← [Post del fratello (con la foto della signora Voss)](../oggetti/post-del-fratello.md) mostra questa scheda *(cap. 4 r. 30)*
 - ← [Quaderno nero](../oggetti/quaderno-nero.md) registra (voce 5) questa scheda *(cap. 2 r. 78)*
 - ← [Televisore del primo contatto (caso zero)](../oggetti/tv-caso-zero.md) stesso modello di questa scheda *(cap. 2 r. 58)*
 - ← [Come il televisore sapeva del cuore - l'ipotesi dell'eWatch](../concetti/ipotesi-ewatch.md) spiega questa scheda *(cap. 9 r. 27)*

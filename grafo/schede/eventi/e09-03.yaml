@@ -8,7 +8,7 @@ dopo: [e09-02]
 coinvolti: [tom, archivio-artefatti, ultima-ora-di-turno, internal-unknown, indirizzo-elab, transcript-del-video, video-yoga]
 sintesi: "Porta a doppia mandata. Senza caricare nulla, ribatte a memoria le frasi d'apertura. Risultato in pochi secondi: generato 6 mesi fa, modello internal_unknown, contatto elab@meridian.com. Tom si ritrova in piedi."
 fatti:
-  - {testo: "L'attesa e l'archivio", fonte: "c5:32-25"}
+  - {testo: "L'attesa e l'archivio", fonte: "c5:32-34"}
   - {testo: "La cautela", fonte: "c5:36"}
-  - {testo: "Il risultato", fonte: "c5:38-35"}
+  - {testo: "Il risultato", fonte: "c5:38-44"}
 

@@ -8,9 +8,9 @@ dopo: [e05-02, e00-02]
 coinvolti: [tom, video-della-voss, cellulare-di-tom, foglio-avvertimento, codice-morse, led-di-accensione, tv-secondo-contatto, signora-voss, video-yoga, tappetino-da-yoga]
 sintesi: "Alla scrivania, telefono contro una pila di libri, Tom ricompone il messaggio a frammenti. Non è un rifiuto: è un avvertimento. Il fenomeno è protettivo."
 fatti:
-  - {testo: "L'attesa fino a dopo cena", fonte: "c3:62-17"}
-  - {testo: "Il contenuto del video", fonte: "c3:66"}
-  - {testo: "La ricostruzione", fonte: "c3:68"}
-  - {testo: "Il messaggio", fonte: "c3:70"}
-  - {testo: "La conclusione di Tom", fonte: "c3:72"}
+  - {testo: "L'attesa fino a dopo cena", fonte: "c3:60"}
+  - {testo: "Il contenuto del video", fonte: "c3:64"}
+  - {testo: "La ricostruzione", fonte: "c3:66"}
+  - {testo: "Il messaggio", fonte: "c3:68"}
+  - {testo: "La conclusione di Tom", fonte: "c3:70"}
 

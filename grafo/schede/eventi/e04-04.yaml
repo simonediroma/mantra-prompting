@@ -9,6 +9,6 @@ coinvolti: [tom, signora-voss, video-della-voss, cellulare-di-tom, quaderno-nero
 sintesi: "La signora rivela di aver filmato il televisore. Tom chiede di condividerlo; lei lo manderà sul numero da cui lui ha chiamato. Tom annota sul quaderno: «video in arrivo su WhatsApp.»"
 fatti:
   - {testo: "Il video", fonte: "c3:42"}
-  - {testo: "La richiesta e WhatsApp", fonte: "c3:46-47"}
+  - {testo: "La richiesta e WhatsApp", fonte: "c3:46-48"}
   - {testo: "L'annotazione", fonte: "c3:50"}
 

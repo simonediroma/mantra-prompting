@@ -6,15 +6,15 @@ Dove lavora Pete: una postazione uguale alle altre in un open space.
 
 ## Caratteristiche
 
-- Scrivania, tastiera, mouse, sedia con le rotelle, pannello divisorio verso il vicino di banco *(cap. 12 r. 41)*
-- Tutti i supervisori lavorano così; gli ispettori hanno uffici con la porta *(cap. 12 r. 41)*
-- Nel corridoio c'è una macchinetta degli snack *(cap. 12 r. 41)*
+- Scrivania, tastiera, mouse, sedia con le rotelle, pannello divisorio verso il vicino di banco *(cap. 12 r. 42)*
+- Tutti i supervisori lavorano così; gli ispettori hanno uffici con la porta *(cap. 12 r. 42)*
+- Nel corridoio c'è una macchinetta degli snack *(cap. 12 r. 42)*
 - Il sabato pomeriggio metà dei neon sono spenti e la macchinetta non viene rifornita *(cap. 13 r. 12)*
 
 ## Relazioni
 
 - → sede di [Meridian](../organizzazioni/meridian.md)
-- ← [Pete](../personaggi/pete.md) lavora in questa scheda *(cap. 12 r. 41)*
+- ← [Pete](../personaggi/pete.md) lavora in questa scheda *(cap. 12 r. 42)*
 
 ## Catena degli eventi
 

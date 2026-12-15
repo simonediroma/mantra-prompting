@@ -7,7 +7,7 @@ caratteristiche:
   - {testo: "Si manifesta quasi solo per iscritto", fonte: "c2:26"}
   - {testo: "Ha «piccoli giochi sadici da supervisore»", fonte: "c2:26"}
   - {testo: "Paragonato a un piccione: non avverte prima e non si volta a controllare il danno", fonte: "c2:26"}
-  - {testo: "Non nominato nel cap. 3, ma è «il supervisore» a cui un ritardo di pochi minuti darebbe «un nuovo pretesto»", fonte: "c3:58"}
+  - {testo: "Non nominato nel cap. 3, ma è «il supervisore» a cui un ritardo di pochi minuti darebbe «un nuovo pretesto»", fonte: "c3:54"}
   - {testo: "Non nominato nel cap. 3: sotto i cinque minuti il ritardo non gli viene comunicato", fonte: "c3:56"}
   - {testo: "Per Tom è il supervisore che sa «trasformare in un provvedimento» una chiamata fuori procedura; una mail in pausa gli basterebbe per aprire una pratica", fonte: "c8:33, c8:37"}
   - {testo: "Prima apparizione in scena, senza parole. Completo nero, camicia bianca, «una schiena larga quanto un armadio a due ante e più o meno della stessa forma»", fonte: "c9:23"}
@@ -26,25 +26,25 @@ caratteristiche:
   - {testo: "Odia il tetto dei sessanta minuti; sogna la sanzione che solo gli ispettori possono dare. Può solo accumulare fino a chiedere un'ispezione", fonte: "c11:58"}
   - {testo: "Del sistema di sorveglianza vede solo screenshot, non i video", fonte: "c11:58"}
   - {testo: "Si sente «come un cane che ha fiutato un osso sotto il prato del vicino»", fonte: "c11:52"}
-  - {testo: "Arriva sempre puntuale; giacca d'ordinanza nera, occhiali da sole che getta sulla scrivania", fonte: "c12:41"}
-  - {testo: "Colazione: onion rings gusto pizza dalla macchinetta del corridoio; dita unte sul mouse", fonte: "c12:41, c12:45"}
-  - {testo: "Lavora in open space come tutti i supervisori; sogna un ufficio con una porta, come gli ispettori, e lo snack portato dal carrello", fonte: "c12:41"}
-  - {testo: "Guarda le date prima delle parole", fonte: "c12:47"}
-  - {testo: "Ciò che non è sotto di lui non gli interessa: Elab, Emma, «cose da nerd», gente che parla «dei sentimenti dei televisori»", fonte: "c12:45"}
-  - {testo: "Chiama la signora Voss «la vecchia»; dà per scontato che sia morta di cause naturali: «i televisori non ammazzavano nessuno»", fonte: "c12:45"}
-  - {testo: "Può vedere il calendario di ogni sottoposto, attivare la trascrizione automatica obbligatoria, aprire il pannello della sorveglianza (anteprima e sette scatti)", fonte: "c12:62-68"}
+  - {testo: "Arriva sempre puntuale; giacca d'ordinanza nera, occhiali da sole che getta sulla scrivania", fonte: "c12:42"}
+  - {testo: "Colazione: onion rings gusto pizza dalla macchinetta del corridoio; dita unte sul mouse", fonte: "c12:42, c12:46"}
+  - {testo: "Lavora in open space come tutti i supervisori; sogna un ufficio con una porta, come gli ispettori, e lo snack portato dal carrello", fonte: "c12:42"}
+  - {testo: "Guarda le date prima delle parole", fonte: "c12:48"}
+  - {testo: "Ciò che non è sotto di lui non gli interessa: Elab, Emma, «cose da nerd», gente che parla «dei sentimenti dei televisori»", fonte: "c12:46"}
+  - {testo: "Chiama la signora Voss «la vecchia»; dà per scontato che sia morta di cause naturali: «i televisori non ammazzavano nessuno»", fonte: "c12:46"}
+  - {testo: "Può vedere il calendario di ogni sottoposto, attivare la trascrizione automatica obbligatoria, aprire il pannello della sorveglianza (anteprima e sette scatti)", fonte: "c12:63-69"}
   - {testo: "«Faceva sempre quello che gli diceva il telefono»: spreca il primo scatto al promemoria, su un uomo che aspetta", fonte: "c13:17"}
   - {testo: "Con gli apparecchi: li muove e si rompono, «l'ordine normale degli eventi»; premere quattro volte come un telecomando che non risponde", fonte: "c13:51"}
   - {testo: "Al liceo diceva davvero «Quel pennarello te lo faccio mangiare»; chi nasconde con il corpo finiva nel suo armadietto", fonte: "c13:89-91"}
   - {testo: "Si sente limitato dalle stesse regole che fa rispettare; vuole essere ispettore, con accesso illimitato alla sorveglianza", fonte: "c13:93"}
   - {testo: "Camicia pulita; secondo sacchetto di onion rings della giornata", fonte: "c13:12, c13:85"}
-  - {testo: "Guarda le date prima delle parole: vede che la morte era nel registro «da giorni, da prima del ricondizionamento» e quindi da prima che Tom rispondesse a Emma. È così che fiuta l'osso", fonte: "c12:47"}
+  - {testo: "Guarda le date prima delle parole: vede che la morte era nel registro «da giorni, da prima del ricondizionamento» e quindi da prima che Tom rispondesse a Emma. È così che fiuta l'osso", fonte: "c12:48"}
 non_detto:
   - {testo: "Nei cap. 1-2 Pete non compare mai in scena e non parla."}
 stato:
   - {cap: 9, testo: "In scena: passa nel corridoio e rallenta davanti alla stanza di Tom", fonte: "c9:23"}
-  - {cap: 11, testo: "Venerdì alle 23:59 riceve la segnalazione della mail fuori orario a Tom. Mette in fila sanzione, mail di dieci giorni prima, porta accostata. Aspetta che Tom la apra; si addormenta col telefono sulla pancia", fonte: "c11:60"}
-  - {cap: 12, testo: "Sabato: legge per la prima volta l'intero thread. La morte taciuta da Tom è il «primo mattone». Attiva la trascrizione per il meeting delle 15 e si crea l'appuntamento «Doppia»", fonte: "c12:47, c12:70"}
+  - {cap: 11, testo: "Venerdì alle 23:59 riceve la segnalazione della mail fuori orario a Tom. Mette in fila sanzione, mail di dieci giorni prima, porta accostata. Aspetta che Tom la apra; si addormenta col telefono sulla pancia", fonte: "c11:40-60"}
+  - {cap: 12, testo: "Sabato: legge per la prima volta l'intero thread. La morte taciuta da Tom è il «primo mattone». Attiva la trascrizione per il meeting delle 15 e si crea l'appuntamento «Doppia»", fonte: "c12:44-48, c12:65-71"}
   - {cap: 13, testo: "Segue il meeting dal pannello: sette scatti, di cui uno sprecato e quattro bianchi. La trascrizione è pulita (zero minuti). Ma nel settimo scatto c'è un pennarello: secondo mattone. «Inizia la caccia»", fonte: "c13:85-95"}
 relazioni:
   - {verso: divisione-assistenza-tecnica, tipo: "supervisore della", fonte: "c2:24"}
@@ -55,8 +55,8 @@ relazioni:
   - {verso: casa-di-pete, tipo: "abita in", fonte: "c11:26"}
   - {verso: ispettori-interni, tipo: "aspira a diventare / invidia", fonte: "c11:58"}
   - {verso: ciao-darwin, tipo: "guarda", fonte: "c11:38"}
-  - {verso: postazione-di-pete, tipo: "lavora in", fonte: "c12:41"}
-  - {verso: telecamera-di-sorveglianza, tipo: "può usare", fonte: "c12:66-68"}
+  - {verso: postazione-di-pete, tipo: "lavora in", fonte: "c12:42"}
+  - {verso: telecamera-di-sorveglianza, tipo: "può usare", fonte: "c12:67-69"}
   - {verso: scatti-di-pete, tipo: "ha fatto", fonte: "c13:17"}
   - {verso: trascrizione-del-meeting, tipo: "riceve", fonte: "c13:85"}
 note:

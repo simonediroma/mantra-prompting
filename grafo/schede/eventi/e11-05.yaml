@@ -8,8 +8,8 @@ dopo: [e11-04, e11-0a]
 coinvolti: [emma, archivio-di-emma, lista-dispositivi-in-assistenza, frigorifero-anomalo, cliente-del-frigorifero, eblog]
 sintesi: "Registra il frigorifero, incrocia il traffico di eBlog, separa i dispositivi con chip da quelli senza: i primi crescono mese dopo mese."
 fatti:
-  - {testo: "La lista e l'archivio", fonte: "c6:52"}
-  - {testo: "Il frigorifero", fonte: "c6:54"}
-  - {testo: "Le pageview", fonte: "c6:56"}
-  - {testo: "La colonna e l'andamento", fonte: "c6:58"}
+  - {testo: "La lista e l'archivio", fonte: "c6:48"}
+  - {testo: "Il frigorifero", fonte: "c6:50"}
+  - {testo: "Le pageview", fonte: "c6:52"}
+  - {testo: "La colonna e l'andamento", fonte: "c6:54"}
 

@@ -12,7 +12,7 @@ I guasti veri che passano sul banco di Tom nel giorno delle scuse: a ognuno fa l
 - Tostapane con la leva bloccata e una fetta carbonizzata: elettromagnete da sostituire; verifica d'integrità del firmware in ventisette secondi *(cap. 8 r. 41-43)*
 - Macchina del caffè con errore E04 (flussometro intasato dal calcare); ferro da stiro che si spegne a metà camicia (sensore d'inclinazione) *(cap. 8 r. 43)*
 - Emma li rilegge sulla lista: l'altoparlante parlava portoghese «in una casa dove nessuno sapeva effettivamente dove si trovasse il Portogallo» *(cap. 10 r. 19)*
-- Sabato: un frullatore a immersione che «frullava solo quando voleva lui» *(cap. 12 r. 51)*
+- Sabato: un frullatore a immersione che «frullava solo quando voleva lui» *(cap. 12 r. 52)*
 
 ## Osservazioni di lettura (non errori)
 

@@ -6,10 +6,10 @@ L'archivio privato in cui Emma registra i dispositivi con IA che i clienti segna
 
 ## Caratteristiche
 
-- Criterio: IA integrata, anomalia segnalata dal cliente, nessuna evidenza di guasto hardware o alterazione software: prodotti «al cento per cento funzionanti» che hanno smesso di fare ciò che gli utenti chiedono *(cap. 6 r. 52)*
-- Primo caso: circa un anno prima; da allora le righe non hanno mai smesso di aumentare *(cap. 6 r. 58)*
-- Emma aggiunge una colonna chip / senza chip e riordina per mese: senza chip i numeri restano stabili, con chip crescono mese dopo mese «con una regolarità che non aveva nulla di casuale» *(cap. 6 r. 58)*
-- Voce del frigorifero: tutte le informazioni più «riconsegnato dopo hard reset» *(cap. 6 r. 54)*
+- Criterio: IA integrata, anomalia segnalata dal cliente, nessuna evidenza di guasto hardware o alterazione software: prodotti «al cento per cento funzionanti» che hanno smesso di fare ciò che gli utenti chiedono *(cap. 6 r. 48)*
+- Primo caso: circa un anno prima; da allora le righe non hanno mai smesso di aumentare *(cap. 6 r. 54)*
+- Emma aggiunge una colonna chip / senza chip e riordina per mese: senza chip i numeri restano stabili, con chip crescono mese dopo mese «con una regolarità che non aveva nulla di casuale» *(cap. 6 r. 54)*
+- Voce del frigorifero: tutte le informazioni più «riconsegnato dopo hard reset» *(cap. 6 r. 50)*
 - Contiene il caso Voss: data, modello, descrizione del comportamento anomalo. Non contiene i nomi dei tecnici *(cap. 7 r. 19)*
 - Per ogni caso, nelle statistiche del canale giusto, c'è la stessa curva nei giorni prima della chiamata: bassa, poi ripida, poi interrotta di colpo *(cap. 7 r. 55)*
 - Contiene da sempre nome del cliente e frase della scheda; ogni caso comincia con una chiamata all'assistenza e finisce con «riconsegnato dopo hard reset» *(cap. 7 r. 55, cap. 7 r. 63)*
@@ -26,9 +26,9 @@ L'archivio privato in cui Emma registra i dispositivi con IA che i clienti segna
 
 ## Relazioni
 
-- → costruito sulla [Lista dei dispositivi in assistenza](../oggetti/lista-dispositivi-in-assistenza.md) *(cap. 6 r. 52)*
-- → registra [Il frigorifero che non sale sopra i cinque gradi](../oggetti/frigorifero-anomalo.md) *(cap. 6 r. 54)*
-- ← [Emma](../personaggi/emma.md) tiene questa scheda *(cap. 6 r. 52)*
+- → costruito sulla [Lista dei dispositivi in assistenza](../oggetti/lista-dispositivi-in-assistenza.md) *(cap. 6 r. 48)*
+- → registra [Il frigorifero che non sale sopra i cinque gradi](../oggetti/frigorifero-anomalo.md) *(cap. 6 r. 50)*
+- ← [Emma](../personaggi/emma.md) tiene questa scheda *(cap. 6 r. 48)*
 
 ## Catena degli eventi
 

@@ -9,7 +9,7 @@ Il programma che genera il falso trend del sifone analizzato da Emma; è anche q
 - In una puntata un «secchione» batte un «palestrato» risolvendo un principio di allagamento del palco in cinquantasei secondi; rimbalza nei forum di mezzo mondo *(cap. 6 r. 12)*
 - Effetto: più di cento account in poche ore chiedono come stringere un sifone che perde senza attrezzi in meno di due minuti *(cap. 6 r. 12)*
 - Pete lo guarda sul divano: «fighi» contro «sfigati» *(cap. 11 r. 38)*
-- Emma elimina dalla lista tutti i topic di idraulica riconducibili all'«ultima puntata» *(cap. 6 r. 36)*
+- Emma elimina dalla lista tutti i topic di idraulica riconducibili all'«ultima puntata» *(cap. 6 r. 34)*
 - Puntata del venerdì delle 23:34: «fighi» contro «sfigati», fighi in vantaggio; un ragazzo con gli occhiali scivola da un rullo in piscina; gli sfigati perdono anche la prova di cultura generale *(cap. 11 r. 38, cap. 11 r. 60)*
 - È una puntata diversa da quella del sifone («secchione» contro «palestrato», c10 r. 11), di circa dieci giorni prima: stessa contrapposizione, altri nomi *(cap. 11 r. 38)*
 

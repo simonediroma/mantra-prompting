@@ -8,7 +8,7 @@ dopo: [e11-01, e10-01]
 coinvolti: [emma, strumento-di-emma, pipeline-di-produzione, canale-etv, eblog, edj, estories, ciao-darwin]
 sintesi: "Scartati i topic di Ciao Darwin, sceglie tre argomenti: rinforzo lombare (eTv), fiori immortali (eBlog), cover electro-pop (eDj). Niente per eStories."
 fatti:
-  - {testo: "La scrematura", fonte: "c6:36"}
-  - {testo: "I tre contenuti", fonte: "c6:38-19"}
+  - {testo: "La scrematura", fonte: "c6:34"}
+  - {testo: "I tre contenuti", fonte: "c6:36-40"}
   - {testo: "Il podcast", fonte: "c6:44"}
 

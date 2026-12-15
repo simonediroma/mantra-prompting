@@ -6,9 +6,9 @@ Il set che Emma prepara per il primo meeting della sua vita fuori da Elab.
 
 ## Caratteristiche
 
-- Configurato in più di un'ora dal pacchetto di avvio delle vecchie cartelle di Elab: ogni passaggio rimanda a un menu che ha cambiato nome *(cap. 12 r. 37)*
-- Avatar fedele al suo aspetto attuale, come vuole il regolamento. Emma non lo guarda a lungo *(cap. 12 r. 37)*
-- Sfondo: il primo della cartella, una parete chiara con il logo di Meridian *(cap. 12 r. 37)*
+- Configurato in più di un'ora dal pacchetto di avvio delle vecchie cartelle di Elab: ogni passaggio rimanda a un menu che ha cambiato nome *(cap. 12 r. 38)*
+- Avatar fedele al suo aspetto attuale, come vuole il regolamento. Emma non lo guarda a lungo *(cap. 12 r. 38)*
+- Sfondo: il primo della cartella, una parete chiara con il logo di Meridian *(cap. 12 r. 38)*
 - Aspetto: una donna più o meno dell'età di Tom, capelli rossi e ricci con qualche filo grigio, occhi verdi, lentiggini che la modalità presenza non ha cancellato *(cap. 13 r. 23)*
 - Raddrizza le spalle, annuisce *(cap. 13 r. 35, cap. 13 r. 59)*
 - Lo sfondo ha il vecchio logo di Meridian, «quello con le righe», mandato in pensione un anno prima: nel codice di condotta vale trenta minuti a chi lo usa. Tocca però al supervisore di lei *(cap. 13 r. 87)*
@@ -20,9 +20,9 @@ Il set che Emma prepara per il primo meeting della sua vita fuori da Elab.
 
 ## Relazioni
 
-- → realizza la [Modalità presenza](../termini/modalita-presenza.md) *(cap. 12 r. 37)*
-- → viene dalle cartelle di [Elab](../organizzazioni/elab.md) *(cap. 12 r. 37)*
-- ← [Emma](../personaggi/emma.md) configura questa scheda *(cap. 12 r. 37)*
+- → realizza la [Modalità presenza](../termini/modalita-presenza.md) *(cap. 12 r. 38)*
+- → viene dalle cartelle di [Elab](../organizzazioni/elab.md) *(cap. 12 r. 38)*
+- ← [Emma](../personaggi/emma.md) configura questa scheda *(cap. 12 r. 38)*
 - ← [I sette scatti di Pete](../oggetti/scatti-di-pete.md) ritraggono questa scheda *(cap. 13 r. 87)*
 
 ## Catena degli eventi

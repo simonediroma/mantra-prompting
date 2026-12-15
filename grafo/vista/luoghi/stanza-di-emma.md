@@ -9,9 +9,9 @@ La stanza in cui Emma lavora da sola.
 - Una porta sotto cui, al mattino, compare la striscia di luce del corridoio *(cap. 6 r. 10)*
 - Ci entra una volta a settimana il carrello delle pulizie *(cap. 6 r. 14)*
 - A fine giornata dal corridoio arrivano le porte che si chiudono una dopo l'altra *(cap. 6 r. 28)*
-- C'è una poltrona davanti a Emma, dove si siede il fondatore *(cap. 6 r. 48)*
-- C'è una stampante («frrr») e un raccoglitore con un suo posto *(cap. 6 r. 50)*
-- Il corridoio è silenzioso già dieci minuti prima delle diciassette *(cap. 6 r. 60)*
+- C'è una poltrona davanti a Emma, dove si siede il fondatore *(cap. 6 r. 44)*
+- C'è una stampante («frrr») e un raccoglitore con un suo posto *(cap. 6 r. 46)*
+- Il corridoio è silenzioso già dieci minuti prima delle diciassette *(cap. 6 r. 56)*
 - Alle dieci passa in corridoio il carrello del caffè («cri-cri»), che davanti alla sua porta non si ferma mai *(cap. 7 r. 65)*
 - Le porte del corridoio si richiudono dopo la pausa pranzo e una dopo l'altra alle cinque *(cap. 10 r. 9, cap. 10 r. 23)*
 - Durante e dopo il meeting nel corridoio non passa nessuno; nessuno le ha detto che il meeting era trascritto *(cap. 13 r. 31, cap. 13 r. 83)*
@@ -27,7 +27,7 @@ La stanza in cui Emma lavora da sola.
 - ← [Elab](../organizzazioni/elab.md) ha sede in questa scheda *(cap. 6 r. 14)*
 - ← [Il carrello del caffè delle dieci](../oggetti/carrello-del-caffe.md) passa davanti a questa scheda *(cap. 7 r. 65)*
 - ← [Carrello delle pulizie](../oggetti/carrello-delle-pulizie.md) entra in questa scheda *(cap. 6 r. 14)*
-- ← [Il raccoglitore del fondatore](../oggetti/raccoglitore-del-fondatore.md) si trova in questa scheda *(cap. 6 r. 50)*
+- ← [Il raccoglitore del fondatore](../oggetti/raccoglitore-del-fondatore.md) si trova in questa scheda *(cap. 6 r. 46)*
 
 ## Catena degli eventi
 

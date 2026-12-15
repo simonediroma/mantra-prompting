@@ -8,7 +8,7 @@ dopo: [e10-0a, e10-01]
 coinvolti: [emma, mail-bluff-di-tom, indirizzo-elab, archivio-artefatti, tom, elab]
 sintesi: "La frase sui log non può essere vera. Emma prova paura per il lavoro che tiene nascosto e deduce che Tom è arrivato a lei dall'archivio degli artefatti."
 fatti:
-  - {testo: "La notifica e la mail", fonte: "c6:18-19"}
+  - {testo: "La notifica e la mail", fonte: "c6:18-20"}
   - {testo: "La bugia", fonte: "c6:22"}
   - {testo: "La paura e la deduzione", fonte: "c6:24"}
 

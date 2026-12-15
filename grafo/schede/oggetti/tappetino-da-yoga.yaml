@@ -3,10 +3,10 @@ nome: Tappetino da yoga della signora Voss
 capitoli: [3, 7]
 sintesi: "Srotolato sul pavimento del salotto, compare di sfuggita nel video girato dalla signora."
 caratteristiche:
-  - {testo: "«Un tappetino da yoga srotolato sul pavimento»", fonte: "c3:66"}
+  - {testo: "«Un tappetino da yoga srotolato sul pavimento»", fonte: "c3:64"}
   - {testo: "Nella foto dell'articolo è arrotolato in un angolo del salotto; è il dettaglio che fa pensare Emma ai video di yoga di eTv", fonte: "c7:13, c7:23"}
-  - {testo: "La signora è morta «sul suo tappetino»", fonte: "c7:63"}
+  - {testo: "La signora è morta «sul suo tappetino»", fonte: "c7:61"}
 relazioni:
-  - {verso: casa-della-voss, tipo: "si trova in", fonte: "c3:66"}
+  - {verso: casa-della-voss, tipo: "si trova in", fonte: "c3:64"}
   - {verso: signora-voss, tipo: "appartiene a"}
 

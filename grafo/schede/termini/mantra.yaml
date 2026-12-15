@@ -3,11 +3,11 @@ nome: Mantra
 capitoli: [4, 6]
 sintesi: "Parola ricorrente: il video della Voss «rivisto in loop come un mantra» (cap. 4) e l'indovinello del fondatore «ripetuto come un mantra» (cap. 6)."
 caratteristiche:
-  - {testo: "«Il video rivisto in loop come un mantra dalla signora Voss»", fonte: "c4:34"}
-  - {testo: "L'indovinello del fondatore: «uno per volta, ripetuto come un mantra, cambiando di volta in volta le parole e mai la domanda»", fonte: "c6:48"}
+  - {testo: "«Il video rivisto in loop come un mantra dalla signora Voss»", fonte: "c4:32"}
+  - {testo: "L'indovinello del fondatore: «uno per volta, ripetuto come un mantra, cambiando di volta in volta le parole e mai la domanda»", fonte: "c6:44"}
 non_detto:
   - {testo: "Nel cap. 4 è solo una similitudine del narratore/di Tom, non un termine tecnico."}
 relazioni:
-  - {verso: video-yoga, tipo: "detto del", fonte: "c4:34"}
+  - {verso: video-yoga, tipo: "detto del", fonte: "c4:32"}
 
-  - {verso: indovinello-del-fondatore, tipo: "detto del", fonte: "c6:48"}
+  - {verso: indovinello-del-fondatore, tipo: "detto del", fonte: "c6:44"}

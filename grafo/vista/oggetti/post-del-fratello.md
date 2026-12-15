@@ -6,9 +6,9 @@ Il post social, sotto il nome della signora Voss, da cui Tom apprende la causa d
 
 ## Caratteristiche
 
-- Su «un social», sotto il nome della signora; sotto, una fila di condoglianze *(cap. 4 r. 32)*
-- Testo: «Il cuore ha ceduto mentre faceva il suo yoga, la mattina, come ogni giorno. Non ha voluto ascoltare nessuno.» *(cap. 4 r. 32)*
-- Foto di qualche anno prima: la signora in piedi nel suo salotto, televisore spento alle spalle, eWatch al polso *(cap. 4 r. 32)*
+- Su «un social», sotto il nome della signora; sotto, una fila di condoglianze *(cap. 4 r. 30)*
+- Testo: «Il cuore ha ceduto mentre faceva il suo yoga, la mattina, come ogni giorno. Non ha voluto ascoltare nessuno.» *(cap. 4 r. 30)*
+- Foto di qualche anno prima: la signora in piedi nel suo salotto, televisore spento alle spalle, eWatch al polso *(cap. 4 r. 30)*
 - Dalla foto Tom deduce l'età della signora: sulla cinquantina *(cap. 4 r. 50)*
 - Tom lo ha trovato «la sera del ricondizionamento» *(cap. 9 r. 27)*
 
@@ -22,10 +22,10 @@ Il post social, sotto il nome della signora Voss, da cui Tom apprende la causa d
 
 ## Relazioni
 
-- → annuncia la morte di [Signora Voss](../personaggi/signora-voss.md) *(cap. 4 r. 32)*
-- → mostra [eWatch](../oggetti/ewatch.md) *(cap. 4 r. 32)*
-- → mostra [Televisore del secondo contatto](../oggetti/tv-secondo-contatto.md) *(cap. 4 r. 32)*
-- ← [Fratello della signora Voss](../personaggi/fratello-della-voss.md) ha scritto questa scheda *(cap. 4 r. 32)*
+- → annuncia la morte di [Signora Voss](../personaggi/signora-voss.md) *(cap. 4 r. 30)*
+- → mostra [eWatch](../oggetti/ewatch.md) *(cap. 4 r. 30)*
+- → mostra [Televisore del secondo contatto](../oggetti/tv-secondo-contatto.md) *(cap. 4 r. 30)*
+- ← [Fratello della signora Voss](../personaggi/fratello-della-voss.md) ha scritto questa scheda *(cap. 4 r. 30)*
 
 ## Catena degli eventi
 

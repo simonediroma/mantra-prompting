@@ -4,9 +4,9 @@ capitoli: [6]
 sintesi: "A ogni visita il fondatore ripete a Emma la stessa domanda con parole sempre diverse. Emma risponde ogni volta in modo diverso, sbagliando apposta."
 caratteristiche:
   - {testo: "«I suoi soliti indovinelli»", fonte: "c6:14"}
-  - {testo: "«Uno per volta, ripetuto come un mantra, cambiando di volta in volta le parole e mai la domanda»", fonte: "c6:48"}
-  - {testo: "Emma sa «dove poteva portare una domanda ripetuta abbastanza a lungo»: per questo non dà mai due volte la stessa risposta", fonte: "c6:48"}
-  - {testo: "Scopo di Emma: che lui se ne vada «convinto che con lei non funzionasse»", fonte: "c6:48"}
+  - {testo: "«Uno per volta, ripetuto come un mantra, cambiando di volta in volta le parole e mai la domanda»", fonte: "c6:44"}
+  - {testo: "Emma sa «dove poteva portare una domanda ripetuta abbastanza a lungo»: per questo non dà mai due volte la stessa risposta", fonte: "c6:44"}
+  - {testo: "Scopo di Emma: che lui se ne vada «convinto che con lei non funzionasse»", fonte: "c6:44"}
 non_detto:
   - {testo: "La domanda non è riportata. Cosa il fondatore speri di ottenere non è detto esplicitamente."}
 note:

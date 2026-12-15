@@ -6,8 +6,8 @@ Dove il fondatore archivia il foglio che stampa alla fine di ogni visita a Emma.
 
 ## Caratteristiche
 
-- A ogni visita: stampa un foglio, lo rilegge sorridendo, lo infila nel raccoglitore e lo rimette al suo posto *(cap. 6 r. 50)*
-- Non dice mai a Emma cosa sia *(cap. 6 r. 50)*
+- A ogni visita: stampa un foglio, lo rilegge sorridendo, lo infila nel raccoglitore e lo rimette al suo posto *(cap. 6 r. 46)*
+- Non dice mai a Emma cosa sia *(cap. 6 r. 46)*
 
 ## Cosa NON dice il testo
 
@@ -15,8 +15,8 @@ Dove il fondatore archivia il foglio che stampa alla fine di ogni visita a Emma.
 
 ## Relazioni
 
-- → si trova in [La stanza di Emma (ex laboratorio Elab)](../luoghi/stanza-di-emma.md) *(cap. 6 r. 50)*
-- ← [Il fondatore](../personaggi/fondatore.md) archivia in questa scheda *(cap. 6 r. 50)*
+- → si trova in [La stanza di Emma (ex laboratorio Elab)](../luoghi/stanza-di-emma.md) *(cap. 6 r. 46)*
+- ← [Il fondatore](../personaggi/fondatore.md) archivia in questa scheda *(cap. 6 r. 46)*
 
 ## Catena degli eventi
 

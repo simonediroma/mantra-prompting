@@ -6,11 +6,11 @@ Un frigorifero Meridian con chip IA che si rifiuta di superare i cinque gradi. T
 
 ## Caratteristiche
 
-- Chip IA: analizza il contenuto, stila liste della spesa, valuta la conservazione, produce gelati, frullati e smoothie con ricette dal web *(cap. 6 r. 54)*
-- Frase della cliente: «Il frigo si rifiuta, appena lo porto sopra i cinque gradi torna indietro a cinque. Addirittura è arrivato a farlo appena mi giro, come se sperasse che non me ne accorgessi. Mi ha pure fregato un paio di volte.» *(cap. 6 r. 54)*
-- Unica anomalia in scheda: mancano i log degli ultimi giorni *(cap. 6 r. 54)*
-- Riconsegnato dopo hard reset *(cap. 6 r. 54)*
-- Nei giorni prima della chiamata all'assistenza, un solo utente ha aperto decine di volte la stessa pagina di eBlog sugli smoothie *(cap. 6 r. 56)*
+- Chip IA: analizza il contenuto, stila liste della spesa, valuta la conservazione, produce gelati, frullati e smoothie con ricette dal web *(cap. 6 r. 50)*
+- Frase della cliente: «Il frigo si rifiuta, appena lo porto sopra i cinque gradi torna indietro a cinque. Addirittura è arrivato a farlo appena mi giro, come se sperasse che non me ne accorgessi. Mi ha pure fregato un paio di volte.» *(cap. 6 r. 50)*
+- Unica anomalia in scheda: mancano i log degli ultimi giorni *(cap. 6 r. 50)*
+- Riconsegnato dopo hard reset *(cap. 6 r. 50)*
+- Nei giorni prima della chiamata all'assistenza, un solo utente ha aperto decine di volte la stessa pagina di eBlog sugli smoothie *(cap. 6 r. 52)*
 - Emma l'aveva preso «per un capriccio, quasi per una cosa buffa da annotare»; ora lo rilegge accanto al caso Voss *(cap. 7 r. 55, cap. 7 r. 63)*
 
 ## Cosa NON dice il testo
@@ -24,10 +24,10 @@ Un frigorifero Meridian con chip IA che si rifiuta di superare i cinque gradi. T
 
 ## Relazioni
 
-- → appartiene a [La cliente del frigorifero](../personaggi/cliente-del-frigorifero.md) *(cap. 6 r. 54)*
-- → preceduto da letture ripetute su [eBlog](../oggetti/eblog.md) *(cap. 6 r. 56)*
+- → appartiene a [La cliente del frigorifero](../personaggi/cliente-del-frigorifero.md) *(cap. 6 r. 50)*
+- → preceduto da letture ripetute su [eBlog](../oggetti/eblog.md) *(cap. 6 r. 52)*
 - → prodotto da [Meridian](../organizzazioni/meridian.md)
-- ← [L'archivio delle anomalie di Emma](../oggetti/archivio-di-emma.md) registra questa scheda *(cap. 6 r. 54)*
+- ← [L'archivio delle anomalie di Emma](../oggetti/archivio-di-emma.md) registra questa scheda *(cap. 6 r. 50)*
 
 ## Catena degli eventi
 
