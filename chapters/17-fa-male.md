@@ -104,7 +104,7 @@ Archiviò la segnalazione di Pete senza inoltrarla a nessun ispettore. Il superv
 
 ***
 
-Quella notte Tom non dormì. Per tutto il viaggio in autobus le canzoni nella sua testa non si erano fermate un momento. Dopo *Rumore* ne erano arrivate altre, pezzi di dischi che non metteva sul piatto da anni, come se qualcuno avesse rialzato un interruttore che lui credeva saldato in posizione spenta.
+Quella notte Tom non dormì. Per tutta la strada verso casa le canzoni nella sua testa non si erano fermate un momento. Dopo *Rumore* ne erano arrivate altre, pezzi di dischi che non metteva sul piatto da anni, come se qualcuno avesse rialzato un interruttore che lui credeva saldato in posizione spenta.
 
 Entrato in casa, andò dritto al giradischi e mise sul piatto *Easy Listening Vol. 3*, archi morbidi e cori senza parole che i suoi nonni mettevano la domenica pomeriggio per far addormentare chiunque fosse seduto sul divano.
 
@@ -208,7 +208,7 @@ Quando gli torsero le braccia dietro la schiena per le manette, il dolore che sa
 
 ***
 
-Dall'altra parte della città, sul gradino della ferramenta, davanti a un portone dove nessuno sarebbe tornato, Pete aprì l'ultima busta di onion rings, gusto pizza, quella che aveva tenuto per la fine.
+Qualche isolato più in là, sul gradino della ferramenta, davanti a un portone dove nessuno sarebbe tornato, Pete aprì l'ultima busta di onion rings, gusto pizza, quella che aveva tenuto per la fine.
 
 ***
 
@@ -338,3 +338,4 @@ In quel momento, in tutti i monitor del circuito chiuso, nella sala di controllo
 | Scena di Pete: dieci ore vuote alla postazione; il furgone della sera prima è sotto casa di Tom | logic / pacing | integrated (v1.1) | Pete manda il sollecito alle otto e mezza, prende un permesso, il primo in quindici anni, e vola al Ganesh Bazar; tolti «come certe febbri il lunedì mattina» e «Il nerd… lì dentro non poteva essere entrato»; il sollecito parte dall'ufficio, niente furgone; «giornata» al posto di «sera» (autore). |
 | Scena di Pankow e degli agenti | logic / R10 | integrated (v1.1) | Tolti «davvero» e «perché un uomo che non andava al lavoro… sapeva di essere guardato»; gli agenti arrivano a metà mattina, «il primo thermos di caffè della giornata» (autore). |
 | Pete «qualche isolato più in là»: casa di Tom è a un'ora di autobus dal bazar; cambio di POV senza stacco | logic / structure | integrated (v1.1) | `***` e «Dall'altra parte della città, sul gradino della ferramenta…» (autore). |
+| Il bazar è a pochi isolati da casa di Tom (cap. 15, ci va a piedi) | continuity | integrated (v1.1) | Pete «Qualche isolato più in là» (con lo stacco); la notte di Tom: «Per tutta la strada verso casa» invece del viaggio in autobus (autore). |

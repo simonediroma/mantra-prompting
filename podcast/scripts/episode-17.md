@@ -105,7 +105,7 @@ Archiviò la segnalazione di Pete senza inoltrarla a nessun ispettore. Il superv
 
 [pause 2]
 
-Quella notte Tom non dormì. Per tutto il viaggio in autobus le canzoni nella sua testa non si erano fermate un momento. Dopo *Rumore* ne erano arrivate altre, pezzi di dischi che non metteva sul piatto da anni, come se qualcuno avesse rialzato un interruttore che lui credeva saldato in posizione spenta.
+Quella notte Tom non dormì. Per tutta la strada verso casa le canzoni nella sua testa non si erano fermate un momento. Dopo *Rumore* ne erano arrivate altre, pezzi di dischi che non metteva sul piatto da anni, come se qualcuno avesse rialzato un interruttore che lui credeva saldato in posizione spenta.
 
 Entrato in casa, andò dritto al giradischi e mise sul piatto *Easy Listening Vol. tre*, archi morbidi e cori senza parole che i suoi nonni mettevano la domenica pomeriggio per far addormentare chiunque fosse seduto sul divano.
 
@@ -210,7 +210,7 @@ Quando gli torsero le braccia dietro la schiena per le manette, il dolore che sa
 
 [pause 2]
 
-Dall'altra parte della città, sul gradino della ferramenta, davanti a un portone dove nessuno sarebbe tornato, Pete aprì l'ultima busta di onion rings, gusto pizza, quella che aveva tenuto per la fine.
+Qualche isolato più in là, sul gradino della ferramenta, davanti a un portone dove nessuno sarebbe tornato, Pete aprì l'ultima busta di onion rings, gusto pizza, quella che aveva tenuto per la fine.
 
 [pause 2]
 

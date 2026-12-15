@@ -129,6 +129,6 @@ Tom prese un paio di mutande bianche e un paio di jeans neri, gli unici della su
 
 Uscì in una strada e si ritrovò a due isolati dal bazar. L'aria era fresca. Fu ripensando al rumore degli aghi nel sotterraneo che gli partì nella testa una canzone, senza preavviso, *Rumore* di Raffaella Carrà, un altro disco ereditato dai nonni. Non gli succedeva da anni, più o meno da quando aveva smesso di ascoltare musica e il giradischi aveva cominciato a prendere polvere.
 
-Sorrise, contento di quello che sentiva, poi si avviò verso la fermata dell'autobus.
+Sorrise, contento di quello che sentiva, poi si avviò verso casa, a piedi.
 
 [pause 1.5]

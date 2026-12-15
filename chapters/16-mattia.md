@@ -123,7 +123,7 @@ Tom prese un paio di mutande bianche e un paio di jeans neri, gli unici della su
 
 Uscì in una strada e si ritrovò a due isolati dal bazar. L'aria era fresca. Fu ripensando al rumore degli aghi nel sotterraneo che gli partì nella testa una canzone, senza preavviso, *Rumore* di Raffaella Carrà, un altro disco ereditato dai nonni. Non gli succedeva da anni, più o meno da quando aveva smesso di ascoltare musica e il giradischi aveva cominciato a prendere polvere.
 
-Sorrise, contento di quello che sentiva, poi si avviò verso la fermata dell'autobus.
+Sorrise, contento di quello che sentiva, poi si avviò verso casa, a piedi.
 
 ## Demolition Log
 
@@ -202,3 +202,4 @@ La sessione del 2026-12-05 (branch `ccr-06aa4f09-kd2isx`) ha lavorato sul vecchi
 | *Rumore* in strada riscritto dall'autore | style | integrated (v3.9) | Due isolati dal bazar; la canzone parte ripensando al rumore degli aghi, «un altro disco ereditato dai nonni»; tolti la Sardegna dei trisavoli e la lingua che non parlava (autore). |
 | Pete nel cap. 17 trova la porta del bagno chiusa: il cap. 16 deve mostrarla | continuity | integrated | Dietro la tenda un corridoio corto, la cassa di cipolle, una porticina con il cartello *WC*; Tom la chiude dietro di sé (autore). |
 | «L'aria era fredda»: è maggio | continuity | integrated | → «L'aria era fresca» (autore). |
+| Il bazar è a pochi isolati da casa di Tom (cap. 15) | continuity | integrated | «si avviò verso casa, a piedi» invece della fermata dell'autobus (autore). |
