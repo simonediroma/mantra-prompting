@@ -75,7 +75,7 @@ Tom pensò che di tutte le intelligenze artificiali che potevano nascere al mond
 
 «Non ce l'ho.»
 
-Tom ci mise un secondo, poi la vide dappertutto, quella E, come si vede una saldatura fredda una volta che qualcuno te l'ha indicata. eTv, eBlog, eDj, Elab. L'aveva presa per il prefisso che le aziende mettono davanti a tutto per sembrare giovani.
+Tom ci mise un secondo, poi la vide dappertutto, quella E, come si vede una saldatura fredda una volta che qualcuno te l'ha indicata. eTv, eBlog, eDj, Elab.
 
 «La ragazza del video sono io» disse Emma.
 
