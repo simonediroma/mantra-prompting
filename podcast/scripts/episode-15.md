@@ -39,7 +39,7 @@ Tom entrò alle dodici e quarantadue.
 
 In dodici anni non aveva mai messo piede in mensa, perché da quando aveva compiuto quarantun anni a pranzo non mangiava. Rimase sulla porta qualche secondo, dentro un rumore di piatti e di persone che parlavano tutte insieme, poi vide la macchina del caffè e ci andò dritto.
 
-Il caffè costava zero crediti, che in Meridian era il prezzo delle cose a cui non si teneva. Tom lo prese lungo, per farlo durare, poi si girò verso la sala a cercare una testa rossa. In fondo, di fronte alla macchina, con le spalle al muro, c'era un uomo enorme in completo nero e camicia bianca, con gli occhiali da sole nel taschino e un piatto di cotoletta tagliata a quadratini. Tom l'aveva visto di persona quattro volte, ma Pete non era il tipo di uomo che si confonde con un altro.
+Tom prese il caffè lungo, per farlo durare, poi si girò verso la sala a cercare una testa rossa. In fondo, di fronte alla macchina, con le spalle al muro, c'era un uomo enorme in completo nero e camicia bianca, con gli occhiali da sole nel taschino e un piatto di cotoletta tagliata a quadratini. Tom l'aveva visto di persona quattro volte, ma Pete non era il tipo di uomo che si confonde con un altro.
 
 Tom capì subito. Il caffè in mensa l'aveva detto lui, con la voce del verbale, senza pensare che Pete avrebbe letto la trascrizione. Si diede dello stupido in silenzio, per la seconda volta in tre giorni. Poi si sedette lo stesso, a un tavolo vicino alla vetrata, da dove poteva vedere sia la porta sia la macchina del caffè. Si guardò il polso. Erano le dodici e quarantaquattro.
 
