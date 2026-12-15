@@ -6,14 +6,14 @@ Il registro in cui Tom, per abitudine, cerca l'unità del giorno prima e ne scop
 
 ## Caratteristiche
 
-- Per il caso zero riporta: riassegnato, Turno B, Tecnico [omesso], reset diagnostico completo richiesto da coordinamento assistenza, in corso *(cap. 2 r. 34-37)*
+- Per il caso zero riporta: riassegnato, Turno B, Tecnico [omesso], reset diagnostico completo richiesto da coordinamento assistenza, in corso *(cap. 2 r. 34-38)*
 - Diciture possibili citate: «in coda», «in attesa di ulteriore diagnosi», «in lavorazione/in corso» *(cap. 2 r. 40)*
-- I tecnici hanno accesso in lettura all'intero registro, non solo al proprio reparto: una delle poche cose che in Meridian funzionano «in orizzontale» *(cap. 4 r. 20)*
-- Si cerca per numero di pratica associato al numero di serie *(cap. 4 r. 20)*
-- Voce 1 sul televisore Voss: «cliente ricontattata, rifiuta il ritiro ("non lo voglio più in casa"): richiesto il rimborso previsto (33% del valore di acquisto).» *(cap. 4 r. 20)*
-- Voce 2, pochi giorni dopo: «causale: decesso cliente, verificata su documentazione fornita. Pagamento reindirizzato a erede designato.» *(cap. 4 r. 22)*
+- I tecnici hanno accesso in lettura all'intero registro, non solo al proprio reparto: una delle poche cose che in Meridian funzionano «in orizzontale» *(cap. 4 r. 18)*
+- Si cerca per numero di pratica associato al numero di serie *(cap. 4 r. 18)*
+- Voce 1 sul televisore Voss: «cliente ricontattata, rifiuta il ritiro ("non lo voglio più in casa"): richiesto il rimborso previsto (33% del valore di acquisto).» *(cap. 4 r. 18)*
+- Voce 2, pochi giorni dopo: «causale: decesso cliente, verificata su documentazione fornita. Pagamento reindirizzato a erede designato.» *(cap. 4 r. 20)*
 - Lo consulta anche Emma: vi legge rifiuto del ritiro, rimborso, decesso, erede *(cap. 7 r. 73)*
-- «Un registro che chiunque poteva aprire» *(cap. 8 r. 31)*
+- Emma ammette di aver letto la morte della cliente nel registro «come avrebbe potuto chiunque» *(cap. 10 r. 23)*
 - La morte della cliente sta qui e non sulla lista dell'assistenza; chiunque potrebbe leggerla *(cap. 10 r. 13, cap. 10 r. 23)*
 
 ## Relazioni

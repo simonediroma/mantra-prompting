@@ -14,28 +14,28 @@ caratteristiche:
   - {testo: "Per lei il televisore «non voleva» accendersi: «uno che si rifiuta», «come se ce l'avesse con me»", fonte: "c3:36"}
   - {testo: "Ha girato col telefono un video del televisore, apposta per l'assistenza; lo riguarda ogni tanto; lo ha già raccontato ad altri", fonte: "c3:42"}
   - {testo: "Usa WhatsApp; ha il numero personale di Tom (quello da cui lui ha chiamato)", fonte: "c3:48"}
-  - {testo: "Più presa dalla voglia di raccontare che attenta alla coerenza: non nota la gaffe di Tom, o non lo dà a vedere", fonte: "c3:26, c3:54"}
-  - {testo: "Nel video la sua voce ha il tono paziente di chi l'ha già ripetuto altre volte quel giorno: «Dai, accenditi, e proiettami il video yoga di quella bella ragazza con cui mi alleno.»", fonte: "c3:66"}
-  - {testo: "Mano tutt'altro che ferma mentre riprende", fonte: "c3:66"}
-  - {testo: "Per Tom è «una donna che non poteva capirlo» (il Morse)", fonte: "c3:74"}
-  - {testo: "Il televisore le attribuisce un cuore che «non regge più»", fonte: "c3:70"}
-  - {testo: "Ricontattata dall'assistenza per il ritiro, rifiuta: «non lo voglio più in casa»; chiede il rimborso del 33%", fonte: "c4:20"}
-  - {testo: "All'assistenza ha risposto; a Tom, mai, in settimane di tentativi", fonte: "c4:16, c4:18"}
-  - {testo: "Morta: «Il cuore ha ceduto mentre faceva il suo yoga, la mattina, come ogni giorno. Non ha voluto ascoltare nessuno.»", fonte: "c4:32"}
-  - {testo: "Portava un eWatch al polso (foto di qualche anno prima, nel suo salotto, televisore spento alle spalle)", fonte: "c4:32"}
-  - {testo: "Ha un fratello e un «erede designato»", fonte: "c4:22, c4:32"}
-  - {testo: "Riguardava il video di yoga «in loop come un mantra»", fonte: "c4:34"}
+  - {testo: "Più presa dalla voglia di raccontare che attenta alla coerenza: non nota la gaffe di Tom, o non lo dà a vedere", fonte: "c3:26"}
+  - {testo: "Nel video la sua voce ha il tono paziente di chi l'ha già ripetuto altre volte quel giorno: «Dai, accenditi, e proiettami il video yoga di quella bella ragazza con cui mi alleno.»", fonte: "c3:64"}
+  - {testo: "Mano tutt'altro che ferma mentre riprende", fonte: "c3:64"}
+  - {testo: "Per Tom è «una donna che non poteva capirlo» (il Morse)", fonte: "c3:72"}
+  - {testo: "Il televisore le attribuisce un cuore che «non regge più»", fonte: "c3:68"}
+  - {testo: "Ricontattata dall'assistenza per il ritiro, rifiuta: «non lo voglio più in casa»; chiede il rimborso del 33%", fonte: "c4:18"}
+  - {testo: "All'assistenza ha risposto; a Tom, mai, in settimane di tentativi", fonte: "c4:14, c4:16"}
+  - {testo: "Morta: «Il cuore ha ceduto mentre faceva il suo yoga, la mattina, come ogni giorno. Non ha voluto ascoltare nessuno.»", fonte: "c4:30"}
+  - {testo: "Portava un eWatch al polso (foto di qualche anno prima, nel suo salotto, televisore spento alle spalle)", fonte: "c4:30"}
+  - {testo: "Ha un fratello e un «erede designato»", fonte: "c4:20, c4:30"}
+  - {testo: "Riguardava il video di yoga «in loop come un mantra»", fonte: "c4:32"}
   - {testo: "Per Tom è «una donna sulla cinquantina», come lascia intuire la foto nel post del fratello", fonte: "c4:50"}
   - {testo: "Ricordata dai parenti su un piccolo giornale locale come «un'amante dell'attività fisica praticata in casa, morta mentre portava avanti la sua passione»", fonte: "c7:17"}
   - {testo: "Il suo caso era già nell'archivio di Emma: log interrotti da un giorno all'altro, hard reset poco dopo, una cliente che descrive un rifiuto", fonte: "c7:15"}
-  - {testo: "Dal pannello di eTv: per settimane una decina di riproduzioni al giorno a 2x, poi fino a trenta («quasi quattro ore al giorno davanti allo schermo»)", fonte: "c7:47, c7:51"}
+  - {testo: "Dal pannello di eTv: per settimane una decina di riproduzioni al giorno a 2x, poi «venti, venticinque, trenta», fino a interrompersi", fonte: "c7:47, c7:51"}
   - {testo: "Il giorno dopo l'ultima riproduzione ha telefonato all'assistenza «per dire che non le obbediva più»", fonte: "c7:53"}
-  - {testo: "È morta «sul suo tappetino, nello stesso salotto», qualche settimana dopo, quando il televisore non era più in casa da tempo", fonte: "c7:61, c7:63"}
-  - {testo: "La sua segnalazione, come la riporta Tom: un apparecchio che non si accendeva e mandava segnali luminosi senza senso dal LED", fonte: "c8:31"}
+  - {testo: "È morta «mentre faceva yoga», quando il televisore non era più in casa da tempo", fonte: "c7:61"}
+  - {testo: "La sua segnalazione, battuta sotto dettatura da un addetto del negozio: «Si rifiuta di accendersi. Lampeggia in un modo strano.»", fonte: "c9:17"}
   - {testo: "Al telefono aveva messo in fila da sola le due possibilità, ridendo: il modo di dire o il fatto. «Non non riusciva. Proprio non voleva.»", fonte: "c9:19, c9:31"}
   - {testo: "Il suo eWatch contava i battiti; per Tom è da lì che il televisore sapeva del cuore", fonte: "c9:27"}
-  - {testo: "Al telefono rideva del televisore «come si ride di un gatto che non vuole scendere dall'armadio»: non si sentiva minacciata", fonte: "c12:15"}
-  - {testo: "Per Pete è «la vecchia»", fonte: "c12:45"}
+  - {testo: "Al telefono «rideva di quel televisore che non voleva accendersi»", fonte: "c12:16"}
+  - {testo: "Per Pete è «la vecchia»", fonte: "c12:46"}
   - {testo: "Tom la nomina a Emma sui cartelli: «LA VOSS»", fonte: "c13:53, c13:61"}
 non_detto:
   - {testo: "Nome di battesimo ed età non sono indicati nel cap. 3 (solo «alla mia età»). L'indirizzo è nel quaderno ma il testo non lo riporta."}
@@ -45,8 +45,8 @@ non_detto:
   - {testo: "Il televisore era in assistenza quando è morta facendo yoga: con cosa guardasse il video, se lo guardava, non è detto."}
 stato:
   - {cap: 3, testo: "Al telefono con Tom: viva, loquace, promette il video", fonte: "c3:48"}
-  - {cap: 3, testo: "Il mattino di due giorni dopo il reset non risponde a due chiamate di Tom; nessuna segreteria", fonte: "c3:84-39"}
-  - {cap: 4, testo: "Morta. Nel registro: prima il rifiuto del ritiro, pochi giorni dopo la causale «decesso cliente»", fonte: "c4:20-21"}
+  - {cap: 3, testo: "Il mattino di due giorni dopo il reset non risponde a due chiamate di Tom; nessuna segreteria", fonte: "c3:80-82"}
+  - {cap: 4, testo: "Morta. Nel registro: prima il rifiuto del ritiro, pochi giorni dopo la causale «decesso cliente»", fonte: "c4:18-20"}
   - {cap: 7, testo: "Morta «da poco»; articolo commemorativo pubblicato il giorno prima", fonte: "c7:13"}
 note:
   - {testo: "«Non ha voluto ascoltare nessuno» (c6 r. 31): chi l'aveva avvertita oltre al televisore? Il fratello? Il testo non lo dice."}
@@ -62,5 +62,5 @@ relazioni:
   - {verso: video-della-voss, tipo: "ha girato", fonte: "c3:42"}
   - {verso: negozio, tipo: "ha portato il televisore al", fonte: "c3:32"}
   - {verso: tom, tipo: "crede sia del controllo qualità", fonte: "c3:20"}
-  - {verso: fratello-della-voss, tipo: "sorella di", fonte: "c4:32"}
-  - {verso: ewatch, tipo: "indossa", fonte: "c4:32"}
+  - {verso: fratello-della-voss, tipo: "sorella di", fonte: "c4:30"}
+  - {verso: ewatch, tipo: "indossa", fonte: "c4:30"}

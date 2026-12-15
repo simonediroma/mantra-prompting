@@ -8,8 +8,8 @@ Da dove la signora risponde al telefono e dove stava il televisore.
 
 - Una stanza con una radio accesa *(cap. 3 r. 18)*
 - Qui faceva yoga davanti al televisore *(cap. 3 r. 32)*
-- Salotto «qualunque»: divano chiaro con una coperta piegata sul bracciolo, tappetino da yoga srotolato sul pavimento, finestra con la luce del mattino; il televisore *(cap. 3 r. 66)*
-- Nella foto del post: la signora in piedi nel salotto, televisore spento alle spalle *(cap. 4 r. 32)*
+- Salotto «qualunque»: divano chiaro, tappetino da yoga srotolato sul pavimento; il televisore *(cap. 3 r. 64)*
+- Nella foto del post: la signora in piedi nel salotto, televisore spento alle spalle *(cap. 4 r. 30)*
 
 ## Cosa NON dice il testo
 
@@ -18,8 +18,8 @@ Da dove la signora risponde al telefono e dove stava il televisore.
 ## Relazioni
 
 - → abitazione di [Signora Voss](../personaggi/signora-voss.md)
-- ← [Tappetino da yoga della signora Voss](../oggetti/tappetino-da-yoga.md) si trova in questa scheda *(cap. 3 r. 66)*
-- ← [Il video girato dalla signora Voss](../oggetti/video-della-voss.md) girato in questa scheda *(cap. 3 r. 66)*
+- ← [Tappetino da yoga della signora Voss](../oggetti/tappetino-da-yoga.md) si trova in questa scheda *(cap. 3 r. 64)*
+- ← [Il video girato dalla signora Voss](../oggetti/video-della-voss.md) girato in questa scheda *(cap. 3 r. 64)*
 
 ## Catena degli eventi
 

@@ -9,8 +9,8 @@ L'archivio privato di Tom: un quaderno tenuto solo a casa, dove ogni sera regist
 ## Caratteristiche
 
 - Deciso a fine cap. 2: archivio privato, non protocollato, difeso di giorno dalla memoria e trascritto la sera a casa *(cap. 2 r. 46)*
-- Quaderno nero, copertina di cartone gonfia agli angoli, logo del fornitore mezzo scolorito sul dorso *(cap. 2 r. 54)*
-- Non entra mai in laboratorio, nemmeno per un giorno: basterebbe una tasca sbagliata o un controllo al varco *(cap. 2 r. 54)*
+- Quaderno nero, regalato da un fornitore di componenti che non è sopravvissuto alla bolla dell'IA *(cap. 2 r. 54)*
+- Non entra mai in laboratorio *(cap. 2 r. 54)*
 - Sta accanto alla pila di manuali di elettronica *(cap. 2 r. 54, cap. 2 r. 80)*
 - Criterio: tutti i guasti dei TV di modello simile al caso zero, banali o no, per dedurre l'estensione dell'anomalia *(cap. 2 r. 54)*
 - Campi di ogni voce: modello, orario dell'ultimo log disponibile, contenuto esatto del messaggio, pattern LED presente/assente, dati essenziali del proprietario *(cap. 2 r. 54, cap. 2 r. 78)*
@@ -19,14 +19,13 @@ L'archivio privato di Tom: un quaderno tenuto solo a casa, dove ogni sera regist
 - Voce 5: il secondo televisore, con la riga «ce n'è più di uno.» *(cap. 2 r. 78)*
 - La quinta voce contiene numero di telefono, nome e indirizzo della signora Voss *(cap. 3 r. 10)*
 - Sotto la quinta voce Tom annota: «video in arrivo su WhatsApp.» *(cap. 3 r. 50)*
-- Sotto la voce Voss, la sera del video: «consapevole. Benevolo, non ostile.» Le prime parole scritte «con vera certezza» *(cap. 3 r. 80)*
-- Tom annota (e ricorda a memoria) anche i numeri di serie *(cap. 4 r. 10)*
-- Ha una «colonna dei dati del proprietario»: per la Voss aggiunge l'eWatch al polso nella foto, «un apparecchio Meridian nella stessa casa» *(cap. 4 r. 38)*
-- Sotto la voce Voss: «causa confermata. Vedi video: perché quello, non un altro.» *(cap. 4 r. 38)*
+- Sotto la voce Voss, la sera del video: «consapevole. Benevolo, non ostile.» Le prime parole scritte «con vera certezza» *(cap. 3 r. 76)*
+- Tom ricorda a memoria il numero di serie del televisore della signora Voss *(cap. 4 r. 10)*
+- Ha una «colonna dei dati del proprietario»: per la Voss aggiunge l'eWatch al polso nella foto, «un apparecchio Meridian nella stessa casa» *(cap. 4 r. 36)*
+- Sotto la voce Voss: «causa confermata. Vedi video: perché quello, non un altro.» *(cap. 4 r. 36)*
 - Ha colonne; «non rispondeva»: è l'unico a cui Tom ha mostrato ciò che ha visto *(cap. 8 r. 27, cap. 8 r. 43)*
 - La sera del cap. 8 Tom lo apre e lo richiude senza scrivere: solo guasti veri *(cap. 8 r. 45)*
-- La riga sull'eWatch della signora, scritta la sera del ricondizionamento, era «un dato come il numero di serie, niente di più»: è da lì che nasce l'ipotesi *(cap. 9 r. 27)*
-- È la certezza di Tom: «l'unica cosa che, nelle sere in cui il primo contatto gli sembrava troppo strano per essere vero, gli diceva che non se l'era inventato». Perderlo a un controllo al varco vorrebbe dire perdere quella certezza *(cap. 2 r. 54)*
+- La riga sull'eWatch della signora, scritta la sera del ricondizionamento nella colonna dei dati del proprietario: è da lì che nasce l'ipotesi *(cap. 9 r. 27)*
 
 ## Osservazioni di lettura (non errori)
 

@@ -6,12 +6,12 @@ caratteristiche:
   - {testo: "Una porta sotto cui, al mattino, compare la striscia di luce del corridoio", fonte: "c6:10"}
   - {testo: "Ci entra una volta a settimana il carrello delle pulizie", fonte: "c6:14"}
   - {testo: "A fine giornata dal corridoio arrivano le porte che si chiudono una dopo l'altra", fonte: "c6:28"}
-  - {testo: "C'è una poltrona davanti a Emma, dove si siede il fondatore", fonte: "c6:48"}
-  - {testo: "C'è una stampante («frrr») e un raccoglitore con un suo posto", fonte: "c6:50"}
-  - {testo: "Il corridoio è silenzioso già dieci minuti prima delle diciassette", fonte: "c6:60"}
+  - {testo: "C'è una poltrona davanti a Emma, dove si siede il fondatore", fonte: "c6:44"}
+  - {testo: "C'è una stampante («frrr») e un raccoglitore con un suo posto", fonte: "c6:46"}
+  - {testo: "Il corridoio è silenzioso già dieci minuti prima delle diciassette", fonte: "c6:56"}
   - {testo: "Alle dieci passa in corridoio il carrello del caffè («cri-cri»), che davanti alla sua porta non si ferma mai", fonte: "c7:65"}
   - {testo: "Le porte del corridoio si richiudono dopo la pausa pranzo e una dopo l'altra alle cinque", fonte: "c10:9, c10:23"}
-  - {testo: "Durante e dopo il meeting nel corridoio non passa nessuno; nessuno le ha detto che il meeting era trascritto", fonte: "c13:31, c13:83"}
+  - {testo: "Nessuno le ha detto che il meeting era trascritto: lo capisce durante la call", fonte: "c13:31"}
 non_detto:
   - {testo: "Arredi, finestre, posizione nell'edificio: non descritti."}
 relazioni:

@@ -19,7 +19,7 @@ La mail con cui Tom risponde alle scuse di Emma: i fatti del registro e niente a
 - Emma la verifica riga per riga sulla lista dell'assistenza: tutto vero, Tom ha ricopiato le sue note *(cap. 10 r. 13)*
 - NON dice che la cliente è morta: «le aveva detto tutto dell'apparecchio e niente della persona» *(cap. 10 r. 13)*
 - È la «mail di sette righe» che Emma «beve e ribeve» per una settimana *(cap. 10 r. 41)*
-- Pete nota che non contiene la morte, che Tom conosceva: «la prima cosa che Tom nascondeva da quando Pete lo conosceva» *(cap. 12 r. 47)*
+- Pete nota che non contiene la morte, che Tom conosceva: «la prima cosa che Tom nascondeva da quando Pete lo conosceva» *(cap. 12 r. 48)*
 
 ## Relazioni
 

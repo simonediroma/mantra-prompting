@@ -6,15 +6,15 @@ Il blog su cui Emma pubblica articoli generati.
 
 ## Caratteristiche
 
-- Articolo di oltre mille parole su come rendere «immortali» i fiori dell'anniversario (lacca, plastificazione, essiccazione), nato da una domanda su un forum femminile *(cap. 6 r. 40)*
-- Emma ne vede il traffico: pageview per utente e per pagina *(cap. 6 r. 56)*
-- Un articolo sulle ricette di smoothie «per la riattivazione sessuale del partner» ha avuto decine di pageview da un solo utente, tutte sulla stessa pagina, nei giorni prima della chiamata all'assistenza per il frigorifero *(cap. 6 r. 56)*
+- Articolo di oltre mille parole su come rendere «immortali» i fiori dell'anniversario (lacca, plastificazione, essiccazione), nato da una domanda su un forum femminile *(cap. 6 r. 38)*
+- Emma ne vede il traffico: pageview per utente e per pagina *(cap. 6 r. 52)*
+- Un articolo sulle ricette di smoothie «per la riattivazione sessuale del partner» ha avuto decine di pageview da un solo utente, tutte sulla stessa pagina, nei giorni prima della chiamata all'assistenza per il frigorifero *(cap. 6 r. 52)*
 
 ## Relazioni
 
-- → alimentato dalla [La pipeline di produzione dei contenuti](../oggetti/pipeline-di-produzione.md) *(cap. 6 r. 40)*
-- ← [Emma](../personaggi/emma.md) produce i contenuti di questa scheda *(cap. 6 r. 40)*
-- ← [Il frigorifero che non sale sopra i cinque gradi](../oggetti/frigorifero-anomalo.md) preceduto da letture ripetute su questa scheda *(cap. 6 r. 56)*
+- → alimentato dalla [La pipeline di produzione dei contenuti](../oggetti/pipeline-di-produzione.md) *(cap. 6 r. 38)*
+- ← [Emma](../personaggi/emma.md) produce i contenuti di questa scheda *(cap. 6 r. 38)*
+- ← [Il frigorifero che non sale sopra i cinque gradi](../oggetti/frigorifero-anomalo.md) preceduto da letture ripetute su questa scheda *(cap. 6 r. 52)*
 
 ## Catena degli eventi
 

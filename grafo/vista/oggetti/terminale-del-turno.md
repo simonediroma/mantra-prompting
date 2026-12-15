@@ -10,7 +10,7 @@ Il terminale di Tom. Si accende con un accordo di tre note (dlin); mostra comuni
 - Icona rossa lampeggiante in alto a destra per le comunicazioni di «rilevanza personale»: in dodici anni mai una buona notizia *(cap. 2 r. 10)*
 - In laboratorio Tom ha un computer aziendale con posta e mouse; le mail che ne partono portano l'ora *(cap. 8 r. 15, cap. 8 r. 37)*
 - Suona le tre note alle otto in punto *(cap. 9 r. 11)*
-- Si accende alle otto con l'accordo di tre note; la casella mostra in grassetto la mail della notte con l'ora *(cap. 12 r. 11)*
+- Si accende alle otto con l'accordo di tre note; la casella mostra in grassetto la mail della notte con l'ora *(cap. 12 r. 12)*
 
 ## Relazioni
 

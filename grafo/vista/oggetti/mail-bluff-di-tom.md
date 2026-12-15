@@ -10,12 +10,12 @@ La mail con cui Tom scrive a elab@meridian.com dicendo di aver trovato l'indiriz
 - Arrivata «la sera prima»; mittente Meridian riconoscibile *(cap. 6 r. 18)*
 - La bugia: nessun dispositivo lascia indirizzi di posta nei log *(cap. 6 r. 22)*
 - Deduzione di Emma: Tom è passato dall'archivio degli artefatti; resta da capire cosa abbia cercato e perché abbia mentito *(cap. 6 r. 24)*
-- «Quattro righe e una firma»; «Divisione Assistenza Tecnica» scritta per intero, saluti di rito, frase costruita come una segnalazione di guasto *(cap. 7 r. 23, cap. 7 r. 29)*
+- «Quattro righe e una firma» *(cap. 7 r. 23)*
 - Riletta da Emma: troppo goffa per essere sincera, forse un'esca per vedere chi risponde e come *(cap. 7 r. 25)*
 - Datata «tre giorni prima» del cap. 7 e «qualche settimana dopo» l'intervento sul televisore Voss *(cap. 7 r. 17, cap. 7 r. 23)*
 - Terza lettura di Emma: «la scusa più debole che un tecnico potesse inventare per non dire che aveva davanti una cliente morta» *(cap. 7 r. 73)*
 - Nel riepilogo di Pete, una decina di giorni prima: «una riga senza infrazione, una mail in orario verso un indirizzo a cui Tom non aveva mai scritto». Pete non apre il thread *(cap. 11 r. 52)*
-- Come la legge Pete: «un tecnico che diceva di aver trovato un indirizzo nei registri di un apparecchio» *(cap. 12 r. 45)*
+- Come la legge Pete: «un tecnico che diceva di aver trovato un indirizzo nei registri di un apparecchio» *(cap. 12 r. 46)*
 
 ## Cosa NON dice il testo
 

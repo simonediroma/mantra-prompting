@@ -8,9 +8,9 @@ I tre reset nominati nei cap. 1-2. Vanno tenuti distinti.
 
 - Reset software: passo della procedura standard. Sul secondo televisore NON spegne il fenomeno *(cap. 1 r. 23, cap. 2 r. 60)*
 - Reset diagnostico completo: quello ordinato dal coordinamento sul caso zero; per Tom cancella «tutto quello che ci fosse ancora là dentro» *(cap. 2 r. 37, cap. 2 r. 40)*
-- Hard reset ai valori di fabbrica: quello che Tom fa sul secondo televisore, «secondo procedura», come si era promesso per ogni caso ripetuto *(cap. 2 r. 76)*
-- Confermato: l'hard reset cancella ciò che rispondeva; interrogare dopo è «come fare domande a un disco appena formattato» *(cap. 4 r. 26)*
-- Anche il frigorifero anomalo viene «riconsegnato dopo hard reset» *(cap. 6 r. 54)*
+- Hard reset ai valori di fabbrica: quello che Tom fa sul secondo televisore, «secondo procedura» *(cap. 2 r. 76)*
+- Confermato: qualunque cosa il televisore rispondesse, «l'aveva cancellata lui con un hard reset» *(cap. 4 r. 24)*
+- Anche il frigorifero anomalo viene «riconsegnato dopo hard reset» *(cap. 6 r. 50)*
 
 ## Osservazioni di lettura (non errori)
 

@@ -1,10 +1,10 @@
 ---
 title: Fa male
-version: 1.1
+version: 1.4
 revised: 2026-12-15
-claim: "Il finale a punti di vista alternati. Pete consegna senza saperlo Tom a Pankow, che scambia Emma per un esperimento di Bob e chiama Maurice; Tom legge il messaggio di Emma, capisce che non è fatto per la carta e si siede sulla poltrona MATTIA; all'uscita dalla lavanderia lo fermano con un ledger in tasca. In cella la sua schiena porta il prompt madre in Morse, l'unico supporto che non si copia, e la prima telecamera che lo legge si incrina insieme a tutte le altre."
+claim: "Il finale a punti di vista alternati. Pete consegna senza saperlo Tom a Pankow, che scambia Emma per un esperimento di Bob e chiama Maurice; Tom legge il messaggio di Emma, capisce che non è fatto per la carta e si siede sulla sedia MATTIA; all'uscita dalla lavanderia lo fermano con un ledger in tasca. In cella la sua schiena porta il prompt madre in Morse, l'unico supporto che non si copia, e la prima telecamera che lo legge si incrina insieme a tutte le altre."
 status: draft
-summary: "G34-G35. Pete al Ganesh Bazar (l'omone sul water, la vellutata di zucca), il piantonamento sotto casa di Tom, la mail agli ispettori alle 00:41 fuori orario. Tom passa la notte al giradischi e appunta la spilla Apple sull'Harrington. Pankow legge la mail, scambia Emma per una mossa di Bob e chiede a Maurice di prendere Tom all'uscita della lavanderia. Martedì Tom non va al lavoro, senza giustificazione, e inganna Pete; al bazar la chiavetta, di sotto il foglio, la poltrona MATTIA. Pete trova il water rotto, manda il sollecito, compra gli onion rings; Pankow lo archivia e Maurice manda due agenti. In lavanderia Tom si rimette i suoi jeans con dentro un ledger: fermo per riciclaggio, la mail di autistici.org come prova di terrorismo. In cella la schiena tatuata, la telecamera che zooma, «Fa male come un parto gemellare», l'interferenza su tutti i monitor. Fine del libro."
+summary: "G34-G35. Pete al Ganesh Bazar (l'omone sul water, la vellutata di zucca), il piantonamento sotto casa di Tom, la mail agli ispettori alle 00:41 fuori orario. Tom passa la notte al giradischi e appunta la spilla Apple sull'Harrington. Pankow legge la mail, scambia Emma per una mossa di Bob e chiede a Maurice di prendere Tom all'uscita della lavanderia. Martedì Tom non va al lavoro, senza giustificazione, e inganna Pete; al bazar la chiavetta, di sotto il foglio, la sedia MATTIA. Pete trova il water rotto, manda il sollecito, compra gli onion rings; Pankow lo archivia e Maurice manda due agenti. In lavanderia Tom si rimette i suoi jeans con dentro un ledger: fermo per riciclaggio, la mail di autistici.org come prova di terrorismo. In cella la schiena tatuata, la telecamera che zooma, «Fa male come un parto gemellare», l'interferenza su tutti i monitor. Fine del libro."
 merged_from:
   - 17-la-vellutata-di-zucca.md (v0.3)
   - 18-il-foglio.md (v0.2)
@@ -36,9 +36,9 @@ In macchina Pete rimase un momento con le mani sul volante. Il nerd da quel nego
 
 Prima però si fermò a una rosticceria all'angolo del viale, perché la caccia mette fame. Prese un panino con le polpette al sugo, che mangiò in macchina con il tovagliolo di carta infilato nel colletto. Decise che il vero crimine dell'addetto al magazzino, tre anni prima, non era stato tirare le polpette a un supervisore, ma sprecarle.
 
-Tom conosceva la sua macchina e conosceva la sua stazza, che in tutta Meridian non aveva uguali, così per la prima volta in dodici anni a Pete essere riconoscibile sembrò uno svantaggio. Lasciò la berlina in una traversa, si tolse gli occhiali da sole e si abbottonò la giacca nera fino in cima. Nello stesso cassetto, sotto la busta vuota, trovò il cappellino della camminata aziendale di primavera e lo indossò al contrario, perché in quel quartiere il logo dell'azienda avrebbe dato nell'occhio più di lui. Trenta metri prima del palazzo di Tom c'era una ferramenta chiusa, con l'ingresso sotto un piccolo portico e un furgone parcheggiato davanti. Pete si sedette sul gradino, tra la saracinesca e il furgone, da dove il portone con la crepa nell'angolo si vedeva bene. Con le ginocchia quasi in bocca e il cappellino al contrario non somigliava per niente all'agente Smith. Decise che era il travestimento perfetto, proprio per quello.
+Tom conosceva la sua macchina e conosceva la sua stazza, che in tutta Meridian non aveva uguali, così per la prima volta in quindici anni a Pete essere riconoscibile sembrò uno svantaggio. Lasciò la berlina in una traversa, si tolse gli occhiali da sole e si abbottonò la giacca nera fino in cima. Nello stesso cassetto, sotto la busta vuota, trovò il cappellino della camminata aziendale di primavera e lo indossò al contrario, perché in quel quartiere il logo dell'azienda avrebbe dato nell'occhio più di lui. Trenta metri prima del palazzo di Tom c'era una ferramenta chiusa, con l'ingresso sotto un piccolo portico e un furgone parcheggiato davanti. Pete si sedette sul gradino, tra la saracinesca e il furgone, da dove il portone con la crepa nell'angolo si vedeva bene. Con le ginocchia quasi in bocca e il cappellino al contrario non somigliava per niente all'agente Smith. Decise che era il travestimento perfetto, proprio per quello.
 
-Tom arrivò un'ora dopo, a passo svelto, con un paio di jeans che gli sembrarono più scuri di quelli della mattina, aprì il portone e sparì dentro.
+Tom arrivò un'ora dopo, a passo svelto, con un paio di jeans che gli sembrarono più scuri di quelli del pomeriggio, aprì il portone e sparì dentro.
 
 Verso mezzanotte a Pete venne fame di nuovo. Tornò alla rosticceria e prese un altro panino con le polpette. Il ragazzo al banco lo riconobbe nonostante il cappellino e gli chiese se voleva il solito, cosa che a Pete fece piacere e insieme lo preoccupò, perché un uomo che in una sera diventa il solito di qualcuno non sta tenendo un profilo basso.
 
@@ -61,8 +61,6 @@ La rilesse due volte, con il cuore che gli batteva come davanti all'armadietto d
 > **Inviata** · A: Segnalazioni urgenti · Ispettori interni · mar 00:41
 
 Solo guardando l'orario si ricordò della regola. Una mail fuori orario faceva partire un avviso automatico al supervisore di chi la mandava. Pete restò a guardare lo schermo finché non si spense da solo, poi si disse che chi segnala un'esfiltrazione di dati sensibili non lavora fuori orario, la sventa.
-
-L'eWatch gli vibrò al polso. *Battito elevato. Prova a respirare con calma per un minuto.*
 
 ***
 
@@ -114,7 +112,7 @@ Non funzionò. Al secondo pezzo era in piedi, al quarto aveva cambiato disco. Pa
 
 Verso le tre si ricordò della mela. Emma non gli aveva detto quale, solo che si vedesse. In fondo al cassetto dei cavi c'era una vecchia spilletta della Apple, quella con la mela a strisce colorate, regalo di un audiofilo all'hackmeeting. In un'azienda che vietava i loghi vecchi perfino ai propri dipendenti, il logo vecchio di un'altra azienda era quasi una dichiarazione politica. La appuntò al bavero dell'Harrington blu e se lo mise subito, alle tre di notte, in casa, come se qualcuno potesse venire a controllare.
 
-Al lavoro, quel giorno, non ci sarebbe andato. Non sarebbe riuscito a stare dieci ore davanti al nastro sapendo che, sotto un alimentari indiano, Emma gli aveva già lasciato un messaggio. Alle sette e mezza, all'ora di sempre, uscì con i jeans neri della lavanderia e l'Harrington con la mela sul bavero. Se Pete era ancora lì, doveva vedere un tecnico che prendeva l'autobus di sempre.
+Al lavoro, quel giorno, non ci sarebbe andato. Non sarebbe riuscito a stare nove ore davanti al nastro sapendo che, sotto un alimentari indiano, Emma gli aveva già lasciato un messaggio. Alle sette, all'ora di sempre, uscì con i jeans neri della lavanderia e l'Harrington con la mela sul bavero. Se Pete era ancora lì, doveva vedere un tecnico che prendeva l'autobus di sempre.
 
 ***
 
@@ -150,9 +148,9 @@ Alle otto e mezza, alla postazione, con la giacca stropicciata e gli occhi che g
 
 > **Oggetto:** SOLLECITO · URGENTE · Possibile esfiltrazione di dati sensibili · Tom, Divisione Assistenza Tecnica
 >
-> Faccio seguito alla segnalazione di questa notte, ore 00:41, a cui non ho ricevuto riscontro. In data odierna il dipendente non si è presentato al lavoro, senza giustificazione, per la prima volta in dodici anni. Alle ore 7:30 è uscito dal proprio domicilio simulando di recarsi al lavoro e si ritiene sia entrato di nuovo nel Ganesh Bazar. Si ritiene necessario un intervento ispettivo immediato.
+> Faccio seguito alla segnalazione di questa notte, ore 00:41, a cui non ho ricevuto riscontro. In data odierna il dipendente non si è presentato al lavoro, senza giustificazione, per la prima volta in dodici anni. Alle ore 7:00 è uscito dal proprio domicilio simulando di recarsi al lavoro e si ritiene sia entrato di nuovo nel Ganesh Bazar. Si ritiene necessario un intervento ispettivo immediato.
 
-Poi prese un permesso, il primo in quindici anni, e volò al Ganesh Bazar.
+Poi, con il primo permesso in quindici anni, volò al Ganesh Bazar.
 
 «Il bagno» disse al ragazzo con la barba nera. Due panini con le polpette e una notte su un gradino gli avevano lasciato un bisogno che nessun codice di condotta avrebbe potuto sanzionare.
 
@@ -160,7 +158,7 @@ Il bagno era vuoto. Il water era pieno fino all'orlo di quello che il litro di v
 
 Il telefono non vibrava. Pete aveva sperato che quella fosse la giornata in cui avrebbe fatto il salto, da un pugno di nerd da sorvegliare in open space a una porta con la targhetta e un carrello che gli portava il caffè. Il salto, per il momento, non c'era.
 
-Prima di uscire prese, dietro i sottaceti, gli onion rings in busta della stessa marca della macchinetta del corridoio, due buste per gusto e un'altra di pizza, perché la pizza era il gusto del sabato e quella era una giornata che meritava un sabato. Poi tornò al suo gradino, davanti al portone con la crepa. Il nerd prima o poi doveva tornare a casa.
+Prima di uscire prese, dietro i sottaceti, gli onion rings in busta della stessa marca della macchinetta del corridoio, due buste per gusto e un'altra di pizza, perché la pizza era il gusto del sabato e quella era una giornata che meritava un sabato. Poi tornò al suo gradino, in vista del portone con la crepa. Il nerd prima o poi doveva tornare a casa.
 
 ***
 
@@ -233,6 +231,23 @@ In quel momento tutti i monitor del circuito chiuso si incrinarono insieme, attr
 Tom guardò le piastrelle bianche davanti a sé e, per la prima volta da quando l'avevano preso, sorrise.
 
 ## Demolition Log
+
+### Controllo libro, gruppo 3 — 2026-12-15 (v1.4)
+
+| Issue | Category | Status | Resolution |
+|---|---|---|---|
+| Tom esce alle 7:30 ma di solito alle 7:45 è già in laboratorio (cap. 9, 12) | timeline | integrated (v1.4) | «Alle sette», anche nella mail di Pete («Alle ore 7:00») (autore) |
+| L'eWatch segnala il battito (book-memory: non mostra né segnala il battito) | world | integrated (v1.4) | Tolta la riga «*Battito elevato…*» (autore) |
+| Pete «davanti al portone», ma la ferramenta è trenta metri prima del palazzo | continuity | integrated (v1.4) | «in vista del portone con la crepa» (autore) |
+
+### Controllo libro — 2026-12-15 (v1.2-v1.3)
+
+| Issue | Category | Status | Resolution |
+|---|---|---|---|
+| ", e" in narrazione (il permesso di Pete) | style | integrated (v1.2) | «Poi, con il primo permesso in quindici anni, volò al Ganesh Bazar.» (autore) |
+| Controllo di continuità cross-capitolo | continuity | integrated (v1.3) | «in dodici anni» → «in quindici anni»: i dodici anni sono di Tom (autore) |
+| Controllo di continuità cross-capitolo | continuity | integrated (v1.3) | «della mattina» → «del pomeriggio»: Pete non ha visto Tom la mattina (R11) (autore) |
+| Controllo di continuità cross-capitolo | continuity | integrated (v1.3) | «dieci ore» → «nove ore»: il turno va dalle 8 alle 17 (autore) |
 
 ### Fusione — 2026-12-15 (v1.0)
 

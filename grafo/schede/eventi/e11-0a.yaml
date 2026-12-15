@@ -7,6 +7,6 @@ in_scena: false
 coinvolti: [cliente-del-frigorifero, frigorifero-anomalo, eblog, hard-reset, lista-dispositivi-in-assistenza]
 sintesi: "Un utente apre decine di volte la stessa pagina di smoothie su eBlog. Poi una cliente chiama l'assistenza: il frigo non sale sopra i cinque gradi. Log mancanti; hard reset; riconsegnato."
 fatti:
-  - {testo: "La scheda del frigorifero", fonte: "c6:54"}
-  - {testo: "Le pageview", fonte: "c6:56"}
+  - {testo: "La scheda del frigorifero", fonte: "c6:50"}
+  - {testo: "Le pageview", fonte: "c6:52"}
 

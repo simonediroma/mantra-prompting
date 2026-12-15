@@ -6,7 +6,7 @@ TOM LO APRE (cap. 2), dopo la procedura standard e prima di fare la domanda: si 
 
 ## Caratteristiche
 
-- «Aprì anche il log, che si interrompeva di netto, senza un errore come il primo televisore.» *(cap. 2 r. 60)*
+- «Aprì anche il log, che si interrompeva di netto, senza un errore, come quello del primo televisore.» *(cap. 2 r. 60)*
 - «Come il primo televisore»: interrotto allo stesso modo, cioè sulla stessa ultima riga, «compacting context». Il cap. 13 lo conferma *(cap. 2 r. 60, cap. 13 r. 39)*
 - Lo apre PRIMA della domanda (nel cap. 1 il log era stato aperto DOPO la conversazione) *(cap. 2 r. 60)*
 - «Orario dell'ultimo log disponibile» è uno dei campi che Tom riporta nel quaderno per ogni caso *(cap. 2 r. 54)*

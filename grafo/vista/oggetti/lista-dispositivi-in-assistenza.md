@@ -2,22 +2,21 @@
 
 `lista-dispositivi-in-assistenza` · oggetto · capitoli: 6, 7, 10
 
-L'elenco aggiornato ogni giorno dall'assistenza tecnica, con le schede e le frasi dei clienti.
+L'elenco dei dispositivi in assistenza, con le schede e le frasi dei clienti.
 
 ## Caratteristiche
 
-- Aggiornata ogni giorno dai colleghi del dipartimento di assistenza tecnica *(cap. 6 r. 52)*
-- Le schede riportano la frase esatta del cliente e le anomalie registrate (es. assenza dei log) *(cap. 6 r. 54)*
+- Emma passa un pomeriggio a controllarla *(cap. 6 r. 48)*
+- Le schede riportano la frase esatta del cliente e le anomalie registrate (es. assenza dei log) *(cap. 6 r. 50)*
 - Tiene traccia di tutto: numero di matricola, nome del tecnico, anni di note d'esito firmate *(cap. 7 r. 21, cap. 7 r. 29)*
 - Si può cercare per matricola: restituisce tutte le righe dell'apparecchio, con stato finale («in attesa di ritiro», «ricondizionato, in magazzino, in attesa di vendita») *(cap. 7 r. 73)*
 - È distinta dal registro interventi: dalla matricola Emma «risalì alla pratica nel registro interventi» *(cap. 7 r. 73)*
 - Emma ci segue Tom un intervento alla volta: tritatutto, aspirapolvere che sospira, microonde delle tre di notte, altoparlante in portoghese. Nelle frasi dei clienti gli apparecchi vogliono e decidono; negli esiti hanno tutti un pezzo rotto *(cap. 10 r. 19)*
-- Ricerca di «si rifiuta» tra tutti i tecnici: una lavatrice, una stufa, un bidet elettronico; ogni scheda finisce con un pezzo cambiato *(cap. 10 r. 21)*
+- Ricerca di «si rifiuta» tra tutti i tecnici: tra gli altri, un bidet elettronico; ogni scheda finisce con un pezzo cambiato *(cap. 10 r. 21)*
 
 ## Relazioni
 
-- → aggiornata da [Divisione Assistenza Tecnica](../organizzazioni/divisione-assistenza-tecnica.md) *(cap. 6 r. 52)*
-- ← [L'archivio delle anomalie di Emma](../oggetti/archivio-di-emma.md) costruito sulla questa scheda *(cap. 6 r. 52)*
+- ← [L'archivio delle anomalie di Emma](../oggetti/archivio-di-emma.md) costruito sulla questa scheda *(cap. 6 r. 48)*
 
 ## Catena degli eventi
 

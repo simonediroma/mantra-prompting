@@ -1,19 +1,21 @@
 ---
 episode: 16
 title: "Capitolo 16 — Mattia"
-description: ""
+description: "Al Ganesh Bazar Tom lascia un nome che non è il suo e scende in un sotterraneo di sedie da dentista, visori e aghi. Al bancone della Mela Morsicata, accanto a lui, c'è Emma, che finalmente gli dice chi è."
 source: chapters/16-mattia.md
-status: "script"
-recap: ""
-teaser: ""
+status: "approved"
+recap: "Tom è andato in mensa per un caffè ed Emma non è venuta, ma sul forum del giradischi gli ha lasciato un indirizzo. Pete lo ha seguito fino a un bazar indiano e lo ha visto entrare, senza vederlo uscire."
+teaser: "una notte per decidere e un supervisore che non torna a casa."
 ---
 Mantra Prompting. Incontrando Emma. Episodio sedici.
+
+Nell'episodio precedente, Tom è andato in mensa per un caffè ed Emma non è venuta, ma sul forum del giradischi gli ha lasciato un indirizzo. Pete lo ha seguito fino a un bazar indiano e lo ha visto entrare, senza vederlo uscire.
 
 [pause 1]
 
 # Capitolo sedici. Mattia
 
-Dentro, il bazar odorava di cumino, di cardamomo e di sacchi di juta. Gli scaffali erano tre, stretti, carichi fino al soffitto di barattoli con etichette che Tom non sapeva leggere. Dietro il banco un uomo anziano con la barba bianca guardava una partita di cricket su un televisore piccolo, con la cornice di plastica e l'antenna a coniglio, di quelli di prima dell'assistente integrato. Tom lo guardò con un sorriso appena accennato, quasi nostalgico, poi si avvicinò al bancone e disse: «Buonasera, ho un appuntamento alla Mela Morsicata.»
+Dentro, il bazar odorava di cumino, di cardamomo e di sacchi di juta. Gli scaffali, stretti, erano carichi fino al soffitto di barattoli con etichette che Tom non sapeva leggere. Il vecchio guardava il cricket su un televisore con la cornice di plastica e l'antenna a coniglio, di quelli di prima dell'assistente integrato. Tom lo guardò con un sorriso appena accennato, quasi nostalgico, poi si avvicinò al bancone e disse: «Buonasera, ho un appuntamento alla Mela Morsicata.»
 
 Il vecchio non staccò gli occhi dal cricket. Tirò fuori da sotto il banco un blocchetto di ricevute e una penna legata a uno spago.
 
@@ -113,7 +115,7 @@ Restarono così per un po'. Poi Emma disse il resto, più piano.
 
 «Ciao, Mattia, a presto» disse il cameriere.
 
-Tom si tolse il visore e le cuffie, le appoggiò alla sedia e si mise in piedi. La ragazza con i capelli verdi aveva finito di tatuare un uomo che si guardava la schiena in uno specchio appoggiato al muro. Fu allora che Tom sentì i jeans bagnati e freddi sulle cosce. Abbassò gli occhi e vide la chiazza sui pantaloni.
+Tom si tolse il visore e le cuffie, le appoggiò alla sedia e si mise in piedi. La ragazza con il caschetto verde aveva finito di tatuare un uomo che si guardava la schiena in uno specchio appoggiato al muro. Fu allora che Tom sentì i jeans bagnati e freddi sulle cosce. Abbassò gli occhi e vide la chiazza sui pantaloni.
 
 La ragazza buttò i guanti in un secchio e si girò verso di lui, fissandogli i jeans.
 
@@ -132,3 +134,5 @@ Uscì in una strada e si ritrovò a due isolati dal bazar. L'aria era fresca. Fu
 Sorrise, contento di quello che sentiva, poi si avviò verso casa, a piedi.
 
 [pause 1.5]
+
+Nel prossimo episodio, una notte per decidere e un supervisore che non torna a casa.

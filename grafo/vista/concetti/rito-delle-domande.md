@@ -6,8 +6,8 @@ Tom parla agli apparecchi guasti e tende loro trappole verbali: rito scaramantic
 
 ## Caratteristiche
 
-- Abitudine d'infanzia, mai insegnata da un manuale; non si aspetta risposta, per questo lo rassicura *(cap. 1 r. 29)*
-- Tecnica: comando arbitrario e verificabile, domanda ripetuta o capovolta per vedere se la risposta regge *(cap. 1 r. 65, cap. 1 r. 69, cap. 2 r. 68)*
+- Rito scaramantico, «una sorta di test di Turing improvvisato»: abitudine rimasta dall'infanzia, da quando parlava alle radio rotte; non si aspetta mai una risposta *(cap. 1 r. 25)*
+- Tecnica: comando arbitrario e verificabile, domanda ripetuta o capovolta per vedere se la risposta regge *(cap. 1 r. 61, cap. 1 r. 65, cap. 2 r. 68)*
 - Dopo la sanzione decide di continuare: «quella non gliela avrebbe tolta nessuna comunicazione formale» *(cap. 2 r. 46)*
 - Esteso per la prima volta a una persona: «mai chiedere direttamente quello che vuoi sapere, tendere la domanda giusta e osservare dove cade» *(cap. 3 r. 14)*
 - Con la signora: la domanda più piccola e aperta possibile («In che senso, scusi?») e il silenzio *(cap. 3 r. 30, cap. 3 r. 34)*
@@ -15,9 +15,9 @@ Tom parla agli apparecchi guasti e tende loro trappole verbali: rito scaramantic
 
 ## Relazioni
 
-- ← [Tom](../personaggi/tom.md) pratica questa scheda *(cap. 1 r. 29)*
+- ← [Tom](../personaggi/tom.md) pratica questa scheda *(cap. 1 r. 25)*
 - ← [Gli apparecchi ordinari del cap. 8](../oggetti/apparecchi-ordinari.md) sottoposti al questa scheda *(cap. 8 r. 31)*
-- ← [La bilancia che pesa fantasmi](../oggetti/bilancia-marisa.md) sottoposta al questa scheda *(cap. 12 r. 21)*
+- ← [La bilancia che pesa fantasmi](../oggetti/bilancia-marisa.md) sottoposta al questa scheda *(cap. 12 r. 22)*
 - ← [La copertura del «controllo qualità»](../concetti/copertura-controllo-qualita.md) applica alle persone il questa scheda *(cap. 3 r. 14)*
 
 ## Catena degli eventi

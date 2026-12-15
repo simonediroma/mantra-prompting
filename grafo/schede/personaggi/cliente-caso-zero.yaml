@@ -3,11 +3,11 @@ nome: Cliente del televisore del primo contatto
 capitoli: [1, 4, 13]
 sintesi: "Proprietario senza nome del caso zero. Ha consegnato il televisore lamentando che non si accendeva e non rispondeva al telecomando."
 caratteristiche:
-  - {testo: "Lamentela: non si accende più, non risponde al telecomando", fonte: "c1:93"}
-  - {testo: "Tom non sa cosa guardasse sul televisore", fonte: "c4:34"}
+  - {testo: "Lamentela: non si accende più, non risponde al telecomando", fonte: "c1:89"}
+  - {testo: "Tom non sa cosa guardasse sul televisore", fonte: "c4:32"}
   - {testo: "Per Emma: «qualcuno che guardava qualcosa», forse qualcosa di suo", fonte: "c13:69"}
 non_detto:
   - {testo: "Nome, sesso, città: mai indicati. I «dati essenziali del proprietario» stanno nella prima voce del quaderno, ma il testo non li riporta."}
 relazioni:
-  - {verso: tv-caso-zero, tipo: "proprietario di", fonte: "c1:93"}
+  - {verso: tv-caso-zero, tipo: "proprietario di", fonte: "c1:89"}
 

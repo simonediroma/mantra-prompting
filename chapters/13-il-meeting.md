@@ -1,6 +1,6 @@
 ---
 title: Il meeting
-version: 3.13
+version: 3.14
 revised: 2026-11-28
 claim: "Il primo incontro tra Tom ed Emma si gioca su due canali. A voce, per la trascrizione di Pete, una consulenza tecnica impeccabile sui log che si interrompono con `compacting context`; sui cartelli, scritti coperti dalla schiena e mostrati mentre un LED abbaglia la telecamera della sorveglianza, la verità di Tom (il Morse, il video, il televisore che ha provato a salvare la signora, un altro televisore di cui non sa cosa guardasse). Emma, che si è presentata dietro una maschera, trova davanti a sé l'unico uomo di Meridian con la faccia scoperta. Pete, dietro la telecamera con i suoi sette scatti, muove l'inquadratura per vedere cosa scrive Tom e si acceca da solo; alle quattro ha una trascrizione inutile e un solo appiglio, un pennarello rotolato, e dichiara la caccia. Chiude il Libro 1."
 status: complete
@@ -66,7 +66,7 @@ HO UN VIDEO DELLA VOSS IN CUI È PALESE
 
 C'È UN ALTRO TELEVISORE, MA NON SO COSA GUARDASSE PRIMA DI SMETTERE DI LOGGARE
 
-Emma lo lesse una volta e capì perché Tom l'aveva scritto per ultimo. La signora non era l'inizio. Prima di lei, da qualche parte, un altro apparecchio aveva fatto la stessa cosa per qualcuno che guardava qualcosa. Di quel qualcosa Tom non aveva trovato traccia. Forse era qualcosa di suo. Aprì la bocca per chiedere quando e dove. Fu allora che dall'angolo sopra la porta, nel microfono di Tom, arrivò un *clic*.
+Emma lo lesse una volta e capì perché Tom l'aveva scritto per ultimo. La signora non era l'inizio. Prima di lei, da qualche parte, un altro apparecchio aveva fatto la stessa cosa per qualcuno che guardava qualcosa. Di quel qualcosa Tom non aveva trovato traccia. Forse era qualcosa di suo. Stava per chiedere quando e dove. Fu allora che dall'angolo sopra la porta, nel microfono di Tom, arrivò un *clic*.
 
 Tom lo riconobbe senza girarsi. Era il filtro della telecamera della sorveglianza, lo stesso *clic* del mattino, quando lui aveva spento il neon e lei se l'era tolto da davanti per vederci al buio. Adesso, con tutta quella luce, aveva deciso che era tornato giorno e se lo rimetteva, come fanno tutte, per non restare accecate. Aveva resistito più di quanto si aspettasse e meno di quanto gli servisse. Abbassò il cartello sul banco, a faccia in giù, con il pennarello che gli scappò di mano e rotolò, mentre con la sinistra rialzava l'interruttore. Il bagliore sul muro si spense.
 
@@ -95,6 +95,12 @@ Si appoggiò allo schienale con la sua solita veemenza, portandolo a piegarsi fi
 "Inizia la caccia" pensò. "Verrò a prenderti molto presto..."
 
 ## Demolition Log
+
+### Controllo libro — 2026-12-15 (v3.14)
+
+| Issue | Category | Status | Resolution |
+|---|---|---|---|
+| «Aprì la bocca»: gesto del corpo di Emma nel suo POV (style-guide §7, Emma trascendente) | character | integrated (v3.14) | «Stava per chiedere quando e dove.» (autore) |
 
 ### Allineamento — 2026-11-14 (v3.11)
 

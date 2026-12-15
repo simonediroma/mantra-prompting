@@ -3,7 +3,7 @@ nome: Log di sistema del secondo televisore
 capitoli: [2, 13]
 sintesi: "TOM LO APRE (cap. 2), dopo la procedura standard e prima di fare la domanda: si interrompe di netto, senza un errore, come quello del primo televisore, quindi sulla stessa riga, «compacting context». Nel cap. 13 Tom la cita a Emma."
 caratteristiche:
-  - {testo: "«Aprì anche il log, che si interrompeva di netto, senza un errore come il primo televisore.»", fonte: "c2:60"}
+  - {testo: "«Aprì anche il log, che si interrompeva di netto, senza un errore, come quello del primo televisore.»", fonte: "c2:60"}
   - {testo: "«Come il primo televisore»: interrotto allo stesso modo, cioè sulla stessa ultima riga, «compacting context». Il cap. 13 lo conferma", fonte: "c2:60, c13:39"}
   - {testo: "Lo apre PRIMA della domanda (nel cap. 1 il log era stato aperto DOPO la conversazione)", fonte: "c2:60"}
   - {testo: "«Orario dell'ultimo log disponibile» è uno dei campi che Tom riporta nel quaderno per ogni caso", fonte: "c2:54"}

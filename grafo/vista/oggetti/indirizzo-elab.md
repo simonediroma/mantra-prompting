@@ -7,11 +7,11 @@ L'indirizzo che l'archivio interno indica come contatto del contenuto corrispond
 ## Caratteristiche
 
 - Campo «Contatto» della corrispondenza trovata *(cap. 5 r. 44)*
-- Casella gestita da Emma. Da anni riceve solo posta automatica, newsletter mai cancellate, notifiche di sistema notturne *(cap. 6 r. 18)*
+- Casella gestita da Emma. Da anni riceve solo posta automatica, newsletter mai cancellate, notifiche di sistema *(cap. 6 r. 18)*
 - La mail di Tom è la prima «vera», con mittente Meridian riconoscibile, da moltissimo tempo *(cap. 6 r. 18)*
 - Il contatto nell'archivio «l'aveva scritto il sistema, anni prima» *(cap. 6 r. 24)*
-- Emma la controlla per tutto il giorno; alle diciassette la chiude vuota *(cap. 6 r. 60)*
-- Il fondatore ha smesso di ricordarla da anni *(cap. 6 r. 50)*
+- Emma la controlla per tutto il giorno; alle diciassette la chiude vuota *(cap. 6 r. 56)*
+- Il fondatore ha smesso di ricordarla da anni *(cap. 6 r. 46)*
 - Tom lo aveva «creduto morto» *(cap. 8 r. 27)*
 - Vuota per sei giorni; alle 23:34 di venerdì ne parte la prima mail fuori orario *(cap. 10 r. 23, cap. 10 r. 47)*
 

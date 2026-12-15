@@ -6,11 +6,10 @@ Per la prima volta in dodici anni Tom non chiude a doppia mandata: lascia un pal
 
 ## Caratteristiche
 
-- Una porta chiusa fa sentire solo bussare; accostata fa vedere la gente arrivare dal fondo *(cap. 9 r. 9)*
 - Motivo: il giorno prima una sua mail è partita verso un indirizzo estraneo alla sua lista di riparazioni *(cap. 9 r. 9)*
 - La prima persona che passa, Pete, rallenta *(cap. 9 r. 23)*
 - A fine capitolo è ancora accostata *(cap. 9 r. 31)*
-- Visto da Pete: «La porta, per la prima volta in dodici anni, l'aveva trovata accostata… un tecnico seduto di tre quarti davanti a un banco vuoto, con l'aria di chi aspetta qualcuno» *(cap. 11 r. 52)*
+- Visto da Pete: «La porta, per la prima volta, l'aveva trovata accostata» *(cap. 11 r. 52)*
 - Pete era passato «apposta», per far sentire la sua presenza, quattro giorni dopo la riga della prima mail *(cap. 11 r. 52)*
 
 ## Osservazioni di lettura (non errori)

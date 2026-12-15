@@ -7,8 +7,8 @@
 ## Caratteristiche
 
 - 47 minuti di retribuzione trattenuti *(cap. 2 r. 20)*
-- Margine medio di 47 secondi sotto i 14 minuti, scelto apposta: abbastanza vicino da sembrare naturale, abbastanza lontano da non attirare attenzione *(cap. 2 r. 50)*
-- Effetto: Tom diventa «rumore di fondo», il dipendente che il controllo automatico smette di guardare *(cap. 2 r. 50)*
+- Margine medio di 47 secondi sotto i 14 minuti, scelto apposta: quarantasette come i minuti che Meridian gli ha trattenuto dallo stipendio *(cap. 2 r. 50)*
+- Effetto: Tom diventa «il genere di dipendente che un sistema di controllo automatico smette di guardare» *(cap. 2 r. 50)*
 - Rotto per la prima volta: Tom chiude l'intervento dell'aspirapolvere «sull'ultimo secondo utile, senza un briciolo del suo solito margine» *(cap. 8 r. 29)*
 - Saltato per la seconda volta in due giorni: il tritatutto è chiuso «sull'ultimo secondo, di nuovo senza margine» *(cap. 9 r. 29)*
 

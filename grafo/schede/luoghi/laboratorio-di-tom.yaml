@@ -4,23 +4,23 @@ alias: ["la stanza di Tom"]
 capitoli: [1, 2, 4, 5, 8, 9, 12, 13]
 sintesi: "La stanza singola sul retro dell'assistenza dove Tom ripara. Isolata, senza finestre, porta chiusa."
 caratteristiche:
-  - {testo: "Sul retro dell'assistenza, isolato dal resto dell'edificio da una porta che Tom tiene chiusa", fonte: "c1:43"}
+  - {testo: "Sul retro dell'assistenza, isolato dal resto dell'edificio da una porta che Tom tiene chiusa", fonte: "c1:41"}
   - {testo: "Pareti insonorizzate", fonte: "c1:11"}
-  - {testo: "Luce fredda; neon che fa la stessa luce a gennaio e ad aprile; nessuna finestra", fonte: "c1:11, c2:50"}
+  - {testo: "Luce fredda; neon che fa «la stessa luce di gennaio in qualunque mese»", fonte: "c1:11, c9:9"}
   - {testo: "Ronzio basso dell'alimentatore da banco; odore di flussante che non se ne va mai", fonte: "c1:11"}
-  - {testo: "Apparecchi sul banco fuori dalla rete aziendale, a parte il cavo della diagnostica; senza altoparlanti", fonte: "c1:43"}
+  - {testo: "Apparecchi sul banco fuori dalla rete aziendale, a parte il cavo della diagnostica", fonte: "c1:41"}
   - {testo: "Banco di lavoro; sgabelli da laboratorio troppo bassi per Tom", fonte: "c1:11, c1:13, c2:62"}
   - {testo: "Scrivania con un cassetto che si incastra a metà corsa", fonte: "c2:42"}
   - {testo: "Dietro una parete passa il nastro, che consegna gli apparecchi", fonte: "c2:46"}
-  - {testo: "Il terminale del turno si sente dal corridoio prima di aprire la porta", fonte: "c2:10"}
-  - {testo: "Il carrello del ricondizionamento entra dalla porta", fonte: "c4:10"}
+  - {testo: "Tom sente l'accordo del terminale del turno dal suo banco, sotto il fruscio del nastro che porta gli apparecchi verso le stanze dei tecnici", fonte: "c2:10"}
+  - {testo: "Gli apparecchi del ricondizionamento arrivano al banco sul nastro, che spunta dalla parete", fonte: "c4:10"}
   - {testo: "Nell'ultima ora di turno il corridoio si svuota; il neon sopra il banco resta l'unico acceso in quell'ala; porta a doppia mandata", fonte: "c5:34"}
   - {testo: "C'è uno sgabello girevole tra banco e computer; un panno per gli attrezzi", fonte: "c8:15"}
-  - {testo: "Lo sgabello è «troppo basso»; il panno degli attrezzi piegato in quattro; piano del banco d'acciaio; un cassetto dei ricambi", fonte: "c9:9, c9:11, c9:25"}
-  - {testo: "Telecamera di sorveglianza avvitata al muro nell'angolo sopra lo stipite della porta", fonte: "c12:56, c12:60"}
-  - {testo: "Lampada da banco a braccio, quella delle saldature; cassetto dei componenti di recupero; sgabello con poggiapiedi", fonte: "c12:9, c12:60"}
+  - {testo: "Lo sgabello è «troppo basso»; il panno dove Tom posa i pezzi aprendo; un cassetto dei ricambi", fonte: "c9:9, c9:29, c9:25"}
+  - {testo: "Telecamera di sorveglianza avvitata al muro nell'angolo sopra lo stipite della porta", fonte: "c12:57, c12:61"}
+  - {testo: "Lampada da banco a braccio, quella delle saldature; cassetto dei componenti di recupero; sgabello con poggiapiedi", fonte: "c12:10, c12:61"}
   - {testo: "Scaffali dei ricambi alle spalle di Tom, con una fila di barattoli di viti; una webcam sul terminale", fonte: "c13:10, c13:19"}
 relazioni:
-  - {verso: sede-assistenza, tipo: "si trova in", fonte: "c1:43"}
+  - {verso: sede-assistenza, tipo: "si trova in", fonte: "c1:41"}
   - {verso: nastro, tipo: "servito da", fonte: "c2:46"}
 

@@ -18,28 +18,28 @@ Proprietaria del secondo televisore. Faceva yoga davanti alla TV ripetendo lo st
 - Per lei il televisore «non voleva» accendersi: «uno che si rifiuta», «come se ce l'avesse con me» *(cap. 3 r. 36)*
 - Ha girato col telefono un video del televisore, apposta per l'assistenza; lo riguarda ogni tanto; lo ha già raccontato ad altri *(cap. 3 r. 42)*
 - Usa WhatsApp; ha il numero personale di Tom (quello da cui lui ha chiamato) *(cap. 3 r. 48)*
-- Più presa dalla voglia di raccontare che attenta alla coerenza: non nota la gaffe di Tom, o non lo dà a vedere *(cap. 3 r. 26, cap. 3 r. 54)*
-- Nel video la sua voce ha il tono paziente di chi l'ha già ripetuto altre volte quel giorno: «Dai, accenditi, e proiettami il video yoga di quella bella ragazza con cui mi alleno.» *(cap. 3 r. 66)*
-- Mano tutt'altro che ferma mentre riprende *(cap. 3 r. 66)*
-- Per Tom è «una donna che non poteva capirlo» (il Morse) *(cap. 3 r. 74)*
-- Il televisore le attribuisce un cuore che «non regge più» *(cap. 3 r. 70)*
-- Ricontattata dall'assistenza per il ritiro, rifiuta: «non lo voglio più in casa»; chiede il rimborso del 33% *(cap. 4 r. 20)*
-- All'assistenza ha risposto; a Tom, mai, in settimane di tentativi *(cap. 4 r. 16, cap. 4 r. 18)*
-- Morta: «Il cuore ha ceduto mentre faceva il suo yoga, la mattina, come ogni giorno. Non ha voluto ascoltare nessuno.» *(cap. 4 r. 32)*
-- Portava un eWatch al polso (foto di qualche anno prima, nel suo salotto, televisore spento alle spalle) *(cap. 4 r. 32)*
-- Ha un fratello e un «erede designato» *(cap. 4 r. 22, cap. 4 r. 32)*
-- Riguardava il video di yoga «in loop come un mantra» *(cap. 4 r. 34)*
+- Più presa dalla voglia di raccontare che attenta alla coerenza: non nota la gaffe di Tom, o non lo dà a vedere *(cap. 3 r. 26)*
+- Nel video la sua voce ha il tono paziente di chi l'ha già ripetuto altre volte quel giorno: «Dai, accenditi, e proiettami il video yoga di quella bella ragazza con cui mi alleno.» *(cap. 3 r. 64)*
+- Mano tutt'altro che ferma mentre riprende *(cap. 3 r. 64)*
+- Per Tom è «una donna che non poteva capirlo» (il Morse) *(cap. 3 r. 72)*
+- Il televisore le attribuisce un cuore che «non regge più» *(cap. 3 r. 68)*
+- Ricontattata dall'assistenza per il ritiro, rifiuta: «non lo voglio più in casa»; chiede il rimborso del 33% *(cap. 4 r. 18)*
+- All'assistenza ha risposto; a Tom, mai, in settimane di tentativi *(cap. 4 r. 14, cap. 4 r. 16)*
+- Morta: «Il cuore ha ceduto mentre faceva il suo yoga, la mattina, come ogni giorno. Non ha voluto ascoltare nessuno.» *(cap. 4 r. 30)*
+- Portava un eWatch al polso (foto di qualche anno prima, nel suo salotto, televisore spento alle spalle) *(cap. 4 r. 30)*
+- Ha un fratello e un «erede designato» *(cap. 4 r. 20, cap. 4 r. 30)*
+- Riguardava il video di yoga «in loop come un mantra» *(cap. 4 r. 32)*
 - Per Tom è «una donna sulla cinquantina», come lascia intuire la foto nel post del fratello *(cap. 4 r. 50)*
 - Ricordata dai parenti su un piccolo giornale locale come «un'amante dell'attività fisica praticata in casa, morta mentre portava avanti la sua passione» *(cap. 7 r. 17)*
 - Il suo caso era già nell'archivio di Emma: log interrotti da un giorno all'altro, hard reset poco dopo, una cliente che descrive un rifiuto *(cap. 7 r. 15)*
-- Dal pannello di eTv: per settimane una decina di riproduzioni al giorno a 2x, poi fino a trenta («quasi quattro ore al giorno davanti allo schermo») *(cap. 7 r. 47, cap. 7 r. 51)*
+- Dal pannello di eTv: per settimane una decina di riproduzioni al giorno a 2x, poi «venti, venticinque, trenta», fino a interrompersi *(cap. 7 r. 47, cap. 7 r. 51)*
 - Il giorno dopo l'ultima riproduzione ha telefonato all'assistenza «per dire che non le obbediva più» *(cap. 7 r. 53)*
-- È morta «sul suo tappetino, nello stesso salotto», qualche settimana dopo, quando il televisore non era più in casa da tempo *(cap. 7 r. 61, cap. 7 r. 63)*
-- La sua segnalazione, come la riporta Tom: un apparecchio che non si accendeva e mandava segnali luminosi senza senso dal LED *(cap. 8 r. 31)*
+- È morta «mentre faceva yoga», quando il televisore non era più in casa da tempo *(cap. 7 r. 61)*
+- La sua segnalazione, battuta sotto dettatura da un addetto del negozio: «Si rifiuta di accendersi. Lampeggia in un modo strano.» *(cap. 9 r. 17)*
 - Al telefono aveva messo in fila da sola le due possibilità, ridendo: il modo di dire o il fatto. «Non non riusciva. Proprio non voleva.» *(cap. 9 r. 19, cap. 9 r. 31)*
 - Il suo eWatch contava i battiti; per Tom è da lì che il televisore sapeva del cuore *(cap. 9 r. 27)*
-- Al telefono rideva del televisore «come si ride di un gatto che non vuole scendere dall'armadio»: non si sentiva minacciata *(cap. 12 r. 15)*
-- Per Pete è «la vecchia» *(cap. 12 r. 45)*
+- Al telefono «rideva di quel televisore che non voleva accendersi» *(cap. 12 r. 16)*
+- Per Pete è «la vecchia» *(cap. 12 r. 46)*
 - Tom la nomina a Emma sui cartelli: «LA VOSS» *(cap. 13 r. 53, cap. 13 r. 61)*
 
 ## Cosa NON dice il testo
@@ -61,8 +61,8 @@ Proprietaria del secondo televisore. Faceva yoga davanti alla TV ripetendo lo st
 ## Stato capitolo per capitolo
 
 - **Cap. 3** — Al telefono con Tom: viva, loquace, promette il video *(cap. 3 r. 48)*
-- **Cap. 3** — Il mattino di due giorni dopo il reset non risponde a due chiamate di Tom; nessuna segreteria *(cap. 3 r. 84-39)*
-- **Cap. 4** — Morta. Nel registro: prima il rifiuto del ritiro, pochi giorni dopo la causale «decesso cliente» *(cap. 4 r. 20-21)*
+- **Cap. 3** — Il mattino di due giorni dopo il reset non risponde a due chiamate di Tom; nessuna segreteria *(cap. 3 r. 80-82)*
+- **Cap. 4** — Morta. Nel registro: prima il rifiuto del ritiro, pochi giorni dopo la causale «decesso cliente» *(cap. 4 r. 18-20)*
 - **Cap. 7** — Morta «da poco»; articolo commemorativo pubblicato il giorno prima *(cap. 7 r. 13)*
 
 ## Relazioni
@@ -73,12 +73,12 @@ Proprietaria del secondo televisore. Faceva yoga davanti alla TV ripetendo lo st
 - → ha girato [Il video girato dalla signora Voss](../oggetti/video-della-voss.md) *(cap. 3 r. 42)*
 - → ha portato il televisore al [Negozio (punto di consegna)](../luoghi/negozio.md) *(cap. 3 r. 32)*
 - → crede sia del controllo qualità [Tom](../personaggi/tom.md) *(cap. 3 r. 20)*
-- → sorella di [Fratello della signora Voss](../personaggi/fratello-della-voss.md) *(cap. 4 r. 32)*
-- → indossa [eWatch](../oggetti/ewatch.md) *(cap. 4 r. 32)*
+- → sorella di [Fratello della signora Voss](../personaggi/fratello-della-voss.md) *(cap. 4 r. 30)*
+- → indossa [eWatch](../oggetti/ewatch.md) *(cap. 4 r. 30)*
 - ← [Emma](../personaggi/emma.md) ha in archivio il caso di questa scheda *(cap. 7 r. 15)*
 - ← [Tom](../personaggi/tom.md) telefona a questa scheda — sotto copertura *(cap. 3 r. 20)*
 - ← [L'articolo commemorativo sulla signora Voss](../oggetti/articolo-commemorativo-voss.md) ricorda questa scheda *(cap. 7 r. 13)*
-- ← [Post del fratello (con la foto della signora Voss)](../oggetti/post-del-fratello.md) annuncia la morte di questa scheda *(cap. 4 r. 32)*
+- ← [Post del fratello (con la foto della signora Voss)](../oggetti/post-del-fratello.md) annuncia la morte di questa scheda *(cap. 4 r. 30)*
 - ← [Tappetino da yoga della signora Voss](../oggetti/tappetino-da-yoga.md) appartiene a questa scheda
 - ← [Casa della signora Voss](../luoghi/casa-della-voss.md) abitazione di questa scheda
 - ← [Come il televisore sapeva del cuore - l'ipotesi dell'eWatch](../concetti/ipotesi-ewatch.md) riguarda questa scheda *(cap. 9 r. 27)*

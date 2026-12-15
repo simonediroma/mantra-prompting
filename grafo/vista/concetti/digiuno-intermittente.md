@@ -6,8 +6,7 @@ Dai quarantuno anni Tom non mangia a mezzogiorno. Per lui la pausa pranzo è un'
 
 ## Caratteristiche
 
-- Cominciato per una scommessa con se stesso, poi abitudine, ormai «un fatto, come l'altezza o il gruppo sanguigno» *(cap. 8 r. 35)*
-- L'ora di pausa la riempie di solito con un manuale o con il niente *(cap. 8 r. 35)*
+- Lo segue dai quarantuno anni: a mezzogiorno non mangia *(cap. 8 r. 35)*
 
 ## Relazioni
 

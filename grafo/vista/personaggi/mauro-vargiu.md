@@ -6,8 +6,7 @@ Trisavolo sardo di Tom. Alla dogana il suo cognome fu storpiato in Vardju.
 
 ## Caratteristiche
 
-- Si presentò al controllo subito dopo un immigrato albanese di cognome Djurdoku: l'impiegato della dogana, distratto, li credette insieme e non chiese come si scrivesse il cognome *(cap. 4 r. 46)*
-- Due lettere: una g diventata d, una i diventata j. Vargiu → Vardju *(cap. 4 r. 46)*
+- Dietro la storpiatura Vardju, «a sentire i racconti di famiglia», c'è «solo un impiegato della dogana distratto» *(cap. 4 r. 46)*
 - La storia è nota «a sentire i racconti di famiglia» (padre e nonna di Tom) *(cap. 4 r. 44, cap. 4 r. 46)*
 
 ## Cosa NON dice il testo

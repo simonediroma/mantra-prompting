@@ -39,7 +39,7 @@ Tom entrò alle dodici e quarantadue.
 
 In dodici anni non aveva mai messo piede in mensa, perché da quando aveva compiuto quarantun anni a pranzo non mangiava. Rimase sulla porta qualche secondo, dentro un rumore di piatti e di persone che parlavano tutte insieme, poi vide la macchina del caffè e ci andò dritto.
 
-Il caffè costava zero crediti, che in Meridian era il prezzo delle cose a cui non si teneva. Tom lo prese lungo, per farlo durare, poi si girò verso la sala a cercare una testa rossa. In fondo, di fronte alla macchina, con le spalle al muro, c'era un uomo enorme in completo nero e camicia bianca, con gli occhiali da sole nel taschino e un piatto di cotoletta tagliata a quadratini. Tom l'aveva visto di persona tre volte, ma Pete non era il tipo di uomo che si confonde con un altro.
+Il caffè costava zero crediti, che in Meridian era il prezzo delle cose a cui non si teneva. Tom lo prese lungo, per farlo durare, poi si girò verso la sala a cercare una testa rossa. In fondo, di fronte alla macchina, con le spalle al muro, c'era un uomo enorme in completo nero e camicia bianca, con gli occhiali da sole nel taschino e un piatto di cotoletta tagliata a quadratini. Tom l'aveva visto di persona quattro volte, ma Pete non era il tipo di uomo che si confonde con un altro.
 
 Tom capì subito. Il caffè in mensa l'aveva detto lui, con la voce del verbale, senza pensare che Pete avrebbe letto la trascrizione. Si diede dello stupido in silenzio, per la seconda volta in tre giorni. Poi si sedette lo stesso, a un tavolo vicino alla vetrata, da dove poteva vedere sia la porta sia la macchina del caffè. Si guardò il polso. Erano le dodici e quarantaquattro.
 
@@ -71,7 +71,7 @@ L'eWatch gli vibrò al polso. *Fuori orario. Ricordati di staccare.* Pete lo gir
 
 Alle sei meno dieci l'autobus si fermò all'angolo e Tom scese, con le spalle un po' in avanti come gli uomini alti che non vogliono occupare spazio. Non guardò le macchine parcheggiate. Aprì il portone con la crepa e dopo un minuto al terzo piano si accese una finestra. Pete scivolò giù sul sedile, quanto può scivolare un uomo della sua stazza, cioè di pochi centimetri.
 
-Tom posò lo zaino e fece quello che faceva ogni sera prima di qualunque altra cosa, prima del frigorifero e del giradischi. Aprì il forum del progetto e scorse i messaggi nuovi con la giacca ancora addosso. Ce n'era uno di un iscritto nuovo, con un nome di una lettera sola. Lo lesse in piedi, poi lo rilesse seduto. Alla terza volta spense il computer, cambiò la felpa grigia con un maglione scuro e riscese le scale a due a due, come non faceva da anni.
+Tom posò lo zaino e fece quello che faceva ogni sera prima di qualunque altra cosa, prima ancora del frigorifero. Aprì il forum del progetto e scorse i messaggi nuovi con la giacca ancora addosso. Ce n'era uno di un iscritto nuovo, con un nome di una lettera sola. Lo lesse in piedi, poi lo rilesse seduto. Alla terza volta spense il computer, cambiò la felpa grigia con un maglione scuro e riscese le scale a due a due, come non faceva da anni.
 
 Pete lo vide uscire dal portone dieci minuti dopo essere entrato, senza zaino, con il maglione scuro e le mani in tasca, a passo veloce. Contò fino a dieci, come gli avevano insegnato in un corso di formazione sulla gestione della rabbia che non c'entrava niente, poi scese dalla macchina e lo seguì a piedi, a una distanza che gli sembrò professionale.
 
@@ -87,7 +87,7 @@ All'angolo c'era il bazar. Tom ci era passato davanti centinaia di volte senza e
 
 Pete si fermò sul marciapiede di fronte, dietro un furgone, a guardare la porta chiudersi. Il nerd era riscappato di casa per un alimentari, a passo veloce, con il maglione buono. Prima o poi, pensò, da quell'alimentari il nerd sarebbe uscito.
 
-Aspettò. Entrarono due ragazzi con lo zaino e non li vide uscire, ma due ragazzi con lo zaino non erano affar suo. L'eWatch gli vibrò di nuovo, per complimentarsi dei diecimila passi, che lui non ricordava di aver fatto. Alle sette e mezza Pete aveva freddo, perché la giacca d'ordinanza era fatta per stare seduti in open space e non dietro un furgone. Sopra la vetrina si era accesa, rossa, la scritta BAZAR.
+Aspettò. Entrarono due ragazzi con lo zaino e non li vide uscire, ma due ragazzi con lo zaino non erano affar suo. L'eWatch gli vibrò di nuovo, per complimentarsi dei diecimila passi, che lui non ricordava di aver fatto. Alle sette e mezza Pete aveva freddo, perché la giacca d'ordinanza era fatta per stare seduti in open space e non dietro un furgone. Sopra la vetrina brillava, rossa, la scritta BAZAR.
 
 Alle otto Tom non era ancora uscito.
 

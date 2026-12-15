@@ -8,4 +8,4 @@ dopo: [e11-05]
 coinvolti: [emma, indirizzo-elab, tom]
 sintesi: "Resta con la casella aperta fino all'ultimo minuto utile. Tom non ha risposto."
 fatti:
-  - {testo: "La chiusura", fonte: "c6:60"}
+  - {testo: "La chiusura", fonte: "c6:56"}

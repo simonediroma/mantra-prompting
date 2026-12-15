@@ -6,20 +6,20 @@ L'invito in calendario con cui Emma risponde alla richiesta di Tom: una call all
 
 ## Caratteristiche
 
-- «Invito · Emma · oggi, 15:00 · Sentiamoci oggi pomeriggio, alle tre. Non riesco a fare meeting in presenza oggi.» *(cap. 12 r. 53-54)*
-- Mandato alle dieci; un invito si accetta senza scrivere *(cap. 12 r. 39)*
-- «Oggi» è la prima bugia di Emma a Tom *(cap. 12 r. 35)*
-- Tom accetta senza una parola; nel suo calendario, visibile a Pete, alle 10:02 compare un blocco verde alle 15 *(cap. 12 r. 60-62)*
-- Per Tom: aveva chiesto una stanza e gli arriva uno schermo, cioè la sua stanza, il suo banco e la telecamera, «con Pete dietro a tutti e tre» *(cap. 12 r. 56)*
+- «Invito · Emma · oggi, 15:00 · Sentiamoci oggi pomeriggio, alle tre. Non riesco a fare meeting in presenza oggi.» *(cap. 12 r. 54-55)*
+- Mandato alle dieci; un invito si accetta senza scrivere *(cap. 12 r. 40)*
+- «Oggi» è la prima bugia di Emma a Tom *(cap. 12 r. 36)*
+- Tom accetta senza una parola; nel suo calendario, visibile a Pete, alle 10:02 compare un blocco verde alle 15 *(cap. 12 r. 61-63)*
+- Per Tom: aveva chiesto una stanza e gli arriva uno schermo, cioè la sua stanza, il suo banco e la telecamera, «con Pete dietro a tutti e tre» *(cap. 12 r. 57)*
 
 ## Relazioni
 
-- → risponde a [La richiesta di meeting di Tom (8:26)](../oggetti/richiesta-di-meeting.md) *(cap. 12 r. 39)*
-- → indirizzato a [Tom](../personaggi/tom.md) *(cap. 12 r. 51)*
-- → sposta l'incontro in [Modalità presenza](../termini/modalita-presenza.md) *(cap. 12 r. 37)*
-- ← [Emma](../personaggi/emma.md) ha mandato questa scheda *(cap. 12 r. 39)*
-- ← [L'appuntamento «Doppia» di Pete](../oggetti/appuntamento-doppia.md) ricalca l'orario di questa scheda *(cap. 12 r. 62)*
-- ← [Trascrizione automatica obbligatoria](../concetti/trascrizione-automatica.md) applicata al meeting di questa scheda *(cap. 12 r. 64)*
+- → risponde a [La richiesta di meeting di Tom (8:26)](../oggetti/richiesta-di-meeting.md) *(cap. 12 r. 40)*
+- → indirizzato a [Tom](../personaggi/tom.md) *(cap. 12 r. 52)*
+- → sposta l'incontro in [Modalità presenza](../termini/modalita-presenza.md) *(cap. 12 r. 38)*
+- ← [Emma](../personaggi/emma.md) ha mandato questa scheda *(cap. 12 r. 40)*
+- ← [L'appuntamento «Doppia» di Pete](../oggetti/appuntamento-doppia.md) ricalca l'orario di questa scheda *(cap. 12 r. 63)*
+- ← [Trascrizione automatica obbligatoria](../concetti/trascrizione-automatica.md) applicata al meeting di questa scheda *(cap. 12 r. 65)*
 
 ## Catena degli eventi
 

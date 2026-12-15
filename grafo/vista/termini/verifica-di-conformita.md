@@ -6,7 +6,7 @@ La batteria di test sul firmware dei chip. Più che trovare guasti serve a scopr
 
 ## Caratteristiche
 
-- Esito sul caso zero: checksum pulito, codice genuino al cento per cento *(cap. 1 r. 23)*
+- Esito sul caso zero: checksum pulito; sulla carta, «un televisore Meridian autentico e perfettamente sano» *(cap. 1 r. 23)*
 - Limite: nessun checksum dice cosa quel codice originale decide di fare una volta acceso *(cap. 1 r. 23)*
 - Sul secondo televisore: «checksum pulito, ovviamente, lo era sempre» *(cap. 2 r. 60)*
 - Gira da sola sul firmware mentre il tecnico lavora *(cap. 9 r. 25)*

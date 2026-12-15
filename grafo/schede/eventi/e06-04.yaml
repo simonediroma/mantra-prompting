@@ -8,5 +8,5 @@ dopo: [e06-02]
 coinvolti: [tom, post-del-fratello, fratello-della-voss, signora-voss, ewatch, foglio-avvertimento]
 sintesi: "Da casa, finestra aperta, Tom cerca il nome della signora e trova il post. La causa coincide con l'avvertimento. Nella foto nota l'eWatch."
 fatti:
-  - {testo: "Il post e la foto", fonte: "c4:32"}
+  - {testo: "Il post e la foto", fonte: "c4:30"}
 

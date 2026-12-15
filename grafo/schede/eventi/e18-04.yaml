@@ -8,8 +8,8 @@ dopo: [e18-02]
 coinvolti: [emma, richiesta-di-meeting, invito-di-emma, avatar-di-emma, modalita-presenza, elab, carrello-del-caffe]
 sintesi: "Emma capisce che Tom vuole una stanza e due sedie. Non può dire no né «non posso»: sceglie «oggi», la prima bugia. Prepara avatar e sfondo dalle vecchie cartelle di Elab e alle dieci manda un invito."
 fatti:
-  - {testo: "La richiesta letta da Emma", fonte: "c12:29-33"}
-  - {testo: "La bugia", fonte: "c12:35"}
-  - {testo: "L'avatar e lo sfondo", fonte: "c12:37"}
-  - {testo: "L'invito", fonte: "c12:39"}
+  - {testo: "La richiesta letta da Emma", fonte: "c12:30-34"}
+  - {testo: "La bugia", fonte: "c12:36"}
+  - {testo: "L'avatar e lo sfondo", fonte: "c12:38"}
+  - {testo: "L'invito", fonte: "c12:40"}
 

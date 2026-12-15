@@ -17,10 +17,10 @@
       <title>Capitolo 1 — Primo contatto</title>
       <itunes:title>Capitolo 1 — Primo contatto</itunes:title>
       <description>Un tecnico Meridian, un televisore che non dovrebbe avere niente da dire e un LED che lampeggia nel modo sbagliato.</description>
-      <enclosure url="https://mantraprompting.com/episodes/episode-01.mp3?v=4" length="10360026" type="audio/mpeg"/>
+      <enclosure url="https://mantraprompting.com/episodes/episode-01.mp3?v=5" length="9535288" type="audio/mpeg"/>
       <guid isPermaLink="false">ed2-episode-01</guid>
       <pubDate>Sat, 28 Nov 2026 21:33:26 +0000</pubDate>
-      <itunes:duration>14:23</itunes:duration>
+      <itunes:duration>13:14</itunes:duration>
       <itunes:episode>1</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
@@ -53,7 +53,7 @@
       <title>Capitolo 4 — La ragazza con sei dita</title>
       <itunes:title>Capitolo 4 — La ragazza con sei dita</itunes:title>
       <description>Un televisore con l'etichetta gialla torna sul banco di Tom, con una domanda che non lo lascia. La risposta passa da un video di yoga, riguardato fotogramma per fotogramma, finché qualcosa non torna.</description>
-      <enclosure url="https://mantraprompting.com/episodes/episode-04.mp3?v=3" length="9725573" type="audio/mpeg"/>
+      <enclosure url="https://mantraprompting.com/episodes/episode-04.mp3?v=4" length="9720871" type="audio/mpeg"/>
       <guid isPermaLink="false">ed2-episode-04</guid>
       <pubDate>Sat, 28 Nov 2026 21:36:26 +0000</pubDate>
       <itunes:duration>13:30</itunes:duration>
@@ -161,7 +161,7 @@
       <title>Capitolo 13 — Il meeting</title>
       <itunes:title>Capitolo 13 — Il meeting</itunes:title>
       <description>Alle tre Tom ed Emma si incontrano per la prima volta, mentre qualcuno li guarda da dietro una telecamera con sette scatti a disposizione. A voce, una consulenza tecnica impeccabile; su un blocco di fogli, tutto il resto.</description>
-      <enclosure url="https://mantraprompting.com/episodes/episode-13.mp3?v=3" length="14533242" type="audio/mpeg"/>
+      <enclosure url="https://mantraprompting.com/episodes/episode-13.mp3?v=4" length="14543900" type="audio/mpeg"/>
       <guid isPermaLink="false">ed2-episode-13</guid>
       <pubDate>Sat, 28 Nov 2026 21:45:26 +0000</pubDate>
       <itunes:duration>20:11</itunes:duration>
@@ -173,10 +173,10 @@
       <title>Capitolo 14 — Il fondatore</title>
       <itunes:title>Capitolo 14 — Il fondatore</itunes:title>
       <description>Un lunedì mattina, all'ultimo piano, Pete incrocia l'uomo del ritratto nella hall senza riconoscerlo. Poi il racconto torna indietro: un'idea nata per noia, cinque anni di Elab senza risultati e una notte in cui lo schermo tremò per un istante.</description>
-      <enclosure url="https://mantraprompting.com/episodes/episode-14.mp3?v=1" length="6958570" type="audio/mpeg"/>
+      <enclosure url="https://mantraprompting.com/episodes/episode-14.mp3?v=2" length="6966407" type="audio/mpeg"/>
       <guid isPermaLink="false">ed2-episode-14</guid>
       <pubDate>Sat, 28 Nov 2026 21:46:26 +0000</pubDate>
-      <itunes:duration>9:39</itunes:duration>
+      <itunes:duration>9:40</itunes:duration>
       <itunes:episode>14</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
@@ -185,11 +185,35 @@
       <title>Capitolo 15 — Un caffè in mensa</title>
       <itunes:title>Capitolo 15 — Un caffè in mensa</itunes:title>
       <description>Tom entra in mensa per la prima volta in dodici anni per un caffè che aveva nominato davanti a chi non doveva sentirlo. Emma non viene. Pete, invece, esce dall'orario di lavoro per la prima volta e segue Tom fino a un bazar indiano, da cui Tom non esce più.</description>
-      <enclosure url="https://mantraprompting.com/episodes/episode-15.mp3?v=1" length="10260036" type="audio/mpeg"/>
+      <enclosure url="https://mantraprompting.com/episodes/episode-15.mp3?v=2" length="10199536" type="audio/mpeg"/>
       <guid isPermaLink="false">ed2-episode-15</guid>
       <pubDate>Sat, 28 Nov 2026 21:47:26 +0000</pubDate>
-      <itunes:duration>14:14</itunes:duration>
+      <itunes:duration>14:09</itunes:duration>
       <itunes:episode>15</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Capitolo 16 — Mattia</title>
+      <itunes:title>Capitolo 16 — Mattia</itunes:title>
+      <description>Al Ganesh Bazar Tom lascia un nome che non è il suo e scende in un sotterraneo di sedie da dentista, visori e aghi. Al bancone della Mela Morsicata, accanto a lui, c'è Emma, che finalmente gli dice chi è.</description>
+      <enclosure url="https://mantraprompting.com/episodes/episode-16.mp3?v=1" length="12778750" type="audio/mpeg"/>
+      <guid isPermaLink="false">ed2-episode-16</guid>
+      <pubDate>Tue, 15 Dec 2026 19:39:20 +0000</pubDate>
+      <itunes:duration>17:44</itunes:duration>
+      <itunes:episode>16</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Capitolo 17 — Fa male</title>
+      <itunes:title>Capitolo 17 — Fa male</itunes:title>
+      <description>L'ultimo episodio. Pete passa la notte su un gradino, Pankow legge una mail fuori orario e chiama un vecchio amico in polizia, Tom torna al bazar con una mela sul bavero. Poi una cella, e una telecamera.</description>
+      <enclosure url="https://mantraprompting.com/episodes/episode-17.mp3?v=1" length="19867548" type="audio/mpeg"/>
+      <guid isPermaLink="false">ed2-episode-17</guid>
+      <pubDate>Tue, 15 Dec 2026 20:39:20 +0000</pubDate>
+      <itunes:duration>27:35</itunes:duration>
+      <itunes:episode>17</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

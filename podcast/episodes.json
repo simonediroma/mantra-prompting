@@ -1,10 +1,10 @@
 {
   "episode-01": {
-    "length": 10360026,
-    "md5": "7356f50b13d4",
+    "length": 9535288,
+    "md5": "6752f3da3c39",
     "pub": 1795901606,
-    "rev": 4,
-    "seconds": 863
+    "rev": 5,
+    "seconds": 794
   },
   "episode-02": {
     "length": 9450967,
@@ -21,10 +21,10 @@
     "seconds": 789
   },
   "episode-04": {
-    "length": 9725573,
-    "md5": "e369e175cc8f",
+    "length": 9720871,
+    "md5": "eab6592338dd",
     "pub": 1795901786,
-    "rev": 3,
+    "rev": 4,
     "seconds": 810
   },
   "episode-05": {
@@ -84,24 +84,36 @@
     "seconds": 1011
   },
   "episode-13": {
-    "length": 14533242,
-    "md5": "812f9ae960f2",
+    "length": 14543900,
+    "md5": "176a9036bdd8",
     "pub": 1795902326,
-    "rev": 3,
+    "rev": 4,
     "seconds": 1211
   },
   "episode-14": {
-    "length": 6958570,
-    "md5": "e42f4ccafd2a",
+    "length": 6966407,
+    "md5": "04586a4d70f4",
     "pub": 1795902386,
-    "rev": 1,
-    "seconds": 579
+    "rev": 2,
+    "seconds": 580
   },
   "episode-15": {
-    "length": 10260036,
-    "md5": "6f072e71196f",
+    "length": 10199536,
+    "md5": "2898cedb34ec",
     "pub": 1795902446,
-    "rev": 1,
-    "seconds": 854
+    "rev": 2,
+    "seconds": 849
+  },
+  "episode-16": {
+    "length": 12778750,
+    "md5": "1305a53b6169",
+    "pub": 1797363560,
+    "seconds": 1064
+  },
+  "episode-17": {
+    "length": 19867548,
+    "md5": "81b2e4d4c5fc",
+    "pub": 1797367160,
+    "seconds": 1655
   }
 }

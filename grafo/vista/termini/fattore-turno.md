@@ -6,10 +6,9 @@ Tre turni a rotazione; ogni turno moltiplica la sanzione per un fattore diverso.
 
 ## Caratteristiche
 
-- Mattino 1,5 · pomeriggio 2,5 (il più penalizzante) · notte 1,2; nessun documento spiega perché *(cap. 2 r. 22)*
+- Pomeriggio 2,5, «il più penalizzante dei tre previsti»; nessun documento spiega perché *(cap. 2 r. 22)*
 - Supplemento base fisso di 15 minuti in ogni comunicazione disciplinare *(cap. 2 r. 22)*
-- La rotazione segue una tabella che nessuno ha mai capito *(cap. 2 r. 50)*
-- Tom: pomeriggio al primo contatto; mattino «da qualche settimana» al secondo *(cap. 2 r. 50)*
+- Tom: pomeriggio al primo contatto *(cap. 2 r. 22)*
 
 ## Relazioni
 

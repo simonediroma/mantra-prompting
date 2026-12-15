@@ -3,15 +3,14 @@ nome: Lo strumento di analisi dei trend di Emma
 capitoli: [6]
 sintesi: "Un processo che Emma si è costruita da sé anni prima: scansiona la rete pubblica e restituisce, per macrocategoria, chi parla di cosa e da quanto."
 caratteristiche:
-  - {testo: "Scansiona social, forum, motori di ricerca: «ogni angolo pubblico della rete»", fonte: "c6:10"}
-  - {testo: "Identifica le community di nicchia, quali utenti partecipano a quali conversazioni, se lo stesso utente è su più piattaforme", fonte: "c6:10"}
+  - {testo: "Scansiona «ogni angolo pubblico della rete dove le persone si scambiavano consigli ed entusiasmi senza filtri»", fonte: "c6:10"}
   - {testo: "Macrocategorie citate: fitness, bricolage, cucina, arte, intrattenimento, «tra le altre»", fonte: "c6:10"}
-  - {testo: "Per ognuna: chi sono le persone, di cosa parlano più del solito, se da ieri o da anni", fonte: "c6:10"}
+  - {testo: "Per ognuna: di cosa si parla più del solito, e se da ieri o da anni", fonte: "c6:10"}
   - {testo: "Emma distingue i trend autentici da quelli generati a valle da una fonte come la televisione («rumore» non utile)", fonte: "c6:12"}
-  - {testo: "Macrocategoria in più: giardinaggio", fonte: "c6:40"}
-  - {testo: "Sa profilare un forum: «donne tra i venti e i quarant'anni, con una relazione stabile e monogama in corso»", fonte: "c6:40"}
-  - {testo: "I topic selezionati passano alla pipeline di produzione dei contenuti", fonte: "c6:36"}
+  - {testo: "Macrocategoria in più: giardinaggio", fonte: "c6:38"}
+  - {testo: "Sa profilare un forum: «donne tra i venti e i quarant'anni, con una relazione stabile e monogama in corso»", fonte: "c6:38"}
+  - {testo: "I topic selezionati passano alla pipeline di produzione dei contenuti", fonte: "c6:34"}
 non_detto:
 
 relazioni:
-  - {verso: pipeline-di-produzione, tipo: "alimenta", fonte: "c6:36"}
+  - {verso: pipeline-di-produzione, tipo: "alimenta", fonte: "c6:34"}

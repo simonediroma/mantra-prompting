@@ -9,13 +9,13 @@ caratteristiche:
   - {testo: "Nel riepilogo di Pete: «Segnalazione: mail fuori orario ricevuta · Destinatario: Tom · Ora di ricezione: 23:34 · Mittente: fuori giurisdizione · Contenuto: non disponibile · Infrazione: nessuna»", fonte: "c11:44-50"}
   - {testo: "Sveglia Tom con l'eWatch; sul computer la notifica è troncata: «New email from Emm…»", fonte: "c11:10-14"}
   - {testo: "Tom non la apre: aprirla di notte è lavorare fuori orario e la mette nella casella di un sottoposto di Pete, che potrebbe leggerla", fonte: "c11:16"}
-  - {testo: "Testo: «Tom, ti scrivo a quest'ora e so che non si fa. La signora del televisore è morta. L'ho letto nel registro interventi, come avrebbe potuto leggerlo chiunque in Meridian, e ho visto la sua foto nell'articolo che le hanno dedicato. Il televisore era lì, alle sue spalle. Tu lo sapevi quando mi hai risposto e credo di capire perché non l'hai scritto. Te lo chiedo lo stesso. Secondo te lei si sentiva minacciata da quell'apparecchio? Emma»", fonte: "c12:13"}
-  - {testo: "Tom la apre alle otto in punto di sabato, in regola; Pete la legge alle otto e un minuto, due volte, senza capirci quasi niente", fonte: "c12:11, c12:43"}
-  - {testo: "Contiene «una parola sbagliata»: minacciata. Il televisore aveva avvertito, e «chi minaccia non avverte». Tom lo sa da un mese, Emma no", fonte: "c12:15"}
+  - {testo: "Testo: «Tom, ti scrivo a quest'ora e so che non si fa. La signora del televisore è morta. L'ho letto nel registro interventi, come avrebbe potuto leggerlo chiunque in Meridian, e ho visto la sua foto nell'articolo che le hanno dedicato. Il televisore era lì, alle sue spalle. Tu lo sapevi quando mi hai risposto e credo di capire perché non l'hai scritto. Te lo chiedo lo stesso. Secondo te lei si sentiva minacciata da quell'apparecchio? Emma»", fonte: "c12:14"}
+  - {testo: "Tom la apre alle otto in punto di sabato, in regola; Pete la legge alle otto e un minuto, due volte, senza capirci quasi niente", fonte: "c12:12, c12:44"}
+  - {testo: "Contiene «una parola sbagliata»: minacciata. Il televisore aveva avvertito, e «chi minaccia non avverte». Tom lo sa da un mese, Emma no", fonte: "c12:16"}
 non_detto:
 stato:
   - {cap: 11, testo: "Ricevuta, non aperta. Tom la aprirà alle otto, in regola", fonte: "c11:24"}
-  - {cap: 12, testo: "Aperta in orario: nessuna infrazione. Tom non risponde nel merito: chiede un meeting", fonte: "c12:31, c12:43"}
+  - {cap: 12, testo: "Aperta in orario: nessuna infrazione. Tom non risponde nel merito: chiede un meeting", fonte: "c12:32, c12:44"}
 relazioni:
   - {verso: tom, tipo: "indirizzata a", fonte: "c10:47"}
   - {verso: pete, tipo: "segnalata a", fonte: "c10:45"}

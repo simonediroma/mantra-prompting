@@ -1,6 +1,6 @@
 ---
 title: La ragazza con sei dita
-version: 1.0
+version: 1.1
 revised: 2026-11-28
 merged_from: "06-il-ricondizionamento (v4.7) + 07-la-ragazza-con-sei-dita (v5.6)"
 claim: "Tom ha la conferma che l'avvertimento era fondato: la signora Voss è morta come il televisore aveva previsto, quasi con una diagnosi clinica. Seguendo la frase che lei diceva al televisore trova il video di yoga e, rallentandolo, un piede con sei dita: la prima prova tecnica che quel video non è stato girato ma generato."
@@ -41,7 +41,7 @@ Aprì l'app di YouTube, copiò la frase nella barra di ricerca e premette invio.
 
 Si alzò dalla scrivania e attraversò la stanza, che faceva insieme da studio, salotto e magazzino, fino al giradischi. Era coperto da uno strato di polvere sottile, il tipo che si accumula solo quando qualcosa viene evitato apposta. Da quando il progetto aveva toccato il suo apice, Tom continuava a parlarne con gli audiofili scandinavi, ma la musica aveva smesso di ascoltarla. Lo aprì, scelse un disco dalla sua libreria ben fornita, uno dei pochi oggetti in casa sua che occupasse più spazio dei manuali di elettronica. Lo mise sul piatto. Si sedette alla scrivania e disse ad alta voce: «Calibra l'audio, sono qui.»
 
-Il disco era *Tango* dei Matia Bazar. Non lo metteva da anni. Era la sua musica per concentrarsi davanti a uno schermo, l'unica capace di dargli lucidità. Non parlava italiano, non l'aveva mai imparato per davvero, ma con quella lingua entrava comunque in sintonia in un modo che non sapeva spiegarsi del tutto. Forse i racconti di suo padre e di sua nonna, il ricordo vivido di una terra che i loro trisavoli avevano lasciato più di un secolo prima, la Sardegna, gli erano rimasti addosso più di quanto avesse mai ammesso.
+Il disco era *Tango* dei Matia Bazar. Non lo metteva da anni. Era la sua musica per concentrarsi davanti a uno schermo, l'unica capace di dargli lucidità. Non parlava italiano, non l'aveva mai imparato per davvero, ma con quella lingua entrava comunque in sintonia in un modo che non sapeva spiegarsi del tutto. Forse i racconti di suo padre e di sua nonna, il ricordo vivido di una terra che i suoi trisavoli avevano lasciato più di un secolo prima, la Sardegna, gli erano rimasti addosso più di quanto avesse mai ammesso.
 
 Il suo cognome, in fondo, veniva proprio da lì. Vardju. Un nome che suonava slavo, quasi minaccioso, dietro il quale, a sentire i racconti di famiglia, si nascondeva solo un impiegato della dogana distratto e un trisavolo sardo, Mauro Vargiu. A Tom quella storpiatura non era mai dispiaciuta, perché in Meridian un cognome dal suono così ambiguo gli dava un'aria da smanettone che il suo lavoro, da solo, non gli avrebbe mai garantito.
 
@@ -66,6 +66,12 @@ Lasciò il fotogramma in pausa. Se quel video era stato generato, qualcuno lo av
 Tornò indietro alla pagina del video e cliccò sul nome del canale: eTv.
 
 ## Demolition Log
+
+### Controllo libro — 2026-12-15 (v1.1)
+
+| Issue | Category | Status | Resolution |
+|---|---|---|---|
+| Controllo di continuità cross-capitolo | continuity | integrated (v1.1) | «i loro trisavoli» → «i suoi trisavoli»: Mauro Vargiu è il trisavolo di Tom (autore) |
 
 ### Fusione — 2026-11-28 (v1.0)
 

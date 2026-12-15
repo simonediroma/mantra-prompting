@@ -5,9 +5,9 @@ sintesi: "I tre reset nominati nei cap. 1-2. Vanno tenuti distinti."
 caratteristiche:
   - {testo: "Reset software: passo della procedura standard. Sul secondo televisore NON spegne il fenomeno", fonte: "c1:23, c2:60"}
   - {testo: "Reset diagnostico completo: quello ordinato dal coordinamento sul caso zero; per Tom cancella «tutto quello che ci fosse ancora là dentro»", fonte: "c2:37, c2:40"}
-  - {testo: "Hard reset ai valori di fabbrica: quello che Tom fa sul secondo televisore, «secondo procedura», come si era promesso per ogni caso ripetuto", fonte: "c2:76"}
-  - {testo: "Confermato: l'hard reset cancella ciò che rispondeva; interrogare dopo è «come fare domande a un disco appena formattato»", fonte: "c4:26"}
-  - {testo: "Anche il frigorifero anomalo viene «riconsegnato dopo hard reset»", fonte: "c6:54"}
+  - {testo: "Hard reset ai valori di fabbrica: quello che Tom fa sul secondo televisore, «secondo procedura»", fonte: "c2:76"}
+  - {testo: "Confermato: qualunque cosa il televisore rispondesse, «l'aveva cancellata lui con un hard reset»", fonte: "c4:24"}
+  - {testo: "Anche il frigorifero anomalo viene «riconsegnato dopo hard reset»", fonte: "c6:50"}
 
 note:
   - {testo: "Sul caso zero Tom esegue due volte la procedura standard, che comprende un reset software, e il televisore parla lo stesso (c1 r. 23); poi teme che «un reset qualunque» cancelli tutto (c1 r. 97). Conviene precisare che teme l'hard reset, l'unico che cancella (c6 r. 25)."}

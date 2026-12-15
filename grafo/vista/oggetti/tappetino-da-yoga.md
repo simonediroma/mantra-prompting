@@ -6,16 +6,16 @@ Srotolato sul pavimento del salotto, compare di sfuggita nel video girato dalla 
 
 ## Caratteristiche
 
-- «Un tappetino da yoga srotolato sul pavimento» *(cap. 3 r. 66)*
+- «Un tappetino da yoga srotolato sul pavimento» *(cap. 3 r. 64)*
 - Nella foto dell'articolo è arrotolato in un angolo del salotto; è il dettaglio che fa pensare Emma ai video di yoga di eTv *(cap. 7 r. 13, cap. 7 r. 23)*
-- La signora è morta «sul suo tappetino» *(cap. 7 r. 63)*
+- La signora è morta «mentre faceva yoga» *(cap. 7 r. 61)*
 
 ## Relazioni
 
-- → si trova in [Casa della signora Voss](../luoghi/casa-della-voss.md) *(cap. 3 r. 66)*
+- → si trova in [Casa della signora Voss](../luoghi/casa-della-voss.md) *(cap. 3 r. 64)*
 - → appartiene a [Signora Voss](../personaggi/signora-voss.md)
 - ← [L'articolo commemorativo sulla signora Voss](../oggetti/articolo-commemorativo-voss.md) mostra questa scheda *(cap. 7 r. 13)*
-- ← [Il video girato dalla signora Voss](../oggetti/video-della-voss.md) mostra questa scheda *(cap. 3 r. 66)*
+- ← [Il video girato dalla signora Voss](../oggetti/video-della-voss.md) mostra questa scheda *(cap. 3 r. 64)*
 
 ## Catena degli eventi
 

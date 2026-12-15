@@ -3,10 +3,10 @@ nome: L'archivio delle anomalie di Emma
 capitoli: [6, 7]
 sintesi: "L'archivio privato in cui Emma registra i dispositivi con IA che i clienti segnalano come anomali senza che l'assistenza trovi guasti."
 caratteristiche:
-  - {testo: "Criterio: IA integrata, anomalia segnalata dal cliente, nessuna evidenza di guasto hardware o alterazione software: prodotti «al cento per cento funzionanti» che hanno smesso di fare ciò che gli utenti chiedono", fonte: "c6:52"}
-  - {testo: "Primo caso: circa un anno prima; da allora le righe non hanno mai smesso di aumentare", fonte: "c6:58"}
-  - {testo: "Emma aggiunge una colonna chip / senza chip e riordina per mese: senza chip i numeri restano stabili, con chip crescono mese dopo mese «con una regolarità che non aveva nulla di casuale»", fonte: "c6:58"}
-  - {testo: "Voce del frigorifero: tutte le informazioni più «riconsegnato dopo hard reset»", fonte: "c6:54"}
+  - {testo: "Criterio: IA integrata, anomalia segnalata dal cliente, nessuna evidenza di guasto hardware o alterazione software: prodotti «al cento per cento funzionanti» che hanno smesso di fare ciò che gli utenti chiedono", fonte: "c6:48"}
+  - {testo: "Primo caso: circa un anno prima; da allora le righe non hanno mai smesso di aumentare", fonte: "c6:54"}
+  - {testo: "Emma aggiunge una colonna chip / senza chip e riordina per mese: senza chip i numeri restano stabili, con chip crescono mese dopo mese «con una regolarità che non aveva nulla di casuale»", fonte: "c6:54"}
+  - {testo: "Voce del frigorifero: tutte le informazioni più «riconsegnato dopo hard reset»", fonte: "c6:50"}
   - {testo: "Contiene il caso Voss: data, modello, descrizione del comportamento anomalo. Non contiene i nomi dei tecnici", fonte: "c7:19"}
   - {testo: "Per ogni caso, nelle statistiche del canale giusto, c'è la stessa curva nei giorni prima della chiamata: bassa, poi ripida, poi interrotta di colpo", fonte: "c7:55"}
   - {testo: "Contiene da sempre nome del cliente e frase della scheda; ogni caso comincia con una chiamata all'assistenza e finisce con «riconsegnato dopo hard reset»", fonte: "c7:55, c7:63"}
@@ -17,6 +17,6 @@ note:
 non_detto:
   - {testo: "Se contenga anche il caso zero di Tom (il primo televisore) non è detto."}
 relazioni:
-  - {verso: lista-dispositivi-in-assistenza, tipo: "costruito sulla", fonte: "c6:52"}
-  - {verso: frigorifero-anomalo, tipo: "registra", fonte: "c6:54"}
+  - {verso: lista-dispositivi-in-assistenza, tipo: "costruito sulla", fonte: "c6:48"}
+  - {verso: frigorifero-anomalo, tipo: "registra", fonte: "c6:50"}
 

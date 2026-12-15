@@ -9,15 +9,15 @@ Il canale YouTube che ha caricato il video di yoga generato. Un'operazione siste
 - Nome del canale: eTv *(cap. 4 r. 66)*
 - Video citati: sturare un lavandino senza idraulico; pasta al forno «che nessuno indovinerebbe essere senza glutine»; una cover acustica con voce impeccabile, senza imperfezioni; lo yoga *(cap. 5 r. 10)*
 - La stessa ragazza protagonista di ogni video, esperta di qualunque cosa *(cap. 5 r. 10)*
-- Descrizioni vuote o quasi: una riga generica identica sotto ogni video; nessun link, sito, social, «chi sono», biografia, nome; nessun logo ricorrente nelle copertine *(cap. 5 r. 12)*
-- Decine di migliaia di visualizzazioni per video, pochi iscritti: «la gente guardava e se ne andava» *(cap. 5 r. 14)*
-- Lettura di Tom: a chi lo gestisce interessa solo che i video vengano visti il più possibile; forse nicchie scelte per la resa pubblicitaria (solo un sospetto) *(cap. 5 r. 14)*
-- Pubblicazione senza ritmo: giorni saltati, raffiche di tre video in un'ora, settimane di silenzio. Contraddice l'obiettivo delle visualizzazioni *(cap. 5 r. 16)*
-- «Un supermercato aperto di notte con tutte le luci accese e nessuno alla cassa»: «qualcuno, o qualcosa» produce contenuti su scala senza lasciare traccia *(cap. 5 r. 18)*
+- Descrizioni vuote: «senza un link, senza un nome, senza un logo» *(cap. 5 r. 10)*
+- Decine di migliaia di visualizzazioni per video, pochi iscritti *(cap. 5 r. 10)*
+- Lettura di Tom: a chi lo gestisce non interessa che qualcuno si ricordi della ragazza, solo che i video vengano visti *(cap. 5 r. 10)*
+- «Eppure» le date di pubblicazione non seguono nessun calendario: raffiche di tre video in un'ora, poi settimane di silenzio *(cap. 5 r. 10)*
+- «Un'operazione, sistematica quanto anonima, un supermercato aperto di notte con tutte le luci accese e nessuno alla cassa» *(cap. 5 r. 10)*
 - Pubblica almeno un contenuto generato da un modello interno Meridian, senza portare il nome di Meridian *(cap. 5 r. 46)*
-- È uno dei canali per cui Emma produce: il tutorial sul rinforzo lombare per impiegati è «contenuto perfetto per eTv» *(cap. 6 r. 38)*
+- È uno dei canali per cui Emma produce: il tutorial sul rinforzo lombare per impiegati è «contenuto perfetto per eTv» *(cap. 6 r. 36)*
 - Tra i suoi video ci sono quelli di yoga, «fatti per essere seguiti in casa, davanti a uno schermo grande» *(cap. 7 r. 23)*
-- Emma ne ha un pannello di controllo *(cap. 7 r. 39)*
+- Emma ne ha un pannello di controllo *(cap. 7 r. 41)*
 - Il pannello si congratula per «la costanza delle pubblicazioni, che costante non era mai stata» *(cap. 7 r. 41)*
 - Per Tom: un canale senza nome di cui risponde un indirizzo Meridian. Non sa se sia un progetto aziendale o qualcosa che Emma porta avanti da sola *(cap. 8 r. 37)*
 
@@ -33,9 +33,9 @@ Il canale YouTube che ha caricato il video di yoga generato. Un'operazione siste
 ## Relazioni
 
 - → ha come unica protagonista [La ragazza dei video eTv](../personaggi/ragazza-del-video-yoga.md) *(cap. 5 r. 10)*
-- → alimentato dalla [La pipeline di produzione dei contenuti](../oggetti/pipeline-di-produzione.md) *(cap. 6 r. 36-15)*
-- ← [Emma](../personaggi/emma.md) produce i contenuti di questa scheda *(cap. 6 r. 38)*
-- ← [Il pannello di eTv](../oggetti/pannello-di-etv.md) pannello di questa scheda *(cap. 7 r. 39)*
+- → alimentato dalla [La pipeline di produzione dei contenuti](../oggetti/pipeline-di-produzione.md) *(cap. 6 r. 34-36)*
+- ← [Emma](../personaggi/emma.md) produce i contenuti di questa scheda *(cap. 6 r. 36)*
+- ← [Il pannello di eTv](../oggetti/pannello-di-etv.md) pannello di questa scheda *(cap. 7 r. 41)*
 - ← [Il video di yoga («Yoga fit: diventa bella come me in 15 minuti al giorno»)](../oggetti/video-yoga.md) pubblicato da questa scheda *(cap. 4 r. 66)*
 
 ## Catena degli eventi

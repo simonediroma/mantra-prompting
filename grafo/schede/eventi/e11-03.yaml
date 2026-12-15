@@ -8,5 +8,5 @@ dopo: [e11-02]
 coinvolti: [emma, indirizzo-elab, tom]
 sintesi: "Stavolta nessuna regola aziendale giustifica il silenzio. Emma si accorge di prepararsi una scusa."
 fatti:
-  - {testo: "Il controllo", fonte: "c6:46"}
+  - {testo: "Il controllo", fonte: "c6:42"}
 

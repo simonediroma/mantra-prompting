@@ -9,14 +9,14 @@ La protagonista di tutti i video del canale eTv: yoga, idraulica, cucina, musica
 ## Caratteristiche
 
 - «Una ragazza che sembrava avere vent'anni ed era così brava a spiegare gli esercizi» *(cap. 3 r. 32)*
-- «Quella bella ragazza con cui mi alleno» *(cap. 3 r. 66)*
+- «Quella bella ragazza con cui mi alleno» *(cap. 3 r. 64)*
 - Guarda dritto in camera, sorriso professionale «ripetuto altre mille volte»: «Se vuoi il massimo risultato, guardami a velocità doppia. Fidati, funziona meglio!» *(cap. 4 r. 56)*
-- Bellezza levigata, uniforme, quasi patinata, da copertina ritoccata *(cap. 4 r. 58)*
-- Al minuto tre e qualche secondo, in un affondo laterale, il piede sinistro ha sei dita per due fotogrammi consecutivi: cinque, sei, di nuovo cinque *(cap. 4 r. 60-29)*
+- Bellezza levigata, uniforme, quasi patinata *(cap. 4 r. 58)*
+- Al minuto tre e qualche secondo, in un affondo laterale, il piede sinistro ha sei dita per due fotogrammi consecutivi: cinque, sei, di nuovo cinque *(cap. 4 r. 60-62)*
 - Conclusione di Tom: un corpo mai filmato, solo generato *(cap. 4 r. 62)*
 - Compare in ogni video del canale, «esperta apparentemente di qualunque cosa» *(cap. 5 r. 10)*
 - Canta con voce impeccabile, «priva di qualunque imperfezione» *(cap. 5 r. 10)*
-- Non ha nome, biografia, profili: a chi gestisce il canale non interessa che qualcuno si ricordi di lei *(cap. 5 r. 12, cap. 5 r. 14)*
+- Non ha nome, biografia, profili: a chi gestisce il canale non interessa che qualcuno si ricordi di lei *(cap. 5 r. 10, cap. 5 r. 10)*
 - Nel parlato si presenta così: «Ciao, sono qui per darti la routine che ha cambiato la mia vita» *(cap. 5 r. 26)*
 - Per Emma è «la sua ragazza» *(cap. 13 r. 55)*
 

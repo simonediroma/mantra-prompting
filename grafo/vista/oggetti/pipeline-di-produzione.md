@@ -6,8 +6,8 @@ Il passaggio con cui Emma trasforma i topic selezionati in contenuti per i suoi 
 
 ## Caratteristiche
 
-- Riceve i topic scelti da Emma tra quelli estratti dallo strumento di analisi *(cap. 6 r. 36)*
-- Nel cap. 6: tre topic → un tutorial video (eTv), un articolo di oltre mille parole (eBlog), una cover con immagine di copertina (eDj) *(cap. 6 r. 38-19)*
+- Riceve i topic scelti da Emma tra quelli estratti dallo strumento di analisi *(cap. 6 r. 34)*
+- Nel cap. 6: tre topic → un tutorial video (eTv), un articolo di oltre mille parole (eBlog), una cover riarrangiata (eDj) *(cap. 6 r. 36-40)*
 
 ## Cosa NON dice il testo
 
@@ -15,10 +15,10 @@ Il passaggio con cui Emma trasforma i topic selezionati in contenuti per i suoi 
 
 ## Relazioni
 
-- ← [Il canale eTv](../oggetti/canale-etv.md) alimentato dalla questa scheda *(cap. 6 r. 36-15)*
-- ← [eBlog](../oggetti/eblog.md) alimentato dalla questa scheda *(cap. 6 r. 40)*
-- ← [eDj (profilo Mixcloud)](../oggetti/edj.md) alimentato dalla questa scheda *(cap. 6 r. 42)*
-- ← [Lo strumento di analisi dei trend di Emma](../oggetti/strumento-di-emma.md) alimenta questa scheda *(cap. 6 r. 36)*
+- ← [Il canale eTv](../oggetti/canale-etv.md) alimentato dalla questa scheda *(cap. 6 r. 34-36)*
+- ← [eBlog](../oggetti/eblog.md) alimentato dalla questa scheda *(cap. 6 r. 38)*
+- ← [eDj (profilo Mixcloud)](../oggetti/edj.md) alimentato dalla questa scheda *(cap. 6 r. 40)*
+- ← [Lo strumento di analisi dei trend di Emma](../oggetti/strumento-di-emma.md) alimenta questa scheda *(cap. 6 r. 34)*
 
 ## Catena degli eventi
 

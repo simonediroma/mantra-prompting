@@ -6,19 +6,19 @@
 
 ## Caratteristiche
 
-- Testo: «Emma, possiamo fissare un meeting in presenza? Tom» *(cap. 12 r. 31)*
-- Scritta dopo due versioni cancellate, rilette con gli occhi di Pete; inviata alle 8:26 a banco vuoto *(cap. 12 r. 27)*
-- Niente «ciao», niente sulla domanda, sulla signora, sul registro: «una frase a cui un supervisore non avrebbe potuto togliere niente» *(cap. 12 r. 33)*
-- Tom intende una stanza e due sedie *(cap. 12 r. 33)*
-- Con questa mail a Pete si apre l'intero thread *(cap. 12 r. 43)*
+- Testo: «Emma, possiamo fissare un meeting in presenza? Tom» *(cap. 12 r. 32)*
+- Scritta dopo due versioni cancellate, rilette con gli occhi di Pete; inviata alle 8:26 a banco vuoto *(cap. 12 r. 28)*
+- Niente «ciao», niente sulla domanda, sulla signora, sul registro: «una frase a cui un supervisore non avrebbe potuto togliere niente» *(cap. 12 r. 34)*
+- Tom intende una stanza e due sedie *(cap. 12 r. 34)*
+- Con questa mail a Pete si apre l'intero thread *(cap. 12 r. 44)*
 
 ## Relazioni
 
-- → risponde a [La mail delle 23:34 di venerdì](../oggetti/mail-delle-2334.md) *(cap. 12 r. 27)*
-- → indirizzata a [Emma](../personaggi/emma.md) *(cap. 12 r. 29)*
-- → scioglie [Il bivio](../concetti/il-bivio.md) — Tom sceglie di chiederle di vedersi *(cap. 12 r. 31)*
-- ← [Tom](../personaggi/tom.md) ha scritto questa scheda *(cap. 12 r. 31)*
-- ← [L'invito di Emma (oggi, 15:00)](../oggetti/invito-di-emma.md) risponde a questa scheda *(cap. 12 r. 39)*
+- → risponde a [La mail delle 23:34 di venerdì](../oggetti/mail-delle-2334.md) *(cap. 12 r. 28)*
+- → indirizzata a [Emma](../personaggi/emma.md) *(cap. 12 r. 30)*
+- → scioglie [Il bivio](../concetti/il-bivio.md) — Tom sceglie di chiederle di vedersi *(cap. 12 r. 32)*
+- ← [Tom](../personaggi/tom.md) ha scritto questa scheda *(cap. 12 r. 32)*
+- ← [L'invito di Emma (oggi, 15:00)](../oggetti/invito-di-emma.md) risponde a questa scheda *(cap. 12 r. 40)*
 
 ## Catena degli eventi
 

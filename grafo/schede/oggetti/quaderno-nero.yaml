@@ -5,8 +5,8 @@ capitoli: [2, 3, 4, 8, 9]
 sintesi: "L'archivio privato di Tom: un quaderno tenuto solo a casa, dove ogni sera registra a memoria i guasti di tutti i televisori del modello del caso zero."
 caratteristiche:
   - {testo: "Deciso a fine cap. 2: archivio privato, non protocollato, difeso di giorno dalla memoria e trascritto la sera a casa", fonte: "c2:46"}
-  - {testo: "Quaderno nero, copertina di cartone gonfia agli angoli, logo del fornitore mezzo scolorito sul dorso", fonte: "c2:54"}
-  - {testo: "Non entra mai in laboratorio, nemmeno per un giorno: basterebbe una tasca sbagliata o un controllo al varco", fonte: "c2:54"}
+  - {testo: "Quaderno nero, regalato da un fornitore di componenti che non è sopravvissuto alla bolla dell'IA", fonte: "c2:54"}
+  - {testo: "Non entra mai in laboratorio", fonte: "c2:54"}
   - {testo: "Sta accanto alla pila di manuali di elettronica", fonte: "c2:54, c2:80"}
   - {testo: "Criterio: tutti i guasti dei TV di modello simile al caso zero, banali o no, per dedurre l'estensione dell'anomalia", fonte: "c2:54"}
   - {testo: "Campi di ogni voce: modello, orario dell'ultimo log disponibile, contenuto esatto del messaggio, pattern LED presente/assente, dati essenziali del proprietario", fonte: "c2:54, c2:78"}
@@ -15,14 +15,13 @@ caratteristiche:
   - {testo: "Voce 5: il secondo televisore, con la riga «ce n'è più di uno.»", fonte: "c2:78"}
   - {testo: "La quinta voce contiene numero di telefono, nome e indirizzo della signora Voss", fonte: "c3:10"}
   - {testo: "Sotto la quinta voce Tom annota: «video in arrivo su WhatsApp.»", fonte: "c3:50"}
-  - {testo: "Sotto la voce Voss, la sera del video: «consapevole. Benevolo, non ostile.» Le prime parole scritte «con vera certezza»", fonte: "c3:80"}
-  - {testo: "Tom annota (e ricorda a memoria) anche i numeri di serie", fonte: "c4:10"}
-  - {testo: "Ha una «colonna dei dati del proprietario»: per la Voss aggiunge l'eWatch al polso nella foto, «un apparecchio Meridian nella stessa casa»", fonte: "c4:38"}
-  - {testo: "Sotto la voce Voss: «causa confermata. Vedi video: perché quello, non un altro.»", fonte: "c4:38"}
+  - {testo: "Sotto la voce Voss, la sera del video: «consapevole. Benevolo, non ostile.» Le prime parole scritte «con vera certezza»", fonte: "c3:76"}
+  - {testo: "Tom ricorda a memoria il numero di serie del televisore della signora Voss", fonte: "c4:10"}
+  - {testo: "Ha una «colonna dei dati del proprietario»: per la Voss aggiunge l'eWatch al polso nella foto, «un apparecchio Meridian nella stessa casa»", fonte: "c4:36"}
+  - {testo: "Sotto la voce Voss: «causa confermata. Vedi video: perché quello, non un altro.»", fonte: "c4:36"}
   - {testo: "Ha colonne; «non rispondeva»: è l'unico a cui Tom ha mostrato ciò che ha visto", fonte: "c8:27, c8:43"}
   - {testo: "La sera del cap. 8 Tom lo apre e lo richiude senza scrivere: solo guasti veri", fonte: "c8:45"}
-  - {testo: "La riga sull'eWatch della signora, scritta la sera del ricondizionamento, era «un dato come il numero di serie, niente di più»: è da lì che nasce l'ipotesi", fonte: "c9:27"}
-  - {testo: "È la certezza di Tom: «l'unica cosa che, nelle sere in cui il primo contatto gli sembrava troppo strano per essere vero, gli diceva che non se l'era inventato». Perderlo a un controllo al varco vorrebbe dire perdere quella certezza", fonte: "c2:54"}
+  - {testo: "La riga sull'eWatch della signora, scritta la sera del ricondizionamento nella colonna dei dati del proprietario: è da lì che nasce l'ipotesi", fonte: "c9:27"}
 relazioni:
   - {verso: fornitore-del-quaderno, tipo: "regalato da", fonte: "c2:54"}
   - {verso: tv-caso-zero, tipo: "registra (voce 1)", fonte: "c2:56"}

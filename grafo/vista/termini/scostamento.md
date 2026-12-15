@@ -6,7 +6,7 @@ Il termine Meridian per il tempo oltre il limite di procedura. È ciò che l'azi
 
 ## Caratteristiche
 
-- «SCOSTAMENTO DA PROCEDURA STANDARD»: 12 minuti 41 secondi nel caso di Tom *(cap. 2 r. 12-15)*
+- «SCOSTAMENTO DA PROCEDURA STANDARD»: 12 minuti 41 secondi nel caso di Tom *(cap. 2 r. 12-16)*
 - «Meridian non puniva la curiosità in quanto tale. Puniva lo scostamento.» *(cap. 2 r. 28)*
 
 ## Relazioni

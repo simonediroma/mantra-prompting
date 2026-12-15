@@ -8,11 +8,8 @@ caratteristiche:
   - {testo: "Ventimila e passa dipendenti nel mondo, chiamati «Meridians»", fonte: "c1:19, c2:50"}
   - {testo: "Elettrodomestici con AI integrata; la pubblicità attribuisce loro un carattere", fonte: "c1:17, c1:21"}
   - {testo: "Firmware proprietario: la verifica di conformità serve a scoprire manomissioni dei clienti", fonte: "c1:23"}
-  - {testo: "Turni misurati al minuto; retorica della «qualità della vita di tutti i Meridians» e dell'«equità di trattamento su scala globale»", fonte: "c1:95, c2:20"}
+  - {testo: "Turni misurati al minuto; retorica della «qualità della vita di tutti i Meridians»", fonte: "c1:91, c2:20"}
   - {testo: "Non punisce la curiosità, punisce lo scostamento", fonte: "c2:28"}
-  - {testo: "Sa misurare i minuti ma non si accorge di un lavoro rimasto a metà: il modulo ha la casella «tempo eccedente», non «intervento mai terminato»", fonte: "c2:30"}
-  - {testo: "Controlli casuali al varco", fonte: "c2:54"}
-  - {testo: "I turni ruotano (mattino, pomeriggio, notte) secondo una tabella che nessuno ha mai capito", fonte: "c2:50"}
   - {testo: "Esiste (o è credibile che esista) un «controllo qualità» che intervista i clienti sull'assistenza", fonte: "c3:20"}
   - {testo: "Un paio d'anni prima, spaventata dai deepfake, ha deciso di etichettare ogni contenuto prodotto dai propri modelli; «la chiamavano trasparenza», serve a trovare in fretta un autore interno da sacrificare in caso di scandalo", fonte: "c5:34"}
   - {testo: "Ha newsletter interne", fonte: "c5:48"}
@@ -24,7 +21,7 @@ caratteristiche:
   - {testo: "Ha un codice di condotta che vieta, tra l'altro, di scrivere il cognome di un cliente in una nota", fonte: "c11:42"}
   - {testo: "Ha un apparato di controllo: supervisori, riepilogo di mezzanotte, sorveglianza video, ispettori interni", fonte: "c11:26, c11:40, c11:58"}
   - {testo: "Ha cambiato logo un anno prima: quello vecchio, «con le righe», è vietato dal codice di condotta (trenta minuti)", fonte: "c13:87"}
-  - {testo: "Ha un ufficio legale che ha autorizzato le foto ai dipendenti nello stesso parere in cui le definisce una violazione della privacy", fonte: "c13:17"}
+  - {testo: "Secondo il suo ufficio legale sette fotografie nitide sono il massimo che un dipendente possa sopportare senza fare causa", fonte: "c13:17"}
 relazioni:
   - {verso: ewatch, tipo: "ha distribuito", nota: "a tutti i dipendenti, quell'inverno", fonte: "c2:50"}
   - {verso: procedura-standard, tipo: "impone", fonte: "c1:23"}

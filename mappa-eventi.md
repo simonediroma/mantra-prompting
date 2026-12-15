@@ -41,13 +41,15 @@ Il libro ha **tre orologi sovrapposti** e la maggior parte delle incoerenze nasc
 | Antefatto | da 10 anni a 6 mesi prima di `G0` | — (worldbuilding) |
 | Primo contatto | `G0 − ~3 mesi` | cap. 1-2 |
 | Caso Voss | `G0` → `G24` | cap. 2-7 |
-| Secondo contatto Emma/Tom | `G24` → `G~34` (da fissare) | cap. 7-14 |
+| Secondo contatto Emma/Tom | `G24` (ven) → `G32` (sab): mail delle 23:34 a `G31`, richiesta di meeting e meeting a `G32` | cap. 7-13 |
+| Il fondatore, la mensa, la Mela Morsicata | `G34` (lun), sera compresa | cap. 14-16 |
+| Il finale | `G34` sera → `G35` (mar): mail di Pete alle 00:41, Tom esce alle 7, fermo all'uscita della lavanderia, notte in cella | cap. 17 |
 
 ### 1.2 Orologio del turno (Tom)
 
 | Vincolo | Valore | Fonte |
 |---|---|---|
-| Anticipo abituale casa → lavoro | 15 minuti, **mai erosi**: quando gli serve tempo, anticipa la sveglia (cap. 5) | cap. 3, 5 |
+| Anticipo abituale casa → lavoro | 15 minuti; quando gli serve tempo anticipa la sveglia (cap. 5), ma nel cap. 3 li brucia due volte | cap. 3, 5 |
 | Ciclo diagnostico completo consentito | 14 minuti | cap. 2 |
 | Margine abituale di Tom sotto il limite | 47 secondi (media) | cap. 2 |
 | Soglia ritardo senza alert al supervisore | < 5 minuti 🔒 | cap. 3 |
@@ -179,7 +181,7 @@ flowchart TD
 | Primi secondi | Gaffe: «il televisore è appena uscito dall'assistenza», poi si corregge a metà frase | Se ne accorge da solo, troppo tardi, e ripara male | La cliente non nota nulla: è troppo presa dal voler raccontare |
 | Corpo della chiamata | Usa il silenzio come leva: nessuno lo tollera più di tre secondi | Stesso metodo dei pannelli LED applicato a una persona | Lei racconta: yoga **10 volte al giorno** "per tenermi giovane e bella" |
 | Punto di svolta | «Si comportava come se ce l'avesse con me… non *non riusciva* ad accendersi: proprio non voleva» | Stringe il telefono: è **la frase che era venuto a cercare**, ma mantiene la voce da impiegato annoiato | Prima conferma **esterna e indipendente** |
-| Regalo inatteso | «Ho un video, sa?» — girato col telefono per l'assistenza, liquidato in negozio con "sarà la retroilluminazione" | Non lo chiede: glielo offrono. Accetta senza forzare | Lo manderà su **WhatsApp**, al numero da cui è stato chiamato |
+| Regalo inatteso | «Ho un video, sa?» — girato col telefono per l'assistenza, liquidato in negozio con "sarà un codice di servizio" | Non lo chiede: glielo offrono. Accetta senza forzare | Lo manderà su **WhatsApp**, al numero da cui è stato chiamato |
 | Chiusura | Annota: *video in arrivo su WhatsApp* | Riconosce di aver improvvisato da principiante: se lei fosse stata più attenta, l'avrebbe smascherato | Quinta voce aggiornata |
 | Fine | Guarda l'ora: i 15 minuti sono bruciati | Esce quasi correndo: **la paura di Pete è concreta e pratica**, non filosofica | Aggancio diretto al cap. 3 |
 
@@ -187,7 +189,7 @@ flowchart TD
 
 | Quando | Azione | Reazione attesa | Traccia / conseguenza |
 |---|---|---|---|
-| `G1`, ingresso | Arriva con **2 minuti di ritardo** — mai successo negli ultimi 10 anni | 🔒 Sotto i 5 minuti nessuna comunicazione al supervisore, ma **quei 2 minuti pesano a lui** più di qualunque sanzione | Nessuna traccia aziendale |
+| `G1`, ingresso | Arriva con **2 minuti di ritardo** — mai successo negli ultimi dodici anni | 🔒 Sotto i 5 minuti nessuna comunicazione al supervisore, ma **quei 2 minuti pesano a lui** più di qualunque sanzione | Nessuna traccia aziendale |
 | `G1`, turno | Non apre il video al lavoro | Non è coraggio: è esperienza diretta di quanto costi distrarsi | Le domande lo accompagnano tutto il giorno |
 | `G1`, turno | Pensiero fisso: *consapevole non vuol dire benevolo* | Per la prima volta considera l'ipotesi ostile | Prepara il ribaltamento della sera |
 | `G1`, dopo cena | Guarda il video. Motivo dell'attesa: **aveva fame**, non calcolo | Ironia sommessa, nessuna solennità | Telefono appoggiato alla solita pila di libri |
@@ -200,7 +202,7 @@ flowchart TD
 
 | Quando | Azione | Reazione attesa | Traccia / conseguenza |
 |---|---|---|---|
-| `G2` → `G33` | Più tentativi di chiamata, mai più di uno al giorno; diradati dopo la seconda settimana | Prudenza: una copertura da servizio qualità regge solo finché resta noiosa | Nessuna risposta, mai |
+| `G2` → `G19` | Più tentativi di chiamata, mai più di uno al giorno; diradati dopo la seconda settimana | Prudenza: una copertura da servizio qualità regge solo finché resta noiosa | Nessuna risposta, mai |
 | 💤 `G2`-`G33` | L'assistenza ufficiale la ricontatta per il ritiro: **lei rifiuta e chiede subito il rimborso del 33%** | A lui non ha mai risposto, all'assistenza sì: è viva e **spaventata dal televisore** | Scorciatoia di protocollo attivata |
 | 💤 poco dopo | **La signora Voss muore** prima dell'erogazione del rimborso | — | Il pagamento viene reindirizzato al fratello come erede designato: è così che il fratello entra nei registri |
 | `G20`, banco | Arriva un lotto per il ricondizionamento, etichette gialle. Riconosce modello e colore, poi **il numero di serie a memoria** | Il riconoscimento visivo è solo un indizio; la conferma è sempre la matricola. **Mai presentare la sua memoria come un mistero** | È il TV della signora Voss |
@@ -243,10 +245,10 @@ flowchart TD
 
 | Quando | Azione | Reazione attesa | Traccia / conseguenza |
 |---|---|---|---|
-| Mattina, **sveglia un'ora prima** + i soliti 15 min di anticipo | Carica **il video intero** su Undetectable AI, ZeroGPT, Hive Moderation | Spera di scoprire **con quale modello** (pista dal cap. 8), oltre alla conferma. I 15 minuti restano intoccabili: **si toglie il tempo dal sonno, non dal rito** | **Tutti e tre: contenuto reale.** Falso negativo |
+| Mattina, **sveglia un'ora prima** + i soliti 15 min di anticipo | Carica **il video intero** su Undetectable AI, ZeroGPT, Hive Moderation | Spera di scoprire **con quale modello** (pista dal cap. 8), oltre alla conferma. I 15 minuti restano intoccabili: **si toglie il tempo dal sonno, non dal rito** | Nel testo il video va solo su Hive: contenuto reale. Falso negativo |
 | Subito dopo | Non dubita del piede a sei dita: dubita dello strumento | Da tecnico: **isolare la variabile giusta**, non rifare lo stesso test | Ipotesi: i tool leggono artefatti visivi, non un glitch di due fotogrammi |
-| Subito dopo | Trascrive **il solo parlato**, dal primo all'ultimo secondo, e lo ricarica | — | Verdetto unanime: **100% IA, origine non determinabile** |
-| Uscita | Esce quasi puntuale | La frase gli resta in testa come un sassolino nella scarpa per tutto il turno | — |
+| Subito dopo | Trascrive **il solo parlato**, dal primo all'ultimo secondo, e lo ricarica | — | Due strumenti su tre: **IA, origine non determinabile** |
+| Uscita | Esce con il solito quarto d'ora di anticipo | La frase gli resta in testa come un sassolino nella scarpa per tutto il turno | — |
 | Ultima ora di turno 🔒 | Porta chiusa a doppia mandata, corridoio vuoto: apre l'archivio artefatti aziendale | **Nessun link, nessun file, nessun upload**: riscrive il transcript **a memoria** | Non lascia tracce riconducibili al video |
 | Subito dopo | **Corrispondenza trovata**: generato 6 mesi fa · autore *unknown* · modello ***internal_unknown*** · contatto **elab@meridian.com** | Non crede ai suoi occhi: prodotto Meridian, su dispositivo Meridian, per una cliente Meridian | Il video è interno all'azienda |
 | Subito dopo | Riconosce *Elab*: progetto di punta di ~10 anni prima, silenzio totale da 5 | **Deduzione sua, non conferma del sistema**: presume che sia inattivo | Pensa alle implicazioni reputazionali, non alla giustizia |
@@ -320,6 +322,8 @@ Questa è la sezione da tenere sott'occhio per l'**ironia drammatica**: i due in
 ---
 
 ## 6. Capitoli pianificati 13-20 — azione prevista → reazione attesa
+
+> ⚠️ **Sezione storica** (pianificazione dell'ottobre 2026, numerazione dell'epoca). Il testo l'ha superata in più punti: l'avatar di Emma è fedele al suo aspetto attuale (cap. 12), l'invito al meeting arriva alle dieci (cap. 12), «Puoi aiutarmi, collega?» è nel cap. 16, la morte della cliente nella risposta di Tom è taciuta (cap. 10). Fanno fede i capitoli e §1.1.
 
 Stessa struttura, ma qui la colonna "Reazione attesa" è **prescrittiva**: è il vincolo con cui scrivere la scena.
 
@@ -466,10 +470,10 @@ Questa è la parte da consultare **prima** di scrivere una scena nuova.
 | **10.1b** | ✅ **Risolta** (2026-09-17) | Cap. 3 collocava il secondo contatto in due momenti incompatibili: "pochi giorni prima" / "qualche giorno prima" contro "un evento di poche ore prima" | Allineato al giorno precedente ("la sera prima", "il giorno prima"). **`G0` → `G1` sono giorni consecutivi**: è l'ancora confermata della Parte 2 |
 | **10.2** | ✅ **Risolta** (2026-09-17) | Doppia ancora sui sei giorni: il cap. 4 conta dalla **riparazione** (`G0`), `outline.md` contava dal **silenzio** del cap. 3 (`G2`) | `outline.md` allineato al testo: sei giorni dalla riparazione del cap. 2 |
 | **10.3** | ✅ **Risolta** (2026-09-17) | `book-memory.md` chiamava il cap. 7 "giorno 9"; la catena interna dà `G24` | Numerazione corretta e **ancora cronologica registrata come claim attivo** in `book-memory.md`, così i capitoli nuovi la ereditano |
-| **10.4** | ✅ **Risolta** (2026-09-17) | Cap. 1-2 su turno pomeridiano (fattore 2,5), cap. 3-7 su turno mattutino, senza che il testo lo dichiarasse | Rotazione **trimestrale** dichiarata nel cap. 2. Il pomeriggio del cap. 1 diventa sfortuna retroattiva: è il turno che moltiplica per 2,5 |
+| **10.4** | ✅ **Risolta** (2026-09-17) | Cap. 1-2 su turno pomeridiano (fattore 2,5), cap. 3-7 su turno mattutino, senza che il testo lo dichiarasse | Rotazione **trimestrale** dichiarata nel cap. 2. Il pomeriggio del cap. 1 diventa sfortuna retroattiva: è il turno che moltiplica per 2,5. ⚠️ La frase è stata tolta nella v3.7 del cap. 2: oggi la durata della rotazione non è fissata (vedi §1.2) |
 | **10.3b** | ✅ **Risolta** (2026-09-17) | `outline.md` cap. 3 diceva "numero nascosto", contro il testo e `tom.md` (chiama a numero visibile, ed è così che riceve il video) | Outline allineato. Corretti anche "views basse" (il canale ne ha molte, ed è su questo che poggia la deduzione del cap. 5), il titolo del video e il criterio dell'archivio del cap. 2 |
 | **10.3c** | ✅ **Risolta** (2026-09-17) | `book-memory.md` dava per "riservato dopo il cap. 19" che il fondatore sia co-fondatore di Meridian, ma il cap. 6 lo dice già in chiaro | Registrato ciò che è davvero in scena. **Resta riservato il ruolo di CEO**: è quello il dettaglio esplosivo per l'arco della caccia |
-| **10.5** | ❓ Da fissare | **Quando esattamente** Tom invia la mail-bluff. Se la inviasse da casa, scatterebbe l'alert fuori orario e Pete sarebbe già attivo al cap. 6 — cosa che contraddice il cap. 11 | Fissare: inviata **a fine turno di `G21`, dall'azienda**. Scriverlo in `book-memory.md` come claim attivo |
+| **10.5** | ✅ **Risolta** (testo del cap. 11: per il riepilogo è «una mail in orario») | **Quando esattamente** Tom invia la mail-bluff. Se la inviasse da casa, scatterebbe l'alert fuori orario e Pete sarebbe già attivo al cap. 6 — cosa che contraddice il cap. 11 | Fissare: inviata **a fine turno di `G21`, dall'azienda**. Scriverlo in `book-memory.md` come claim attivo |
 | **10.6** | ❓ Da mostrare | La risposta di Emma (fine cap. 6) non è mai stata mostrata né letta da Tom in scena | Va letta da Tom (regola POV 🎭): il posto naturale è un flashback breve nel cap. 8, quando decide di fidarsi |
 | **10.7** | ❓ Promessa aperta | L'**eWatch** come spiegazione di come il TV sapesse del rischio è promesso "dopo il cap. 4" e non è ancora arrivato | Collocarlo nel cap. 8 o 9, quando Tom ricostruisce il caso per Emma: è il momento in cui la domanda torna naturale |
 | **10.8** | ❓ Personaggio | Il **fratello erede** compare solo nei registri, senza nome né voce | Lasciarlo così finché la trama non lo richiede (già annotato in `la-signora.md`) |

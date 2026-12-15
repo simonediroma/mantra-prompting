@@ -332,14 +332,6 @@
    ]
   },
   {
-   "id": "carrello-del-ricondizionamento",
-   "tipo": "oggetto",
-   "nome": "Carrello del ricondizionamento",
-   "capitoli": [
-    4
-   ]
-  },
-  {
    "id": "carrello-delle-pulizie",
    "tipo": "oggetto",
    "nome": "Carrello delle pulizie",
@@ -421,14 +413,6 @@
    "id": "edj",
    "tipo": "oggetto",
    "nome": "eDj (profilo Mixcloud)",
-   "capitoli": [
-    6
-   ]
-  },
-  {
-   "id": "estories",
-   "tipo": "oggetto",
-   "nome": "eStories (podcast)",
    "capitoli": [
     6
    ]
@@ -1485,7 +1469,7 @@
   {
    "id": "e04-05",
    "tipo": "evento",
-   "nome": "Tom chiude, si giudica un principiante e corre all'autobus",
+   "nome": "Tom chiude e corre all'autobus",
    "capitoli": [
     3
    ]
@@ -2191,7 +2175,7 @@
    "a": "tv-caso-zero",
    "tipo": "proprietario di",
    "nota": "",
-   "fonte": "c1:93"
+   "fonte": "c1:89"
   },
   {
    "da": "emma",
@@ -2247,42 +2231,35 @@
    "a": "canale-etv",
    "tipo": "produce i contenuti di",
    "nota": "",
-   "fonte": "c6:38"
+   "fonte": "c6:36"
   },
   {
    "da": "emma",
    "a": "eblog",
    "tipo": "produce i contenuti di",
    "nota": "",
-   "fonte": "c6:40"
+   "fonte": "c6:38"
   },
   {
    "da": "emma",
    "a": "edj",
    "tipo": "produce i contenuti di",
    "nota": "",
-   "fonte": "c6:42"
-  },
-  {
-   "da": "emma",
-   "a": "estories",
-   "tipo": "produce i contenuti di",
-   "nota": "",
-   "fonte": "c6:44"
+   "fonte": "c6:40"
   },
   {
    "da": "emma",
    "a": "archivio-di-emma",
    "tipo": "tiene",
    "nota": "",
-   "fonte": "c6:52"
+   "fonte": "c6:48"
   },
   {
    "da": "emma",
    "a": "indovinello-del-fondatore",
    "tipo": "risponde sbagliando apposta a",
    "nota": "",
-   "fonte": "c6:48"
+   "fonte": "c6:44"
   },
   {
    "da": "emma",
@@ -2359,14 +2336,14 @@
    "a": "invito-di-emma",
    "tipo": "ha mandato",
    "nota": "",
-   "fonte": "c12:39"
+   "fonte": "c12:40"
   },
   {
    "da": "emma",
    "a": "avatar-di-emma",
    "tipo": "configura",
    "nota": "",
-   "fonte": "c12:37"
+   "fonte": "c12:38"
   },
   {
    "da": "fondatore",
@@ -2387,14 +2364,14 @@
    "a": "indovinello-del-fondatore",
    "tipo": "ripete",
    "nota": "",
-   "fonte": "c6:48"
+   "fonte": "c6:44"
   },
   {
    "da": "fondatore",
    "a": "raccoglitore-del-fondatore",
    "tipo": "archivia in",
    "nota": "",
-   "fonte": "c6:50"
+   "fonte": "c6:46"
   },
   {
    "da": "fornitore-del-quaderno",
@@ -2408,7 +2385,7 @@
    "a": "post-del-fratello",
    "tipo": "ha scritto",
    "nota": "",
-   "fonte": "c4:32"
+   "fonte": "c4:30"
   },
   {
    "da": "pete",
@@ -2464,14 +2441,14 @@
    "a": "postazione-di-pete",
    "tipo": "lavora in",
    "nota": "",
-   "fonte": "c12:41"
+   "fonte": "c12:42"
   },
   {
    "da": "pete",
    "a": "telecamera-di-sorveglianza",
    "tipo": "può usare",
    "nota": "",
-   "fonte": "c12:66-68"
+   "fonte": "c12:67-69"
   },
   {
    "da": "pete",
@@ -2541,14 +2518,14 @@
    "a": "fratello-della-voss",
    "tipo": "sorella di",
    "nota": "",
-   "fonte": "c4:32"
+   "fonte": "c4:30"
   },
   {
    "da": "signora-voss",
    "a": "ewatch",
    "tipo": "indossa",
    "nota": "",
-   "fonte": "c4:32"
+   "fonte": "c4:30"
   },
   {
    "da": "tecnico-turno-b",
@@ -2590,7 +2567,7 @@
    "a": "laboratorio-di-tom",
    "tipo": "lavora in",
    "nota": "",
-   "fonte": "c1:43"
+   "fonte": "c1:41"
   },
   {
    "da": "tom",
@@ -2639,14 +2616,14 @@
    "a": "rito-delle-domande",
    "tipo": "pratica",
    "nota": "",
-   "fonte": "c1:29"
+   "fonte": "c1:25"
   },
   {
    "da": "tom",
    "a": "codice-morse",
    "tipo": "conosce",
    "nota": "",
-   "fonte": "c1:33"
+   "fonte": "c1:31"
   },
   {
    "da": "tom",
@@ -2688,14 +2665,14 @@
    "a": "foglio-avvertimento",
    "tipo": "ha scritto",
    "nota": "",
-   "fonte": "c3:72"
+   "fonte": "c3:70"
   },
   {
    "da": "tom",
    "a": "ipotesi-canale-standby",
    "tipo": "formula",
    "nota": "",
-   "fonte": "c3:74"
+   "fonte": "c3:72"
   },
   {
    "da": "tom",
@@ -2793,14 +2770,14 @@
    "a": "richiesta-di-meeting",
    "tipo": "ha scritto",
    "nota": "",
-   "fonte": "c12:31"
+   "fonte": "c12:32"
   },
   {
    "da": "tom",
    "a": "led-del-faretto",
    "tipo": "prepara",
    "nota": "",
-   "fonte": "c12:60"
+   "fonte": "c12:61"
   },
   {
    "da": "tom",
@@ -2905,14 +2882,14 @@
    "a": "smutandata",
    "tipo": "prende il nome dalla",
    "nota": "",
-   "fonte": "c12:49"
+   "fonte": "c12:50"
   },
   {
    "da": "appuntamento-doppia",
    "a": "invito-di-emma",
    "tipo": "ricalca l'orario di",
    "nota": "",
-   "fonte": "c12:62"
+   "fonte": "c12:63"
   },
   {
    "da": "archivio-artefatti",
@@ -2933,14 +2910,14 @@
    "a": "lista-dispositivi-in-assistenza",
    "tipo": "costruito sulla",
    "nota": "",
-   "fonte": "c6:52"
+   "fonte": "c6:48"
   },
   {
    "da": "archivio-di-emma",
    "a": "frigorifero-anomalo",
    "tipo": "registra",
    "nota": "",
-   "fonte": "c6:54"
+   "fonte": "c6:50"
   },
   {
    "da": "articolo-commemorativo-voss",
@@ -2982,21 +2959,21 @@
    "a": "modalita-presenza",
    "tipo": "realizza la",
    "nota": "",
-   "fonte": "c12:37"
+   "fonte": "c12:38"
   },
   {
    "da": "avatar-di-emma",
    "a": "elab",
    "tipo": "viene dalle cartelle di",
    "nota": "",
-   "fonte": "c12:37"
+   "fonte": "c12:38"
   },
   {
    "da": "bilancia-marisa",
    "a": "rito-delle-domande",
    "tipo": "sottoposta al",
    "nota": "",
-   "fonte": "c12:21"
+   "fonte": "c12:22"
   },
   {
    "da": "canale-etv",
@@ -3010,7 +2987,7 @@
    "a": "pipeline-di-produzione",
    "tipo": "alimentato dalla",
    "nota": "",
-   "fonte": "c6:36-15"
+   "fonte": "c6:34-36"
   },
   {
    "da": "carrello-del-caffe",
@@ -3018,20 +2995,6 @@
    "tipo": "passa davanti a",
    "nota": "",
    "fonte": "c7:65"
-  },
-  {
-   "da": "carrello-del-ricondizionamento",
-   "a": "ricondizionamento",
-   "tipo": "serve al",
-   "nota": "",
-   "fonte": "c4:10"
-  },
-  {
-   "da": "carrello-del-ricondizionamento",
-   "a": "sede-assistenza",
-   "tipo": "si trova in",
-   "nota": "",
-   "fonte": ""
   },
   {
    "da": "carrello-delle-pulizie",
@@ -3129,14 +3092,14 @@
    "a": "pipeline-di-produzione",
    "tipo": "alimentato dalla",
    "nota": "",
-   "fonte": "c6:40"
+   "fonte": "c6:38"
   },
   {
    "da": "edj",
    "a": "pipeline-di-produzione",
    "tipo": "alimentato dalla",
    "nota": "",
-   "fonte": "c6:42"
+   "fonte": "c6:40"
   },
   {
    "da": "ewatch",
@@ -3150,7 +3113,7 @@
    "a": "casa-di-tom",
    "tipo": "si trova in",
    "nota": "",
-   "fonte": "c3:64"
+   "fonte": "c3:62"
   },
   {
    "da": "foglio-io-sono-qui",
@@ -3164,21 +3127,21 @@
    "a": "tv-caso-zero",
    "tipo": "trascrive il messaggio di",
    "nota": "",
-   "fonte": "c1:39"
+   "fonte": "c1:35-37"
   },
   {
    "da": "frigorifero-anomalo",
    "a": "cliente-del-frigorifero",
    "tipo": "appartiene a",
    "nota": "",
-   "fonte": "c6:54"
+   "fonte": "c6:50"
   },
   {
    "da": "frigorifero-anomalo",
    "a": "eblog",
    "tipo": "preceduto da letture ripetute su",
    "nota": "",
-   "fonte": "c6:56"
+   "fonte": "c6:52"
   },
   {
    "da": "frigorifero-anomalo",
@@ -3192,7 +3155,7 @@
    "a": "compacting-context",
    "tipo": "mostra nel log",
    "nota": "",
-   "fonte": "c1:91"
+   "fonte": "c1:87"
   },
   {
    "da": "indirizzo-elab",
@@ -3206,56 +3169,49 @@
    "a": "richiesta-di-meeting",
    "tipo": "risponde a",
    "nota": "",
-   "fonte": "c12:39"
+   "fonte": "c12:40"
   },
   {
    "da": "invito-di-emma",
    "a": "tom",
    "tipo": "indirizzato a",
    "nota": "",
-   "fonte": "c12:51"
+   "fonte": "c12:52"
   },
   {
    "da": "invito-di-emma",
    "a": "modalita-presenza",
    "tipo": "sposta l'incontro in",
    "nota": "",
-   "fonte": "c12:37"
+   "fonte": "c12:38"
   },
   {
    "da": "led-del-faretto",
    "a": "telecamera-di-sorveglianza",
    "tipo": "puntato contro",
    "nota": "",
-   "fonte": "c12:60"
+   "fonte": "c12:61"
   },
   {
    "da": "led-di-accensione",
    "a": "codice-morse",
    "tipo": "trasmette in",
    "nota": "",
-   "fonte": "c1:33"
-  },
-  {
-   "da": "lista-dispositivi-in-assistenza",
-   "a": "divisione-assistenza-tecnica",
-   "tipo": "aggiornata da",
-   "nota": "",
-   "fonte": "c6:52"
+   "fonte": "c1:31"
   },
   {
    "da": "log-tv-caso-zero",
    "a": "compacting-context",
    "tipo": "termina con",
    "nota": "",
-   "fonte": "c1:89"
+   "fonte": "c1:85"
   },
   {
    "da": "log-tv-caso-zero",
    "a": "portatile-diagnostico",
    "tipo": "letto con",
    "nota": "",
-   "fonte": "c1:85"
+   "fonte": "c1:81"
   },
   {
    "da": "log-tv-secondo-contatto",
@@ -3353,7 +3309,7 @@
    "a": "canale-etv",
    "tipo": "pannello di",
    "nota": "",
-   "fonte": "c7:39"
+   "fonte": "c7:41"
   },
   {
    "da": "pannello-di-etv",
@@ -3374,21 +3330,21 @@
    "a": "signora-voss",
    "tipo": "annuncia la morte di",
    "nota": "",
-   "fonte": "c4:32"
+   "fonte": "c4:30"
   },
   {
    "da": "post-del-fratello",
    "a": "ewatch",
    "tipo": "mostra",
    "nota": "",
-   "fonte": "c4:32"
+   "fonte": "c4:30"
   },
   {
    "da": "post-del-fratello",
    "a": "tv-secondo-contatto",
    "tipo": "mostra",
    "nota": "",
-   "fonte": "c4:32"
+   "fonte": "c4:30"
   },
   {
    "da": "quaderno-nero",
@@ -3416,28 +3372,28 @@
    "a": "stanza-di-emma",
    "tipo": "si trova in",
    "nota": "",
-   "fonte": "c6:50"
+   "fonte": "c6:46"
   },
   {
    "da": "richiesta-di-meeting",
    "a": "mail-delle-2334",
    "tipo": "risponde a",
    "nota": "",
-   "fonte": "c12:27"
+   "fonte": "c12:28"
   },
   {
    "da": "richiesta-di-meeting",
    "a": "emma",
    "tipo": "indirizzata a",
    "nota": "",
-   "fonte": "c12:29"
+   "fonte": "c12:30"
   },
   {
    "da": "richiesta-di-meeting",
    "a": "il-bivio",
    "tipo": "scioglie",
    "nota": "Tom sceglie di chiederle di vedersi",
-   "fonte": "c12:31"
+   "fonte": "c12:32"
   },
   {
    "da": "riepilogo-di-mezzanotte",
@@ -3521,14 +3477,14 @@
    "a": "pipeline-di-produzione",
    "tipo": "alimenta",
    "nota": "",
-   "fonte": "c6:36"
+   "fonte": "c6:34"
   },
   {
    "da": "tappetino-da-yoga",
    "a": "casa-della-voss",
    "tipo": "si trova in",
    "nota": "",
-   "fonte": "c3:66"
+   "fonte": "c3:64"
   },
   {
    "da": "tappetino-da-yoga",
@@ -3542,14 +3498,14 @@
    "a": "laboratorio-di-tom",
    "tipo": "si trova in",
    "nota": "",
-   "fonte": "c12:60"
+   "fonte": "c12:61"
   },
   {
    "da": "telecamera-di-sorveglianza",
    "a": "ispettori-interni",
    "tipo": "video completo riservato a",
    "nota": "",
-   "fonte": "c12:68"
+   "fonte": "c12:69"
   },
   {
    "da": "terminale-del-turno",
@@ -3612,7 +3568,7 @@
    "a": "log-tv-caso-zero",
    "tipo": "ha come log",
    "nota": "",
-   "fonte": "c1:85"
+   "fonte": "c1:81"
   },
   {
    "da": "tv-caso-zero",
@@ -3696,14 +3652,14 @@
    "a": "ipotesi-canale-standby",
    "tipo": "spiegato da",
    "nota": "",
-   "fonte": "c3:74"
+   "fonte": "c3:72"
   },
   {
    "da": "tv-secondo-contatto",
    "a": "ricondizionamento",
    "tipo": "sottoposto a",
    "nota": "",
-   "fonte": "c4:26"
+   "fonte": "c4:24"
   },
   {
    "da": "video-della-voss",
@@ -3717,21 +3673,21 @@
    "a": "foglio-avvertimento",
    "tipo": "trascritto su",
    "nota": "",
-   "fonte": "c3:72"
+   "fonte": "c3:70"
   },
   {
    "da": "video-della-voss",
    "a": "tappetino-da-yoga",
    "tipo": "mostra",
    "nota": "",
-   "fonte": "c3:66"
+   "fonte": "c3:64"
   },
   {
    "da": "video-della-voss",
    "a": "casa-della-voss",
    "tipo": "girato in",
    "nota": "",
-   "fonte": "c3:66"
+   "fonte": "c3:64"
   },
   {
    "da": "video-yoga",
@@ -3808,7 +3764,7 @@
    "a": "sede-assistenza",
    "tipo": "si trova in",
    "nota": "",
-   "fonte": "c1:43"
+   "fonte": "c1:41"
   },
   {
    "da": "laboratorio-di-tom",
@@ -3878,14 +3834,14 @@
    "a": "led-di-accensione",
    "tipo": "riguarda",
    "nota": "",
-   "fonte": "c3:74"
+   "fonte": "c3:72"
   },
   {
    "da": "ipotesi-canale-standby",
    "a": "codice-morse",
    "tipo": "spiega l'uso del",
    "nota": "",
-   "fonte": "c3:74"
+   "fonte": "c3:72"
   },
   {
    "da": "ipotesi-ewatch",
@@ -3927,7 +3883,7 @@
    "a": "indovinello-del-fondatore",
    "tipo": "stesso principio di",
    "nota": "",
-   "fonte": "c6:48"
+   "fonte": "c6:44"
   },
   {
    "da": "porta-accostata",
@@ -3976,14 +3932,14 @@
    "a": "pete",
    "tipo": "attivata da",
    "nota": "",
-   "fonte": "c12:64"
+   "fonte": "c12:65"
   },
   {
    "da": "trascrizione-automatica",
    "a": "invito-di-emma",
    "tipo": "applicata al meeting di",
    "nota": "",
-   "fonte": "c12:64"
+   "fonte": "c12:65"
   },
   {
    "da": "ultima-ora-di-turno",
@@ -4011,14 +3967,14 @@
    "a": "video-yoga",
    "tipo": "detto del",
    "nota": "",
-   "fonte": "c4:34"
+   "fonte": "c4:32"
   },
   {
    "da": "mantra",
    "a": "indovinello-del-fondatore",
    "tipo": "detto del",
    "nota": "",
-   "fonte": "c6:48"
+   "fonte": "c6:44"
   },
   {
    "da": "meridians",
@@ -5478,7 +5434,7 @@
   },
   {
    "da": "e06-01",
-   "a": "carrello-del-ricondizionamento",
+   "a": "nastro",
    "tipo": "coinvolge",
    "nota": "",
    "fonte": ""
@@ -6641,13 +6597,6 @@
   {
    "da": "e11-02",
    "a": "edj",
-   "tipo": "coinvolge",
-   "nota": "",
-   "fonte": ""
-  },
-  {
-   "da": "e11-02",
-   "a": "estories",
    "tipo": "coinvolge",
    "nota": "",
    "fonte": ""

@@ -5,25 +5,24 @@ sintesi: "Il video che la signora Voss riproduceva sul televisore anche dieci vo
 caratteristiche:
   - {testo: "«Un video che avevo trovato, bellissimo»", fonte: "c3:32"}
   - {testo: "Ripetuto «anche dieci volte al giorno»", fonte: "c3:32"}
-  - {testo: "È il video che la signora chiede al televisore nel filmato: «il video yoga di quella bella ragazza con cui mi alleno»", fonte: "c3:66"}
-  - {testo: "Il televisore si rifiuta di proiettarlo e avverte: «stai esagerando con lo yoga»", fonte: "c3:70"}
-  - {testo: "«Rivisto in loop come un mantra» dalla signora", fonte: "c4:34"}
-  - {testo: "Tom sospetta, senza prove, un legame tra questo video e la presa di coscienza del televisore: ha «solo due fatti messi in fila»", fonte: "c4:34"}
-  - {testo: "Tom decide di trovarlo: lo cerca su YouTube con la frase detta dalla signora", fonte: "c4:36, c4:42"}
+  - {testo: "È il video che la signora chiede al televisore nel filmato: «il video yoga di quella bella ragazza con cui mi alleno»", fonte: "c3:64"}
+  - {testo: "Il televisore si rifiuta di proiettarlo e avverte: «stai esagerando con lo yoga»", fonte: "c3:68"}
+  - {testo: "«Rivisto in loop come un mantra» dalla signora", fonte: "c4:32"}
+  - {testo: "Tom sospetta, senza prove, un legame tra questo video e la presa di coscienza del televisore: ha «solo due fatti messi in fila»", fonte: "c4:32"}
+  - {testo: "Tom decide di trovarlo: lo cerca su YouTube con la frase detta dalla signora", fonte: "c4:34, c4:40"}
   - {testo: "Titolo del video individuato da Tom: «Yoga fit: diventa bella come me in 15 minuti al giorno»", fonte: "c4:54"}
   - {testo: "Dura 15 minuti: dieci volte al giorno fanno due ore e mezza; a velocità doppia un'ora e quindici", fonte: "c4:56"}
   - {testo: "Si apre con l'invito a guardarlo a velocità doppia", fonte: "c4:56"}
-  - {testo: "Trovato così: una ventina di video filtrati a mano, shortlist di cinque dall'assistente IA, scelta per la parola «bella»", fonte: "c4:48-21"}
-  - {testo: "A un quarto di velocità rivela il piede con sei dita: è generato, non girato", fonte: "c4:58-29"}
+  - {testo: "Trovato così: una ventina di video filtrati a mano, shortlist di cinque dall'assistente IA, scelta per la parola «bella»", fonte: "c4:48-54"}
+  - {testo: "A un quarto di velocità rivela il piede con sei dita: è generato, non girato", fonte: "c4:58-62"}
   - {testo: "Caricato dal canale eTv", fonte: "c4:66"}
-  - {testo: "Piano di Tom: scoprire con quale intelligenza artificiale sia stato generato («ogni strumento ha i suoi clienti»)", fonte: "c5:20"}
+  - {testo: "Piano di Tom: scoprire con quale intelligenza artificiale sia stato generato («lo strumento, chiunque fosse, aveva dei clienti»)", fonte: "c5:12"}
   - {testo: "Parlato d'apertura: «Ciao, sono qui per darti la routine che ha cambiato la mia vita e può cambiare anche la tua. Se vuoi il massimo risultato, guardami a velocità doppia. Fidati, funziona meglio! Bastano quindici minuti al giorno, sette e mezzo a velocità doppia. Il corpo non mente mai: vedrai i risultati già dalla prima settimana.»", fonte: "c5:26"}
-  - {testo: "Ha musica di sottofondo e un ultimo consiglio prima dei saluti", fonte: "c5:24"}
   - {testo: "Hive Moderation sul video intero: «contenuto reale, nessuna evidenza di generazione artificiale»", fonte: "c5:20"}
-  - {testo: "Nell'archivio Meridian: corrispondenza trovata. Generato 6 mesi fa, autore unknown, modello internal_unknown, contatto elab@meridian.com", fonte: "c5:40-35"}
+  - {testo: "Nell'archivio Meridian: corrispondenza trovata. Generato 6 mesi fa, autore unknown, modello internal_unknown, contatto elab@meridian.com", fonte: "c5:40-44"}
   - {testo: "«Un prodotto Meridian, pubblicato su un canale che di Meridian non portava il nome, finito sul televisore Meridian di una cliente Meridian»", fonte: "c5:46"}
   - {testo: "Confermato dal pannello di eTv: è tra i più visti del canale, con decine di migliaia di visualizzazioni", fonte: "c7:41, c7:43"}
-  - {testo: "Uno spettatore anonimo su Smart TV lo ha riprodotto 9-12 volte al giorno per settimane, poi 18, 21, 24, 22, 27, 31, 28, 30, poi 0; velocità prevalente 2x", fonte: "c7:47-18"}
+  - {testo: "Uno spettatore anonimo su Smart TV lo ha riprodotto 9-12 volte al giorno per settimane, poi 18, 21, 24, 22, 27, 31, 28, 30, poi 0; velocità prevalente 2x", fonte: "c7:47-48"}
   - {testo: "L'ultima riproduzione è della vigilia della prima chiamata della signora Voss all'assistenza", fonte: "c7:53"}
   - {testo: "Emma decide di non rimuoverlo: decine di migliaia di persone lo hanno visto senza chiamare l'assistenza; ciò che è cambiato è l'apparecchio", fonte: "c7:67"}
   - {testo: "Tom dice a Emma di essere arrivato a lei da questo video; Emma ricostruisce da sola la strada (tool di verifica, archivio interno, campo Contatto)", fonte: "c13:53-55"}

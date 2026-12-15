@@ -4,19 +4,19 @@ Generato da `build_grafo.py`. Non modificare: le sorgenti sono in `schede/`.
 
 ## Capitoli analizzati
 
-- [Cap. 1 — Primo contatto](vista/capitoli/01.md) (v3.6)
-- [Cap. 2 — Secondo contatto](vista/capitoli/02.md) (v3.6 (vecchio cap. 2) + 3.9 (vecchio cap. 3))
-- [Cap. 3 — L'avvertimento](vista/capitoli/03.md) (v3.6 (vecchio cap. 4) + 3.7 (vecchio cap. 5))
-- [Cap. 4 — La ragazza con sei dita](vista/capitoli/04.md) (v4.6 (vecchio cap. 6) + 5.5 (vecchio cap. 7))
-- [Cap. 5 — internal_unknown](vista/capitoli/05.md) (v4.4 (vecchio cap. 8) + 5.0 (vecchio cap. 9))
-- [Cap. 6 — Il bluff](vista/capitoli/06.md) (v5.1 (vecchio cap. 10) + 4.4 (vecchio cap. 11))
-- [Cap. 7 — La correlazione](vista/capitoli/07.md) (v7.1 (vecchio cap. 12) + 3.0 (vecchio cap. 13))
-- [Cap. 8 — La fiducia di Tom](vista/capitoli/08.md) (v3.0)
-- [Cap. 9 — Le 08:00:01](vista/capitoli/09.md) (v3.0)
-- [Cap. 10 — Le 23:34 di venerdì](vista/capitoli/10.md) (v5.23)
-- [Cap. 11 — Il bivio](vista/capitoli/11.md) (v1.18)
-- [Cap. 12 — La richiesta di meeting](vista/capitoli/12.md) (v5.5)
-- [Cap. 13 — Il meeting](vista/capitoli/13.md) (v3.12)
+- [Cap. 1 — Primo contatto](vista/capitoli/01.md) (v3.8)
+- [Cap. 2 — Secondo contatto](vista/capitoli/02.md) (v1.0)
+- [Cap. 3 — L'avvertimento](vista/capitoli/03.md) (v1.0)
+- [Cap. 4 — La ragazza con sei dita](vista/capitoli/04.md) (v1.1)
+- [Cap. 5 — internal_unknown](vista/capitoli/05.md) (v1.0)
+- [Cap. 6 — Il bluff](vista/capitoli/06.md) (v1.0)
+- [Cap. 7 — La correlazione](vista/capitoli/07.md) (v1.0)
+- [Cap. 8 — La fiducia di Tom](vista/capitoli/08.md) (v3.1)
+- [Cap. 9 — Le 08:00:01](vista/capitoli/09.md) (v3.1)
+- [Cap. 10 — Le 23:34 di venerdì](vista/capitoli/10.md) (v5.25)
+- [Cap. 11 — Il bivio](vista/capitoli/11.md) (v1.19)
+- [Cap. 12 — La richiesta di meeting](vista/capitoli/12.md) (v5.7)
+- [Cap. 13 — Il meeting](vista/capitoli/13.md) (v3.14)
 
 ## Personaggi (17)
 
@@ -47,10 +47,9 @@ Generato da `build_grafo.py`. Non modificare: le sorgenti sono in `schede/`.
 - [Meridian](vista/organizzazioni/meridian.md) — L'azienda. Nata negli anni Novanta scrivendo sistemi operativi, oggi controlla l'intera filiera dal silicio al robot da cucina.
 - [Ufficio HR](vista/organizzazioni/ufficio-hr.md) — Ha voluto l'accordo di tre note del terminale «per mettere il dipendente di buon umore».
 
-## Oggetti (68)
+## Oggetti (66)
 
 - [Archivio interno di catalogazione degli artefatti](vista/oggetti/archivio-artefatti.md) — Lo strumento Meridian che etichetta e indicizza ogni contenuto prodotto dai modelli dell'azienda. Tom ci trova la corrispondenza con il parlato del video.
-- [Carrello del ricondizionamento](vista/oggetti/carrello-del-ricondizionamento.md) — Porta al banco di Tom i lotti di apparecchi da ricondizionare.
 - [Carrello delle pulizie](vista/oggetti/carrello-delle-pulizie.md) — Entra nella stanza di Emma una volta a settimana, senza che nessuno le rivolga la parola.
 - [Cassetto della scrivania (laboratorio)](vista/oggetti/cassetto-della-scrivania.md) — Il cassetto dove Tom tiene il foglio. Si incastra a metà corsa e va convinto con il palmo.
 - [Cellulare di Tom](vista/oggetti/cellulare-di-tom.md) — Il telefono personale da cui Tom chiama la signora Voss. Lei ne conserva il numero e lo usa per WhatsApp.
@@ -60,7 +59,6 @@ Generato da `build_grafo.py`. Non modificare: le sorgenti sono in `schede/`.
 - [eBlog](vista/oggetti/eblog.md) — Il blog su cui Emma pubblica articoli generati.
 - [eDj (profilo Mixcloud)](vista/oggetti/edj.md) — Il profilo musicale su cui Emma pubblica cover generate.
 - [elab@meridian.com](vista/oggetti/indirizzo-elab.md) — L'indirizzo che l'archivio interno indica come contatto del contenuto corrispondente al video di yoga.
-- [eStories (podcast)](vista/oggetti/estories.md) — Il canale podcast di Emma, il più difficile da alimentare.
 - [eWatch](vista/oggetti/ewatch.md) — L'orologio che Meridian ha regalato a tutti i dipendenti quell'inverno, presto diventato obbligatorio. Tom ci cronometra ogni intervento.
 - [Foglio con l'avvertimento decifrato](vista/oggetti/foglio-avvertimento.md) — Il foglio su cui Tom ricompone, a casa, il messaggio del video della signora Voss.
 - [Foglio «IO / SONO / QUI»](vista/oggetti/foglio-io-sono-qui.md) — Il foglio su cui Tom trascrive a mano il primo messaggio. Finisce nel cassetto della scrivania del laboratorio.
@@ -101,7 +99,7 @@ Generato da `build_grafo.py`. Non modificare: le sorgenti sono in `schede/`.
 - [La telecamera di sorveglianza e il suo pannello](vista/oggetti/telecamera-di-sorveglianza.md) — La telecamera sopra la porta del laboratorio di Tom. I supervisori ne vedono un'anteprima e possono fare sette scatti; il video completo è degli ispettori.
 - [La trascrizione del meeting](vista/oggetti/trascrizione-del-meeting.md) — Ciò che arriva a Pete alle quattro: nove minuti di consulenza tecnica, «pulita come la camicia di Pete».
 - [LED di accensione](vista/oggetti/led-di-accensione.md) — Il LED dei televisori Meridian. Di norma lampeggia verde («sto pensando»); nei due televisori anomali è il canale dei messaggi in Morse.
-- [Lista dei dispositivi in assistenza](vista/oggetti/lista-dispositivi-in-assistenza.md) — L'elenco aggiornato ogni giorno dall'assistenza tecnica, con le schede e le frasi dei clienti.
+- [Lista dei dispositivi in assistenza](vista/oggetti/lista-dispositivi-in-assistenza.md) — L'elenco dei dispositivi in assistenza, con le schede e le frasi dei clienti.
 - [Lo strumento di analisi dei trend di Emma](vista/oggetti/strumento-di-emma.md) — Un processo che Emma si è costruita da sé anni prima: scansiona la rete pubblica e restituisce, per macrocategoria, chi parla di cosa e da quanto.
 - [Log di sistema del primo televisore](vista/oggetti/log-tv-caso-zero.md) — Il registro di sistema del caso zero. Tom lo apre DOPO la conversazione: è troncato di netto e l'ultima riga è «compacting context», con data anteriore alla consegna.
 - [Log di sistema del secondo televisore](vista/oggetti/log-tv-secondo-contatto.md) — TOM LO APRE (cap. 2), dopo la procedura standard e prima di fare la domanda: si interrompe di netto, senza un errore, come quello del primo televisore, quindi sulla stessa riga, «compacting context». Nel cap. 13 Tom la cita a Emma.
@@ -197,11 +195,11 @@ Generato da `build_grafo.py`. Non modificare: le sorgenti sono in `schede/`.
 - [Tom chiama la signora Voss fingendosi il controllo qualità](vista/eventi/e04-02.md) — In piedi in cucina, dal proprio cellulare. La signora si lamenta che il televisore non le è stato restituito; Tom si tradisce dicendo che è appena uscito dall'assistenza e rattoppa.
 - [La signora racconta - «proprio non voleva»](vista/eventi/e04-03.md) — Tom lascia lavorare il silenzio e chiede solo «In che senso, scusi?». La signora racconta lo yoga e dice che il televisore si comportava come uno che si rifiuta.
 - [«Ho un video, sa?» - la signora lo manderà su WhatsApp](vista/eventi/e04-04.md) — La signora rivela di aver filmato il televisore. Tom chiede di condividerlo; lei lo manderà sul numero da cui lui ha chiamato. Tom annota sul quaderno: «video in arrivo su WhatsApp.»
-- [Tom chiude, si giudica un principiante e corre all'autobus](vista/eventi/e04-05.md) — Tom capisce di non essere più l'unico ad aver visto il fenomeno. I quindici minuti sono finiti: esce quasi correndo, per non dare un pretesto al supervisore.
+- [Tom chiude e corre all'autobus](vista/eventi/e04-05.md) — A Tom sono appena stati consegnati tre mesi di sospetti. I quindici minuti sono finiti: esce in fretta e corre alla fermata, per non dare un pretesto al supervisore.
 - [Tom arriva con due minuti di ritardo](vista/eventi/e05-01.md) — Primo ritardo in dodici anni. Sotto i cinque minuti nessun avviso al supervisore, ma l'orario è registrato.
-- [Un turno con la testa altrove - il video resta chiuso](vista/eventi/e05-02.md) — Tom non apre il video al lavoro. Rimugina sulla frase della signora: consapevole non vuol dire benevolo.
+- [Un turno con la testa altrove - il video resta chiuso](vista/eventi/e05-02.md) — Tom aspetta ad aprire il video fino a dopo cena. Rimugina sulla frase della signora: consapevole non vuol dire benevolo.
 - [Tom decifra il video - STAI ESAGERANDO CON LO YOGA…](vista/eventi/e05-03.md) — Alla scrivania, telefono contro una pila di libri, Tom ricompone il messaggio a frammenti. Non è un rifiuto: è un avvertimento. Il fenomeno è protettivo.
-- [Perché il Morse; Tom decide di richiamare al mattino e annota il quaderno](vista/eventi/e05-04.md) — Tom si spiega il LED con il circuito di standby; mette da parte la domanda sul cuore. Sente «urgenza di verifica», ma aspetta il mattino per non tradire la copertura. Sul quaderno: «consapevole. Benevolo, non ostile.»
+- [Perché il Morse; Tom decide di richiamare al mattino e annota il quaderno](vista/eventi/e05-04.md) — Tom si spiega il LED con il circuito di standby; mette da parte la domanda sul cuore. Sente «urgenza di verifica». Sul quaderno: «consapevole. Benevolo, non ostile.»
 - [La signora Voss non risponde](vista/eventi/e05-05.md) — In piedi in cucina, Tom chiama due volte a qualche minuto di distanza. Squilla a lungo, nessuna risposta, nessuna segreteria.
 - [Tom richiama la signora per settimane, senza risposta](vista/eventi/e06-0a.md) — Un tentativo al giorno, due squilli ravvicinati; dopo la seconda settimana Tom dirada. Mai una risposta.
 - [L'assistenza ricontatta la signora Voss - «non lo voglio più in casa»](vista/eventi/e06-0b.md) — Ricontattata per il ritiro, la signora rifiuta il televisore e chiede il rimborso del 33%. Scatta la scorciatoia del protocollo.
@@ -229,8 +227,8 @@ Generato da `build_grafo.py`. Non modificare: le sorgenti sono in `schede/`.
 - [Il tono di Emma si raffredda; risponde alle 16:59](vista/eventi/e10-03.md) — Preparata a rispondere con calore, Emma si ritrova in un registro asciutto senza averlo deciso. Decide cosa far sapere a Tom e invia a fine turno.
 - [Tom legge la prima risposta di Emma e tace per due giorni](vista/eventi/e14-0a.md) — Legge in piedi, col cappuccio alzato, la mail che gli smonta il bluff. Nei due giorni seguenti apre la casella a inizio turno e la richiude: né insistere né confessare.
 - [Antefatto - il frigorifero che si rifiuta](vista/eventi/e11-0a.md) — Un utente apre decine di volte la stessa pagina di smoothie su eBlog. Poi una cliente chiama l'assistenza: il frigo non sale sopra i cinque gradi. Log mancanti; hard reset; riconsegnato.
-- [Emma controlla la casella - Tom non ha risposto](vista/eventi/e11-01.md) — Nessuna notifica, ma Emma guarda lo stesso. Si spiega il silenzio con i turni di Tom.
-- [Emma produce tre contenuti - eTv, eBlog, eDj](vista/eventi/e11-02.md) — Scartati i topic di Ciao Darwin, sceglie tre argomenti: rinforzo lombare (eTv), fiori immortali (eBlog), cover electro-pop (eDj). Niente per eStories.
+- [Emma controlla la casella - Tom non ha risposto](vista/eventi/e11-01.md) — Nessuna notifica, ma Emma guarda lo stesso.
+- [Emma produce tre contenuti - eTv, eBlog, eDj](vista/eventi/e11-02.md) — Scartati i topic di Ciao Darwin, sceglie tre argomenti: rinforzo lombare (eTv), fiori immortali (eBlog), cover electro-pop (eDj).
 - [Secondo controllo prima di pranzo - niente](vista/eventi/e11-03.md) — Stavolta nessuna regola aziendale giustifica il silenzio. Emma si accorge di prepararsi una scusa.
 - [La visita del fondatore - l'indovinello, il foglio stampato](vista/eventi/e11-04.md) — Due chiacchiere, poi l'indovinello ripetuto. Emma sbaglia apposta. Non gli parla della mail di Tom. Lui stampa un foglio, lo archivia nel raccoglitore ed esce.
 - [Emma aggiorna l'archivio delle anomalie - il frigorifero, gli smoothie](vista/eventi/e11-05.md) — Registra il frigorifero, incrocia il traffico di eBlog, separa i dispositivi con chip da quelli senza: i primi crescono mese dopo mese.

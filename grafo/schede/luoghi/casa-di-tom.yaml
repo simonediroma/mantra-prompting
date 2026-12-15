@@ -6,15 +6,14 @@ caratteristiche:
   - {testo: "Scrivania con lampada da tavolo (la sola luce che accende per scrivere)", fonte: "c2:54"}
   - {testo: "Pila di manuali di elettronica con cui ha imparato il mestiere; il quaderno le sta accanto", fonte: "c2:54"}
   - {testo: "Alle due di notte, con un saldatore in mano, lavora al giradischi", fonte: "c1:15"}
-  - {testo: "Collegata al lavoro da un autobus", fonte: "c2:50"}
+  - {testo: "Collegata al lavoro da un autobus", fonte: "c3:54"}
   - {testo: "Cucina con un tavolo; al mattino la luce entra di taglio", fonte: "c3:14"}
-  - {testo: "La fermata dell'autobus è a due isolati", fonte: "c3:58"}
-  - {testo: "Cena in cucina, lava il piatto, spegne la luce; poi scrivania, sola lampada accesa, una pila di libri", fonte: "c3:64"}
-  - {testo: "La sera della scoperta tiene la finestra aperta «per la prima volta da mesi»", fonte: "c4:32"}
+  - {testo: "La fermata dell'autobus è a due isolati", fonte: "c3:54"}
+  - {testo: "Cena in cucina, lava il piatto, spegne la luce; poi scrivania, sola lampada accesa, una pila di libri", fonte: "c3:62"}
+  - {testo: "La sera della scoperta tiene la finestra aperta «per la prima volta da mesi»", fonte: "c4:30"}
   - {testo: "Una stanza sola che fa da studio, salotto e magazzino; ci stanno scrivania, giradischi, computer", fonte: "c4:42, c4:48"}
   - {testo: "Libreria di dischi ben fornita: uno dei pochi oggetti che occupa più spazio dei manuali di elettronica", fonte: "c4:42"}
-  - {testo: "Dopo le undici di sera la stanza si è raffreddata", fonte: "c5:20"}
-  - {testo: "Al mattino presto è fredda: il riscaldamento «non ha ancora capito che qualcuno è sveglio»", fonte: "c5:18"}
+  - {testo: "Dopo le undici di sera la stanza si è raffreddata", fonte: "c5:12"}
   - {testo: "Camera con comodino; cucina con pavimento freddo, frigorifero che ronza, lavello, tavolo col computer", fonte: "c11:10-12, c11:24"}
 relazioni:
   - {verso: quaderno-nero, tipo: "custodisce", fonte: "c2:54"}

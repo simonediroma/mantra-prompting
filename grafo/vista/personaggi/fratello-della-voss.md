@@ -6,7 +6,7 @@ Autore del post che annuncia la morte della sorella.
 
 ## Caratteristiche
 
-- Scrive «poche righe asciutte»: «Il cuore ha ceduto mentre faceva il suo yoga, la mattina, come ogni giorno. Non ha voluto ascoltare nessuno.» *(cap. 4 r. 32)*
+- Scrive «poche righe asciutte»: «Il cuore ha ceduto mentre faceva il suo yoga, la mattina, come ogni giorno. Non ha voluto ascoltare nessuno.» *(cap. 4 r. 30)*
 
 ## Cosa NON dice il testo
 
@@ -14,8 +14,8 @@ Autore del post che annuncia la morte della sorella.
 
 ## Relazioni
 
-- → ha scritto [Post del fratello (con la foto della signora Voss)](../oggetti/post-del-fratello.md) *(cap. 4 r. 32)*
-- ← [Signora Voss](../personaggi/signora-voss.md) sorella di questa scheda *(cap. 4 r. 32)*
+- → ha scritto [Post del fratello (con la foto della signora Voss)](../oggetti/post-del-fratello.md) *(cap. 4 r. 30)*
+- ← [Signora Voss](../personaggi/signora-voss.md) sorella di questa scheda *(cap. 4 r. 30)*
 
 ## Catena degli eventi
 

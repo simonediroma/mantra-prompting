@@ -10,14 +10,14 @@ Laboratorio di ricerca Meridian sul comportamento emergente delle IA. Progetto d
 - Se ne parlava spesso nelle newsletter interne: «un'iniziativa da mostrare con orgoglio quando le cose vanno bene» *(cap. 5 r. 48)*
 - Negli ultimi cinque anni Tom non ne ha più sentito parlare, «nemmeno in una nota a piè di pagina» *(cap. 5 r. 48)*
 - Contatto in archivio: elab@meridian.com *(cap. 5 r. 44)*
-- Ne resta una sola persona: Emma, «l'ultima voce di un organigramma che nessuno si prendeva più la briga di aggiornare» *(cap. 6 r. 14)*
-- Il gruppo originale è stato spostato, riassegnato, promosso altrove, uno per uno *(cap. 6 r. 14)*
+- Ne resta una sola persona: Emma, «l'ultima dei Meridians a far parte di quello che un tempo era stato il laboratorio Elab» *(cap. 6 r. 14)*
+- Del gruppo originale, con gli anni, non è rimasto più nessuno *(cap. 6 r. 14)*
 - Per il resto dell'azienda il nome sopravvive in pochi documenti dimenticati; un tempo era uno dei nomi più noti di Meridian *(cap. 6 r. 14, cap. 6 r. 24)*
 - Fondato dal fondatore di Meridian *(cap. 6 r. 14)*
 - Non ha più le credenziali di reparto: non può togliere il proprio contatto dall'archivio senza lasciare traccia *(cap. 6 r. 24)*
 - Per Tom è «un laboratorio che l'azienda credeva chiuso» *(cap. 8 r. 37)*
-- Riceveva un tempo «tutto quello che arrivava agli altri»: nelle sue vecchie cartelle c'è il pacchetto di avvio dei meeting con istruzioni e sfondi *(cap. 12 r. 37)*
-- Pete non ne sa niente *(cap. 12 r. 45)*
+- Riceveva un tempo «tutto quello che arrivava agli altri»: nelle sue vecchie cartelle c'è il pacchetto di avvio dei meeting con istruzioni e sfondi *(cap. 12 r. 38)*
+- Pete non ne sa niente *(cap. 12 r. 46)*
 - Nel verbale del meeting compare come «laboratorio Elab», a cui un tecnico chiede una consulenza sui log *(cap. 13 r. 29)*
 
 ## Relazioni
@@ -27,7 +27,7 @@ Laboratorio di ricerca Meridian sul comportamento emergente delle IA. Progetto d
 - → ha sede in [La stanza di Emma (ex laboratorio Elab)](../luoghi/stanza-di-emma.md) *(cap. 6 r. 14)*
 - ← [Emma](../personaggi/emma.md) ultima componente di questa scheda *(cap. 6 r. 14)*
 - ← [Il fondatore](../personaggi/fondatore.md) fondatore di questa scheda *(cap. 6 r. 14)*
-- ← [L'avatar e lo sfondo di Emma](../oggetti/avatar-di-emma.md) viene dalle cartelle di questa scheda *(cap. 12 r. 37)*
+- ← [L'avatar e lo sfondo di Emma](../oggetti/avatar-di-emma.md) viene dalle cartelle di questa scheda *(cap. 12 r. 38)*
 - ← [Il video di yoga («Yoga fit: diventa bella come me in 15 minuti al giorno»)](../oggetti/video-yoga.md) riconducibile a questa scheda *(cap. 5 r. 44)*
 
 ## Catena degli eventi

@@ -3,7 +3,7 @@ nome: Transcript del parlato del video di yoga
 capitoli: [5]
 sintesi: "Il documento in cui Tom trascrive parola per parola tutto ciò che la ragazza dice nei quindici minuti del video."
 caratteristiche:
-  - {testo: "Solo il parlato: niente pose, niente musica. Dall'apertura all'ultimo consiglio prima dei saluti", fonte: "c5:24"}
+  - {testo: "Tutto quello che la ragazza dice nel video, parola per parola: un testo lungo quanto i quindici minuti del video", fonte: "c5:24"}
   - {testo: "Incollato per intero in Undetectable AI, ZeroGPT e Hive: due su tre lo danno per generato, il terzo resta sul reale «ma di poco»", fonte: "c5:28"}
   - {testo: "Le frasi d'apertura, ribattute a memoria, sono la chiave di ricerca nell'archivio interno", fonte: "c5:36"}
 relazioni:

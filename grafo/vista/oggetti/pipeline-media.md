@@ -6,7 +6,7 @@ La seconda pipeline di Emma: intercetta su giornali, siti e televisioni ogni con
 
 ## Caratteristiche
 
-- «Non serviva a produrre nulla, serviva a sapere», prima che l'informazione si diffonda, se Meridian rischia di finire in un fatto di cronaca *(cap. 7 r. 11)*
+- Un solo compito: «sapere se Meridian rischiasse di finire dentro un fatto di cronaca» *(cap. 7 r. 11)*
 - Riconosce i prodotti Meridian anche solo mostrati in una foto *(cap. 7 r. 11, cap. 7 r. 13)*
 - I suoi risultati arrivano prima dei trending topic del mattino *(cap. 7 r. 11)*
 

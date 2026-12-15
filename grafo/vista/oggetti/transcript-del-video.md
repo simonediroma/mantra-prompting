@@ -6,7 +6,7 @@ Il documento in cui Tom trascrive parola per parola tutto ciò che la ragazza di
 
 ## Caratteristiche
 
-- Solo il parlato: niente pose, niente musica. Dall'apertura all'ultimo consiglio prima dei saluti *(cap. 5 r. 24)*
+- Tutto quello che la ragazza dice nel video, parola per parola: un testo lungo quanto i quindici minuti del video *(cap. 5 r. 24)*
 - Incollato per intero in Undetectable AI, ZeroGPT e Hive: due su tre lo danno per generato, il terzo resta sul reale «ma di poco» *(cap. 5 r. 28)*
 - Le frasi d'apertura, ribattute a memoria, sono la chiave di ricerca nell'archivio interno *(cap. 5 r. 36)*
 

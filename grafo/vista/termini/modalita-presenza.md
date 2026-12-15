@@ -7,9 +7,9 @@ Nei meeting Meridian: un avatar al posto della telecamera, «per non mostrare ai
 ## Caratteristiche
 
 - Consigliata a tutti da Benessere Meridian *(cap. 10 r. 17)*
-- In Meridian «presenza» è ormai il nome dell'avatar: per dire che due persone si vedono nella stessa stanza non è rimasta una parola che non suoni antiquata *(cap. 12 r. 33)*
-- Un meeting vuol dire «l'avatar antiocchiaie e lo sfondo antidisordine casalingo, anche se si era in azienda» *(cap. 12 r. 37)*
-- Regolamento: l'avatar deve essere fedele all'aspetto attuale, perché l'azienda ha diritto di sapere con chi sta parlando *(cap. 12 r. 37)*
+- In Meridian «presenza» è ormai il nome dell'avatar: per dire che due persone si vedono nella stessa stanza non è rimasta una parola che non suoni antiquata *(cap. 12 r. 34)*
+- Un meeting vuol dire «l'avatar antiocchiaie e lo sfondo antidisordine casalingo, anche se si era in azienda» *(cap. 12 r. 38)*
+- Regolamento: l'avatar deve essere fedele all'aspetto attuale, perché l'azienda ha diritto di sapere con chi sta parlando *(cap. 12 r. 38)*
 - Spegnendola, l'anteprima torna alla telecamera reale *(cap. 13 r. 83)*
 
 ## Osservazioni di lettura (non errori)
@@ -18,8 +18,8 @@ Nei meeting Meridian: un avatar al posto della telecamera, «per non mostrare ai
 
 ## Relazioni
 
-- ← [L'avatar e lo sfondo di Emma](../oggetti/avatar-di-emma.md) realizza la questa scheda *(cap. 12 r. 37)*
-- ← [L'invito di Emma (oggi, 15:00)](../oggetti/invito-di-emma.md) sposta l'incontro in questa scheda *(cap. 12 r. 37)*
+- ← [L'avatar e lo sfondo di Emma](../oggetti/avatar-di-emma.md) realizza la questa scheda *(cap. 12 r. 38)*
+- ← [L'invito di Emma (oggi, 15:00)](../oggetti/invito-di-emma.md) sposta l'incontro in questa scheda *(cap. 12 r. 38)*
 - ← [La newsletter di Benessere Meridian (modalità presenza)](../oggetti/newsletter-benessere.md) promuove questa scheda *(cap. 10 r. 17)*
 
 ## Catena degli eventi

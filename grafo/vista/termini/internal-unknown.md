@@ -6,7 +6,7 @@ Il valore del campo «Modello» nella corrispondenza trovata nell'archivio inter
 
 ## Caratteristiche
 
-- «Modello: internal_unknown», accanto a «Autore: unknown» *(cap. 5 r. 42-34)*
+- «Modello: internal_unknown», accanto a «Autore: unknown» *(cap. 5 r. 42-43)*
 - Da collegare a: «i modelli più vecchi, mai aggiornati, lasciavano solo un sì senza nome» *(cap. 5 r. 34)*
 
 ## Cosa NON dice il testo

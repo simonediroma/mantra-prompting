@@ -10,7 +10,7 @@ Ciò che Emma sa da sempre: un apparecchio che riceve lo stesso contenuto abbast
 - La curva: bassa all'inizio, sempre più ripida, interrotta di colpo, nei giorni prima della chiamata all'assistenza *(cap. 7 r. 55)*
 - I log mancano proprio nei giorni in cui la curva sale più in fretta *(cap. 7 r. 63)*
 - Per Emma un picco è il segno che un contenuto «aveva fatto quello che doveva» *(cap. 7 r. 57)*
-- È la stessa cosa che Emma evita con il fondatore: sa «dove poteva portare una domanda ripetuta abbastanza a lungo» *(cap. 6 r. 48)*
+- È la stessa cosa che Emma evita con il fondatore: sa «dove poteva portare una domanda ripetuta abbastanza a lungo» *(cap. 6 r. 44)*
 - Il cap. 13 dà il pezzo tecnico: la finestra di contesto che si riempie e il compattamento. Il legame con la ripetizione resta implicito *(cap. 13 r. 41)*
 
 ## Cosa NON dice il testo
@@ -27,7 +27,7 @@ Ciò che Emma sa da sempre: un apparecchio che riceve lo stesso contenuto abbast
 
 - → è la forma del [Mantra](../termini/mantra.md) *(cap. 7 r. 57)*
 - → probabilmente legato a [«compacting context»](../termini/compacting-context.md) — legame non esplicitato dal testo
-- → stesso principio di [L'indovinello del fondatore](../concetti/indovinello-del-fondatore.md) *(cap. 6 r. 48)*
+- → stesso principio di [L'indovinello del fondatore](../concetti/indovinello-del-fondatore.md) *(cap. 6 r. 44)*
 - ← [Emma](../personaggi/emma.md) conosce e sfrutta questa scheda *(cap. 7 r. 57)*
 
 ## Catena degli eventi

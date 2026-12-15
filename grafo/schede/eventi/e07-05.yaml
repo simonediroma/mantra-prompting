@@ -8,4 +8,4 @@ dopo: [e07-04]
 coinvolti: [tom, canale-etv, video-yoga]
 sintesi: "Se il video è generato, qualcuno lo ha caricato. Tom vuole capire chi."
 fatti:
-  - {testo: "La decisione e il clic", fonte: "c4:64-33"}
+  - {testo: "La decisione e il clic", fonte: "c4:64-66"}

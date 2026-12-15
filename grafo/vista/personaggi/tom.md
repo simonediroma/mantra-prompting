@@ -8,40 +8,39 @@ Tecnico dell'assistenza Meridian, 53 anni, smanettone. Protagonista: agli appare
 
 - 53 anni *(cap. 1 r. 11)*
 - Alto, troppo per gli sgabelli da laboratorio, che disprezza apertamente; magro, di magrezza nervosa; pochi capelli *(cap. 1 r. 13)*
-- Occhiali da lettura calati sulla punta del naso (in laboratorio e la sera a casa) *(cap. 1 r. 13, cap. 2 r. 54)*
-- Felpa con cappuccio anche se in laboratorio si sta benissimo: vestirsi comodi è rispetto per sé e per il lavoro *(cap. 1 r. 13)*
+- Occhiali da lettura calati sulla punta del naso (in laboratorio e la sera a casa) *(cap. 1 r. 13, cap. 4 r. 48)*
+- Felpa con cappuccio anche se in laboratorio si sta benissimo *(cap. 1 r. 13)*
 - Smanettone nel senso nobile: le cose le capisce aprendole, non leggendole *(cap. 1 r. 15)*
 - Dodici anni di assistenza in Meridian *(cap. 1 r. 23, cap. 2 r. 10)*
-- Da bambino parlava alle radio rotte sperando che rispondessero; da lì l'abitudine di interrogare gli apparecchi *(cap. 1 r. 29)*
-- Ha imparato il Morse da bambino con vecchie radio a valvole dei mercatini: la luce gli arriva in testa già tradotta in suono *(cap. 1 r. 33)*
-- Parla poco durante il giorno («io non parlo così spesso durante il giorno») *(cap. 1 r. 27)*
-- Metodo: mai chiedere la verità direttamente, tendere trappole gentili e vedere cosa ci cade dentro *(cap. 1 r. 81)*
-- Davanti al primo messaggio non prova paura ma euforia per il meccanismo *(cap. 1 r. 47)*
+- Da bambino parlava alle radio rotte sperando che rispondessero; da lì l'abitudine di interrogare gli apparecchi *(cap. 1 r. 25)*
+- Ha imparato il Morse da bambino con quelle radio a valvole: la luce gli arriva in testa già tradotta in suono *(cap. 1 r. 31)*
+- Parla poco durante il giorno («io non parlo così spesso durante il giorno») *(cap. 1 r. 29)*
+- Metodo: domande costruite «non per ottenere un'affermazione ma per vedere dove il pattern si incrinava» *(cap. 1 r. 77)*
+- Davanti al primo messaggio non prova paura ma euforia per il meccanismo *(cap. 1 r. 43)*
 - Davanti alla sanzione non si arrabbia: freddezza, curiosità clinica *(cap. 2 r. 28)*
-- Trascrive a mano, su carta («come un uomo di un secolo sbagliato») *(cap. 1 r. 37)*
-- Tiene chiusa la porta del laboratorio per non far entrare i colleghi *(cap. 1 r. 43)*
+- Trascrive a mano, su carta («come un uomo di un secolo sbagliato») *(cap. 1 r. 35)*
+- Tiene chiusa la porta del laboratorio per non far entrare i colleghi *(cap. 1 r. 41)*
 - Ha incrociato Pete di persona sì e no tre volte in dodici anni; ne riconosce il passo e cambia strada *(cap. 2 r. 26)*
-- Va al lavoro in autobus; col turno di mattina esce di casa col buio *(cap. 2 r. 50)*
+- Va al lavoro in autobus *(cap. 3 r. 54)*
 - Lavora in piedi, appoggiato al banco con due mani *(cap. 2 r. 62)*
 - In dodici anni non aveva mai chiesto a un elettrodomestico come si sentisse *(cap. 2 r. 62)*
 - Si presenta al telefono col suo vero nome: «sono Tom» *(cap. 3 r. 20)*
 - Esce sempre abbastanza presto da arrivare con un quarto d'ora di margine prima del turno *(cap. 3 r. 12)*
 - Non è solito mentire agli esseri umani, solo agli elettrodomestici; recita male e se ne stizzisce *(cap. 3 r. 10, cap. 3 r. 14)*
-- Usa il silenzio come strumento: quasi nessuno lo tollera più di tre secondi *(cap. 3 r. 30)*
-- In dodici anni non aveva mai corso per un autobus; la fermata è a due isolati da casa *(cap. 3 r. 58)*
-- Si è sempre vantato con se stesso di una puntualità totale: mai un ritardo in dodici anni, fino ai due minuti del cap. 3 *(cap. 3 r. 56)*
-- Ripara anche altro oltre ai televisori: rimonta un motore di aspirapolvere *(cap. 3 r. 60)*
-- Prima di tutto viene la cena: aspetta a guardare il video perché ha fame *(cap. 3 r. 62)*
-- Da bambino decifrava a pezzi le registrazioni delle radio amatoriali, fermandole e mandandole indietro *(cap. 3 r. 68)*
-- Dà ai propri stati d'animo etichette da scheda d'intervento: «urgenza di verifica» *(cap. 3 r. 76)*
-- Il suo primo pensiero davanti all'avvertimento è tecnico, non umano *(cap. 3 r. 72)*
-- Si occupa lui stesso del ricondizionamento degli apparecchi non ritirati *(cap. 4 r. 14)*
+- Usa il silenzio come strumento: «Lasciò che il silenzio facesse il suo lavoro» *(cap. 3 r. 30)*
+- In dodici anni non aveva mai corso per un autobus; la fermata è a due isolati da casa *(cap. 3 r. 54)*
+- I due minuti di ritardo del cap. 3 sono il primo: «Non gli era mai successo» *(cap. 3 r. 56)*
+- Ripara anche altro oltre ai televisori: rimonta un motore di aspirapolvere *(cap. 3 r. 58)*
+- Prima di tutto viene la cena: aspetta a guardare il video perché ha fame *(cap. 3 r. 60)*
+- Dà ai propri stati d'animo etichette da scheda d'intervento: «urgenza di verifica» *(cap. 3 r. 74)*
+- Il suo primo pensiero davanti all'avvertimento è tecnico, non umano *(cap. 3 r. 70)*
+- Si occupa lui stesso del ricondizionamento degli apparecchi non ritirati *(cap. 4 r. 24)*
 - Ricorda a memoria i numeri di serie dei televisori annotati nel suo archivio *(cap. 4 r. 10)*
-- Come tecnico ha accesso in lettura all'intero registro interventi *(cap. 4 r. 20)*
-- Non gli interessa la morte in sé né fare giustizia: vuole sapere cosa è successo, il meccanismo *(cap. 4 r. 28)*
-- Davanti alla notizia della morte posa il cacciavite «con più cura del necessario»: non ha un'etichetta pronta per quello che prova *(cap. 4 r. 24)*
-- Non ha mai incontrato di persona la signora Voss *(cap. 4 r. 28)*
-- Cognome: Vardju. Suona slavo; in Meridian gli dà «un'aria da smanettone». Nessuno in azienda potrebbe risalire all'origine sarda *(cap. 4 r. 46)*
+- Come tecnico ha accesso in lettura all'intero registro interventi *(cap. 4 r. 18)*
+- Non gli interessa la morte in sé né fare giustizia: vuole sapere cosa è successo, il meccanismo *(cap. 4 r. 26)*
+- Davanti alla notizia della morte posa il cacciavite «con più cura del necessario»: non ha un'etichetta pronta per quello che prova *(cap. 4 r. 22)*
+- Non ha mai incontrato di persona la signora Voss *(cap. 4 r. 26)*
+- Cognome: Vardju. Suona slavo; in Meridian gli dà «un'aria da smanettone» *(cap. 4 r. 46)*
 - Origini sarde: i trisavoli lasciarono la Sardegna più di un secolo prima; gliene parlavano il padre e la nonna *(cap. 4 r. 44)*
 - Non parla italiano, non l'ha mai imparato davvero, ma ci entra in sintonia *(cap. 4 r. 44)*
 - Musica per concentrarsi davanti a uno schermo: Tango dei Matia Bazar, che non metteva da anni *(cap. 4 r. 44)*
@@ -49,15 +48,13 @@ Tecnico dell'assistenza Meridian, 53 anni, smanettone. Protagonista: agli appare
 - Pulisce gli occhiali da lettura sul bordo della felpa *(cap. 4 r. 48)*
 - Affronta una ricerca come un guasto multiplo: elimina prima le variabili più ovvie, non le più interessanti *(cap. 4 r. 48)*
 - Usa un assistente IA: non gli chiede di indovinare, gli chiede di ordinare per un profilo *(cap. 4 r. 50)*
-- Guarda prima quello che manca, non quello che c'è *(cap. 5 r. 12)*
-- Conosce il canale YouTube del New York Times; di canali e rapporti views/iscritti sa poco *(cap. 5 r. 14)*
 - I quindici minuti di anticipo sono intoccabili: quando gli serve tempo lo prende dal sonno, alzandosi un'ora prima *(cap. 5 r. 18)*
 - Chiude la porta del laboratorio a doppia mandata, «clac clac», come sempre *(cap. 5 r. 34)*
-- Fuori carica file su siti sconosciuti senza pensarci; dentro Meridian non lascia tracce: «ogni clic aveva un proprietario» *(cap. 5 r. 36)*
+- Dentro Meridian non lascia tracce: «ogni clic aveva un proprietario» *(cap. 5 r. 36)*
 - Circa dieci anni prima era «agli inizi della propria carriera in Meridian» *(cap. 5 r. 48)*
 - Nella mail si firma «Tom, membro della Divisione Assistenza Tecnica» *(cap. 6 r. 20)*
 - Nell'organigramma della Divisione c'è un solo Tom: dodici anni, stesso ruolo, nessuna promozione, nessun cambio di reparto *(cap. 7 r. 31)*
-- Scrive le note d'intervento tutte allo stesso modo, con formule rigide da scheda; la mail a Elab ha la stessa mano *(cap. 7 r. 29)*
+- Sulla lista dell'assistenza ci sono anni di note firmate da lui; la mail a Elab è «la stessa mano» *(cap. 7 r. 29)*
 - Ha una pagina di presentazione aziendale mai aggiornata, con link ai profili esterni; su LinkedIn un solo progetto personale *(cap. 7 r. 33)*
 - Sul forum del progetto scrive da anni, quasi sempre tra mezzanotte e le due *(cap. 7 r. 35)*
 - Nei messaggi recenti parla di musica ma non dice più di ascoltarne *(cap. 7 r. 37)*
@@ -65,8 +62,8 @@ Tecnico dell'assistenza Meridian, 53 anni, smanettone. Protagonista: agli appare
 - Per Emma è l'unico ancora vivo ad aver avuto davanti il televisore Voss dopo che aveva smesso di obbedire: prima dell'hard reset e dopo la morte *(cap. 7 r. 71, cap. 7 r. 73)*
 - Ha scritto a Elab il giorno dopo aver ricondizionato il televisore e letto la pratica: sapeva già della morte *(cap. 7 r. 73)*
 - Dai quarantuno anni segue il digiuno intermittente: a mezzogiorno non mangia. In dodici anni non ha mai messo piede in mensa *(cap. 8 r. 35)*
-- È solo «da molto tempo»: almeno da quando il nastro ha chiuso ogni tecnico in una stanza singola, forse da prima. Ci ha fatto l'abitudine «come al ronzio di un frigorifero» *(cap. 8 r. 27)*
-- Il suo desiderio: aprire il coperchio davanti a qualcuno che ne capisce e dire «guarda qui». Non avere ragione né arrivare primo *(cap. 8 r. 27)*
+- È solo «da molto tempo»: almeno da quando il nastro ha chiuso ogni tecnico in una stanza singola, forse da prima *(cap. 8 r. 27)*
+- Il suo desiderio: aprire il coperchio davanti a qualcuno che ne capisce e dire «guarda qui» *(cap. 8 r. 27)*
 - A ogni apparecchio fa una domanda, per abitudine: all'aspirapolvere se è stanco, al microonde se lo fa apposta, al tostapane se ha qualcosa da dirgli *(cap. 8 r. 11, cap. 8 r. 29, cap. 8 r. 41)*
 - Legge la prima risposta di Emma in piedi, col cappuccio della felpa già tirato su, e resta così finché il corridoio non si svuota *(cap. 8 r. 19)*
 - Scrive le mail come schede: toglie un aggettivo a ogni rilettura finché restano solo i fatti *(cap. 8 r. 37)*
@@ -83,20 +80,20 @@ Tecnico dell'assistenza Meridian, 53 anni, smanettone. Protagonista: agli appare
 - Di notte tiene l'eWatch sul comodino, accanto a un bicchiere *(cap. 11 r. 10)*
 - La posta aziendale gli arriva anche sul computer di casa *(cap. 11 r. 10-14)*
 - Parla alla cucina: «Se la apro adesso, lui lo sa». Il frigorifero «di solito qualcosa da dire ce l'aveva» *(cap. 11 r. 18-20)*
-- Il tell confermato: si guarda il polso «come faceva al telefono quando dall'altra parte c'era una persona» *(cap. 11 r. 24)*
-- La morte della cliente l'ha «tolta» dalla sua risposta: scriverla aprirebbe «un vaso di Pandora» *(cap. 11 r. 20)*
+- Il tell: si guarda il polso, «ma il quadrante era nero» *(cap. 11 r. 24)*
+- La morte della cliente l'ha «tolta» dalla sua risposta; ora, come il Morse, il video e la telefonata, non può più passare dalla mail *(cap. 11 r. 20)*
 - Lascia la tazza del caffè del mattino piena sul tavolo fino a notte *(cap. 11 r. 12)*
-- Supera il metro e novanta; scarpe da trekking *(cap. 12 r. 9)*
-- Lo sgabello è lo stesso da dodici anni e da dodici anni lo disprezza apertamente: ci sta «con le ginocchia quasi all'altezza del piano… come un clown dentro la sua macchinina» *(cap. 12 r. 9)*
-- Pesa settantotto chili (la bilancia lo scambia per «Marisa») *(cap. 12 r. 25)*
-- Da ragazzo ha copiato almeno un compito: il caldo dal collo alle orecchie di quando un professore glielo restituiva senza una parola *(cap. 12 r. 15)*
-- Rilegge ciò che scrive «con gli occhi di Pete» *(cap. 12 r. 27)*
-- In dodici anni non ha mai chiesto niente a nessuno, nemmeno un giorno di ferie fuori stagione *(cap. 12 r. 49)*
-- Sentire Emma parlare è, in dodici anni in quella stanza, un evento secondo solo ai due televisori, «con cui aveva tenuto le conversazioni più interessanti della sua vita» *(cap. 12 r. 56)*
-- Sfida: «Pete, prova a prendermi», detto alla stanza *(cap. 12 r. 58)*
+- Scarpe da trekking *(cap. 12 r. 10)*
+- Lo sgabello è lo stesso da dodici anni e da dodici anni lo disprezza apertamente: ci sta «con le ginocchia quasi all'altezza del piano… come un clown dentro la sua macchinina» *(cap. 12 r. 10)*
+- Pesa settantotto chili (la bilancia lo scambia per «Marisa») *(cap. 12 r. 26)*
+- Da ragazzo ha copiato almeno un compito: il caldo dal collo alle orecchie di quando un professore glielo restituiva senza una parola *(cap. 12 r. 16)*
+- Rilegge ciò che scrive «con gli occhi di Pete» *(cap. 12 r. 28)*
+- Non ha mai chiesto niente a nessuno, nemmeno un giorno di ferie fuori stagione *(cap. 12 r. 50)*
+- Sentire Emma parlare è, di tutto quello che gli è successo in quella stanza, un evento secondo solo ai due televisori, «con cui aveva tenuto le conversazioni più interessanti della sua vita» *(cap. 12 r. 57)*
+- Sfida: «Pete, prova a prendermi», detto alla stanza *(cap. 12 r. 59)*
 - Non ha mai configurato la modalità presenza: in call si mostra com'è, felpa grigia, occhiali da lettura spinti sulla fronte, faccia «stanca il giusto» *(cap. 13 r. 10, cap. 13 r. 19)*
 - Prepara l'unica frase preparabile: «Ciao Emma, come stai?» *(cap. 13 r. 21-23)*
-- Davanti a Emma si accorge di contarle le lentiggini; gli sembra di conoscerla già, «come quando una canzone alla radio ti ricorda un ritornello e non il titolo» *(cap. 13 r. 23)*
+- Davanti a Emma si accorge di contarle le lentiggini; gli sembra di conoscerla già, «come una canzone alla radio di cui si ricorda il ritornello e non il titolo» *(cap. 13 r. 23)*
 - Parla per la trascrizione con «la voce del verbale» mentre scrive cartelli a stampatello, coprendo il banco con la schiena *(cap. 13 r. 29, cap. 13 r. 39, cap. 13 r. 75)*
 - Propone «un caffè in mensa», stupendosi di nominare un posto dove non ha mai messo piede *(cap. 13 r. 75-77)*
 
@@ -107,24 +104,24 @@ Tecnico dell'assistenza Meridian, 53 anni, smanettone. Protagonista: agli appare
 
 ## Stato capitolo per capitolo
 
-- **Cap. 1** — Scopre che un televisore risponde in Morse; perde tempo oltre il limite; prende tempo etichettando l'unità come anomalia *(cap. 1 r. 97)*
+- **Cap. 1** — Scopre che un televisore risponde in Morse; perde tempo oltre il limite; prende tempo etichettando l'unità come anomalia *(cap. 1 r. 93)*
 - **Cap. 2** — Richiamo formale e trattenuta di 47 minuti; perde il televisore; decide di tenere lui il cronometro e un archivio privato *(cap. 2 r. 46)*
-- **Cap. 2** — Da tre mesi è il tecnico più efficiente del reparto (margine medio 47 secondi); turno di mattina da qualche settimana; al secondo contatto conclude «ce n'è più di uno» *(cap. 2 r. 50, cap. 2 r. 78)*
-- **Cap. 3** — Chiama la signora Voss dal proprio cellulare fingendosi il controllo qualità; scopre che esiste un video; brucia tutti i quindici minuti di anticipo e corre all'autobus *(cap. 3 r. 58)*
-- **Cap. 3** — Primo ritardo in dodici anni (2 minuti). La sera decifra il video: il televisore avvertiva la signora. Annota «consapevole. Benevolo, non ostile.» Il mattino dopo la signora non risponde *(cap. 3 r. 80, cap. 3 r. 84)*
-- **Cap. 4** — Tre settimane dopo: gli torna sul banco il televisore Voss per il ricondizionamento. Scopre dal registro che la signora è morta, e dal post del fratello che è morta di cuore facendo yoga. Decide di cercare il video di yoga *(cap. 4 r. 22, cap. 4 r. 32, cap. 4 r. 36)*
-- **Cap. 4** — La stessa sera del cap. 4: trova un video «Yoga fit» compatibile con la signora Voss e, a un quarto di velocità, scopre che la ragazza ha sei dita per due fotogrammi. Il video è generato. Clicca sul canale: eTv *(cap. 4 r. 60-33)*
-- **Cap. 5** — Stessa sera, fin dopo le undici: analizza il canale eTv e conclude che è un'operazione. Rimanda a domani: capire con quale IA sia stato generato il video, per risalire dai clienti dello strumento a chi sta dietro *(cap. 5 r. 18-19)*
-- **Cap. 5** — Il giorno dopo: i rilevatori pubblici danno il video per reale ma il parlato per generato. A fine turno cerca il testo nell'archivio interno: è un prodotto Meridian, modello internal_unknown, contatto elab@meridian.com *(cap. 5 r. 40-37)*
-- **Cap. 6** — Fuori scena: la sera del cap. 5 ha scritto a elab@meridian.com sostenendo di aver trovato l'indirizzo nei log di un televisore *(cap. 6 r. 18-19)*
-- **Cap. 6** — Fuori scena: per tutta la giornata non risponde alla mail di Emma *(cap. 6 r. 60)*
+- **Cap. 2** — Da tre mesi è il tecnico più efficiente del reparto (margine medio 47 secondi); al secondo contatto conclude «ce n'è più di uno» *(cap. 2 r. 50, cap. 2 r. 78)*
+- **Cap. 3** — Chiama la signora Voss dal proprio cellulare fingendosi il controllo qualità; scopre che esiste un video; brucia tutti i quindici minuti di anticipo e corre all'autobus *(cap. 3 r. 54)*
+- **Cap. 3** — Primo ritardo in dodici anni (2 minuti). La sera decifra il video: il televisore avvertiva la signora. Annota «consapevole. Benevolo, non ostile.» Il mattino dopo la signora non risponde *(cap. 3 r. 76, cap. 3 r. 80)*
+- **Cap. 4** — Tre settimane dopo: gli torna sul banco il televisore Voss per il ricondizionamento. Scopre dal registro che la signora è morta, e dal post del fratello che è morta di cuore facendo yoga. Decide di cercare il video di yoga *(cap. 4 r. 20, cap. 4 r. 30, cap. 4 r. 34)*
+- **Cap. 4** — La stessa sera del cap. 4: trova un video «Yoga fit» compatibile con la signora Voss e, a un quarto di velocità, scopre che la ragazza ha sei dita per due fotogrammi. Il video è generato. Clicca sul canale: eTv *(cap. 4 r. 54-66)*
+- **Cap. 5** — Stessa sera, fin dopo le undici: analizza il canale eTv e conclude che è un'operazione. Rimanda a domani: capire con quale IA sia stato generato il video, per risalire dai clienti dello strumento a chi sta dietro *(cap. 5 r. 10-12)*
+- **Cap. 5** — Il giorno dopo: i rilevatori pubblici danno il video per reale ma il parlato per generato. A fine turno cerca il testo nell'archivio interno: è un prodotto Meridian, modello internal_unknown, contatto elab@meridian.com *(cap. 5 r. 18-46)*
+- **Cap. 6** — Fuori scena: la sera del cap. 5 ha scritto a elab@meridian.com sostenendo di aver trovato l'indirizzo nei log di un televisore *(cap. 6 r. 18-20)*
+- **Cap. 6** — Fuori scena: per tutta la giornata non risponde alla mail di Emma *(cap. 6 r. 56)*
 - **Cap. 7** — Fuori scena: non ha ancora risposto a Emma, tre giorni dopo la sua mail *(cap. 7 r. 25)*
 - **Cap. 7** — Fuori scena. Per Emma: «Forse non mi sta dando la caccia. Forse sta cercando anche lui di sapere cosa sia successo.» *(cap. 7 r. 71)*
 - **Cap. 8** — Dopo due giorni di silenzio riceve le scuse di Emma durante un intervento: per la prima volta chiude sull'ultimo secondo, senza margine. In pausa pranzo scrive una risposta di soli fatti, tacendo Morse, quaderno, video e telefonata; la invia quando il nastro riparte. La sera non scrive nulla sul quaderno *(cap. 8 r. 29, cap. 8 r. 39, cap. 8 r. 45)*
-- **Cap. 9** — Il mattino dopo: lascia la porta accostata per la prima volta in dodici anni. Alle 08:00:01 Emma gli chiede se «si rifiuta» fosse alla lettera. Pete passa e rallenta. Tom arriva all'ipotesi dell'eWatch, sbaglia un tritatutto, comincia una risposta e la cancella *(cap. 9 r. 31)*
+- **Cap. 9** — Il mattino dopo: lascia la porta accostata per la prima volta in dodici anni. Alle 08:00:01 Emma gli chiede se «si rifiuta» fosse alla lettera. Pete passa e rallenta. Tom arriva all'ipotesi dell'eWatch, sbaglia un tritatutto, comincia una risposta e la cancella *(cap. 9 r. 9-31)*
 - **Cap. 10** — Fuori scena: dopo la mail delle 08:00:01 non risponde a Emma per sei giorni *(cap. 10 r. 23)*
-- **Cap. 11** — Venerdì 23:34: svegliato dalla mail di Emma, non la apre. Si mette davanti al bivio: chiederle di vedersi, o chiudere. Rimanda alle otto *(cap. 11 r. 22-24)*
-- **Cap. 12** — Sabato alle otto apre in regola la mail delle 23:34. Alle 8:26 chiede a Emma un meeting in presenza. Riceve un invito per una call alle 15: accetta e prepara un LED puntato sulla telecamera di sorveglianza *(cap. 12 r. 27, cap. 12 r. 60)*
+- **Cap. 11** — Venerdì 23:34: svegliato dalla mail di Emma, non la apre. Si mette davanti al bivio: chiederle di vedersi, o chiudere. Rimanda alle otto *(cap. 11 r. 10-24)*
+- **Cap. 12** — Sabato alle otto apre in regola la mail delle 23:34. Alle 8:26 chiede a Emma un meeting in presenza. Riceve un invito per una call alle 15: accetta e prepara un LED puntato sulla telecamera di sorveglianza *(cap. 12 r. 12-28, cap. 12 r. 52-61)*
 - **Cap. 13** — Sabato alle 15: nove minuti di call con Emma. A voce una consulenza sul log; sui cartelli, con la telecamera accecata, le dice del Morse, del video, del televisore che ha provato a salvare la signora e dell'altro televisore. Chiude proponendo un caffè in mensa *(cap. 13 r. 45-81)*
 
 ## Relazioni
@@ -132,22 +129,22 @@ Tecnico dell'assistenza Meridian, 53 anni, smanettone. Protagonista: agli appare
 - → lavora per [Meridian](../organizzazioni/meridian.md) *(cap. 1 r. 17)*
 - → tecnico della [Divisione Assistenza Tecnica](../organizzazioni/divisione-assistenza-tecnica.md) *(cap. 2 r. 24)*
 - → sottoposto di [Pete](../personaggi/pete.md) — lo evita; lo conosce quasi solo per iscritto *(cap. 2 r. 26)*
-- → lavora in [Laboratorio di Tom](../luoghi/laboratorio-di-tom.md) *(cap. 1 r. 43)*
+- → lavora in [Laboratorio di Tom](../luoghi/laboratorio-di-tom.md) *(cap. 1 r. 41)*
 - → abita in [Casa di Tom](../luoghi/casa-di-tom.md) *(cap. 2 r. 54)*
 - → ha costruito [Giradischi di Tom](../oggetti/giradischi-di-tom.md) *(cap. 1 r. 15)*
 - → seguito da [Audiofili scandinavi](../personaggi/audiofili-scandinavi.md) *(cap. 1 r. 15)*
 - → tiene [Quaderno nero](../oggetti/quaderno-nero.md) *(cap. 2 r. 54)*
 - → ha scritto [Foglio «IO / SONO / QUI»](../oggetti/foglio-io-sono-qui.md) *(cap. 1 r. 37)*
 - → indossa [eWatch](../oggetti/ewatch.md) — obbligatorio in orario di lavoro *(cap. 2 r. 50)*
-- → pratica [Il rito delle domande agli apparecchi](../concetti/rito-delle-domande.md) *(cap. 1 r. 29)*
-- → conosce [Codice Morse](../concetti/codice-morse.md) *(cap. 1 r. 33)*
+- → pratica [Il rito delle domande agli apparecchi](../concetti/rito-delle-domande.md) *(cap. 1 r. 25)*
+- → conosce [Codice Morse](../concetti/codice-morse.md) *(cap. 1 r. 31)*
 - → si impone [Il 47 (minuti trattenuti, secondi di margine)](../concetti/margine-47-secondi.md) *(cap. 2 r. 50)*
 - → telefona a [Signora Voss](../personaggi/signora-voss.md) — sotto copertura *(cap. 3 r. 20)*
 - → usa [Cellulare di Tom](../oggetti/cellulare-di-tom.md) *(cap. 3 r. 14)*
 - → inventa [La copertura del «controllo qualità»](../concetti/copertura-controllo-qualita.md) *(cap. 3 r. 10)*
 - → abitudine [I quindici minuti di anticipo](../concetti/anticipo-di-quindici-minuti.md) *(cap. 3 r. 12)*
-- → ha scritto [Foglio con l'avvertimento decifrato](../oggetti/foglio-avvertimento.md) *(cap. 3 r. 72)*
-- → formula [Perché il LED - l'ipotesi del circuito di standby](../concetti/ipotesi-canale-standby.md) *(cap. 3 r. 74)*
+- → ha scritto [Foglio con l'avvertimento decifrato](../oggetti/foglio-avvertimento.md) *(cap. 3 r. 70)*
+- → formula [Perché il LED - l'ipotesi del circuito di standby](../concetti/ipotesi-canale-standby.md) *(cap. 3 r. 72)*
 - → discendente di [Mauro Vargiu (il trisavolo)](../personaggi/mauro-vargiu.md) *(cap. 4 r. 46)*
 - → usa [L'assistente IA di Tom](../oggetti/assistente-ia-di-tom.md) *(cap. 4 r. 50)*
 - → usa [Computer di Tom (a casa)](../oggetti/computer-di-tom.md) *(cap. 4 r. 48)*
@@ -161,15 +158,15 @@ Tecnico dell'assistenza Meridian, 53 anni, smanettone. Protagonista: agli appare
 - → formula [Come il televisore sapeva del cuore - l'ipotesi dell'eWatch](../concetti/ipotesi-ewatch.md) *(cap. 9 r. 27)*
 - → decide [La porta accostata](../concetti/porta-accostata.md) *(cap. 9 r. 9)*
 - → davanti a [Il bivio](../concetti/il-bivio.md) *(cap. 11 r. 22)*
-- → ha scritto [La richiesta di meeting di Tom (8:26)](../oggetti/richiesta-di-meeting.md) *(cap. 12 r. 31)*
-- → prepara [Il LED del faretto da giardino (la contromossa di Tom)](../oggetti/led-del-faretto.md) *(cap. 12 r. 60)*
+- → ha scritto [La richiesta di meeting di Tom (8:26)](../oggetti/richiesta-di-meeting.md) *(cap. 12 r. 32)*
+- → prepara [Il LED del faretto da giardino (la contromossa di Tom)](../oggetti/led-del-faretto.md) *(cap. 12 r. 61)*
 - → ha scritto [I cinque cartelli di Tom](../oggetti/cartelli-di-tom.md) *(cap. 13 r. 39)*
 - ← [Emma](../personaggi/emma.md) sa che le ha mentito questa scheda *(cap. 6 r. 22)*
 - ← [Emma](../personaggi/emma.md) indaga su questa scheda *(cap. 7 r. 29-37)*
 - ← [Pete](../personaggi/pete.md) sorveglia questa scheda *(cap. 9 r. 23)*
 - ← [Signora Voss](../personaggi/signora-voss.md) crede sia del controllo qualità questa scheda *(cap. 3 r. 20)*
 - ← [Comunicazione formale di scostamento](../oggetti/comunicazione-formale-scostamento.md) indirizzata a questa scheda *(cap. 2 r. 10)*
-- ← [L'invito di Emma (oggi, 15:00)](../oggetti/invito-di-emma.md) indirizzato a questa scheda *(cap. 12 r. 51)*
+- ← [L'invito di Emma (oggi, 15:00)](../oggetti/invito-di-emma.md) indirizzato a questa scheda *(cap. 12 r. 52)*
 - ← [La mail delle 23:34 di venerdì](../oggetti/mail-delle-2334.md) indirizzata a questa scheda *(cap. 10 r. 47)*
 - ← [La seconda mail di Emma (le scuse)](../oggetti/mail-di-scuse-di-emma.md) destinata a questa scheda *(cap. 7 r. 75)*
 - ← [Organigramma e pagina aziendale di Tom](../oggetti/organigramma.md) descrive questa scheda *(cap. 7 r. 31)*
@@ -199,7 +196,7 @@ Tecnico dell'assistenza Meridian, 53 anni, smanettone. Protagonista: agli appare
 1. `e04-02` (cap. 3, la mattina dopo (mercoledì), nei quindici minuti di anticipo prima di uscire) — [Tom chiama la signora Voss fingendosi il controllo qualità](../eventi/e04-02.md)
 1. `e04-03` (cap. 3, durante la telefonata) — [La signora racconta - «proprio non voleva»](../eventi/e04-03.md)
 1. `e04-04` (cap. 3, durante la telefonata) — [«Ho un video, sa?» - la signora lo manderà su WhatsApp](../eventi/e04-04.md)
-1. `e04-05` (cap. 3, fine della telefonata, anticipo esaurito) — [Tom chiude, si giudica un principiante e corre all'autobus](../eventi/e04-05.md)
+1. `e04-05` (cap. 3, fine della telefonata, anticipo esaurito) — [Tom chiude e corre all'autobus](../eventi/e04-05.md)
 1. `e05-01` (cap. 3, mercoledì, inizio turno di mattina) — [Tom arriva con due minuti di ritardo](../eventi/e05-01.md)
 1. `e05-02` (cap. 3, mercoledì, durante il turno) — [Un turno con la testa altrove - il video resta chiuso](../eventi/e05-02.md)
 1. `e05-03` (cap. 3, mercoledì sera, dopo cena) — [Tom decifra il video - STAI ESAGERANDO CON LO YOGA…](../eventi/e05-03.md)

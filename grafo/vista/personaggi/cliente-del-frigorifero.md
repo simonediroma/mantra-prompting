@@ -6,8 +6,8 @@ Una donna sulla quarantina il cui frigorifero si rifiuta di salire sopra i cinqu
 
 ## Caratteristiche
 
-- «Una donna sulla quarantina» *(cap. 6 r. 54)*
-- Parla del frigo come di qualcuno che agisce di nascosto e la «frega» *(cap. 6 r. 54)*
+- «Una donna sulla quarantina» *(cap. 6 r. 50)*
+- Parla del frigo come di qualcuno che agisce di nascosto e la «frega» *(cap. 6 r. 50)*
 
 ## Cosa NON dice il testo
 
@@ -15,7 +15,7 @@ Una donna sulla quarantina il cui frigorifero si rifiuta di salire sopra i cinqu
 
 ## Relazioni
 
-- ← [Il frigorifero che non sale sopra i cinque gradi](../oggetti/frigorifero-anomalo.md) appartiene a questa scheda *(cap. 6 r. 54)*
+- ← [Il frigorifero che non sale sopra i cinque gradi](../oggetti/frigorifero-anomalo.md) appartiene a questa scheda *(cap. 6 r. 50)*
 
 ## Catena degli eventi
 

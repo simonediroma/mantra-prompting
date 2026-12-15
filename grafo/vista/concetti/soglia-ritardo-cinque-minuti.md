@@ -6,7 +6,7 @@ Sotto i cinque minuti il sistema di accesso registra l'orario ma non avvisa il s
 
 ## Caratteristiche
 
-- «Sotto i cinque minuti non scattava nessuna comunicazione diretta del ritardo al proprio supervisore»: sotto soglia è «un fatto privato anche in Meridian» *(cap. 3 r. 56)*
+- «Sotto i cinque minuti non scattava nessuna comunicazione diretta del ritardo al proprio supervisore» *(cap. 3 r. 56)*
 - L'orario viene comunque registrato dal sistema di accesso *(cap. 3 r. 56)*
 
 ## Relazioni

@@ -7,10 +7,10 @@ Il protocollo Meridian per gli apparecchi non ritirati: 120 giorni di giacenza, 
 ## Caratteristiche
 
 - Giacenza minima: 120 giorni prima che un apparecchio non ritirato sia disponibile per il ricondizionamento *(cap. 4 r. 14)*
-- Al termine: rimborso forfettario d'ufficio pari al 33% del costo di acquisto, a chiusura definitiva della pratica *(cap. 4 r. 14)*
-- Scorciatoia: se il cliente, ricontattato, rifiuta il ritiro e accetta subito il rimborso, chiusura immediata. Prevista ma rara: richiede che qualcuno abbia parlato col cliente *(cap. 4 r. 16)*
-- Gli apparecchi da ricondizionare hanno un'etichetta gialla sul retro e arrivano in lotti sul carrello *(cap. 4 r. 10)*
-- Se ne occupa Tom *(cap. 4 r. 14)*
+- Rimborso previsto: «33% del valore di acquisto» *(cap. 4 r. 18)*
+- Scorciatoia: il cliente, ricontattato per il ritiro, rifiuta di riprendersi il bene e accetta subito il rimborso. Vuol dire che qualcuno ha parlato col cliente *(cap. 4 r. 14)*
+- Gli apparecchi da ricondizionare hanno un'etichetta gialla sul retro e arrivano in lotti sul nastro *(cap. 4 r. 10)*
+- Se ne occupa Tom *(cap. 4 r. 24)*
 - Stato finale in lista: «ricondizionato, in magazzino, in attesa di vendita» *(cap. 7 r. 73)*
 
 ## Cosa NON dice il testo
@@ -20,8 +20,7 @@ Il protocollo Meridian per gli apparecchi non ritirati: 120 giorni di giacenza, 
 
 ## Relazioni
 
-- ← [Carrello del ricondizionamento](../oggetti/carrello-del-ricondizionamento.md) serve al questa scheda *(cap. 4 r. 10)*
-- ← [Televisore del secondo contatto](../oggetti/tv-secondo-contatto.md) sottoposto a questa scheda *(cap. 4 r. 26)*
+- ← [Televisore del secondo contatto](../oggetti/tv-secondo-contatto.md) sottoposto a questa scheda *(cap. 4 r. 24)*
 
 ## Catena degli eventi
 
