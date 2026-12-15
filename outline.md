@@ -297,7 +297,7 @@ Vedi i profili completi in `characters/`: `emma.md`, `tom.md`, `pete.md`, `il-fo
 
 ## Parte 9 — Il fondatore, la Mela Morsicata, la schiena (chiusura del libro)
 
-> Aggiunta dall'autore il 2026-11-22/23: sette capitoli per chiudere il libro. Tutti demoliti e integrati (ciclo 1, 2026-11-23). Pete in standby dal cap. 25.
+> Aggiunta dall'autore il 2026-11-22/23: sette capitoli per chiudere il libro, oggi quattro (cap. 14-17). Tutti demoliti e integrati (ciclo 1, 2026-11-23). Pete in standby dal cap. 17.
 
 ### Capitolo 14 — Il fondatore
 **POV**: Pete → Bob → Bob (la notte di Elab, solo dall'esterno) → Bob con Emma

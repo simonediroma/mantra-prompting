@@ -1,6 +1,6 @@
 ---
 title: Fa male
-version: 1.1
+version: 1.2
 revised: 2026-12-15
 claim: "Il finale a punti di vista alternati. Pete consegna senza saperlo Tom a Pankow, che scambia Emma per un esperimento di Bob e chiama Maurice; Tom legge il messaggio di Emma, capisce che non è fatto per la carta e si siede sulla poltrona MATTIA; all'uscita dalla lavanderia lo fermano con un ledger in tasca. In cella la sua schiena porta il prompt madre in Morse, l'unico supporto che non si copia, e la prima telecamera che lo legge si incrina insieme a tutte le altre."
 status: draft
@@ -152,7 +152,7 @@ Alle otto e mezza, alla postazione, con la giacca stropicciata e gli occhi che g
 >
 > Faccio seguito alla segnalazione di questa notte, ore 00:41, a cui non ho ricevuto riscontro. In data odierna il dipendente non si è presentato al lavoro, senza giustificazione, per la prima volta in dodici anni. Alle ore 7:30 è uscito dal proprio domicilio simulando di recarsi al lavoro e si ritiene sia entrato di nuovo nel Ganesh Bazar. Si ritiene necessario un intervento ispettivo immediato.
 
-Poi prese un permesso, il primo in quindici anni, e volò al Ganesh Bazar.
+Poi, con il primo permesso in quindici anni, volò al Ganesh Bazar.
 
 «Il bagno» disse al ragazzo con la barba nera. Due panini con le polpette e una notte su un gradino gli avevano lasciato un bisogno che nessun codice di condotta avrebbe potuto sanzionare.
 
@@ -233,6 +233,12 @@ In quel momento tutti i monitor del circuito chiuso si incrinarono insieme, attr
 Tom guardò le piastrelle bianche davanti a sé e, per la prima volta da quando l'avevano preso, sorrise.
 
 ## Demolition Log
+
+### Controllo libro — 2026-12-15 (v1.2)
+
+| Issue | Category | Status | Resolution |
+|---|---|---|---|
+| ", e" in narrazione (il permesso di Pete) | style | integrated (v1.2) | «Poi, con il primo permesso in quindici anni, volò al Ganesh Bazar.» (autore) |
 
 ### Fusione — 2026-12-15 (v1.0)
 
