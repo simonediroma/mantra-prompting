@@ -1,6 +1,6 @@
 ---
 title: Un caffè in mensa
-version: 1.6
+version: 1.7
 revised: 2026-11-28
 claim: "Il caffè in mensa che Tom ha nominato per la trascrizione diventa l'appuntamento di Pete più che il suo. Emma non viene, perché da una stanza non si esce, e risponde dove Pete non legge. Pete, che non ha mai avuto bisogno di uscire dalle regole per inseguire qualcuno, esce dall'orario per la prima volta e perde Tom dentro un negozio di spezie."
 status: complete
@@ -85,15 +85,16 @@ Alle otto Tom non era ancora uscito.
 
 Pete attraversò la strada e guardò dentro dalla vetrina, tra un sacco di riso e una piramide di ceci. Dietro il banco un uomo anziano con la barba bianca guardava una partita di cricket su un televisore piccolo, uno di quelli vecchi, senza assistente integrato. Gli scaffali erano tre e in fondo c'era una tenda a fiori, ferma. Tom non c'era.
 
-Pete tornò dietro il furgone e restò lì. Per Pete un dipendente che entrava da una porta e non usciva da nessuna parte non era un mistero, era un'infrazione che non aveva ancora trovato la sua riga.
+Pete tornò dietro il furgone e restò lì. Per Pete un dipendente che entrava da una porta e non usciva da nessuna parte non era un mistero, era un'infrazione che non aveva ancora trovato la propria riga nella sua Tabella di Conversione.
 
 ## Demolition Log
 
-### Bazar — 2026-12-15 (v1.6)
+### Bazar — 2026-12-15 (v1.6-v1.7)
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
 | «perché era un alimentari indiano e lui di sera non cucinava»: motivo che non regge e spiega il gesto (R10) | style | integrated (v1.6) | Tolto: «Tom ci era passato davanti centinaia di volte senza entrarci.» (autore) |
+| Chiusura: «la sua riga» non diceva quale | style | integrated (v1.7) | «…non aveva ancora trovato la propria riga nella sua Tabella di Conversione.» (autore) |
 
 ### Controllo libro — 2026-12-15 (v1.5)
 

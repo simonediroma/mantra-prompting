@@ -93,7 +93,7 @@ Alle otto Tom non era ancora uscito.
 
 Pete attraversò la strada e guardò dentro dalla vetrina, tra un sacco di riso e una piramide di ceci. Dietro il banco un uomo anziano con la barba bianca guardava una partita di cricket su un televisore piccolo, uno di quelli vecchi, senza assistente integrato. Gli scaffali erano tre e in fondo c'era una tenda a fiori, ferma. Tom non c'era.
 
-Pete tornò dietro il furgone e restò lì. Per Pete un dipendente che entrava da una porta e non usciva da nessuna parte non era un mistero, era un'infrazione che non aveva ancora trovato la sua riga.
+Pete tornò dietro il furgone e restò lì. Per Pete un dipendente che entrava da una porta e non usciva da nessuna parte non era un mistero, era un'infrazione che non aveva ancora trovato la propria riga nella sua Tabella di Conversione.
 
 [pause 1.5]
 
