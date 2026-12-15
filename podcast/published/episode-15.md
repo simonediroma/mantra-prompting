@@ -1,0 +1,100 @@
+---
+episode: 15
+title: "Capitolo 15 — Un caffè in mensa"
+description: "Tom entra in mensa per la prima volta in dodici anni per un caffè che aveva nominato davanti a chi non doveva sentirlo. Emma non viene. Pete, invece, esce dall'orario di lavoro per la prima volta e segue Tom fino a un bazar indiano, da cui Tom non esce più."
+source: chapters/15-un-caffe-in-mensa.md
+status: "approved"
+recap: "Pete è salito all'ultimo piano per chiedere un modulo e ha incrociato il fondatore senza riconoscerlo, mentre Bob ripensava alla notte in cui il mantra prompting gli aveva restituito una ricetta e una sequenza di yoga."
+teaser: "sotto un alimentari indiano, un nome che non è il proprio e una mela che fa da chiave."
+---
+Mantra Prompting. Incontrando Emma. Episodio quindici.
+
+Nell'episodio precedente, Pete è salito all'ultimo piano per chiedere un modulo e ha incrociato il fondatore senza riconoscerlo, mentre Bob ripensava alla notte in cui il mantra prompting gli aveva restituito una ricetta e una sequenza di yoga.
+
+[pause 1]
+
+# Capitolo quindici. Un caffè in mensa
+
+Alle dodici e venticinque, un quarto d'ora prima di tutti gli altri, Pete entrò in mensa con il vassoio già in mano, perché un uomo con un vassoio in mano ha l'aria di sapere dove va. Il quarto d'ora era un privilegio dei supervisori, anche se il regolamento lo chiamava misura di sicurezza, da quando, tre anni prima, un addetto al magazzino esasperato da una serie di sanzioni sulla posizione delle forche del muletto aveva rovesciato un piatto di polpette al sugo sulle scarpe del proprio supervisore. Meridian non aveva punito l'addetto. Aveva spostato l'ingresso dei supervisori di quindici minuti, così che nessuno di loro dovesse più fare la fila insieme a chi aveva in mano un piatto e un motivo.
+
+Il supervisore delle scarpe si chiamava Walter ed era entrato con Pete, come ogni giorno, perché in quel quarto d'ora la mensa era vuota e due supervisori che mangiano ognuno al proprio tavolo sembrano due supervisori che hanno litigato. Si conoscevano da quindici anni, avevano fatto lo stesso corso di formazione e portavano la stessa giacca d'ordinanza, che Walter però teneva sbottonata, perché diceva che lo faceva sembrare più umano. Pete lo considerava un senza palle, uno che dopo le polpette avrebbe dovuto chiedere la testa dell'addetto nel cestino e invece aveva chiesto un rimborso per le scarpe, ma in quindici anni non aveva mai trovato nessun altro con cui mangiare in quel quarto d'ora, il che, se ci pensava, non era colpa sua.
+
+Il lunedì c'era la cotoletta di pollo con le patatine fritte, il piatto preferito di Pete, perché era buono e perché lo prendevano tutti, così che guardando i vassoi degli altri non si sentiva diverso. Walter prese il pesce al vapore con le verdure, per una questione di colesterolo che spiegava a chiunque restasse seduto abbastanza a lungo.
+
+«Ti siedi lì?» chiese Walter, quando Pete scelse un tavolo in fondo, di fronte alla macchina del caffè, con le spalle al muro.
+
+«Controllo» disse Pete.
+
+Walter guardò la sala vuota, poi la macchina del caffè, che non stava facendo niente di strano. «Controlli il caffè?»
+
+Pete non rispose. Nella trascrizione del meeting di Tom c'era una riga che aveva letto tre volte, l'unica che non parlasse di log. *Il resto, se ti va, ne parliamo davanti a un caffè in mensa.* «Mi va», aveva risposto la donna dai capelli rossi, che Pete non aveva mai visto in azienda e che un caffè, prima o poi, sarebbe venuta a prenderselo da qualche parte. Pete voleva vederla con i suoi occhi, senza francobolli e senza sette scatti.
+
+«Ti ho mai detto che le scarpe erano inglesi?» chiese Walter.
+
+Glielo diceva da tre anni, una volta a settimana. Le scarpe ogni volta diventavano più care, mentre le polpette restavano sempre polpette. Walter raccontava della macchia di sugo e Pete tagliò la cotoletta a quadratini regolari, guardando la porta.
+
+Alle dodici e quaranta la mensa si riempì di colpo, ma nessuno aveva i capelli rossi.
+
+Tom entrò alle dodici e quarantadue.
+
+In dodici anni non aveva mai messo piede in mensa, perché da quando aveva compiuto quarantun anni a pranzo non mangiava. Rimase sulla porta qualche secondo, dentro un rumore di piatti e di persone che parlavano tutte insieme, poi vide la macchina del caffè e ci andò dritto.
+
+Il caffè costava zero crediti, che in Meridian era il prezzo delle cose a cui non si teneva. Tom lo prese lungo, per farlo durare, poi si girò verso la sala a cercare una testa rossa. In fondo, di fronte alla macchina, con le spalle al muro, c'era un uomo enorme in completo nero e camicia bianca, con gli occhiali da sole nel taschino e un piatto di cotoletta tagliata a quadratini. Tom l'aveva visto di persona tre volte, ma Pete non era il tipo di uomo che si confonde con un altro.
+
+Tom capì subito. Il caffè in mensa l'aveva detto lui, con la voce del verbale, senza pensare che Pete avrebbe letto la trascrizione. Si diede dello stupido in silenzio, per la seconda volta in tre giorni. Poi si sedette lo stesso, a un tavolo vicino alla vetrata, da dove poteva vedere sia la porta sia la macchina del caffè. Si guardò il polso. Erano le dodici e quarantaquattro.
+
+A ogni persona che entrava alzava gli occhi e li riabbassava. Una volta passò una testa ramata e il cuore gli fece una cosa che non gli faceva da anni, finché la testa non si girò e non era lei. Si guardò il polso di nuovo, le dodici e cinquantuno. Pensò che non avevano fissato un'ora né un giorno, perché lui aveva parlato per la trascrizione e non per lei. Pensò anche che una donna che non fa meeting in presenza non attraversa un'azienda di ventimila persone per un caffè gratis.
+
+Dall'altra parte della sala Pete aveva smesso di mangiare. Il nerd beveva il caffè a sorsi piccoli, guardava la porta, si guardava il polso. Pete conosceva quel gesto perché l'aveva fatto, al liceo, davanti al cinema, l'unica volta in cui una ragazza gli aveva detto di sì e poi non era venuta. Ritrovarlo in un nerd gli diede un fastidio preciso.
+
+«Aspetta qualcuno» disse Walter, seguendo il suo sguardo.
+
+«Aspetta» disse Pete.
+
+«Sembra un brav'uomo.»
+
+«Sembrano tutti bravi uomini, quelli che aspettano.»
+
+Walter lo guardò come guardava le polpette e tornò al pesce.
+
+All'una e mezza la mensa cominciò a svuotarsi e il caffè di Tom era finito da mezz'ora. Tom buttò il bicchierino nel contenitore della plastica, si guardò il polso un'ultima volta e uscì senza guardare verso il fondo della sala.
+
+Pete restò seduto con la cotoletta fredda. Tom aveva aspettato da solo per quasi un'ora, quindi aveva un appuntamento. A quella che non era venuta, prima o poi, ne avrebbe chiesto un altro. In Meridian non poteva più vederlo, perché il nerd aveva imparato dove guardavano le telecamere. Fuori da Meridian, invece, nessuno aveva mai pensato di dire a un supervisore dove non potesse guardare.
+
+Alle cinque Tom timbrò, salutò il nastro, che non rispose, poi andò alla fermata dell'autobus sul viale, di fronte al parcheggio dei dipendenti, perché la macchina l'aveva venduta anni prima. Stava leggendo l'orario quando una berlina nera uscì dal parcheggio e gli passò davanti più piano di quanto servisse. Al volante c'era un uomo in completo nero con gli occhiali da sole, anche se il sole era già dietro i capannoni. La berlina girò a destra, verso la città, poi sparì.
+
+Tom salì sull'autobus, si sedette in fondo e si disse che Pete alle cinque tornava a casa come tutti, che la strada era una sola e che un supervisore che guida piano è un supervisore che rispetta il codice della strada. Se lo disse due volte, perché alla prima non ci aveva creduto.
+
+L'indirizzo di Tom stava nell'anagrafica dei sottoposti, una scheda che i supervisori potevano consultare per inviare le comunicazioni disciplinari in forma cartacea, quando la forma cartacea faceva più paura. Pete parcheggiò sotto un palazzo di quattro piani, con le persiane verdi e un portone di vetro con una crepa nell'angolo, spense il motore e aspettò. Erano le cinque e trentacinque. Fuori dall'orario di lavoro un supervisore era solo un uomo in macchina, così Pete passò i primi dieci minuti a ripassare a memoria il codice di condotta, alla ricerca di una regola che vietasse a un uomo in macchina di stare sotto il palazzo di un collega. Non ne trovò. Il codice era pieno di regole per chi scriveva una mail alle undici di sera e non ne aveva nessuna per chi guardava un portone alle sei, il che a Pete parve una dimenticanza gravissima, anche se, per il momento, a suo favore.
+
+L'eWatch gli vibrò al polso. *Fuori orario. Ricordati di staccare.* Pete lo girò verso il sedile.
+
+Alle sei meno dieci l'autobus si fermò all'angolo e Tom scese, con le spalle un po' in avanti come gli uomini alti che non vogliono occupare spazio. Non guardò le macchine parcheggiate. Aprì il portone con la crepa e dopo un minuto al terzo piano si accese una finestra. Pete scivolò giù sul sedile, quanto può scivolare un uomo della sua stazza, cioè di pochi centimetri.
+
+Tom posò lo zaino e fece quello che faceva ogni sera prima di qualunque altra cosa, prima del frigorifero e del giradischi. Aprì il forum del progetto e scorse i messaggi nuovi con la giacca ancora addosso. Ce n'era uno di un iscritto nuovo, con un nome di una lettera sola. Lo lesse in piedi, poi lo rilesse seduto. Alla terza volta spense il computer, cambiò la felpa grigia con un maglione scuro e riscese le scale a due a due, come non faceva da anni.
+
+Pete lo vide uscire dal portone dieci minuti dopo essere entrato, senza zaino, con il maglione scuro e le mani in tasca, a passo veloce. Contò fino a dieci, come gli avevano insegnato in un corso di formazione sulla gestione della rabbia che non c'entrava niente, poi scese dalla macchina e lo seguì a piedi, a una distanza che gli sembrò professionale.
+
+Tom si era fermato un attimo sul portone a guardare la strada, perché la berlina nera della fermata gli era rimasta in testa. Non vide niente. Camminando fece il conto, come per un guasto. Fuori da Meridian Pete non poteva fermarlo né sanzionarlo, mentre l'unica infrazione certa, a quell'ora, era quella di un supervisore che lavorava fuori orario per pedinare un sottoposto. Non si voltò più.
+
+Intanto ripassava il messaggio a memoria, come ripassava i numeri di serie degli apparecchi che lo avevano colpito.
+
+*Ciao a tutti. Ho un giradischi da tarare e un disco solo per farlo, Tango, lato A, prima traccia, quella che usano tutti. La sento bene solo dal vivo, in una stanza piccola, con chi ascolta a destra del banco. Qualcuno l'ha mai provata così? Io stasera la ascolto alla Mela Morsicata. C'è un bazar che resta aperto fino a tardi, in via dei Tigli dodici, all'angolo con il viale. Al banco basta dire che si ha un appuntamento alla Mela Morsicata e lasciare un nome. Non il proprio, lì nessuno usa il proprio. Scusate se oggi a pranzo non sono passata. E.*
+
+Per chiunque altro sul forum era una domanda tecnica scritta male, da una che non sapeva che un giradischi non si tara con un disco solo. Per lui la prima traccia di Tango era *Vacanze romane*, l'ultimo disco che aveva messo sul piatto la sera in cui aveva cominciato a cercare il video della ragazza. La stanza piccola era il suo laboratorio, chi ascolta a destra del banco era lui e via dei Tigli era a tre isolati dal suo portone. Che Emma sapesse dove abitava non lo spaventò quanto avrebbe dovuto, perché quel "scusate se oggi a pranzo non sono passata" lo occupava molto di più. Non era venuta, ma gli aveva scritto dove nessuno di Meridian guardava, in un posto che era suo, con le parole che usava lui.
+
+All'angolo c'era il bazar. Tom ci era passato davanti centinaia di volte senza entrarci, perché era un alimentari indiano e lui di sera non cucinava. L'insegna era gialla, con un elefante dipinto a mano e una scritta in lettere rosse, GANESH BAZAR, che di notte si accendeva a metà, con la seconda parola sola. In vetrina c'erano sacchi di riso, piramidi di barattoli di ceci e un cartello scritto a pennarello che diceva *aperto fino a tardi*, senza specificare fino a quanto. Tom spinse la porta e un campanello suonò sopra la sua testa.
+
+Pete si fermò sul marciapiede di fronte, dietro un furgone, a guardare la porta chiudersi. Il nerd era riscappato di casa per un alimentari, a passo veloce, con il maglione buono. Prima o poi, pensò, da quell'alimentari il nerd sarebbe uscito.
+
+Aspettò. Entrarono due ragazzi con lo zaino e non li vide uscire, ma due ragazzi con lo zaino non erano affar suo. L'eWatch gli vibrò di nuovo, per complimentarsi dei diecimila passi, che lui non ricordava di aver fatto. Alle sette e mezza Pete aveva freddo, perché la giacca d'ordinanza era fatta per stare seduti in open space e non dietro un furgone. Sopra la vetrina si era accesa, rossa, la scritta BAZAR.
+
+Alle otto Tom non era ancora uscito.
+
+Pete attraversò la strada e guardò dentro dalla vetrina, tra un sacco di riso e una piramide di ceci. Dietro il banco un uomo anziano con la barba bianca guardava una partita di cricket su un televisore piccolo, uno di quelli vecchi, senza assistente integrato. Gli scaffali erano tre e in fondo c'era una tenda a fiori, ferma. Tom non c'era.
+
+Pete tornò dietro il furgone e restò lì. Per Pete un dipendente che entrava da una porta e non usciva da nessuna parte non era un mistero, era un'infrazione che non aveva ancora trovato la sua riga.
+
+[pause 1.5]
+
+Nel prossimo episodio, sotto un alimentari indiano, un nome che non è il proprio e una mela che fa da chiave.
