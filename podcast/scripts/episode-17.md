@@ -168,15 +168,13 @@ Poi tornò al suo gradino, in vista del portone con la crepa.
 
 Il sollecito arrivò dove era arrivata la prima mail. Pankow lesse *senza giustificazione, per la prima volta in dodici anni* e *simulando di recarsi al lavoro*, poi sorrise. Archiviò anche quella e mandò a Maurice due parole. *È tornato.*
 
-Due agenti in borghese arrivarono davanti alla lavanderia a metà mattina, in una macchina grigia. Parcheggiarono dall'altra parte della strada e spensero il motore. Uno dei due aprì il primo thermos di caffè della giornata.
-
 [pause 2]
 
 Tom si alzò dalla sedia che erano passate le nove di sera. Di sotto il tempo lo teneva solo il ronzio, così le gambe gli dissero un numero di ore che la testa non riuscì a convertire. Gli faceva male tutto, dalla nuca ai reni, come se si fosse portato addosso il banco del laboratorio. La prima volta che era sceso là sotto se l'era fatta addosso, la seconda si era distrutto la schiena. Pensò che alla terza ci avrebbe lasciato un rene. Gli venne da ridere, il che fece ancora più male.
 
 In lavanderia l'inserviente guardò la mela sul bavero, poi si girò verso gli scaffali. Tom posò sul bancone i jeans neri e il bigliettino con il numero. L'inserviente gli diede in cambio i suoi, lavati e piegati con una cura che Tom non aveva mai avuto per un paio di jeans in vita sua. Se li infilò appoggiato al muro, senza mettere le mani in tasca, perché le mani gli servivano per stare in piedi.
 
-Fuori fece una decina di passi. Le portiere della macchina grigia si aprirono, uno dei due uomini gli si mise davanti, guardò la mela a strisce sul bavero, mentre l'altro gli arrivava alle spalle. Prima che Tom capisse cosa stesse succedendo si ritrovò con la faccia contro la vetrina di un negozio chiuso, una mano aperta tra le scapole che lo teneva lì.
+Fuori fece una decina di passi. Dall'altra parte della strada si aprirono le portiere di una macchina grigia. Uno dei due uomini in borghese che ne scesero gli si mise davanti, guardò la mela a strisce sul bavero, mentre l'altro gli arrivava alle spalle. Prima che Tom capisse cosa stesse succedendo si ritrovò con la faccia contro la vetrina di un negozio chiuso, una mano aperta tra le scapole che lo teneva lì.
 
 «Polizia» disse quello davanti, sbattendogli sotto gli occhi un distintivo che si richiuse prima che Tom riuscisse a leggerlo. «Svuota le tasche.»
 

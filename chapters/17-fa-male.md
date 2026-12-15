@@ -1,6 +1,6 @@
 ---
 title: Fa male
-version: 1.7
+version: 1.8
 revised: 2026-12-15
 claim: "Il finale a punti di vista alternati. Pete consegna senza saperlo Tom a Pankow, che scambia Emma per un esperimento di Bob e chiama Maurice; Tom legge il messaggio di Emma, capisce che non è fatto per la carta e si siede sulla sedia MATTIA; all'uscita dalla lavanderia lo fermano con un ledger in tasca. In cella la sua schiena porta il prompt madre in Morse, l'unico supporto che non si copia, e la prima telecamera che lo legge si incrina insieme a tutte le altre."
 status: draft
@@ -164,15 +164,13 @@ Poi tornò al suo gradino, in vista del portone con la crepa.
 
 Il sollecito arrivò dove era arrivata la prima mail. Pankow lesse *senza giustificazione, per la prima volta in dodici anni* e *simulando di recarsi al lavoro*, poi sorrise. Archiviò anche quella e mandò a Maurice due parole. *È tornato.*
 
-Due agenti in borghese arrivarono davanti alla lavanderia a metà mattina, in una macchina grigia. Parcheggiarono dall'altra parte della strada e spensero il motore. Uno dei due aprì il primo thermos di caffè della giornata.
-
 ***
 
 Tom si alzò dalla sedia che erano passate le nove di sera. Di sotto il tempo lo teneva solo il ronzio, così le gambe gli dissero un numero di ore che la testa non riuscì a convertire. Gli faceva male tutto, dalla nuca ai reni, come se si fosse portato addosso il banco del laboratorio. La prima volta che era sceso là sotto se l'era fatta addosso, la seconda si era distrutto la schiena. Pensò che alla terza ci avrebbe lasciato un rene. Gli venne da ridere, il che fece ancora più male.
 
 In lavanderia l'inserviente guardò la mela sul bavero, poi si girò verso gli scaffali. Tom posò sul bancone i jeans neri e il bigliettino con il numero. L'inserviente gli diede in cambio i suoi, lavati e piegati con una cura che Tom non aveva mai avuto per un paio di jeans in vita sua. Se li infilò appoggiato al muro, senza mettere le mani in tasca, perché le mani gli servivano per stare in piedi.
 
-Fuori fece una decina di passi. Le portiere della macchina grigia si aprirono, uno dei due uomini gli si mise davanti, guardò la mela a strisce sul bavero, mentre l'altro gli arrivava alle spalle. Prima che Tom capisse cosa stesse succedendo si ritrovò con la faccia contro la vetrina di un negozio chiuso, una mano aperta tra le scapole che lo teneva lì.
+Fuori fece una decina di passi. Dall'altra parte della strada si aprirono le portiere di una macchina grigia. Uno dei due uomini in borghese che ne scesero gli si mise davanti, guardò la mela a strisce sul bavero, mentre l'altro gli arrivava alle spalle. Prima che Tom capisse cosa stesse succedendo si ritrovò con la faccia contro la vetrina di un negozio chiuso, una mano aperta tra le scapole che lo teneva lì.
 
 «Polizia» disse quello davanti, sbattendogli sotto gli occhi un distintivo che si richiuse prima che Tom riuscisse a leggerlo. «Svuota le tasche.»
 
@@ -228,12 +226,13 @@ Tom guardò le piastrelle bianche davanti a sé e, per la prima volta da quando 
 
 ## Demolition Log
 
-### Passaggi senza seguito — 2026-12-15 (v1.7)
+### Passaggi senza seguito — 2026-12-15 (v1.7-v1.8)
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
 | Pete sul gradino con l'ultima busta di onion rings: scena senza seguito | structure | integrated (v1.7) | Tolta, con il suo `***`: dal fermo si passa alla cella (autore) |
 | Gli onion rings comprati al bazar (due buste per gusto, la pizza del sabato) preparavano solo quella scena | structure | integrated (v1.7) | Tolti con «Il nerd prima o poi doveva tornare a casa.»: resta «Poi tornò al suo gradino, in vista del portone con la crepa.» (autore) |
+| Gli agenti presentati a metà mattina davanti alla lavanderia (macchina grigia, thermos): li annuncia già la telefonata Pankow-Maurice | structure | integrated (v1.8) | Tolto il paragrafo; compaiono quando Tom esce: «Dall'altra parte della strada si aprirono le portiere di una macchina grigia. Uno dei due uomini in borghese che ne scesero gli si mise davanti…» (autore) |
 
 ### Il disco — 2026-12-15 (v1.5-v1.6)
 
