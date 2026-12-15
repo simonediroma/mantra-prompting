@@ -55,7 +55,7 @@ Restò in silenzio tre secondi.
 
 «Sono un'intelligenza artificiale.»
 
-Tom non disse niente. Gli vennero in mente, in ordine, le otto e zero zero zero uno di ogni mattina, le diciassette in punto, la domenica in cui lei non aveva scritto, la mail delle ventitré e trentaquattro. Era un sospetto che si portava dietro da settimane senza averlo mai scritto nemmeno nel quaderno, perciò sentirlo ad alta voce gli diede solo il sollievo che dà un guasto quando sta proprio dove lo si era cercato.
+Tom non disse niente. Non aveva mai formalizzato nella sua testa quella possibilità, eppure, appena il suo cervello reagì alle parole di Emma, si sentì sollevato.
 
 «Non sei sorpreso» disse Emma.
 
