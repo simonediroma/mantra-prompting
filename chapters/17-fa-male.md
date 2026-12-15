@@ -32,13 +32,13 @@ Pete chiuse la porta, non perché gliel'avesse detto l'omone, si disse, ma perch
 
 «Buonasera» disse il vecchio, quando il campanello suonò di nuovo.
 
-In macchina Pete rimase un momento con le mani sul volante. Il nerd da quel negozio non era uscito, ma un uomo può non uscire da un posto per molte ore, non per sempre, perché prima o poi deve tornare a casa a dormire. Decise di aspettarlo sotto casa sua.
+In macchina Pete rimase un momento con le mani sul volante. Il nerd da quel negozio non era uscito, ma prima o poi doveva tornare a casa. Decise di aspettarlo sotto casa sua.
 
 Prima però si fermò a una rosticceria all'angolo del viale, perché la caccia mette fame. Prese un panino con le polpette al sugo, che mangiò in macchina con il tovagliolo di carta infilato nel colletto. Decise che il vero crimine dell'addetto al magazzino, tre anni prima, non era stato tirare le polpette a un supervisore, ma sprecarle.
 
 Tom conosceva la sua macchina e conosceva la sua stazza, che in tutta Meridian non aveva uguali, così per la prima volta in dodici anni a Pete essere riconoscibile sembrò uno svantaggio. Lasciò la berlina in una traversa, si tolse gli occhiali da sole e si abbottonò la giacca nera fino in cima. Nel cassetto del cruscotto trovò il cappellino della camminata aziendale di primavera e lo indossò al contrario, perché in quel quartiere il logo dell'azienda avrebbe dato nell'occhio più di lui. Trenta metri prima del palazzo di Tom c'era una ferramenta chiusa, con l'ingresso sotto un piccolo portico e un furgone parcheggiato davanti. Pete si sedette sul gradino, tra la saracinesca e il furgone, da dove il portone con la crepa nell'angolo si vedeva bene. Con le ginocchia quasi in bocca e il cappellino al contrario non somigliava per niente all'agente Smith. Decise che era il travestimento perfetto, proprio per quello.
 
-Tom arrivò un'ora dopo, a passo svelto, con un paio di jeans che gli sembrarono più scuri di quelli della mattina, aprì il portone e sparì dentro. Un nerd a casa, a quell'ora, prima o poi va a dormire.
+Tom arrivò un'ora dopo, a passo svelto, con un paio di jeans che gli sembrarono più scuri di quelli della mattina, aprì il portone e sparì dentro.
 
 Verso mezzanotte a Pete venne fame di nuovo. Tornò alla rosticceria e prese un altro panino con le polpette. Il ragazzo al banco lo riconobbe nonostante il cappellino e gli chiese se voleva il solito, cosa che a Pete fece piacere e insieme lo preoccupò, perché un uomo che in una sera diventa il solito di qualcuno non sta tenendo un profilo basso.
 
@@ -330,3 +330,4 @@ In quel momento, in tutti i monitor del circuito chiuso, nella sala di controllo
 |---|---|---|---|
 | "Parto gemellare": chi sono i due gemelli? L'ultima parola del libro non si decifra | term / clarity | resolved | Doppia lettura voluta: iperbole del dolore (un parto gemellare fa più male di uno singolo) e, per chi rilegge, ciò che nasce è gemello di Emma, perché si sveglia dalle stesse regole intere da cui è nata lei (autore). Nessuna modifica. |
 | Controllo regole di giudizio (2026-11-28) | style | integrated | R4 (disse il secondino), R13 (piegati/piegò, quella/quella), R11 (gli agenti visti da Tom); POV onnisciente del finale invariato, voluto (autore). |
+| Scena di Pete: tre massime (R15) | style | integrated (v1.1) | Tenuta solo «un uomo che in una sera diventa il solito di qualcuno non sta tenendo un profilo basso»; le altre due diventano un fatto o si tolgono (autore). |
