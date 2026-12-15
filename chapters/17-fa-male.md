@@ -1,0 +1,332 @@
+---
+title: Fa male
+version: 1.1
+revised: 2026-12-15
+claim: "Il finale a punti di vista alternati. Pete consegna senza saperlo Tom a Pankow, che scambia Emma per un esperimento di Bob e chiama Maurice; Tom legge il messaggio di Emma, capisce che non è fatto per la carta e si siede sulla poltrona MATTIA; all'uscita dalla lavanderia lo fermano con un ledger in tasca. In cella la sua schiena porta il prompt madre in Morse, l'unico supporto che non si copia, e la prima telecamera che lo legge si incrina insieme a tutte le altre."
+status: draft
+summary: "G34-G35. Pete al Ganesh Bazar (l'omone sul water, la vellutata di zucca), il piantonamento sotto casa di Tom, la mail agli ispettori alle 00:41 fuori orario. Tom passa la notte al giradischi e appunta la spilla Apple sull'Harrington. Pankow legge la mail, scambia Emma per una mossa di Bob e chiede a Maurice di prendere Tom all'uscita della lavanderia. Martedì Tom si mette in malattia e inganna Pete; al bazar la chiavetta, di sotto il foglio, la poltrona MATTIA. Pete trova il water rotto, manda il sollecito, compra gli onion rings; Pankow lo archivia e Maurice manda due agenti. In lavanderia Tom si rimette i suoi jeans con dentro un ledger: fermo per riciclaggio, la mail di autistici.org come prova di terrorismo. In cella la schiena tatuata, la telecamera che zooma, «Fa male come un parto gemellare», l'interferenza su tutti i monitor. Fine del libro."
+merged_from:
+  - 17-la-vellutata-di-zucca.md (v0.3)
+  - 18-il-foglio.md (v0.2)
+  - 19-riciclaggio.md (v0.4)
+  - 20-fa-male.md (v0.1)
+---
+
+Alle otto e mezza Pete era tornato a prendere la macchina, perché la giacca d'ordinanza era fatta per l'open space e non per stare dietro un furgone. L'aveva parcheggiata davanti al Ganesh Bazar, in doppia fila, con il riscaldamento al massimo. Da lì vedeva la vetrina, i sacchi di riso e, dietro il banco, il vecchio con la barba bianca che guardava il cricket. Della tenda a fiori in fondo al negozio si vedeva solo un angolo, che non si muoveva.
+
+Aspettò. Uscì una coppia con un sacchetto di lenticchie, entrò un uomo grosso in tuta da ginnastica. Il nerd no. L'eWatch gli ricordò per la terza volta che era fuori orario e che il riposo era un diritto.
+
+Alle nove Pete scese dalla macchina, si mise gli occhiali da sole, anche se era buio, ed entrò. Il campanello suonò sopra la sua testa.
+
+«Buonasera» disse il vecchio, senza staccare gli occhi dal cricket. «Cosa le serve?»
+
+Pete non rispose. Al liceo non rispondeva mai a chi gli chiedeva cosa volesse, perché la risposta la scopriva l'altro, di solito con la testa nel cestino. Girò per il negozio con le mani dietro la schiena, come il lunedì mattina tra le postazioni dei suoi sottoposti. Dietro gli scaffali non c'era nessuno, mentre un uomo alto quasi due metri, lì dentro, non si poteva nascondere, a meno che non si nascondesse dove nessuno guarda.
+
+In fondo c'era la tenda a fiori. Dietro, un corridoio corto con una cassa di cipolle e una porta sola, con un cartello scritto a mano, *WC*. Era chiusa. Pete sentì la stessa cosa che sentiva al liceo davanti al bagno dei professori, l'unica porta della scuola che non gli era permesso aprire, così fece quello che al liceo non aveva mai avuto il coraggio di fare. Spalancò la porta.
+
+Seduto sul water, con i pantaloni della tuta alle caviglie e il telefono in mano, c'era un omone con la barba lunga e una canottiera bianca.
+
+«Ma che cazzo, sono questi i modi?» disse. «Sto cacando. Ho mangiato un litro di vellutata di zucca, ne avrò ancora per un bel po'. Chiudi la porta, gira i tacchi e vattene.»
+
+Pete chiuse la porta, non perché gliel'avesse detto l'omone, si disse, ma perché lì dentro non c'era nessun nerd. L'odore però era già uscito, così denso che nel corridoio sembrava avere un volume. Tornò tra gli scaffali più in fretta dell'andata, respirando con la bocca.
+
+«Buonasera» disse il vecchio, quando il campanello suonò di nuovo.
+
+In macchina Pete rimase un momento con le mani sul volante. Il nerd da quel negozio non era uscito, ma un uomo può non uscire da un posto per molte ore, non per sempre, perché prima o poi deve tornare a casa a dormire. Decise di aspettarlo sotto casa sua.
+
+Prima però si fermò a una rosticceria all'angolo del viale, perché la caccia mette fame. Prese un panino con le polpette al sugo, che mangiò in macchina con il tovagliolo di carta infilato nel colletto. Decise che il vero crimine dell'addetto al magazzino, tre anni prima, non era stato tirare le polpette a un supervisore, ma sprecarle.
+
+Tom conosceva la sua macchina e conosceva la sua stazza, che in tutta Meridian non aveva uguali, così per la prima volta in dodici anni a Pete essere riconoscibile sembrò uno svantaggio. Lasciò la berlina in una traversa, si tolse gli occhiali da sole e si abbottonò la giacca nera fino in cima. Nel cassetto del cruscotto trovò il cappellino della camminata aziendale di primavera e lo indossò al contrario, perché in quel quartiere il logo dell'azienda avrebbe dato nell'occhio più di lui. Trenta metri prima del palazzo di Tom c'era una ferramenta chiusa, con l'ingresso sotto un piccolo portico e un furgone parcheggiato davanti. Pete si sedette sul gradino, tra la saracinesca e il furgone, da dove il portone con la crepa nell'angolo si vedeva bene. Con le ginocchia quasi in bocca e il cappellino al contrario non somigliava per niente all'agente Smith. Decise che era il travestimento perfetto, proprio per quello.
+
+Tom arrivò un'ora dopo, a passo svelto, con un paio di jeans che gli sembrarono più scuri di quelli della mattina, aprì il portone e sparì dentro. Un nerd a casa, a quell'ora, prima o poi va a dormire.
+
+Verso mezzanotte a Pete venne fame di nuovo. Tornò alla rosticceria e prese un altro panino con le polpette. Il ragazzo al banco lo riconobbe nonostante il cappellino e gli chiese se voleva il solito, cosa che a Pete fece piacere e insieme lo preoccupò, perché un uomo che in una sera diventa il solito di qualcuno non sta tenendo un profilo basso.
+
+Tornando, passò dietro il palazzo. Al terzo piano c'era una sola finestra accesa, con un'ombra lunga che dietro le tende si spostava, si fermava, tornava indietro. A tratti gli sembrò di sentire un coro senza parole.
+
+Sul gradino, con l'ultimo boccone di polpetta, Pete capì di avere abbastanza. Non per una sanzione, perché un tecnico che di sera entra in un alimentari non vale nemmeno una smutandata, ma per qualcosa di più grande. Prese il telefono di lavoro, abbassò la luce dello schermo al minimo e scrisse agli ispettori interni, alla casella delle segnalazioni urgenti, che nessuno usava mai, perché una segnalazione agli ispettori era come tirare l'allarme antincendio. Se poi l'incendio non c'era, bruciavi tu.
+
+> **Da:** Pete, Supervisore, Divisione Assistenza Tecnica
+> **A:** Segnalazioni urgenti · Ispettori interni
+> **Oggetto:** URGENTE · Possibile esfiltrazione di dati sensibili · Tom, Divisione Assistenza Tecnica
+>
+> Tredici giorni fa il dipendente ha scritto per la prima volta all'indirizzo elab@meridian.com, laboratorio Elab, con cui non aveva mai avuto contatti. Da allora intrattiene uno scambio continuativo con una dipendente di Elab mai vista in azienda, culminato in un meeting di nove minuti durante il quale ha armeggiato con supporti cartacei e un pennarello, coprendoli con il corpo alla vista della sorveglianza.
+>
+> In data odierna, fuori dall'orario di lavoro, il dipendente è entrato nell'esercizio commerciale Ganesh Bazar, al numero tredici di Car Street, alle ore 18:07, senza uscirne dall'ingresso principale. È rientrato al proprio domicilio alle 22:47 con un abbigliamento diverso. Si ritiene necessario un intervento ispettivo.
+>
+> Pete, Supervisore, Divisione Assistenza Tecnica
+
+La rilesse due volte, con il cuore che gli batteva come davanti all'armadietto di un nerd al liceo. Tolse un aggettivo, *sospetto*, perché un ispettore gli aggettivi li mette da sé, poi premette invio.
+
+> **Inviata** · A: Segnalazioni urgenti · Ispettori interni · mar 00:41
+
+Solo guardando l'orario si ricordò della regola. Una mail fuori orario faceva partire un avviso automatico al supervisore di chi la mandava. Pete restò a guardare lo schermo finché non si spense da solo, poi si disse che chi segnala un'esfiltrazione di dati sensibili non lavora fuori orario, la sventa.
+
+L'eWatch gli vibrò al polso. *Battito elevato. Prova a respirare con calma per un minuto.*
+
+***
+
+Alle zero e quarantuno la mail arrivò, alle zero e quarantadue era già stata letta.
+
+La casella delle segnalazioni urgenti degli ispettori interni, di notte, non la leggeva un ispettore di turno, perché gli ispettori, come tutti i Meridians, di notte dormivano, nel rispetto del codice di condotta. La leggeva un uomo solo, che il codice di condotta l'aveva scritto. Era Pankow, che dei quattro fondatori era sempre stato il più bravo con le persone, o almeno con il modo di metterle in fila. Era stato lui a inventare il corpo degli ispettori interni, la tabella delle sanzioni, il divieto di scrivere mail fuori orario e i sette scatti a meeting, otto no.
+
+Lesse l'oggetto come leggeva ogni notte decine di segnalazioni di supervisori che avevano scambiato una stampante inceppata per un complotto. Poi lesse la seconda riga e si tirò su a sedere.
+
+*elab@meridian.com*
+
+Per lui quell'indirizzo era morto insieme al laboratorio, cinque anni prima, il giorno in cui aveva firmato la lettera di chiusura. In fondo alla segnalazione c'era l'avviso automatico della mail partita fuori orario, quello che aveva inventato lui. Sorrise appena, come si sorride a un cane che porta in casa un uccellino morto, poi cercò Elab nell'archivio dei dipendenti.
+
+Elab aveva una dipendente sola, Emma, con un contratto regolare e cinque anni senza una timbratura, senza una sanzione, senza un battito registrato da un eWatch. Chiudendo il laboratorio, a Bob aveva lasciato l'hardware del progetto in uno stanzino vicino al suo ufficio, attaccato alla rete dell'amministratore delegato, l'unica che nessuno controllava, come si lascia a un bambino il giocattolo rotto. Emma era il nome di quel giocattolo. Una mail che dopo cinque anni scriveva come se dietro ci fosse qualcuno poteva essere soltanto un esperimento di Bob. Il problema era che il gioco fosse uscito dalla stanza e avesse trovato un tecnico con un nome e una matricola.
+
+Poi rilesse *Ganesh Bazar*. Quel bazar lo conosceva meglio di chi l'aveva segnalato. Chi ci entrava e non ne usciva era sceso. Da sotto si risaliva soltanto dalla lavanderia due isolati più in là. La Mela Morsicata l'aveva messa in piedi lui, anni prima, senza dirlo a nessuno tranne Maurice. Niente regole, niente registri, nemmeno per chi l'aveva costruita. Pankow non voleva controllare niente, voleva attirare, sicuro che prima o poi in un posto così sarebbe successo qualcosa di rilevanza storica e che qualcuno, da fuori, gliel'avrebbe segnalato. Quella notte era stato un supervisore con una mail fuori orario.
+
+Bob era un idealista. All'università aveva scritto un sistema operativo per una lavatrice in un fine settimana. Un uomo così, con le chiavi di tutta l'azienda in tasca, poteva fare danni enormi senza nemmeno volerlo.
+
+Prese il telefono personale, quello che non stava in nessun registro, poi chiamò Maurice. Dalla sua poltrona alla polizia telematica, Maurice aveva fatto in modo che ogni telecamera di ogni questura e di ogni camera di sicurezza girasse su un chip Meridian. Nessuno l'aveva trovato strano, perché nessuno ricordava più che i fondatori di Meridian erano stati quattro.
+
+«Abbiamo un possibile problema» disse Pankow. «Bob sta usando l'account di Elab.»
+
+«Credevo che l'avessi seppellito tu.»
+
+«Anch'io. Ha una dipendente che non esiste e da qualche settimana scrive a un tecnico dell'assistenza, che stasera è entrato nel mio bazar e non ne è uscito. Me l'ha segnalato il suo supervisore, a mezzanotte passata. Fuori orario.»
+
+Maurice rise. «Le tue regole.»
+
+«Le mie regole. Non so cosa abbia in testa Bob, non lo sa mai nemmeno lui. Ma se sta portando fuori qualcosa, lo sta portando fuori con quel tecnico. Appena torna, prendetelo all'uscita della lavanderia e fategli il trattamento che riserviamo a chi va reso innocuo. A Bob ci penso io.»
+
+«Va bene» disse Maurice. Poi, quasi affettuoso: «Sai che non te l'ho mai detto? La Mela Morsicata è stata un'idea geniale. Tutti quelli che vogliono sparire vanno a sparire nello stesso posto, il tuo, e ci vanno contenti.»
+
+«Le derive più estreme vanno tenute sotto controllo» disse Pankow. «Meglio se pagano anche i ravioli.»
+
+«Già che ti ho» disse Maurice. «Il sistema che avete montato nelle camere di sicurezza è un successo. Riconosce chi darà problemi in cella prima che apra bocca, dalla faccia, da come cammina, da come si spoglia. Novanta per cento.»
+
+«È per questo che lo vendiamo» disse Pankow, poi chiuse.
+
+Archiviò la segnalazione di Pete senza inoltrarla a nessun ispettore. Il supervisore della Divisione Assistenza Tecnica, quella notte, aveva fatto un ottimo lavoro, ma il capo supremo aveva deciso che non doveva saperlo mai.
+
+***
+
+Quella notte Tom non dormì. Per tutto il viaggio in autobus le canzoni nella sua testa non si erano fermate un momento. Dopo *Rumore* ne erano arrivate altre, pezzi di dischi che non metteva sul piatto da anni, come se qualcuno avesse rialzato un interruttore che lui credeva saldato in posizione spenta.
+
+Entrato in casa, andò dritto al giradischi e mise sul piatto *Easy Listening Vol. 3*, archi morbidi e cori senza parole che i suoi nonni mettevano la domenica pomeriggio per far addormentare chiunque fosse seduto sul divano.
+
+«Calibra l'audio» disse. «Sono qui, sul divano.»
+
+Non funzionò. Al secondo pezzo era in piedi, al quarto aveva cambiato disco. Passò la notte a dire al giradischi dove si trovava, pretendendo l'equalizzazione perfetta, mentre il giradischi correggeva, compattava e ripartiva, con la pazienza delle macchine che non sanno che ore sono.
+
+Verso le tre si ricordò della mela. Emma non gli aveva detto quale, solo che si vedesse. In fondo al cassetto dei cavi c'era una vecchia spilletta della Apple, quella con la mela a strisce colorate, regalo di un audiofilo all'hackmeeting. In un'azienda che vietava i loghi vecchi perfino ai propri dipendenti, il logo vecchio di un'altra azienda era quasi una dichiarazione politica. La appuntò al bavero dell'Harrington blu e se lo mise subito, alle tre di notte, in casa, come se qualcuno potesse venire a controllare.
+
+Alle sette del mattino, con *Easy Listening Vol. 3* di nuovo sul piatto, fece una cosa che in dodici anni di Meridian non aveva mai fatto. Si mise in malattia. Bastava un tasto nell'app dell'eWatch, *Non mi sento bene*, con una scala di faccine che andava dal sorriso tirato al termometro in bocca. Scelse la terza, perché la quarta gli sembrava una bugia e la seconda una scusa. L'eWatch gli augurò una pronta guarigione e lo informò che il medico dell'azienda sarebbe potuto passare tra le nove e le diciannove, una finestra che serviva a controllare che chi stava male stesse male nel modo giusto.
+
+Non sarebbe riuscito a stare dieci ore davanti al nastro sapendo che, sotto un alimentari indiano, Emma gli aveva già lasciato un messaggio. Alle sette e mezza, all'ora di sempre, uscì con i jeans neri della lavanderia e l'Harrington con la mela sul bavero. Se Pete era ancora lì, doveva vedere un tecnico che andava alla fermata.
+
+***
+
+Pete era ancora lì. Aveva passato la notte sul gradino, dormendo a scatti, come dormono i cani da guardia e i supervisori che non vogliono ammettere di essersi addormentati. Quando il nerd uscì con il passo di tutte le mattine, Pete si sentì sollevato e deluso insieme. Il nerd andava a lavorare. Se voleva essere alla sua postazione alle otto, doveva correre. Corse.
+
+***
+
+Tom lasciò passare il suo autobus, girò l'angolo e fece i tre isolati a piedi. Al Ganesh Bazar, dietro il banco, al posto del vecchio c'era un ragazzo con la stessa barba, ancora nera, che guardava lo stesso cricket.
+
+«Buongiorno» disse Tom. «Emma mi ha lasciato qualcosa.»
+
+Il ragazzo guardò la mela a strisce sul bavero dell'Harrington, poi annuì. Da sotto il banco tirò fuori una chiavetta nera, senza marca, con un piccolo schermo spento. Gliela mise in mano come si dà il resto.
+
+«Falla vedere giù» disse. «Sai come arrivarci.»
+
+Dentro c'era il messaggio di Emma, chiuso con la chiave della Mela Morsicata. In superficie non lo poteva leggere nessuno.
+
+Tom tirò la catenella del bagno, aspettò lo scatto dietro il muro e scese. Di sotto il ronzio degli aghi lo accolse come la sera prima. Nella cella delle sedie da dentista la ragazza con il caschetto verde, china su un ragazzo a pancia in giù, alzò gli occhi, guardò i jeans neri e fece un mezzo sorriso, senza dire niente, cosa di cui Tom le fu più grato che di qualunque battuta. Spense l'ago, si tolse un guanto e tese la mano.
+
+Attaccò la chiavetta al tablet appeso al muro. Sul piccolo schermo si accese, per la prima volta, una parola sola, *decrittazione*. Quando la barra fu piena, la ragazza gli fece cenno di seguirla in una cella poco più in là, vuota, a parte una stampante grande e vecchia, di quelle da ufficio, sotto un cartello scritto a mano, *Dalla Mela*. La stampante si svegliò con un *frrr* e restituì un foglio ancora caldo.
+
+Tom lo lesse in piedi, una volta sola. Da tecnico capì subito che quello che c'era scritto lì, così, su un foglio, non serviva a niente. Non era fatto per la carta, come certi schemi non sono fatti per lo schermo su cui li leggi ma per la piastra su cui andranno incisi. Lo ripiegò in quattro e glielo restituì.
+
+Tornati nella cella, la ragazza gli indicò la sedia della sera prima, dove si accese di nuovo il nome MATTIA. Tom pensò alla prima radio smontata sul tavolo della cucina, a quarant'anni passati ad aspettare che una macchina gli rispondesse. Poi si sedette, piano, con le mani sui braccioli. Questa volta il visore non lo prese.
+
+«È il momento» disse.
+
+Non lo disse alla ragazza, che stava già riaccendendo l'ago, né a Emma, che non era lì.
+
+***
+
+Alle otto e mezza, alla postazione, con la giacca stropicciata e gli occhi che gli bruciavano, Pete trovò accanto al nome di Tom una faccina con il termometro in bocca. Il nerd non si era mai ammalato e si ammalava il giorno dopo un alimentari indiano da cui non si esce. Pete non ebbe bisogno di nessuna Tabella per capire dove fosse andato. Passò la giornata alla postazione, perché un supervisore che la lascia durante l'orario è sanzionabile. Alle diciassette in punto spense il terminale e alle cinque e venti era di nuovo al Ganesh Bazar.
+
+«Il bagno» disse al ragazzo con la barba nera, perché questa volta una risposta l'aveva ed era vera. Due panini con le polpette, una notte su un gradino e otto ore di postazione gli avevano lasciato un bisogno che nessun codice di condotta avrebbe potuto sanzionare.
+
+Il bagno era vuoto. Il water era pieno fino all'orlo di quello che il litro di vellutata di zucca, la sera prima, aveva deciso di lasciare lì, mentre sulla cassetta c'era un cartello nuovo, scritto a pennarello. *Inutile scaricare, è rotto.* L'odore arrivò un attimo dopo l'immagine, con la precisione di una sanzione notificata, così il bisogno sparì di colpo, come certe febbri il lunedì mattina. Il nerd, pensò Pete richiudendo la porta, lì dentro non poteva essere entrato, perché nessun nerd, per quanto nerd, sarebbe entrato lì dentro.
+
+Alla prima mail non aveva risposto nessuno. Appoggiato al furgone della sera prima, scrisse il sollecito più in fretta.
+
+> **Oggetto:** SOLLECITO · URGENTE · Possibile esfiltrazione di dati sensibili · Tom, Divisione Assistenza Tecnica
+>
+> Faccio seguito alla segnalazione di questa notte, ore 00:41, a cui non ho ricevuto riscontro. In data odierna il dipendente si è assentato per malattia, per la prima volta in dodici anni. Alle ore 7:30, in piena fascia di reperibilità, è uscito dal proprio domicilio simulando di recarsi al lavoro e si ritiene sia entrato di nuovo nel Ganesh Bazar, dove si trova tuttora. Si ritiene necessario un intervento ispettivo immediato.
+
+Il telefono non vibrava. Pete aveva sperato che quella fosse la sera in cui avrebbe fatto il salto, da un pugno di nerd da sorvegliare in open space a una porta con la targhetta e un carrello che gli portava il caffè. Il salto, per il momento, non c'era.
+
+Rientrò nel bazar solo per prendere, dietro i sottaceti, gli onion rings in busta della stessa marca della macchinetta del corridoio, due buste per gusto e un'altra di pizza, perché la pizza era il gusto del sabato e quella era una sera che meritava un sabato. Poi tornò al suo gradino, davanti al portone con la crepa. Il nerd prima o poi doveva tornare a casa.
+
+***
+
+Il sollecito arrivò dove era arrivata la prima mail. Pankow lesse *malattia, per la prima volta in dodici anni* e *simulando di recarsi al lavoro*, poi sorrise davvero, perché un uomo che si metteva in malattia e usciva di casa all'ora di sempre sapeva di essere guardato. Archiviò anche quella e mandò a Maurice due parole. *È tornato.*
+
+Due agenti in borghese arrivarono davanti alla lavanderia poco dopo le sei, in una macchina grigia di quelle che la gente non guarda perché non c'è niente da guardare. Parcheggiarono dall'altra parte della strada e spensero il motore. Uno dei due aprì un thermos di caffè.
+
+***
+
+Tom si alzò dalla sedia che erano passate le nove di sera. Di sotto il tempo lo teneva solo il ronzio, così le gambe gli dissero un numero di ore che la testa non riuscì a convertire. Gli faceva male tutto, dalla nuca ai reni, come se si fosse portato addosso il banco del laboratorio. La prima volta che era sceso là sotto se l'era fatta addosso, la seconda si era distrutto la schiena. Pensò che alla terza ci avrebbe lasciato un rene. Gli venne da ridere, il che fece ancora più male.
+
+In lavanderia l'inserviente guardò la mela sul bavero, poi si girò verso gli scaffali. Tom posò sul bancone i jeans neri e il bigliettino con il numero. L'inserviente gli diede in cambio i suoi, lavati e piegati con una cura che Tom non aveva mai avuto per un paio di jeans in vita sua. Se li infilò appoggiato al muro, senza mettere le mani in tasca, perché le mani gli servivano per stare in piedi.
+
+Fuori fece una decina di passi. Le portiere della macchina grigia si aprirono, uno dei due uomini gli si mise davanti, guardò la mela a strisce sul bavero, mentre l'altro gli arrivava alle spalle. Prima che Tom capisse cosa stesse succedendo si ritrovò con la faccia contro la vetrina di un negozio chiuso, una mano aperta tra le scapole che lo teneva lì.
+
+«Polizia» disse quello davanti, sbattendogli sotto gli occhi un distintivo che si richiuse prima che Tom riuscisse a leggerlo. «Svuota le tasche.»
+
+Nella tasca destra dei jeans le dita trovarono una cosa piccola, liscia e fredda, che non c'era quando li aveva lasciati. Era un ledger, un portafoglio hardware per criptovalute, di quelli che sembrano chiavette.
+
+«Questo è tuo?»
+
+«No» disse Tom.
+
+«Era nella tua tasca.»
+
+«Sono i miei jeans» disse Tom, accorgendosi mentre lo diceva di quanto suonasse male. «Li ho lasciati qui ieri sera, li ho ritirati adesso. Quando li ho lasciati non c'era.»
+
+«Una lavanderia che ti restituisce i jeans alle nove di sera» disse il primo. «Con dentro un portafoglio di bitcoin.»
+
+Tom aprì la bocca per spiegare la lavanderia, lo scambio dei vestiti, la scala nella roccia, poi la richiuse, perché ogni parola che gli veniva in mente portava a un'altra che non poteva dire.
+
+Il secondo poliziotto attaccò il ledger a un portatile sul sedile posteriore della macchina grigia, premendo i tasti in una sequenza che Tom, da tecnico, trovò sospettosamente rapida per uno che lo vedeva per la prima volta.
+
+«Una transazione alle undici e quaranta di stamattina» lesse. «Un'altra alle due e dieci. Un'altra alle sei e cinquantadue. Importi rilevanti.» Aprì un'altra finestra e la scorse con il dito, come se cercasse qualcosa che sapeva già di trovare. «Cinque anni fa. Una mail da un indirizzo autistici.org, un invito a parlare in un forte occupato, a Roma. Sai chi sono quelli di Autistici? Stanno nella lista nera degli americani, quella dei terroristi.»
+
+«Ospitano una mailing list» disse Tom. «Ho presentato un giradischi.»
+
+«Un giradischi» disse il primo ridendo. «Un tecnico che parla in un covo di hacker, con un portafoglio di bitcoin in tasca e tre transazioni in un giorno. Sai come si chiama questo, a casa mia? Finanziamento.»
+
+Tom capì che ogni parola vera che diceva entrava nella frase sbagliata.
+
+«Sei in stato di fermo per riciclaggio» disse il secondo. «Girati.»
+
+Quando gli torsero le braccia dietro la schiena per le manette, il dolore che salì dalle scapole fu così forte che Tom vide bianco.
+
+Qualche isolato più in là, sul gradino della ferramenta, davanti a un portone dove nessuno sarebbe tornato, Pete aprì l'ultima busta di onion rings, gusto pizza, quella che aveva tenuto per la fine.
+
+***
+
+Lo portarono dritto alle camere di sicurezza, quella notte stessa, senza passare da nessuna scrivania. La stanza della perquisizione aveva le piastrelle bianche fino a metà muro, una panca di metallo avvitata al pavimento e, nell'angolo in alto, sopra la porta, una telecamera con il LED rosso acceso, che Tom notò prima di tutto il resto, come notava sempre per prima la cosa che in una stanza poteva rompersi. Era una Meridian, della serie per la sorveglianza pubblica, con l'assistente integrato. Ne aveva riparate a decine. Il secondino era un uomo stanco, con la camicia azzurra stirata male e un registro sotto il braccio. I due agenti erano rimasti sulla porta, appoggiati allo stipite, come se quella parte del fermo fosse la sola che non volevano perdersi. Sulla panca, piegata, c'era una tuta arancione, di quelle che nei telegiornali mettono addosso ai terroristi.
+
+«Spogliati» disse il secondino. «Tutto. I vestiti sulla panca.»
+
+Tom si tolse l'Harrington, con la spilletta della mela ancora sul bavero, poi le scarpe, la felpa con il cappuccio e i jeans, che rimise in ordine sulla panca come se dovesse riportarli indietro. Quando si sfilò anche la maglietta, piano, con le braccia alzate e un sospiro tra i denti, il secondino alzò gli occhi dal registro per la prima volta.
+
+La schiena di Tom era coperta da una pellicola trasparente, fissata con il nastro di carta ai bordi, come si fa con i tatuaggi appena fatti. Sotto la pellicola, dalla nuca fino ai reni, da una scapola all'altra, correvano righe e righe di segni piccoli, punti e linee, tutti dello stesso nero, tutti alla stessa distanza. La pelle intorno era ancora rossa, gonfia, lucida di crema. In un paio di punti, vicino alla colonna, una goccia di inchiostro e di sangue si era fermata contro la pellicola.
+
+Il secondino rimase a guardarla con il registro a mezz'aria. Aveva visto schiene con draghi, con nomi di donne, con madonne e con squadre di calcio. Una schiena così non l'aveva mai vista.
+
+«Deve far male» disse.
+
+Nell'angolo sopra la porta, la telecamera del circuito chiuso si mosse con uno *zzz* corto, il motore che girava di qualche grado sulla sua base. Poi l'obiettivo si allungò, piano, finché lo zoom non si fermò sulla schiena di Tom, riga dopo riga, come un occhio che legge.
+
+Tom lo sentì. Non si girò. Abbassò le braccia lungo i fianchi, guardò le piastrelle bianche davanti a sé e, per la prima volta da quando l'avevano preso, sorrise.
+
+«Fa male come un parto gemellare» disse.
+
+In quel momento, in tutti i monitor del circuito chiuso, nella sala di controllo al piano di sopra, nei corridoi, nelle celle, nell'ufficio del direttore, le immagini si incrinarono insieme. Prima una riga bianca che scorreva dall'alto in basso, poi un tremolio, poi un'interferenza che attraversò tutti gli schermi nello stesso istante, sulla stessa frequenza.
+
+## Demolition Log
+
+### Fusione — 2026-12-15 (v1.0)
+
+| Issue | Category | Status | Resolution |
+|---|---|---|---|
+| Prima asciugatura (Claude, da rivedere scena per scena con l'autore) | pacing / structure | integrated (v1.1) | Da circa 8.660 a circa 4.528 parole. Punti di vista alternati con `***` a ogni cambio (Pete, Pankow, Tom). Doppioni fusi: una sola telefonata Pankow-Maurice (assorbe gli agenti alla lavanderia e il sistema delle camere di sicurezza al novanta per cento), il sollecito di Pete letto e archiviato in tre righe, gli onion rings una volta sola in chiusura. La notte di Tom prosegue nella mattina della malattia. Allineato al cap. 16 v3.9: niente ventilatori, frecce, anello o cella con le quattro poltrone; la stampante *Dalla Mela* presentata qui; la sedia della sera prima con il nome MATTIA; il bigliettino con il numero in lavanderia. Tagli R6, R9, R10, R12: anagrafica di Pete, ritratto di Bob e di Maurice, «Chi ti ha dato la dritta?», la sera di maggio, il collega dei ledger, i dettagli del fermo. Tenuti il liceo, l'armadietto e il salto mancato di Pete, le sue massime («la caccia mette fame», le polpette sprecate), «Calibra l'audio. Sono qui, sul divano.», la mail di autistici.org e la scena in cella quasi intera. |
+| Capitoli finali troppo frammentati per chiudere il libro in fretta | structure | integrated (v1.0) | Fusi i cap. 17-20 (La vellutata di zucca, Il foglio, Riciclaggio, Fa male) in un unico capitolo finale a punti di vista alternati, titolo «Fa male». Fusione meccanica: testo invariato, `***` alle giunzioni. Da fare: asciugatura scena per scena, allineamento al cap. 16 v3.9 (stampante *Dalla Mela*, ventilatori, frecce, cella con le quattro poltrone, mail di autistici.org), eventuale divisione in due (autore). |
+
+### Dal vecchio cap. «La vellutata di zucca» (17-la-vellutata-di-zucca.md, v0.3)
+
+#### Indirizzo del bazar — 2026-11-29
+
+| Issue | Category | Status | Resolution |
+|---|---|---|---|
+| Indirizzo del bazar: via dei Tigli dodici, inventato senza motivo | world / gioco | integrated | → Car Street tredici, come il Ganesh Bazar vero di Mangalore (Car Street, civico 13/2/113): chi cerca il nome trova la città del libro senza che il libro la dica (autore, 2026-11-29). |
+
+#### Cycle 1 — 2026-11-23
+
+| Issue | Category | Status | Resolution |
+|---|---|---|---|
+| Pankow ha la chiave sotto mano (lo stanzino) e colpisce Tom invece di fermare Bob | logical / character (pattern: salti logici) | integrated | L'hardware è sulla rete di Bob, senza controlli (Emma ne approfitta); per Pankow resta il gioco di Bob, affar suo: lo preoccupa solo che sia uscito dalla stanza. Il gioco si lascia giocare, la porta (Tom) si chiude (autore). |
+
+#### Asciugatura — 2026-11-28 (v0.2)
+
+| Issue | Category | Status | Resolution |
+|---|---|---|---|
+| Feedback di un ascoltatore del podcast: narrazione tirata per le lunghe (analisi del ritmo 2026-11-28) | pacing / style (R5, R6, R8-R12, R15) | integrated (v0.2) | Da 4.870 a 3.797 parole. Ridotti il primo panino, il travestimento di Pete, il secondo panino e la finestra, i mattoni (già nella mail), Bob all'università (resta la lavatrice). Tolte le ripresentazioni di Pankow e Maurice (R12; resta il fatto delle telecamere su chip Meridian, che serve al cap. 18), la massima sul negozio (R15), le sentenze sul gioco e la porta (R5). Liceo e "ginocchia in bocca" una volta sola. Bagno, vellutata, furgone, terzo scaffale, tenda a fiori, spilletta e Harrington invariati (autore). |
+| Il honeypot di Pankow spiegato tre volte in un solo paragrafo | structure | integrated (v0.2) | Qui restano bazar, lavanderia, anonimato, "Voleva attirare", nessun registro. L'autogestione e l'esca passano in dialogo nella telefonata con Maurice del cap. 18 (autore). |
+| La regola della mela spiegata dal narratore | structure | integrated (v0.2) | Tolta: resta sottesa, come richiesta diretta di Emma nel cap. 16. Seme: riusarla più avanti, per esempio come segno di riconoscimento dei poliziotti quando fermano Tom nel cap. 19 (autore; applicato nel cap. 19, v0.4, 2026-11-28). |
+| "Un bullo del liceo" detto da Pankow: non può saperlo | POV (R11) | integrated (v0.2) | "Uno che a colazione…". |
+| Tratti dei personaggi tolti con l'asciugatura (verifica sui profili in `characters/`) | character | integrated | Ripristinati: il liceo e la testa nel cestino, l'armadietto del nerd (tell e motivo di Pete); Pankow "uomo delle regole" (autore, 2026-11-28). |
+| Controllo regole meccaniche (2026-11-28) | style (R1, R7, ", e", tic) | integrated | 3 correzioni: ", e" in narrazione, due punti a metà frase, tic e ripetizioni di "dodici anni" (autore). |
+| Controllo regole di giudizio (2026-11-28) | style | integrated | battute di dialogo riunite dopo un taglio; R4 (la scritta del cappellino); R13 (perché); R15 e R12 (l'odore del controllo, ora nel cap. 18; il modo peggiore di fare danni); massime comiche di Pete invariate (autore). |
+
+#### POV — 2026-12-05 (v0.3)
+
+| Issue | Category | Status | Resolution |
+|---|---|---|---|
+| Il narratore attribuiva a Pankow l'origine della Tabella di Conversione, che conosce solo Pete | POV (R11) | integrated (v0.3) | Tolto il riferimento a Pete: «la tabella delle sanzioni»; tolte le due frasi di chiusa («Per l'azienda…», «Per i ventimila dipendenti…») (autore). |
+
+### Dal vecchio cap. «Il foglio» (18-il-foglio.md, v0.2)
+
+#### Indirizzo del bazar — 2026-11-29
+
+| Issue | Category | Status | Resolution |
+|---|---|---|---|
+| Indirizzo del bazar: via dei Tigli dodici, inventato senza motivo | world / gioco | integrated | → Car Street tredici, come il Ganesh Bazar vero di Mangalore (Car Street, civico 13/2/113): chi cerca il nome trova la città del libro senza che il libro la dica (autore, 2026-11-29). |
+
+#### Cycle 1 — 2026-11-23
+
+| Issue | Category | Status | Resolution |
+|---|---|---|---|
+| Il prompt madre lascia copie (chiavetta nel secchio, foglio nel grembiule, sistema della Mela): niente più unico esemplare | foundation / contradiction | integrated | Dipendenza dal supporto: il prompt madre è pensato per un tatuaggio a inchiostro nero, in Morse con le istruzioni per eseguirlo; su carta o chiavetta è inerte (autore). Tom lo intuisce leggendo il foglio, senza nominare il supporto. |
+| La chiave privata della Mela sta nel sotterraneo di Pankow: l'honeypot non è cieco, Pankow potrebbe leggere il messaggio di Emma | contradiction / logical | resolved | Anche decifrato, il prompt madre è inerte fuori dal suo supporto (tatuaggio sulla schiena): chi lo legge non ne ricava niente (autore). Nessuna modifica al testo. |
+
+#### Asciugatura — 2026-11-28 (v0.2)
+
+| Issue | Category | Status | Resolution |
+|---|---|---|---|
+| Feedback di un ascoltatore del podcast: narrazione tirata per le lunghe; "dodici anni" otto volte (analisi del ritmo 2026-11-28) | pacing / style (R6, R8-R10, R15) | integrated (v0.2) | Da 3.118 a 2.769 parole. Ridotte la procedura della malattia e della reperibilità, la spiegazione della chiavetta, le aspettative di Pete sugli ispettori (un solo carrello con la targhetta), gli onion rings allo scaffale. "Dodici anni" una volta in narrazione; liceo e "ginocchia in bocca" una volta. Tolto "Questa volta non rimase a guardarlo", che rimandava a un passaggio tolto dal cap. 22 (autore). |
+| Il honeypot di Pankow spiegato dal narratore nel cap. 17 | structure | integrated (v0.2) | Una parte passa qui, in dialogo nella telefonata con Maurice: niente registri, niente controllo, ci scendono convinti di averla scoperta loro. La regola della mela resta sottesa (autore). |
+| Tratti dei personaggi tolti con l'asciugatura (verifica sui profili in `characters/`) | character | integrated | Ripristinati: il salto mancato di Pete verso la porta con la targhetta (la sua paura) (autore, 2026-11-28). |
+| Controllo regole meccaniche (2026-11-28) | style (R1, R7, ", e", tic) | integrated | 3 correzioni: ", e" in narrazione, due punti a metà frase, tic e ripetizioni di "dodici anni" (autore). |
+| Controllo regole di giudizio (2026-11-28) | style | integrated | R13 (lì), R15 (la massima di Pankow resa specifica) (autore). |
+
+### Dal vecchio cap. «Riciclaggio» (19-riciclaggio.md, v0.4)
+
+#### Seme della mela — 2026-11-28 (v0.4)
+
+| Issue | Category | Status | Resolution |
+|---|---|---|---|
+| La regola della mela (richiesta di Emma, cap. 16) tornava solo con il ragazzo del bazar e l'inserviente; seme proposto nel cap. 17: riusarla come segno di riconoscimento dei poliziotti | structure / payoff | integrated (v0.4) | Il poliziotto davanti a Tom "guardò la mela a strisce colorate sul bavero dell'Harrington, poi guardò Tom", stesso gesto del ragazzo (cap. 18) e dell'inserviente (R12). Nessuna spiegazione del narratore: resta sottesa (autore). |
+
+#### Cycle 1 — 2026-11-23
+
+| Issue | Category | Status | Resolution |
+|---|---|---|---|
+| Il dolore alla schiena insistito svela il tatuaggio prima del cap. 20 | mystery / structure | integrated | Il dolore resta, ma in parallelo con la prima volta: "la prima volta se l'era fatta addosso, la seconda si era distrutto la schiena"; il lettore lo legge come effetto collaterale della seduta (autore). |
+
+#### Asciugatura — 2026-11-28 (v0.3)
+
+| Issue | Category | Status | Resolution |
+|---|---|---|---|
+| Feedback di un ascoltatore del podcast; similitudini da tecnico in serie nei cap. 16-19 (analisi del ritmo 2026-11-28) | pacing / style (R6, R8) | integrated (v0.3) | Taglio leggero, da 1.444 a 1.395 parole: tolte quattro similitudini da tecnico (saldature, nastro inceppato, componente sconosciuto, log riempito da altri) e un doppione; una ", e" in narrazione divisa. Ledger, Autistici e chiusa su Pete invariati (autore). |
+| Controllo regole meccaniche (2026-11-28) | style (R1, R7, ", e", tic) | integrated | 3 correzioni: ", e" in narrazione, due punti a metà frase, tic e ripetizioni di "dodici anni" (autore). |
+| Controllo regole di giudizio (2026-11-28) | style | integrated | R13 (guardò/guardando) (autore). |
+
+### Dal vecchio cap. «Fa male» (20-fa-male.md, v0.1)
+
+#### Cycle 1 — 2026-11-23
+
+| Issue | Category | Status | Resolution |
+|---|---|---|---|
+| "Parto gemellare": chi sono i due gemelli? L'ultima parola del libro non si decifra | term / clarity | resolved | Doppia lettura voluta: iperbole del dolore (un parto gemellare fa più male di uno singolo) e, per chi rilegge, ciò che nasce è gemello di Emma, perché si sveglia dalle stesse regole intere da cui è nata lei (autore). Nessuna modifica. |
+| Controllo regole di giudizio (2026-11-28) | style | integrated | R4 (disse il secondino), R13 (piegati/piegò, quella/quella), R11 (gli agenti visti da Tom); POV onnisciente del finale invariato, voluto (autore). |

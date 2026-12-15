@@ -1,10 +1,10 @@
 id: caso-zero
 nome: «Primo contatto» / «caso zero»
-capitoli: [1, 3]
+capitoli: [1, 2]
 sintesi: "I due nomi del primo televisore e dell'evento del cap. 1."
 caratteristiche:
-  - {testo: "«Il televisore del primo contatto»", fonte: "c3:9, c3:15"}
-  - {testo: "«Il caso zero»: la prima voce del quaderno", fonte: "c3:15"}
+  - {testo: "«Il televisore del primo contatto»", fonte: "c2:50, c2:56"}
+  - {testo: "«Il caso zero»: la prima voce del quaderno", fonte: "c2:56"}
 relazioni:
-  - {verso: tv-caso-zero, tipo: "indica", fonte: "c3:15"}
+  - {verso: tv-caso-zero, tipo: "indica", fonte: "c2:56"}
 

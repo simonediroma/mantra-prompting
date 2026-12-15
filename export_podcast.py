@@ -88,6 +88,7 @@ DEFAULT_PODCAST = {
     "subcategory": None,      # e.g. "Science Fiction"
     "explicit": False,
     "type": "episodic",       # "serial" when episodes must be heard in order
+    "guid_prefix": "",        # prefix for <guid>: change it to republish every episode as new
 }
 
 SAMPLE_RATE = 22050
@@ -184,12 +185,23 @@ def list_elevenlabs_voices():
         labels = ", ".join(f"{k}={x}" for k, x in (v.get("labels") or {}).items())
         print(f"  {v['voice_id']}  {v['name']:<28} {labels}")
 
+def pack_cache_file(pcm_path):
+    """Write the lossless .flac twin of a cached .pcm paragraph (the one kept in git)."""
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ar", str(SAMPLE_RATE), "-ac", "1",
+                    "-i", str(pcm_path), "-compression_level", "8", str(pcm_path.with_suffix(".flac"))], check=True)
+
 def synthesize_elevenlabs(project_dir, text, voice_cfg, previous_text=None, next_text=None):
     """One paragraph via the ElevenLabs API, cached by text + voice settings."""
     params = {k: voice_cfg.get(k) for k in ("voice", "model", "speed", "stability", "similarity_boost", "style")}
     key = hashlib.sha256(json.dumps([text, params], sort_keys=True).encode()).hexdigest()[:24]
     cache = Path(project_dir) / "podcast" / "cache" / "elevenlabs" / f"{key}.pcm"
+    packed = cache.with_suffix(".flac")   # lossless copy committed to git (the .pcm is ignored)
+    if not cache.exists() and packed.exists():
+        cache.write_bytes(subprocess.run(["ffmpeg", "-v", "error", "-i", str(packed), "-f", "s16le", "-ac", "1",
+                                          "-ar", str(SAMPLE_RATE), "-"], capture_output=True, check=True).stdout)
     if not cache.exists():
+        if os.environ.get("PODCAST_OFFLINE"):   # CI: rebuild only from the cache, never spend credits
+            raise SystemExit(f"Paragrafo non in cache ({key}), build offline interrotta: {text[:60]!r}")
         payload = {
             "text": text,
             "model_id": params["model"],
@@ -207,6 +219,8 @@ def synthesize_elevenlabs(project_dir, text, voice_cfg, previous_text=None, next
         pcm = elevenlabs_request(f"/text-to-speech/{params['voice']}?output_format=pcm_{SAMPLE_RATE}", payload)
         cache.parent.mkdir(parents=True, exist_ok=True)
         cache.write_bytes(pcm)
+    if not packed.exists():
+        pack_cache_file(cache)
     return np.frombuffer(cache.read_bytes(), dtype=np.int16)
 
 def synthesize(project_dir, text, voice_cfg):
@@ -456,9 +470,7 @@ def build(project_dir, names):
             "language": config.get("language", ""),
         })
         wav_path.unlink()
-        if (project_dir / "docs").is_dir():   # GitHub Pages hosts the MP3s next to the feed
-            (project_dir / "docs" / "episodes").mkdir(exist_ok=True)
-            shutil.copy2(mp3_path, project_dir / "docs" / "episodes" / mp3_path.name)
+        # The MP3s are not kept in git: the Pages workflow rebuilds them from podcast/cache/.
         minutes = audio.size / SAMPLE_RATE / 60
         print(f"✅ {mp3_path}  ({minutes:.1f} min)")
 
@@ -960,15 +972,14 @@ def feed(project_dir):
         meta, _ = split_frontmatter(script.read_text(encoding="utf-8"))
         date = datetime.fromtimestamp(entry["pub"], tz=timezone.utc)
         url = f"{base}/{mp3.name}" if base else mp3.name
-        if entry.get("rev"):
-            url += f"?v={entry['rev']}"
+        url += f"?v={entry.get('rev') or 1}"   # always versioned: a new render gets a new URL
         seconds = entry["seconds"]
         items.append(f"""    <item>
       <title>{escape(meta.get('title', script.stem))}</title>
       <itunes:title>{escape(meta.get('title', script.stem))}</itunes:title>
       <description>{escape(meta.get('description', ''))}</description>
       <enclosure url="{escape(url)}" length="{entry['length']}" type="audio/mpeg"/>
-      <guid isPermaLink="false">{escape(script.stem)}</guid>
+      <guid isPermaLink="false">{escape((settings.get('guid_prefix') or '') + script.stem)}</guid>
       <pubDate>{format_datetime(date)}</pubDate>
       <itunes:duration>{seconds // 60}:{seconds % 60:02d}</itunes:duration>
       <itunes:episode>{escape(meta.get('episode', ''))}</itunes:episode>
@@ -1004,9 +1015,10 @@ def feed(project_dir):
     out.write_text(xml, encoding="utf-8")
     if (project_dir / "docs").is_dir():   # GitHub Pages copy + listening page
         (project_dir / "docs" / "feed.xml").write_text(xml, encoding="utf-8")
+        versions = {s: registry[s].get("rev") or 1 for s in registry}
         episodes_html = "".join(
             f'<li><h3>{escape(m.get("title", s.stem))}</h3><p>{escape(m.get("description", ""))}</p>'
-            f'<audio controls preload="none" src="{escape(f"{base}/{s.stem}.mp3")}"></audio></li>'
+            f'<audio controls preload="none" src="{escape(f"{base}/{s.stem}.mp3?v={versions[s.stem]}")}"></audio></li>'
             for s in scripts for m in [split_frontmatter(s.read_text(encoding="utf-8"))[0]])
         page = f"""<!doctype html>
 <html lang="{escape(config.get('language', 'en'))}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -1249,7 +1261,7 @@ def cost(project_dir, names):
             params = {k: vc.get(k) for k in ("voice", "model", "speed", "stability", "similarity_boost", "style")}
             key = hashlib.sha256(json.dumps([text, params], sort_keys=True).encode()).hexdigest()[:24]
             allc += len(text)
-            if not (cache_dir / f"{key}.pcm").exists():
+            if not (cache_dir / f"{key}.pcm").exists() and not (cache_dir / f"{key}.flac").exists():
                 new += len(text)
         total_new += new; total_all += allc
         print(f"{script.stem}: {new:>6} caratteri da sintetizzare su {allc:>6}  ({'tutto in cache' if new == 0 else f'{100 * new // max(allc, 1)}% nuovo'})")
@@ -1388,6 +1400,9 @@ def adapt_chapter_body(body, sfx_map=None, morse_pov=False):
     for para in re.split(r"\n\s*\n", body.strip()):
         lines = [l for l in para.splitlines() if l.strip()]
         if not lines or lines[0].strip() == "---" or lines[0].startswith("#"):
+            continue
+        if lines[0].strip() in ("***", "* * *"):                              # scene break
+            out.append("[pause 2]")
             continue
         spoken = []
         for word in sorted(sfx_map, key=len, reverse=True):

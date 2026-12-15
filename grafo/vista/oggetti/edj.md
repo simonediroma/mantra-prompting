@@ -1,12 +1,12 @@
 # eDj (profilo Mixcloud)
 
-`edj` · oggetto · capitoli: 11
+`edj` · oggetto · capitoli: 6
 
 Il profilo musicale su cui Emma pubblica cover generate.
 
 ## Caratteristiche
 
-- Cover riarrangiata in chiave moderna di una canzone electro-pop anni Ottanta, in voga tra gli audiofili per testare gli impianti hi-fi; con immagine di copertina generata *(cap. 11 r. 19)*
+- Cover riarrangiata in chiave moderna di una canzone electro-pop anni Ottanta, in voga tra gli audiofili per testare gli impianti hi-fi; con immagine di copertina generata *(cap. 6 r. 42)*
 
 ## Osservazioni di lettura (non errori)
 
@@ -14,10 +14,10 @@ Il profilo musicale su cui Emma pubblica cover generate.
 
 ## Relazioni
 
-- → alimentato dalla [La pipeline di produzione dei contenuti](../oggetti/pipeline-di-produzione.md) *(cap. 11 r. 19)*
-- ← [Emma](../personaggi/emma.md) produce i contenuti di questa scheda *(cap. 11 r. 19)*
+- → alimentato dalla [La pipeline di produzione dei contenuti](../oggetti/pipeline-di-produzione.md) *(cap. 6 r. 42)*
+- ← [Emma](../personaggi/emma.md) produce i contenuti di questa scheda *(cap. 6 r. 42)*
 
 ## Catena degli eventi
 
-1. `e11-02` (cap. 11, la stessa mattina) — [Emma produce tre contenuti - eTv, eBlog, eDj](../eventi/e11-02.md)
+1. `e11-02` (cap. 6, la stessa mattina) — [Emma produce tre contenuti - eTv, eBlog, eDj](../eventi/e11-02.md)
 

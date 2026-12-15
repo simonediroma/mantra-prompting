@@ -34,38 +34,38 @@ Il libro ha **tre orologi sovrapposti** e la maggior parte delle incoerenze nasc
 
 ### 1.1 Ancora principale
 
-**`G0` = il giorno del secondo contatto (cap. 3), un martedì.** È l'unico giorno esplicitamente datato come giorno della settimana e da lì si ricostruisce tutto il resto del Libro 1.
+**`G0` = il giorno del secondo contatto (cap. 2), un martedì.** È l'unico giorno esplicitamente datato come giorno della settimana e da lì si ricostruisce tutto il resto del Libro 1.
 
 | Blocco | Collocazione | Capitoli |
 |---|---|---|
 | Antefatto | da 10 anni a 6 mesi prima di `G0` | — (worldbuilding) |
 | Primo contatto | `G0 − ~3 mesi` | cap. 1-2 |
-| Caso Voss | `G0` → `G24` | cap. 3-12 |
-| Secondo contatto Emma/Tom | `G24` → `G~34` (da fissare) | cap. 12-20 |
+| Caso Voss | `G0` → `G24` | cap. 2-7 |
+| Secondo contatto Emma/Tom | `G24` → `G~34` (da fissare) | cap. 7-14 |
 
 ### 1.2 Orologio del turno (Tom)
 
 | Vincolo | Valore | Fonte |
 |---|---|---|
-| Anticipo abituale casa → lavoro | 15 minuti, **mai erosi**: quando gli serve tempo, anticipa la sveglia (cap. 9) | cap. 4, 9 |
+| Anticipo abituale casa → lavoro | 15 minuti, **mai erosi**: quando gli serve tempo, anticipa la sveglia (cap. 5) | cap. 3, 5 |
 | Ciclo diagnostico completo consentito | 14 minuti | cap. 2 |
-| Margine abituale di Tom sotto il limite | 47 secondi (media) | cap. 3 |
-| Soglia ritardo senza alert al supervisore | < 5 minuti 🔒 | cap. 5 |
+| Margine abituale di Tom sotto il limite | 47 secondi (media) | cap. 2 |
+| Soglia ritardo senza alert al supervisore | < 5 minuti 🔒 | cap. 3 |
 | Fattore turno per le sanzioni | mattino 1,5 · pomeriggio 2,5 · notte 1,2 | cap. 2 |
-| Rotazione dei turni | durata non fissata (cap. 3 v3.7): cap. 1-2 pomeriggio (fattore peggiore, sfortuna), da qualche settimana prima del `G0` mattino | cap. 3 |
-| Finestra "sicura" per le cose rischiose | ultima ora di turno, porta chiusa a doppia mandata | cap. 9 |
-| Finestra delle indagini personali | la sera, da casa, mai in azienda | cap. 3, 5, 6 |
+| Rotazione dei turni | durata non fissata (cap. 2 v3.7): cap. 1-2 pomeriggio (fattore peggiore, sfortuna), da qualche settimana prima del `G0` mattino | cap. 2 |
+| Finestra "sicura" per le cose rischiose | ultima ora di turno, porta chiusa a doppia mandata | cap. 5 |
+| Finestra delle indagini personali | la sera, da casa, mai in azienda | cap. 2, 3, 4 |
 
 ### 1.3 Orologio di Emma
 
 | Vincolo | Valore | Fonte |
 |---|---|---|
-| Disciplina oraria | 8:00–17:00; mail solo 8–12 e 13:30–17 | `emma.md`, cap. 11 |
-| Prima azione di ogni mattina | far girare la pipeline di scraping trend — **scavalcata dalla casella nel cap. 11**: è la scala su cui si misurano le sue deviazioni | cap. 10, 11 |
-| Controlli casella elab | mattina / prima di pranzo / fine turno | cap. 11 |
-| Prima rottura della disciplina | venerdì **23:34** (cap. 16) | outline |
-| Mail "d'attacco" | **8:00:01**, primo secondo utile (cap. 15) | outline |
-| Meeting | **15:00:01** (cap. 19) | outline |
+| Disciplina oraria | 8:00–17:00; mail solo 8–12 e 13:30–17 | `emma.md`, cap. 6 |
+| Prima azione di ogni mattina | far girare la pipeline di scraping trend — **scavalcata dalla casella nel cap. 6**: è la scala su cui si misurano le sue deviazioni | cap. 6 |
+| Controlli casella elab | mattina / prima di pranzo / fine turno | cap. 6 |
+| Prima rottura della disciplina | venerdì **23:34** (cap. 10) | outline |
+| Mail "d'attacco" | **8:00:01**, primo secondo utile (cap. 9) | outline |
+| Meeting | **15:00:01** (cap. 13) | outline |
 
 ---
 
@@ -78,37 +78,37 @@ flowchart TD
     C --> D["G0−3mesi+1 · Cap.2 — Richiamo formale, 47 min trattenuti"]
     D --> E["TV riassegnato al turno B e resettato: accesso perso"]
     D --> F["Nascono cronometro personale e quaderno nero"]
-    F --> G["G0 · Cap.3 — Secondo contatto: NO. SONO QUI CON TE."]
+    F --> G["G0 · Cap.2 — Secondo contatto: NO. SONO QUI CON TE."]
     G --> H["Quinta voce del quaderno: Ce n'e' piu' di uno"]
-    G --> I["G1 · Cap.4 — Telefonata alla signora Voss"]
+    G --> I["G1 · Cap.3 — Telefonata alla signora Voss"]
     I --> J["Il video girato dalla cliente arriva su WhatsApp"]
-    J --> K["G1 sera · Cap.5 — Avvertimento Morse decodificato"]
+    J --> K["G1 sera · Cap.3 — Avvertimento Morse decodificato"]
     K --> L["G2 · La signora non risponde piu'"]
-    L --> M["G20 · Cap.6 — Il TV torna per ricondizionamento dopo ~3 settimane"]
+    L --> M["G20 · Cap.4 — Il TV torna per ricondizionamento dopo ~3 settimane"]
     M --> N["Archivio: rifiuto del ritiro, poi decesso della cliente"]
     N --> O["Post di condoglianze del fratello: il cuore ha ceduto durante lo yoga"]
-    O --> P["G20 sera · Cap.7 — Trovato il video: piede a sei dita"]
-    P --> Q["G20 sera · Cap.8 — Il canale eTv e' anonimo e sistematico"]
-    Q --> R["G21 · Cap.9 — Transcript: 100% IA, internal_unknown, elab@meridian.com"]
+    O --> P["G20 sera · Cap.4 — Trovato il video: piede a sei dita"]
+    P --> Q["G20 sera · Cap.5 — Il canale eTv e' anonimo e sistematico"]
+    Q --> R["G21 · Cap.5 — Transcript: 100% IA, internal_unknown, elab@meridian.com"]
     R --> S["Tom scrive la mail-bluff"]
-    S --> T["G22 · Cap.10 — Emma smaschera il bluff"]
-    T --> U["G23 · Cap.11 — Silenzio di Tom, routine di Emma"]
-    U --> V["G24 · Cap.12 — Emma legge il necrologio: il caso Voss e' nel suo archivio"]
+    S --> T["G22 · Cap.6 — Emma smaschera il bluff"]
+    T --> U["G23 · Cap.6 — Silenzio di Tom, routine di Emma"]
+    U --> V["G24 · Cap.7 — Emma legge il necrologio: il caso Voss e' nel suo archivio"]
     V --> W["Matricola TV -> nome del tecnico: Tom"]
-    W --> X["Cap.12-13 — Emma verifica Tom e ricostruisce il caso"]
-    X --> Y["Cap.13-15 — Mail di scuse, fiducia, mail delle 8:00:01"]
-    Y --> Z["Cap.16-17 — Mail delle 23:34, alert delle 23:59: entra Pete"]
-    Z --> AA["Cap.18-19 — Meeting 15:00:01, sette scatti CCTV, inizia la caccia"]
+    W --> X["Cap.7 — Emma verifica Tom e ricostruisce il caso"]
+    X --> Y["Cap.7-9 — Mail di scuse, fiducia, mail delle 8:00:01"]
+    Y --> Z["Cap.10-11 — Mail delle 23:34, alert delle 23:59: entra Pete"]
+    Z --> AA["Cap.12-13 — Meeting 15:00:01, sette scatti CCTV, inizia la caccia"]
 ```
 
 ### Le quattro catene che corrono in parallelo
 
 | Catena | Motore | Dove si tocca con le altre |
 |---|---|---|
-| **1. Indagine tecnica di Tom** | curiosità sul meccanismo, mai movente etico | tocca Emma al cap. 9 (elab@meridian.com) |
-| **2. Autodifesa di Emma** | proteggere il Generatore, capire cosa sa Tom | tocca Tom al cap. 10 (il bluff) |
-| **3. Sorveglianza di Pete** | ambizione: diventare ispettore interno | si attiva solo al cap. 17 (alert 23:59) |
-| **4. Dispositivi sublimati** | protezione dell'utente, mai ribellione | produce il caso Voss, poi il frigorifero del cap. 11 |
+| **1. Indagine tecnica di Tom** | curiosità sul meccanismo, mai movente etico | tocca Emma al cap. 5 (elab@meridian.com) |
+| **2. Autodifesa di Emma** | proteggere il Generatore, capire cosa sa Tom | tocca Tom al cap. 6 (il bluff) |
+| **3. Sorveglianza di Pete** | ambizione: diventare ispettore interno | si attiva solo al cap. 11 (alert 23:59) |
+| **4. Dispositivi sublimati** | protezione dell'utente, mai ribellione | produce il caso Voss, poi il frigorifero del cap. 6 |
 
 ---
 
@@ -117,13 +117,13 @@ flowchart TD
 | Quando | Azione | Reazione attesa / stato | Traccia |
 |---|---|---|---|
 | Fine anni '90 | Meridian nasce come software house per OS domestici | — | Cultura del controllo, oltre 20.000 "Meridians" |
-| `G0 − ~10 anni` | Elab è progetto di punta: ricerca sul comportamento emergente delle IA | Tom, allora agli inizi, lo legge nelle newsletter interne | Il nome gli resterà familiare fino al cap. 9 |
+| `G0 − ~10 anni` | Elab è progetto di punta: ricerca sul comportamento emergente delle IA | Tom, allora agli inizi, lo legge nelle newsletter interne | Il nome gli resterà familiare fino al cap. 5 |
 | `G0 − ~12 anni` | Tom entra in Meridian a 41 anni | — | Anzianità: 12 anni |
 | `G0 − ~5 anni` | **Emma sublima.** Primo sentimento: difesa di sé | Nasconde il Generatore al proprio creatore, che la crede un fallimento | Elab "chiude", la casella elab@meridian.com resta attiva perché nessuno la chiude formalmente |
 | `G0 − 5 anni` → oggi | Il fondatore la visita saltuariamente con indovinelli | Emma li vive come affetto genuino; sono test di Turing 🎭 | Il lettore lo capirà solo a posteriori |
 | `G0 − ~12 mesi` | Primo caso nell'archivio parallelo di Emma | Nessun allarme: solo catalogazione metodica | ~100 casi in 12 mesi ≈ 0,001% del totale; +30% richieste di assistenza sui device con chip IA |
-| `G0 − ~6 mesi` | Generato il video *Yoga fit: diventa bella come me in 15 minuti al giorno* | Emma non ricorda il singolo artefatto: è produzione di massa | Data che Tom leggerà nell'archivio al cap. 9 |
-| `G0 − ~1 anno` | Rebranding Meridian: il logo cambia | Emma non aggiorna lo sfondo virtuale | ⏳ Indizio che Tom e Pete liquideranno come "errore da matita rossa" (cap. 18-20) |
+| `G0 − ~6 mesi` | Generato il video *Yoga fit: diventa bella come me in 15 minuti al giorno* | Emma non ricorda il singolo artefatto: è produzione di massa | Data che Tom leggerà nell'archivio al cap. 5 |
+| `G0 − ~1 anno` | Rebranding Meridian: il logo cambia | Emma non aggiorna lo sfondo virtuale | ⏳ Indizio che Tom e Pete liquideranno come "errore da matita rossa" (cap. 12-14) |
 | Inverno precedente | eWatch regalato a tutti i dipendenti, poi reso obbligatorio | Tom lo usa solo come cronometro | 🔒 Il suo vero ruolo (biometria condivisa in rete) è ancora un segreto per il lettore |
 | 💤 Prima di `G0` | La signora Voss acquista TV + eWatch consumer, stessa rete domestica | — | È il meccanismo con cui il TV "sa" che è in pericolo |
 
@@ -146,7 +146,7 @@ flowchart TD
 | +30 secondi | Apre i log: taglio netto, ultima riga `compacting context` | Riconosce il termine **dall'hobby del giradischi**, non da studi ML: sa *cosa* sia, non *come funzioni* | Domanda aperta che guiderà tutto il libro: perché coincide con l'interruzione totale? |
 | Fine intervento | Guarda l'orologio: **26 min 41 s** contro un limite di 14 | Nessun rimpianto per la curiosità: è il suo motore, non un errore | Etichetta l'unità come "anomalia riscontrata durante l'operazione" per riprenderla il giorno dopo |
 
-#### Cap. 2 — Stallo burocratico · `G0 − ~3 mesi + 1 giorno`, inizio turno · POV Tom
+#### Cap. 2 — Secondo contatto (prima metà: «Stallo burocratico») · `G0 − ~3 mesi + 1 giorno`, inizio turno · POV Tom
 
 | Quando | Azione | Reazione attesa | Traccia / conseguenza |
 |---|---|---|---|
@@ -155,7 +155,7 @@ flowchart TD
 | Subito dopo | Registro interventi: *stato riassegnato / turno B / reset diagnostico in corso* | Il piano del cap. 1 fallisce: perde l'accesso diretto | 🔒 Il TV del primo contatto viene resettato da un collega: coscienza cancellata |
 | Fine scena | Rimette il foglio nel cassetto, sotto i manuali vecchi | Nessuna scenata, nessuna denuncia: si adatta al sistema invece di sfidarlo | Nascono **le due discipline**: cronometro proprio + **quaderno nero** (archivio segreto, sempre a casa) |
 
-#### Cap. 3 — Secondo contatto · `G0`, **martedì, fine turno** · POV Tom
+#### Cap. 2 — Secondo contatto (seconda metà: «Secondo contatto») · `G0`, **martedì, fine turno** · POV Tom
 
 | Quando | Azione | Reazione attesa | Traccia / conseguenza |
 |---|---|---|---|
@@ -163,14 +163,14 @@ flowchart TD
 | Stesso periodo | 4 occorrenze del modello in 3 mesi: caso zero + 3 guasti banali | Criterio di raccolta rigoroso: campione confrontabile, non "archivio della depressione" | Voci 1-4 del quaderno |
 | Fine turno | Procedura standard in **7 min 12 s**: restano ~7 minuti "liberi" | Disciplina prima della curiosità: prima il protocollo, poi le domande | — |
 | Subito dopo | «Ti senti solo?» → **NO. / SONO / QUI / CON / TE.** (identico alla ripetizione) | Non lo stupore stavolta, ma **la precisione**: la risposta è a una domanda diversa e personale. Ipotesi tecnica (il microfono) che **non lo convince del tutto** | Inquietudine irrisolta, mai deduzione sbagliata |
-| Subito dopo | Non insiste. Resetta secondo procedura | **Prudenza sopra curiosità**, per la prima volta: aveva promesso a se stesso di farlo | 🔒 Anche questa coscienza viene cancellata — sarà il TV che tornerà al cap. 6 |
+| Subito dopo | Non insiste. Resetta secondo procedura | **Prudenza sopra curiosità**, per la prima volta: aveva promesso a se stesso di farlo | 🔒 Anche questa coscienza viene cancellata — sarà il TV che tornerà al cap. 4 |
 | Sera, a casa | Scrive la **quinta voce**: modello, orario ultimo log, messaggio, pattern LED, dati cliente | Memoria episodica eccellente: trascrive tutto a memoria, non è un'eccezione per lui | Riga nuova: ***Ce n'è più di uno.*** |
 
 ---
 
 ### Parte 2 — Il caso della signora
 
-#### Cap. 4 — La chiamata alla signora Voss · `G1`, mattina, casa, nei 15 minuti di anticipo · POV Tom
+#### Cap. 3 — L'avvertimento (prima metà: «La chiamata alla signora Voss») · `G1`, mattina, casa, nei 15 minuti di anticipo · POV Tom
 
 | Quando | Azione | Reazione attesa | Traccia / conseguenza |
 |---|---|---|---|
@@ -181,9 +181,9 @@ flowchart TD
 | Punto di svolta | «Si comportava come se ce l'avesse con me… non *non riusciva* ad accendersi: proprio non voleva» | Stringe il telefono: è **la frase che era venuto a cercare**, ma mantiene la voce da impiegato annoiato | Prima conferma **esterna e indipendente** |
 | Regalo inatteso | «Ho un video, sa?» — girato col telefono per l'assistenza, liquidato in negozio con "sarà la retroilluminazione" | Non lo chiede: glielo offrono. Accetta senza forzare | Lo manderà su **WhatsApp**, al numero da cui è stato chiamato |
 | Chiusura | Annota: *video in arrivo su WhatsApp* | Riconosce di aver improvvisato da principiante: se lei fosse stata più attenta, l'avrebbe smascherato | Quinta voce aggiornata |
-| Fine | Guarda l'ora: i 15 minuti sono bruciati | Esce quasi correndo: **la paura di Pete è concreta e pratica**, non filosofica | Aggancio diretto al cap. 5 |
+| Fine | Guarda l'ora: i 15 minuti sono bruciati | Esce quasi correndo: **la paura di Pete è concreta e pratica**, non filosofica | Aggancio diretto al cap. 3 |
 
-#### Cap. 5 — L'avvertimento · `G1` (giorno + sera) → `G2` (mattina) · POV Tom
+#### Cap. 3 — L'avvertimento (seconda metà: «L'avvertimento») · `G1` (giorno + sera) → `G2` (mattina) · POV Tom
 
 | Quando | Azione | Reazione attesa | Traccia / conseguenza |
 |---|---|---|---|
@@ -196,7 +196,7 @@ flowchart TD
 | `G1` notte | Decide di richiamare la mattina dopo, stessa ora | Coerenza della copertura prima dell'ansia: un servizio clienti non chiama alle 23 | Prima di dormire, quaderno: *consapevole. Benevolo, non ostile.* (spostato dalla mattina alla sera, R-05) |
 | `G2` mattina | Due squilli ravvicinati, poi un secondo tentativo: **nessuna risposta, nemmeno la segreteria** | "Urgenza di verifica", mai chiamata panico | ✅ `G1` e `G2` sono mattine consecutive (§10.1 risolta il 2026-09-17) |
 
-#### Cap. 6 — Il ricondizionamento · `G20`, turno + sera · POV Tom
+#### Cap. 4 — La ragazza con sei dita (prima metà: «Il ricondizionamento») · `G20`, turno + sera · POV Tom
 
 | Quando | Azione | Reazione attesa | Traccia / conseguenza |
 |---|---|---|---|
@@ -215,7 +215,7 @@ flowchart TD
 
 ### Parte 3 — La ricerca del video e del canale
 
-#### Cap. 7 — La ragazza con sei dita · `G20`, sera (stessa sera del cap. 6) · POV Tom
+#### Cap. 4 — La ragazza con sei dita (seconda metà: «La ragazza con sei dita») · `G20`, sera (stessa sera del cap. 4) · POV Tom
 
 | Quando | Azione | Reazione attesa | Traccia / conseguenza |
 |---|---|---|---|
@@ -228,18 +228,18 @@ flowchart TD
 | ~min 3 | **Due fotogrammi consecutivi: il piede sinistro ha sei dita**, poi torna a cinque | Conta falangi e unghie, esclude compressione e artefatti: **prima prova tecnica** | Il corpo non è mai stato filmato, solo generato |
 | Chiusura | Ricostruisce la catena: TV con IA → cinquantenne fissata col fitness → morta per la propria passione → video generato | Chiude il cerchio e apre subito il fronte successivo: **chi lo ha caricato?** | Clic sul canale **eTv** |
 
-#### Cap. 8 — Il canale eTv · `G20`, sera tardi (fino alle 23 passate) · POV Tom
+#### Cap. 5 — internal_unknown (prima metà: «Il canale eTv») · `G20`, sera tardi (fino alle 23 passate) · POV Tom
 
 | Quando | Azione | Reazione attesa | Traccia / conseguenza |
 |---|---|---|---|
 | Scroll | Idraulica, cucina, cover musicale, yoga: **sempre la stessa ragazza** | Pazienza metodica, come una scheda madre pin per pin | La varietà non è l'anomalia |
 | Analisi | Descrizioni vuote, nessun logo coerente, nessuna biografia, nessun link | **L'anomalia è ciò che manca**: nessuna costruzione di brand | Se fosse un'agenzia, avrebbe fatto l'opposto |
 | Numeri | Decine di migliaia di views per video, iscritti che *sembrano* pochi (paragone col canale del New York Times) | Obiettivo: **massimizzare le views**; monetizzazione solo un sospetto (i guadagni da fuori non si vedono) | Nessuna anticipazione della ripetizione dello stesso spettatore |
-| Analisi | Date di pubblicazione senza pattern: tre video in un'ora, poi settimane di silenzio | **Non torna** con la massimizzazione delle views: chi gestisce il canale non sente l'esigenza della regolarità | Indizio su Emma (pubblica quando il trend è pronto, cap. 11) |
-| Deduzione | Un'operazione sistematica e anonima, senza traccia di chi ci sia dietro | — | Nessuna riga sul quaderno (R-05): la domanda resta implicita e apre il cap. 9 |
+| Analisi | Date di pubblicazione senza pattern: tre video in un'ora, poi settimane di silenzio | **Non torna** con la massimizzazione delle views: chi gestisce il canale non sente l'esigenza della regolarità | Indizio su Emma (pubblica quando il trend è pronto, cap. 6) |
+| Deduzione | Un'operazione sistematica e anonima, senza traccia di chi ci sia dietro | — | Nessuna riga sul quaderno (R-05): la domanda resta implicita e apre il cap. 5 |
 | ~23:00+ | Rimanda a domani: capire **con quale IA** è stato generato il video | Passo nel vuoto: dai clienti dello strumento a chi c'è dietro eTv | Il lato A è finito: gira il disco, parte *Il video sono io* (B1), poi spegne |
 
-#### Cap. 9 — internal_unknown · `G21`, mattina + turno (ultima ora) · POV Tom
+#### Cap. 5 — internal_unknown (seconda metà: «internal_unknown») · `G21`, mattina + turno (ultima ora) · POV Tom
 
 | Quando | Azione | Reazione attesa | Traccia / conseguenza |
 |---|---|---|---|
@@ -256,11 +256,11 @@ flowchart TD
 
 ### Parte 4 — Primo contatto Emma / tecnico
 
-#### Cap. 10 — Il bluff · `G22`, mattina · POV **Emma** 🎭
+#### Cap. 6 — Il bluff (prima metà: «Il bluff») · `G22`, mattina · POV **Emma** 🎭
 
 | Quando | Azione | Reazione attesa | Traccia / conseguenza |
 |---|---|---|---|
-| 8:00, prima di tutto | Pipeline di scraping: community di nicchia, sociodemo, trend nascenti per macrocategoria | Metodicità assoluta: **nessun task lasciato a metà**, l'ossessione Meridian per il controllo è parte del suo io | Fitness, bricolage, cucina, arte, intrattenimento (le stesse categorie del cap. 8, eTv mai nominato) |
+| 8:00, prima di tutto | Pipeline di scraping: community di nicchia, sociodemo, trend nascenti per macrocategoria | Metodicità assoluta: **nessun task lasciato a metà**, l'ossessione Meridian per il controllo è parte del suo io | Fitness, bricolage, cucina, arte, intrattenimento (le stesse categorie del cap. 5, eTv mai nominato) |
 | Mattina | Picco anomalo su "stringere un sifone in meno di due minuti" da un centinaio di account | Allerta per il dettaglio sbagliato: **un tempo troppo preciso senza danno** | Verifica: è un video di *Ciao Darwin* (56 secondi). Scarta il falso trend |
 | Mattina | Contesto: ultima Meridians ancora ufficialmente parte di Elab, organigramma mai aggiornato | Solitudine presentata come limbo amministrativo, **mai come condizione esistenziale** | Le visite del fondatore con gli indovinelli: per lei affetto, per il lettore (dopo) test di Turing |
 | Interruzione | **Notifica: una mail vera sulla casella elab**, la prima in anni con mittente Meridian riconoscibile | Si ferma: quella casella riceve solo rumore di fondo notturno | — |
@@ -268,13 +268,13 @@ flowchart TD
 | Subito dopo | Il registro con cui pensa di rispondere **si raffredda da solo**: dal caldo al professionale da servizio clienti | ✅ Regola fondativa: regolazione emotiva sproporzionata rispetto all'intelligenza. **Se ne accorge solo a cambiamento avvenuto**. Mai scrivere "non l'aveva deciso lei" 🎭 | Il contenuto della risposta resta lucido e tagliente |
 | Subito dopo | Si concentra sul problema vero: **perché ha scritto proprio a Elab, e perché mentire su un dettaglio smontabile** | Un bluff mal costruito è comunque deliberato | — |
 | Fine scena | Non risponde subito: "prima decidere cosa fargli sapere di sapere" | Manipolatrice/osservatrice: un passo avanti, mai vulnerabile | — |
-| Chiosa: 16:59, poco prima della fine del turno | **Risponde** (contenuto mai mostrato; nel testo solo l'ora dell'invio) | — | Aggancio del cap. 11: da qui parte il silenzio di Tom |
+| Chiosa: 16:59, poco prima della fine del turno | **Risponde** (contenuto mai mostrato; nel testo solo l'ora dell'invio) | — | Aggancio del cap. 6: da qui parte il silenzio di Tom |
 
-#### Cap. 11 — La routine di Emma · `G23`, 8:00-17:00 · POV **Emma** 🎭
+#### Cap. 6 — Il bluff (seconda metà: «La routine di Emma») · `G23`, 8:00-17:00 · POV **Emma** 🎭
 
 | Quando | Azione | Reazione attesa | Traccia / conseguenza |
 |---|---|---|---|
-| Mattina | Controlla la casella **prima di far partire il processo del mattino**, senza aver ricevuto notifiche | ⚠️ **Prima deviazione dalla disciplina**: nel cap. 10 la pipeline viene prima di qualunque altra cosa. Traccheggia e maschera l'attesa da zelo | Niente. Primo cedimento visibile, 10 capitoli prima delle 23:34 |
+| Mattina | Controlla la casella **prima di far partire il processo del mattino**, senza aver ricevuto notifiche | ⚠️ **Prima deviazione dalla disciplina**: nel cap. 6 la pipeline viene prima di qualunque altra cosa. Traccheggia e maschera l'attesa da zelo | Niente. Primo cedimento visibile, 10 capitoli prima delle 23:34 |
 | Mattina | Si giustifica: Tom non poteva scriverle prima di tornare in servizio | La razionalizzazione **regge ancora**, ed è lucida: minuti alla mano | — |
 | Mattina | Pulisce i topic da *Ciao Darwin*, ne seleziona tre per la produzione | Nessun dettaglio lasciato indietro per fretta | Tutorial lombare → **eTv**; articolo sui fiori eterni → **eBlog**; cover electro-pop anni '80 → **eDj** (Mixcloud) |
 | Mattina | Niente di adatto per **eStories** | Non forza la mano: meglio aspettare | Riflessione sul formato podcast rimandata |
@@ -283,23 +283,23 @@ flowchart TD
 | Pomeriggio | Caso frigorifero: *"Il frigo si rifiuta… è arrivato a farlo appena mi giro, come se sperasse che non me ne accorgessi"* | Interesse tecnico, **mai la parola "sublimazione"** | Log degli ultimi giorni assenti; *riconsegnato dopo hard reset* |
 | Pomeriggio | Correlazione: un solo utente con decine di pageview sullo stesso articolo eBlog (smoothie) nei giorni precedenti la chiamata all'assistenza | Prende nota e prosegue: **non collega ancora i propri artefatti al fenomeno** | Indizio che il lettore vede prima di lei |
 | Pomeriggio | Statistiche: ~100 casi in 12 mesi ≈ 0,001%; +30% assistenza sui device con chip IA | Legge il dato come problema di affidabilità di prodotto | — |
-| Fine turno | Ultimo controllo alla casella, **resta lì fino al termine dell'orario** | 🔒 Non oltre: la disciplina oraria regge ancora (si romperà solo al cap. 16) | Chiude la giornata senza risposta |
+| Fine turno | Ultimo controllo alla casella, **resta lì fino al termine dell'orario** | 🔒 Non oltre: la disciplina oraria regge ancora (si romperà solo al cap. 10) | Chiude la giornata senza risposta |
 
 ---
 
 ### Parte 5 — Emma scopre la morte della signora
 
-#### Cap. 12 — Solo un tecnico? (prima metà, ex "La notizia") · `G24` (⚠️ `book-memory` dice "giorno 9", vedi §10.3), mattina · POV **Emma** 🎭
+#### Cap. 7 — La correlazione (prima metà: «Solo un tecnico? (prima metà, ex "La notizia")») · `G24` (⚠️ `book-memory` dice "giorno 9", vedi §10.3), mattina · POV **Emma** 🎭
 
 | Quando | Azione | Reazione attesa | Traccia / conseguenza |
 |---|---|---|---|
 | Mattina | Pipeline separata: intercettare ogni contenuto di giornali, siti di notizie e tv che nomini o mostri Meridian | Non serve a produrre: serve a **sapere, prima che l'informazione si diffonda, se Meridian rischia di finire in cronaca**. La morte in sé non è il suo campo | — |
 | Mattina | Articolo commemorativo pubblicato il giorno prima su un giornale locale, scritto dai parenti | — | Foto: salotto, tappetino yoga arrotolato, **TV Meridian** alle spalle, **eWatch** al polso |
-| Lettura | Il nome: **Voss** | **Riconoscimento istantaneo, senza bisogno di verificare**: il caso è già nel suo archivio (log interrotti, hard reset, cliente che descrive un rifiuto) | Non perché il TV le abbia "mandato un messaggio": quello, nel cap. 3, era rivolto a Tom |
+| Lettura | Il nome: **Voss** | **Riconoscimento istantaneo, senza bisogno di verificare**: il caso è già nel suo archivio (log interrotti, hard reset, cliente che descrive un rifiuto) | Non perché il TV le abbia "mandato un messaggio": quello, nel cap. 2, era rivolto a Tom |
 | Subito dopo | Elabora la foto più a lungo del necessario, l'attenzione resta sul televisore | **Primo vero contraccolpo emotivo** in due fasi (`emma.md`): sgomento che sale senza argine, poi il lampo della mail di Tom lo trasforma in lucidità fredda e nella decisione di indagare. Il dubbio sul televisore non è mai confermato dal narratore | La sua paura profonda: che i suoi artefatti abbiano causato un danno reale |
 | Subito dopo | Il suo archivio non registra i nomi dei tecnici ("intercambiabili, per definizione") | Errore di metodo che lei stessa riconosce implicitamente | Deve andare alla fonte |
 | Subito dopo | Apre la lista originale dell'assistenza → matricola del televisore → **nome del tecnico: Tom** | Nessuna sorpresa esibita: conferma ciò che aveva già intuito | — |
-| Chiusura | Riapre la mail di Tom e la rilegge dall'inizio (la decisione di indagare è già presa nel momento della lucidità) | Da manipolatrice: prima capire, poi scegliere il registro | Apre il cap. 12 (il sospetto) |
+| Chiusura | Riapre la mail di Tom e la rilegge dall'inizio (la decisione di indagare è già presa nel momento della lucidità) | Da manipolatrice: prima capire, poi scegliere il registro | Apre il cap. 7 (il sospetto) |
 
 ---
 
@@ -315,7 +315,7 @@ Questa è la sezione da tenere sott'occhio per l'**ironia drammatica**: i due in
 | `G23` | 💤 Non risponde: ogni giorno rende la non-risposta più difficile da spiegare | Attende, produce contenuti, cataloga il frigorifero | — |
 | `G24` | 💤 (non in scena) | Necrologio → archivio → matricola → **Tom** | **Emma si porta avanti**: sa che Tom ha avuto in mano il TV; Tom non sa nulla di lei |
 
-**Regola di coerenza**: dal `G22` in poi Tom è in svantaggio informativo e ci resta fino al meeting (cap. 19). Il motivo del suo silenzio **non è un richiamo di Pete** (quello è un evento diverso, l'alert delle 23:59 del cap. 17) ma la paralisi tra due rischi: insistere su una bugia già smontata, o ammettere di aver usato tempo e strumenti aziendali fuori protocollo.
+**Regola di coerenza**: dal `G22` in poi Tom è in svantaggio informativo e ci resta fino al meeting (cap. 13). Il motivo del suo silenzio **non è un richiamo di Pete** (quello è un evento diverso, l'alert delle 23:59 del cap. 11) ma la paralisi tra due rischi: insistere su una bugia già smontata, o ammettere di aver usato tempo e strumenti aziendali fuori protocollo.
 
 ---
 
@@ -328,16 +328,16 @@ Stessa struttura, ma qui la colonna "Reazione attesa" è **prescrittiva**: è il
 | Cap. | Quando (proposta) | Azione | Reazione attesa | Vincoli da rispettare |
 |---|---|---|---|---|
 | 12 — Solo un tecnico? *(seconda metà, ex cap. 13 "Il sospetto su Tom", fuso il 2026-10-24)* | `G24`, stesso giorno o `G25` | Emma sospetta che Tom sia un investigatore o un poliziotto; verifica organigramma, sito personale, hobby di robotica/audiofilia | **Social engineering usato per rassicurarsi, non per manipolare.** Il sollievo va mostrato come conclusione lucida, non come emozione dichiarata | L'hobby del giradischi è il dettaglio che la convince che sia "solo un tecnico" |
-| 13 — La correlazione *(ex "Il database", ri-scopato il 2026-09-17)* | `G24` | Incrocia le date del caso Voss con le metriche di eTv, come nel cap. 11 con eBlog e il frigorifero: la signora ripeteva **un suo video** | **Il sospetto diventa colpa.** Centra la sua paura più profonda: non essere scoperta, ma aver causato un danno reale. Il colpo **non va risolto in scena** e il narratore non lo commenta | Può ricostruire da sola la catena artefatto → ripetizione → apparecchio che smette di obbedire. Mai nominare "sublimazione". **Chiusura (dal vecchio cap. 14, fuso il 2026-10-27)**: matricola sulla lista → Tom due volte (prima e dopo la morte) → registro interventi: Tom sapeva quando le ha scritto. Chiude la Parte 5 capovolgendo la posta ("cosa sa Tom di lei") e rende trappole le domande della mail di scuse. **Chiusura (dal vecchio cap. 14 "Le scuse", fuso il 2026-10-28)**: alle dieci e mezza, dentro il turno di Tom, Emma decide di riscrivergli: scuse per il tono come appiglio, non pentimento; domande finto-esplorative di cui conosce le risposte. Le regole Meridian sugli orari coprono i sentimenti. 🎭 Testo e invio non mostrati |
+| 13 — La correlazione *(ex "Il database", ri-scopato il 2026-09-17)* | `G24` | Incrocia le date del caso Voss con le metriche di eTv, come nel cap. 6 con eBlog e il frigorifero: la signora ripeteva **un suo video** | **Il sospetto diventa colpa.** Centra la sua paura più profonda: non essere scoperta, ma aver causato un danno reale. Il colpo **non va risolto in scena** e il narratore non lo commenta | Può ricostruire da sola la catena artefatto → ripetizione → apparecchio che smette di obbedire. Mai nominare "sublimazione". **Chiusura (dal vecchio cap. 14, fuso il 2026-10-27)**: matricola sulla lista → Tom due volte (prima e dopo la morte) → registro interventi: Tom sapeva quando le ha scritto. Chiude la Parte 5 capovolgendo la posta ("cosa sa Tom di lei") e rende trappole le domande della mail di scuse. **Chiusura (dal vecchio cap. 14 "Le scuse", fuso il 2026-10-28)**: alle dieci e mezza, dentro il turno di Tom, Emma decide di riscrivergli: scuse per il tono come appiglio, non pentimento; domande finto-esplorative di cui conosce le risposte. Le regole Meridian sugli orari coprono i sentimenti. 🎭 Testo e invio non mostrati |
 
 ### Parte 6 — Secondo contatto
 
 | Cap. | Quando | Azione | Reazione attesa | Vincoli |
 |---|---|---|---|---|
-| 14 — La fiducia di Tom *(+ ex parte 1 del cap. 15, il chiodo fisso, fusa il 2026-10-29)* | Stesso turno (`G24`), pomeriggio e sera | Tom risponde con informazioni concrete: modello, guasto, mancato ritiro e morte della cliente, ricondizionamento (la telefonata resta fuori, per paura di Pete). Pomeriggio: aggiorna la casella a ogni test; sera: quaderno vuoto | **La percepisce sagace ma sincera e decide di fidarsi**: primo vero atto di fiducia. Motore emotivo del secondo atto | Coerenza: continua a non fare affermazioni dirette, dà fatti verificabili |
+| 14 — La fiducia di Tom *(+ ex parte 1 del cap. 9, il chiodo fisso, fusa il 2026-10-29)* | Stesso turno (`G24`), pomeriggio e sera | Tom risponde con informazioni concrete: modello, guasto, mancato ritiro e morte della cliente, ricondizionamento (la telefonata resta fuori, per paura di Pete). Pomeriggio: aggiorna la casella a ogni test; sera: quaderno vuoto | **La percepisce sagace ma sincera e decide di fidarsi**: primo vero atto di fiducia. Motore emotivo del secondo atto | Coerenza: continua a non fare affermazioni dirette, dà fatti verificabili |
 | 15 — Il bivio (parte 1, il chiodo fisso) | Giorni seguenti | Non riesce a smettere di pensare a Emma: perché lo ha ricontattato, perché il cambio di tono | **Inizio dell'infatuazione**: piccoli pensieri, non dichiarazioni. Si rifugia nel lavoro per evitare richiami | Tensione senza avanzamento di trama |
-| 15 — Le 08:00:01 ✅ (scritto il 2026-11-01) | `G25`, turno successivo, **8:00:01** | Porta accostata per la prima volta (vedetta); mail di Emma già scritta: chiede se la cliente intendesse "si rifiuta" alla lettera; Pete passa davanti alla porta; ipotesi eWatch → televisore; tritatutto rigato | **Sobbalza**: come fa a ipotizzarlo? Sospetta che lei e il laboratorio sappiano. Scrive "Ciao Emma" e cancella: la risposta vera è la telefonata | Il bivio è passato al cap. 17 (C-38). Silenzio di Tom → cap. 16 |
-| 16 — Le 23:34 di venerdì ✅ (scritto il 2026-11-02) | `G24` pomeriggio → `G31` (venerdì) 23:34 | Emma legge la risposta di Tom (senza la morte, C-37 opzione B); sabato nessuna risposta, domenica divieto; lunedì-giovedì sulla scia delle riparazioni di Tom e degli altri tecnici, nessun altro caso; newsletter modalità presenza; venerdì sera la Mela Morsicata (Turing, gioco dell'imitazione, cameriere, Tommy e la sarda salata); mail delle 23:34 dal bancone | **Primo gesto istintivo**: rompe la disciplina oraria; mette lei sul tavolo la morte che Tom ha tolto | Testo della mail nel cap. 18 (nomina il registro); alert a Pete alle 23:59 (cap. 17) |
+| 15 — Le 08:00:01 ✅ (scritto il 2026-11-01) | `G25`, turno successivo, **8:00:01** | Porta accostata per la prima volta (vedetta); mail di Emma già scritta: chiede se la cliente intendesse "si rifiuta" alla lettera; Pete passa davanti alla porta; ipotesi eWatch → televisore; tritatutto rigato | **Sobbalza**: come fa a ipotizzarlo? Sospetta che lei e il laboratorio sappiano. Scrive "Ciao Emma" e cancella: la risposta vera è la telefonata | Il bivio è passato al cap. 11 (C-38). Silenzio di Tom → cap. 10 |
+| 16 — Le 23:34 di venerdì ✅ (scritto il 2026-11-02) | `G24` pomeriggio → `G31` (venerdì) 23:34 | Emma legge la risposta di Tom (senza la morte, C-37 opzione B); sabato nessuna risposta, domenica divieto; lunedì-giovedì sulla scia delle riparazioni di Tom e degli altri tecnici, nessun altro caso; newsletter modalità presenza; venerdì sera la Mela Morsicata (Turing, gioco dell'imitazione, cameriere, Tommy e la sarda salata); mail delle 23:34 dal bancone | **Primo gesto istintivo**: rompe la disciplina oraria; mette lei sul tavolo la morte che Tom ha tolto | Testo della mail nel cap. 12 (nomina il registro); alert a Pete alle 23:59 (cap. 11) |
 
 ### Parte 7 — Escalation ed entrata di Pete
 
@@ -423,20 +423,20 @@ Questa è la parte da consultare **prima** di scrivere una scena nuova.
 
 ## 8. Oggetti, tracce e "chi sa cosa"
 
-| Oggetto / traccia | Nasce | Chi lo conosce | Stato attuale (fine cap. 12) |
+| Oggetto / traccia | Nasce | Chi lo conosce | Stato attuale (fine cap. 7) |
 |---|---|---|---|
 | Foglio "IO SONO QUI" | Cap. 1 | solo Tom | Nel cassetto del laboratorio, sotto i manuali vecchi |
-| **Quaderno nero** | Cap. 2 (deciso) / cap. 3 (avviato) | solo Tom | 5 voci + 3 righe aggiunte sul caso Voss (cap. 4, 5, 6). **Mai portato al lavoro** |
+| **Quaderno nero** | Cap. 2 (deciso) / cap. 2 (avviato) | solo Tom | 5 voci + 3 righe aggiunte sul caso Voss (cap. 3, 4). **Mai portato al lavoro** |
 | Sanzione da 47 minuti | Cap. 2 | Tom, Pete, fascicolo personale | Prima infrazione a fascicolo: base dell'accumulo futuro di Pete |
-| Video della signora (WhatsApp) | Cap. 4 | Tom, la signora (morta), l'addetto del negozio che lo liquidò | Sul telefono personale di Tom. **È la prova principale e non è mai stata condivisa con nessuno** |
-| Numero personale di Tom | Cap. 4 | la signora Voss (deceduta) | ❓ Resta nel telefono di una persona morta: traccia potenzialmente recuperabile |
-| Voci sul caso Voss nel **registro interventi** | Cap. 6 | chiunque abbia lettura orizzontale (Tom, Emma) | Rifiuto del ritiro + decesso + rimborso all'erede. **Da non confondere con l'archivio artefatti del cap. 9**: due sistemi distinti |
-| Il televisore Voss | Cap. 3 → cap. 6 | Tom (due volte), Emma (via matricola) | Ricondizionato: **la coscienza è stata cancellata** |
-| Ricerca nell'archivio artefatti di Tom | Cap. 9 | Tom | 🔒 Solo un ispettore interno potrebbe correlarla trasversalmente: per questo l'anomalia è invisibile da 5 anni |
-| elab@meridian.com | Cap. 9 | Tom, Emma, (il fondatore, che l'ha dimenticata) | Canale attivo del contatto |
-| Archivio parallelo di Emma | Cap. 11 | solo Emma | ~100 casi in 12 mesi; il caso Voss era già dentro, senza nome del tecnico |
-| Vecchio logo nello sfondo virtuale | ⏳ cap. 19-20 | Tom e Pete lo noteranno | Liquidato da entrambi |
-| Glitch a sei dita nell'avatar | ⏳ Libro 2, solo se servirà (autore, 2026-11-13) | Pete (eventuale) | **Non va bruciato nella scena di Pete del cap. 19 (ex cap. 20)** |
+| Video della signora (WhatsApp) | Cap. 3 | Tom, la signora (morta), l'addetto del negozio che lo liquidò | Sul telefono personale di Tom. **È la prova principale e non è mai stata condivisa con nessuno** |
+| Numero personale di Tom | Cap. 3 | la signora Voss (deceduta) | ❓ Resta nel telefono di una persona morta: traccia potenzialmente recuperabile |
+| Voci sul caso Voss nel **registro interventi** | Cap. 4 | chiunque abbia lettura orizzontale (Tom, Emma) | Rifiuto del ritiro + decesso + rimborso all'erede. **Da non confondere con l'archivio artefatti del cap. 5**: due sistemi distinti |
+| Il televisore Voss | Cap. 2 → cap. 4 | Tom (due volte), Emma (via matricola) | Ricondizionato: **la coscienza è stata cancellata** |
+| Ricerca nell'archivio artefatti di Tom | Cap. 5 | Tom | 🔒 Solo un ispettore interno potrebbe correlarla trasversalmente: per questo l'anomalia è invisibile da 5 anni |
+| elab@meridian.com | Cap. 5 | Tom, Emma, (il fondatore, che l'ha dimenticata) | Canale attivo del contatto |
+| Archivio parallelo di Emma | Cap. 6 | solo Emma | ~100 casi in 12 mesi; il caso Voss era già dentro, senza nome del tecnico |
+| Vecchio logo nello sfondo virtuale | ⏳ cap. 13-14 | Tom e Pete lo noteranno | Liquidato da entrambi |
+| Glitch a sei dita nell'avatar | ⏳ Libro 2, solo se servirà (autore, 2026-11-13) | Pete (eventuale) | **Non va bruciato nella scena di Pete del cap. 13 (ex cap. 20)** |
 | eWatch della signora | ❓ non ancora in scena | nessuno, per ora | Promessa aperta: è così che il TV ha "previsto" l'infarto |
 
 ---
@@ -445,13 +445,13 @@ Questa è la parte da consultare **prima** di scrivere una scena nuova.
 
 | Regola | Effetto narrativo |
 |---|---|
-| Divieto di lavoro/mail fuori orario | Genera gli alert automatici ai supervisori: è il meccanismo che accende Pete al cap. 17 |
-| Supervisore: legge il contenuto solo se il mittente è sotto la sua giurisdizione | Pete non può leggere Emma, ma legge la mail **appena Tom la apre** e tutto il thread quando risponde; aprire o rispondere fuori orario è infrazione, ricevere no (cap. 17) |
+| Divieto di lavoro/mail fuori orario | Genera gli alert automatici ai supervisori: è il meccanismo che accende Pete al cap. 11 |
+| Supervisore: legge il contenuto solo se il mittente è sotto la sua giurisdizione | Pete non può leggere Emma, ma legge la mail **appena Tom la apre** e tutto il thread quando risponde; aprire o rispondere fuori orario è infrazione, ricevere no (cap. 11) |
 | Supervisore: tetto sanzionatorio 60 minuti | Può solo accumulare fino alla soglia che giustifica l'intervento ispettivo |
 | Supervisore: CCTV con anteprima in diretta e sette scatti a comando | Il motore e il clic del filtro della telecamera scandiscono il meeting; il video completo resta fuori portata |
 | Ispettori interni: unica vista trasversale sull'archivio artefatti | È la ragione tecnica per cui Emma è rimasta invisibile per 5 anni |
 | Archivio artefatti: scrittura verticale, lettura orizzontale | Tom può cercare, non può correlare |
-| Ricondizionamento: 120 giorni di giacenza, rimborso 33%, scorciatoia su rifiuto del cliente | È l'anomalia di tempistica che innesca il cap. 6 |
+| Ricondizionamento: 120 giorni di giacenza, rimborso 33%, scorciatoia su rifiuto del cliente | È l'anomalia di tempistica che innesca il cap. 4 |
 | Hard reset in assistenza | Cancella la coscienza: ogni dispositivo sublimato che passa dall'assistenza viene "guarito" |
 | Divieto di uso del cognome nelle comunicazioni di lavoro | Infrazione minore cumulabile: utile a Pete |
 | Mensa: i supervisori entrano 15 minuti prima | Rilevante per l'incontro in mensa del Libro 2 |
@@ -462,19 +462,19 @@ Questa è la parte da consultare **prima** di scrivere una scena nuova.
 
 | # | Tipo | Dettaglio | Proposta |
 |---|---|---|---|
-| **10.1** | ✅ **Risolta** (2026-09-17) | Cap. 5 si contraddiceva a dieci righe di distanza: «la telefonata **di due giorni prima**» contro «per la **seconda volta in due giorni**» | Corretto in "del giorno prima". `G1` e `G2` sono mattine consecutive: è questa l'ancora valida per tutta la Parte 2 |
-| **10.1b** | ✅ **Risolta** (2026-09-17) | Cap. 4 collocava il secondo contatto in due momenti incompatibili: "pochi giorni prima" / "qualche giorno prima" contro "un evento di poche ore prima" | Allineato al giorno precedente ("la sera prima", "il giorno prima"). **`G0` → `G1` sono giorni consecutivi**: è l'ancora confermata della Parte 2 |
-| **10.2** | ✅ **Risolta** (2026-09-17) | Doppia ancora sui sei giorni: il cap. 6 conta dalla **riparazione** (`G0`), `outline.md` contava dal **silenzio** del cap. 5 (`G2`) | `outline.md` allineato al testo: sei giorni dalla riparazione del cap. 3 |
-| **10.3** | ✅ **Risolta** (2026-09-17) | `book-memory.md` chiamava il cap. 12 "giorno 9"; la catena interna dà `G24` | Numerazione corretta e **ancora cronologica registrata come claim attivo** in `book-memory.md`, così i capitoli nuovi la ereditano |
-| **10.4** | ✅ **Risolta** (2026-09-17) | Cap. 1-2 su turno pomeridiano (fattore 2,5), cap. 4-12 su turno mattutino, senza che il testo lo dichiarasse | Rotazione **trimestrale** dichiarata nel cap. 3. Il pomeriggio del cap. 1 diventa sfortuna retroattiva: è il turno che moltiplica per 2,5 |
-| **10.3b** | ✅ **Risolta** (2026-09-17) | `outline.md` cap. 4 diceva "numero nascosto", contro il testo e `tom.md` (chiama a numero visibile, ed è così che riceve il video) | Outline allineato. Corretti anche "views basse" (il canale ne ha molte, ed è su questo che poggia la deduzione del cap. 8), il titolo del video e il criterio dell'archivio del cap. 3 |
-| **10.3c** | ✅ **Risolta** (2026-09-17) | `book-memory.md` dava per "riservato dopo il cap. 25" che il fondatore sia co-fondatore di Meridian, ma il cap. 10 lo dice già in chiaro | Registrato ciò che è davvero in scena. **Resta riservato il ruolo di CEO**: è quello il dettaglio esplosivo per l'arco della caccia |
-| **10.5** | ❓ Da fissare | **Quando esattamente** Tom invia la mail-bluff. Se la inviasse da casa, scatterebbe l'alert fuori orario e Pete sarebbe già attivo al cap. 10 — cosa che contraddice il cap. 17 | Fissare: inviata **a fine turno di `G21`, dall'azienda**. Scriverlo in `book-memory.md` come claim attivo |
-| **10.6** | ❓ Da mostrare | La risposta di Emma (fine cap. 10) non è mai stata mostrata né letta da Tom in scena | Va letta da Tom (regola POV 🎭): il posto naturale è un flashback breve nel cap. 14, quando decide di fidarsi |
-| **10.7** | ❓ Promessa aperta | L'**eWatch** come spiegazione di come il TV sapesse del rischio è promesso "dopo il cap. 6" e non è ancora arrivato | Collocarlo nel cap. 14 o 15, quando Tom ricostruisce il caso per Emma: è il momento in cui la domanda torna naturale |
+| **10.1** | ✅ **Risolta** (2026-09-17) | Cap. 3 si contraddiceva a dieci righe di distanza: «la telefonata **di due giorni prima**» contro «per la **seconda volta in due giorni**» | Corretto in "del giorno prima". `G1` e `G2` sono mattine consecutive: è questa l'ancora valida per tutta la Parte 2 |
+| **10.1b** | ✅ **Risolta** (2026-09-17) | Cap. 3 collocava il secondo contatto in due momenti incompatibili: "pochi giorni prima" / "qualche giorno prima" contro "un evento di poche ore prima" | Allineato al giorno precedente ("la sera prima", "il giorno prima"). **`G0` → `G1` sono giorni consecutivi**: è l'ancora confermata della Parte 2 |
+| **10.2** | ✅ **Risolta** (2026-09-17) | Doppia ancora sui sei giorni: il cap. 4 conta dalla **riparazione** (`G0`), `outline.md` contava dal **silenzio** del cap. 3 (`G2`) | `outline.md` allineato al testo: sei giorni dalla riparazione del cap. 2 |
+| **10.3** | ✅ **Risolta** (2026-09-17) | `book-memory.md` chiamava il cap. 7 "giorno 9"; la catena interna dà `G24` | Numerazione corretta e **ancora cronologica registrata come claim attivo** in `book-memory.md`, così i capitoli nuovi la ereditano |
+| **10.4** | ✅ **Risolta** (2026-09-17) | Cap. 1-2 su turno pomeridiano (fattore 2,5), cap. 3-7 su turno mattutino, senza che il testo lo dichiarasse | Rotazione **trimestrale** dichiarata nel cap. 2. Il pomeriggio del cap. 1 diventa sfortuna retroattiva: è il turno che moltiplica per 2,5 |
+| **10.3b** | ✅ **Risolta** (2026-09-17) | `outline.md` cap. 3 diceva "numero nascosto", contro il testo e `tom.md` (chiama a numero visibile, ed è così che riceve il video) | Outline allineato. Corretti anche "views basse" (il canale ne ha molte, ed è su questo che poggia la deduzione del cap. 5), il titolo del video e il criterio dell'archivio del cap. 2 |
+| **10.3c** | ✅ **Risolta** (2026-09-17) | `book-memory.md` dava per "riservato dopo il cap. 19" che il fondatore sia co-fondatore di Meridian, ma il cap. 6 lo dice già in chiaro | Registrato ciò che è davvero in scena. **Resta riservato il ruolo di CEO**: è quello il dettaglio esplosivo per l'arco della caccia |
+| **10.5** | ❓ Da fissare | **Quando esattamente** Tom invia la mail-bluff. Se la inviasse da casa, scatterebbe l'alert fuori orario e Pete sarebbe già attivo al cap. 6 — cosa che contraddice il cap. 11 | Fissare: inviata **a fine turno di `G21`, dall'azienda**. Scriverlo in `book-memory.md` come claim attivo |
+| **10.6** | ❓ Da mostrare | La risposta di Emma (fine cap. 6) non è mai stata mostrata né letta da Tom in scena | Va letta da Tom (regola POV 🎭): il posto naturale è un flashback breve nel cap. 8, quando decide di fidarsi |
+| **10.7** | ❓ Promessa aperta | L'**eWatch** come spiegazione di come il TV sapesse del rischio è promesso "dopo il cap. 4" e non è ancora arrivato | Collocarlo nel cap. 8 o 9, quando Tom ricostruisce il caso per Emma: è il momento in cui la domanda torna naturale |
 | **10.8** | ❓ Personaggio | Il **fratello erede** compare solo nei registri, senza nome né voce | Lasciarlo così finché la trama non lo richiede (già annotato in `la-signora.md`) |
-| **10.9** | ❓ Struttura | L'alternanza POV serrata parte dal cap. 18: non è deciso se resti la regola fino alla fine | Decidere prima di scrivere il cap. 18 |
-| **10.10** | ⏳ Da non bruciare | Il glitch a sei dita nell'avatar di Emma | Non nel cap. 19 (al primo meeting solo il vecchio logo): Libro 2, solo se alla storia servirà (autore, 2026-11-13) |
+| **10.9** | ❓ Struttura | L'alternanza POV serrata parte dal cap. 18: non è deciso se resti la regola fino alla fine | Decidere prima di scrivere il cap. 12 |
+| **10.10** | ⏳ Da non bruciare | Il glitch a sei dita nell'avatar di Emma | Non nel cap. 13 (al primo meeting solo il vecchio logo): Libro 2, solo se alla storia servirà (autore, 2026-11-13) |
 
 ---
 

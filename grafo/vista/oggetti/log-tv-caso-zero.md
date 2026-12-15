@@ -11,14 +11,14 @@ Il registro di sistema del caso zero. Tom lo apre DOPO la conversazione: è tron
 - Ultima riga: `compacting context` *(cap. 1 r. 89)*
 - La data dell'ultima riga è anteriore all'arrivo sul banco: il log era già interrotto quando il cliente ha consegnato l'apparecchio. Non è stata la conversazione con Tom a interromperlo *(cap. 1 r. 93)*
 - A Tom la riga pare identica («fino alla spaziatura») a una vista mesi prima su un altro apparecchio, in un altro contesto *(cap. 1 r. 87)*
-- Nel cap. 2 è «un log che si era interrotto in un modo in cui nessun log dovrebbe interrompersi» *(cap. 2 r. 17)*
+- Nel cap. 2 è «un log che si era interrotto in un modo in cui nessun log dovrebbe interrompersi» *(cap. 2 r. 18)*
 - Due contesti diversi: su un log Meridian Tom aveva visto quella riga una volta sola, mesi prima; il significato lo conosce dal suo giradischi, dove compare decine di volte *(cap. 1 r. 87-91)*
 
 ## Relazioni
 
 - → termina con [«compacting context»](../termini/compacting-context.md) *(cap. 1 r. 89)*
 - → letto con [Portatile diagnostico](../oggetti/portatile-diagnostico.md) *(cap. 1 r. 85)*
-- ← [Log di sistema del secondo televisore](../oggetti/log-tv-secondo-contatto.md) interrotto allo stesso modo di questa scheda *(cap. 3 r. 19)*
+- ← [Log di sistema del secondo televisore](../oggetti/log-tv-secondo-contatto.md) interrotto allo stesso modo di questa scheda *(cap. 2 r. 60)*
 - ← [Televisore del primo contatto (caso zero)](../oggetti/tv-caso-zero.md) ha come log questa scheda *(cap. 1 r. 85)*
 
 ## Catena degli eventi

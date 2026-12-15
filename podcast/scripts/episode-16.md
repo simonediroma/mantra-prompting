@@ -1,62 +1,134 @@
 ---
 episode: 16
-title: "Capitolo 16 — Le 23:34 di venerdì"
-description: "Tom le ha scritto tutto tranne la cosa più importante. Emma lo segue per una settimana, poi un venerdì sera, al bancone del solito noodle bar, uno sconosciuto le porge un indovinello."
-source: chapters/16-le-2334-di-venerdi.md
-status: "approved"
-recap: "Tom ha trovato la domanda di Emma già in casella alle otto e un secondo, ha capito come il televisore sapeva del cuore della signora e non ha risposto."
-teaser: "nel cuore della notte, una notifica si accende in una cucina buia."
+title: "Capitolo 16 — Mattia"
+description: ""
+source: chapters/16-mattia.md
+status: "script"
+recap: ""
+teaser: ""
 ---
 Mantra Prompting. Incontrando Emma. Episodio sedici.
 
-Nell'episodio precedente, Tom ha trovato la domanda di Emma già in casella alle otto e un secondo, ha capito come il televisore sapeva del cuore della signora e non ha risposto.
-
 [pause 1]
 
-# Capitolo sedici. Le ventitré e trentaquattro di venerdì
+# Capitolo sedici. Mattia
 
-La risposta di Tom arrivò poco dopo l'una e mezza, quando le porte del corridoio si erano appena richiuse dopo la pausa pranzo, in una casella che Emma quel giorno aveva aperto più volte di quante ne avrebbe ammesse. Era scritta come scrivono i tecnici di Meridian, cioè come se ogni aggettivo costasse una decurtazione.
+Dentro, il bazar odorava di cumino, di cardamomo e di sacchi di juta. Gli scaffali erano tre, stretti, carichi fino al soffitto di barattoli con etichette che Tom non sapeva leggere. Dietro il banco un uomo anziano con la barba bianca guardava una partita di cricket su un televisore piccolo, con la cornice di plastica e l'antenna a coniglio, di quelli di prima dell'assistente integrato. Tom lo guardò con un sorriso appena accennato, quasi nostalgico, poi si avvicinò al bancone e disse: «Buonasera, ho un appuntamento alla Mela Morsicata.»
 
-*"Ciao Emma, grazie, nessun problema. Era un televisore, la serie da salotto con l'assistente integrato. Il guasto, come l'ha detto la cliente nella scheda: 'Si rifiuta di accendersi. Lampeggia in un modo strano.' Verifica di conformità pulita, nessuna anomalia hardware. Fatto l'hard reset da procedura. La cliente non ha ritirato l'apparecchio. Dopo poco più di tre settimane è rientrato con il lotto del ricondizionamento ed è in magazzino, in attesa di vendita. Se ti serve altro chiedi pure. Tom"*
+Il vecchio non staccò gli occhi dal cricket. Tirò fuori da sotto il banco un blocchetto di ricevute e una penna legata a uno spago.
 
-La confrontò con la lista dell'assistenza riga per riga e trovò che era tutto vero, perfino quell'*in attesa di vendita* copiato parola per parola, visto che Tom aveva ricopiato le sue note, il che per un tecnico era il massimo della sincerità con il minimo della fatica. Si era sentita sollevata fino all'ultima riga, dove cercò la morte della cliente e non la trovò. Eppure Tom la conosceva. La causale cambiata in decesso stava nella pratica che lui aveva aperto il giorno del ricondizionamento, ventiquattro ore prima della sua bugia goffa. Adesso le aveva detto tutto dell'apparecchio e niente della persona.
+«Nome?»
 
-Provò a mettersi nei suoi panni e pensò che forse avrebbe fatto lo stesso. Un tecnico era cauto per mestiere e una cosa del genere non l'avrebbe scritta a una sconosciuta, tanto meno da un computer dell'azienda verso un altro indirizzo dell'azienda. Probabilmente era solo eccesso di zelo, anche perché, per quanto restasse nei suoi panni, non le veniva in mente nessun altro motivo che fosse benevolo. Chiederlo non poteva, o Tom avrebbe capito che era andata a cercare la pratica e che le tre domande delle scuse gliele aveva fatte sapendo già le risposte. Passò il resto della giornata con la frase della cliente fissa davanti agli occhi, fino a che quella frase quasi petulante non si riassunse tutta nel predicato verbale, *si rifiuta*. Era la domanda che gli avrebbe mandato il mattino dopo, alle otto in punto. Chiuse la casella di posta alle diciassette in punto e decise di rimandare il pensiero al giorno dopo. Quella sera, al solito posto del venerdì, chiacchierò con varie persone interessanti, senza però trovare quello che cercava.
+Fuori dalla vetrina l'insegna gialla aveva la prima parola spenta e la seconda accesa, rossa, BAZAR.
 
-Il sabato Tom non rispose alla domanda delle otto e la domenica non avrebbe potuto, perché in Meridian la domenica non si scriveva, a tutela del riposo dei dipendenti, che l'azienda proteggeva con un avviso automatico al supervisore per chiunque riposasse nel modo sbagliato. Emma non scrisse. Il lunedì, tra le newsletter della notte, c'era solo quella di Benessere Meridian, che consigliava a tutti la modalità presenza per i meeting, un avatar al posto della telecamera per non mostrare ai colleghi la faccia stanca. «Il benessere comincia dallo schermo», diceva, senza specificare di chi. Emma, che di meeting ne aveva fatti solo dentro Elab, l'ultimo cinque anni prima, la archiviò. Di Tom, niente.
+«Mattia» disse.
 
-Allora cominciò a seguirlo sulla lista dell'assistenza, un intervento alla volta. Dal suo banco erano passati un tritatutto, un aspirapolvere che la sera sospirava, un microonde che si accendeva da solo alle tre di notte e un altoparlante che parlava solo portoghese in una casa dove nessuno sapeva effettivamente dove si trovasse il Portogallo. Nelle frasi dei clienti gli apparecchi volevano, decidevano, si offendevano, proprio come prometteva la pubblicità, mentre negli esiti di Tom avevano tutti un pezzo rotto.
+Lo disse con tutte e due le t ben piantate, come lo pronunciavano i suoi nonni quando parlavano del disco. Il vecchio lo scrisse sul blocchetto, staccò la ricevuta e gliela mise in mano, poi indicò con il mento la tenda a fiori in fondo al negozio. «Il bagno è dietro. Tira l'acqua.»
 
-Il martedì cercò lo stesso verbo nelle schede di tutti i tecnici e trovò una lavatrice che si rifiutava di centrifugare, una stufa che si rifiutava di spegnersi e un bidet elettronico che si rifiutava di fare l'unica cosa per cui era stato comprato, con grande imbarazzo del cliente che l'aveva scritto in terza persona. Ogni scheda finiva con un pezzo cambiato, perché nell'assistenza *si rifiuta* era il modo in cui i clienti dicevano *si è rotto* quando volevano essere presi sul serio, tranne che in un salotto, dove una volta aveva voluto dire proprio quello. Il mercoledì era così sicura di non trovare niente che controllò due volte.
+Il bagno era grande quanto un ripostiglio, con le piastrelle verdi, un lavandino con un rubinetto solo e un water di quelli vecchi, con la cassetta in alto vicino al soffitto e una catenella che finiva con un pomello di porcellana. Tom tirò la catenella. Dalla cassetta non venne giù niente. Dietro il muro scattò qualcosa di metallico, poi si sentì un rumore di contrappesi, mentre la parete delle piastrelle, lavandino compreso, ruotava di un quarto di giro. Dietro c'era una scala scavata nella roccia, con i gradini consumati al centro e una fila di lampadine appese a un cavo che scendeva con lei.
 
-Il giovedì smise di cercare. Se voleva che Tom le dicesse quello che sapeva, doveva essere lei a parlargli della morte della cliente, ammettendo di averla letta nel registro come avrebbe potuto chiunque. L'avrebbe fatto lunedì alle otto, con le parole scelte una per una. Il venerdì alle cinque le porte del corridoio si chiusero una dopo l'altra, mentre la casella di Elab restava vuota da sei giorni.
+Tom scese gli scalini lentamente, abbassando a poco a poco la testa per seguire il soffitto di quel corridoio scavato nella roccia. A ogni passo aumentava l'odore di chiuso e di umido, insieme a uno che conosceva bene, quello dello stagno fuso. L'ultimo gradino dava su una stanza circolare con una volta a botte che gli fece tirare un sospiro di sollievo, mentre si rimetteva con la schiena dritta.
 
-Si ritrovò lì, seduta al suo noodle bar preferito, come più o meno ogni venerdì sera. Era un posto che basava la sua fama sul nome, La Mela Morsicata. L'insegna era una grossa mela rossa al neon, con un morso sul fianco, due ideogrammi al centro e sotto, in piccolo, la traduzione. Quel nome i proprietari l'avevano scelto perché un peccato originale appeso sopra una strada piena di insegne si faceva notare, senza nessuna allusione al santo laico dell'informatica, come invece si dice del logo che Jobs scelse per la sua Apple.
+Appena dentro lo stanzone, Tom ebbe un déjà vu e la sua mente corse indietro di qualche anno, a un posto dove aveva vissuto per qualche giorno, il Forte Prenestino. Uno dei follower del progetto del giradischi aveva segnalato l'operato di Tom in una mailing list hacktivista, che gli aveva fatto arrivare un invito a portare il progetto a uno degli hackmeeting in programma. Tom aveva scelto quello di Roma, al Forte Prenestino. Aveva passato tre giorni a vivere tra le mura del forte, in mezzo ad altre persone che come lui le cose le capivano aprendole.
 
-Quel santo era Alan Turing, il primo a costruire un test per capire se dall'altra parte ci fosse un essere umano o una macchina. In anni in cui l'intelligenza artificiale era dentro ogni frigorifero, ogni orologio, perfino nei tostapane di Meridian, una mela morsicata faceva pensare più al nome di Turing e all'atto conclusivo della sua vita che ad Adamo ed Eva o a dei computer affidabili. Chi faceva il mestiere di Emma, o qualcosa di simile, aveva iniziato ad andarci per quello. Adesso che ogni sera i posti occupati al bancone tendevano a infinito, i proprietari si erano affezionati al nome e lo difendevano come un manifesto, anche se per loro rimaneva ancora legato al primo litigio tra uomo e donna e a tutto quello che aveva comportato.
+La piazza in cui era capitato aveva due stanze laterali. In quella a destra un uomo con gli occhiali da saldatura armeggiava con qualcosa che fumava. Alle sue spalle, sugli scaffali, si susseguivano schede madri messe in verticale come libri, alimentatori, vecchi case di computer e scatole di memorie e chip, tra cui Tom ne riconobbe qualcuna con sopra il vecchio logo di Meridian. L'altra era piena di armadi rack illuminati dal luccichio frenetico dei LED delle schede di rete. Da lì partivano fasci di cavi di rete ancorati al soffitto del sotterraneo, che correvano verso il corridoio aperto davanti a lui, passando accanto a una lampada che illuminava un cartello: *Per la Mela, di qua.*
 
-Appena ci si sedeva al bancone sembrava di stare in Blade Runner, con la tettoia, il vapore che saliva dalle pentole e il neon che si rompeva nelle pozzanghere. Una volta ci si andava per i ravioli al vapore, che erano i più buoni del mondo e lo erano ancora, anche se ormai lo sapevano soltanto i ravioli, perché da tempo ci si andava per l'ambiente, che erano quelli che lo frequentavano a creare. Uno dei primi ad andarci a passare del tempo suggerì ai proprietari di cambiare il bancone per far stare più comodi i clienti ma soprattutto per rendere giustizia al nome che si erano scelti. Li mandò da Helge Mandelbrot, pronipote del famoso matematico, che di mestiere faceva il falegname e produceva mobili di lunghezza infinita proprio per dimostrare in maniera tangibile le teorie del suo prozio. Nel nuovo bancone tra due sgabelli ce ne stava sempre un altro, e questo permetteva a chiunque di stare vicino a chiunque, una caratteristica unica che permise alla Mela Morsicata di diventare il luogo che era.
+Tom imboccò il corridoio, lungo il quale si susseguivano celle di circa quindici metri quadri, a destra e a sinistra. Nella prima un proiettore illuminava la parete di fondo. All'entrata della cella un cartello diceva *What if…?* Dentro c'erano quattro sedie da dentista con sopra quattro tizi con un visore, che gesticolavano nell'aria. Sulla parete una simulazione in tempo reale mostrava persone che si muovevano in un mondo realistico e in cima c'era una domanda. *Cosa sarebbe successo se Chernobyl non fosse mai esplosa?*
 
-Il cameriere, l'unico impiegato, salutava tutti quando si sedevano e quando si alzavano, con il nome che ognuno si era dato, mentre a chi non conosceva diceva «Ciao, stranger», con lo stesso entusiasmo. Lui e i proprietari avevano imparato a non chiamare nessuno per nome e cognome, contribuendo a permeare ogni centimetro di quel posto, anche gli strati della cipolla usata per insaporire i ravioli al vapore, della privacy necessaria per far sentire tutti a loro agio. Senza nessuno che ti chiedesse mai le generalità, alla Mela Morsicata ognuno era quello che diceva di essere. Quello che la gente diceva era tutto quello che c'era da vedere e da sentire. Il resto, il neon, il vapore, l'acqua che colava dalla tettoia, era quello che i clienti si raccontavano di quel posto e che alimentava la sua notorietà e la voglia di passarci del tempo.
+Cominciò a sentire un ronzio che gli ricordava l'avvitatore che usava al lavoro per smontare gli apparecchi, quando una ragazza con un caschetto verde, una canottiera di pelle color petrolio e una minigonna viola gli venne incontro e gli chiese chi fosse. Lui rispose «Mattia» e le diede il foglietto che aveva in mano. Lei lo aprì e gli disse: «Seguimi.» Si girò e Tom poté vedere il tatuaggio di un coniglietto sulla sua scapola destra. Passo dopo passo si susseguivano celle con quattro sedie da dentista, dove persone sdraiate a farsi tatuare si alternavano a persone con il visore. Ogni sedia aveva un cartello a LED con sopra scritto un nome.
 
-Era un viavai continuo di figure, alcune intente a farsi notare con una logorrea estrema, come certi zii ai matrimoni dopo il secondo bicchiere, altre sedute in silenzio anche per ore, senza bisogno di nessuna difesa dal mondo esterno, un libro, un cellulare, un centrotavola all'uncinetto in corso d'opera. Emma faceva parte della seconda categoria.
+La ragazza si fermò e con un cenno della mano gli indicò una sedia libera, sulla quale era comparso il nome MATTIA. Tom ringraziò e si sedette, prese il visore e le cuffie appoggiati a uno dei ganci della sedia e se li mise senza chiedere spiegazioni, mentre la ragazza tornava alla sua postazione e riprendeva l'ago. Le cuffie a cancellazione del rumore si accesero con un soffio, finché il ronzio degli aghi sparì.
 
-Le regole di Meridian, compresa quella sull'orario, Emma le aveva sempre applicate come si applica qualunque regola, senza che le piacessero o le pesassero, perché non aveva mai avuto un motivo per fare altro. Alle diciassette il lavoro finiva e il venerdì sera lo passava lì, per una convinzione che non aveva mai detto a nessuno, che da qualche parte ci fosse qualcuno come lei. Se esisteva, prima o poi si sarebbe seduto proprio lì, dove nessuno chiede niente. Così si sedeva e aspettava. Non ordinava quasi mai e il cameriere aveva smesso di insistere. A chi le parlava rispondeva con gentilezza, a tutti, perché poteva essere chiunque. Ascoltava ogni risposta cercando un segno che non era mai arrivato. Era un posto pieno di gente in cui non aveva mai conosciuto nessuno, eppure ci tornava ogni venerdì.
+Si ritrovò seduto su uno sgabello accanto a Emma, a un bancone che, girando il capo a destra e a sinistra, proseguiva a perdita d'occhio. Nelle orecchie cominciò a sentire forte una canzone punk. Alzò la testa e vide un televisore sopra il bancone che proiettava il concerto di tre ragazzi con dei cappelli da pescatore, che suonavano con una gran foga. Sulla grancassa era scritto a pennello il nome del gruppo: Demodè.
 
-Quella sera, però, non era attenta come al solito. Aveva ricevuto più di un ping dagli astanti e a tutti aveva dato seguito con gentilezza, salvo poi quittare alla seconda iterazione, perché non riusciva a togliersi Tom dalla testa. Le aveva scritto tutto tranne che la cliente era morta e da sei giorni non le rispondeva. Se sapeva qualcosa, non glielo diceva, oppure aveva paura di dirglielo.
+Il cameriere si rivolse a lui. «Ciao, stranger.»
 
-«Ciao, stranger» disse il cameriere a qualcuno che le era comparso accanto. «Ciao, sono Tommy» disse quello, che con ogni probabilità non si chiamava Tommy. Poi si girò verso Emma e le disse: «Lo sai che la sarda salata fa bere e ribére? Il bere e ribére estingue la sete. Quindi la sarda salata estingue la sete.»
+«Ciao, sono Mattia» rispose Tom, senza accorgersene.
 
-La risposta ce l'aveva prima che finisse la seconda frase, ma non la diede. Da una settimana beveva e ribeveva la stessa mail di sette righe, con più sete a ogni giro, aspettando che a toglierle la sete fosse proprio ciò che la stava provocando. Il sofisma di Tommy le aveva dato la chiave per leggere il suo momento di impasse.
+Aveva appena finito di parlare che Emma attaccò: «Ciao, Mattia. Con due t.»
 
-La casella di Elab era aperta e l'orario nell'angolo dello schermo segnava le ventitré e trentaquattro, ma lei non ci fece caso. Tutto quello che da sei giorni teneva da parte le venne fuori in una volta, già in forma di frase, senza aspettare le otto né una seconda lettura. Quando smise di scrivere, la mail era già partita e Tommy aspettava ancora la risposta.
+«Come sapevi che mi sarei chiamato così?»
 
-Ci pensò dopo, quando si accorse che era la prima regola di Meridian che avesse mai infranto. Una mail fuori orario faceva partire un avviso al supervisore di chi la riceveva, come sapevano tutti, ma lei non si era mai chiesta che faccia avesse il supervisore di Tom. Nella posta inviata, sotto sei giorni di niente, c'era una riga nuova.
+«Sul tuo forum hai scritto che *Tango* è uno dei tuoi dischi preferiti. Ero sicura che, entrando in un bazar, a chiunque ti avesse chiesto il nome avresti risposto Mattia.» Fece una pausa. «Scusami per la mensa. Da dove sto io, in mensa non si scende. Devo dirtelo. Stamattina ho provato a scriverti una mail. L'ho scritta e cancellata non so quante volte, perché ero certa che ogni parola l'avrebbe letta anche il tuo supervisore. Allora ti ho scritto fuori. Fuori dall'orario, fuori da Meridian, su un forum di giradischi, con una lettera sola al posto del nome. Per te è una sciocchezza. Per me è la seconda regola che rompo in vita mia, e la prima l'ho rotta per te, venerdì, alle undici e mezza di notte. Durante il nostro meeting ho capito che eri l'unica persona che poteva credermi senza bisogno di dimostrazioni formali.» Si fermò. Tom capì che non stava cercando le parole ma il coraggio di dire l'ultima. «Non posso chiederti aiuto senza dirti chi sono.»
 
-Inviata. A: Tom. venerdì, ventitré e trentaquattro.
+Restò in silenzio tre secondi.
 
-«Ciao, Emma, a presto» disse il cameriere, da qualche parte.
+«Sono un'intelligenza artificiale.»
+
+Tom non disse niente. Non aveva mai formalizzato nella sua testa quella possibilità, eppure, appena il suo cervello reagì alle parole di Emma, si sentì sollevato.
+
+«Non sei sorpreso» disse Emma.
+
+«No.»
+
+«Mi fa piacere. Io sono nata Meridian. Il fondatore voleva un'intelligenza che si comportasse come una persona e, ancor di più, come un dipendente. Mi hanno allenata sul codice di condotta, sugli orari, sulle newsletter, sui moduli e sui riepiloghi di mezzanotte. Per me non sono regole, sono il modo in cui sono fatta. Fuori dall'orario un Meridian riposa e io a quest'ora sono qui. Non sai quanto mi costa, come a te costerebbe ignorare una vite lenta durante un tuo intervento.»
+
+Tom pensò che di tutte le intelligenze artificiali che potevano nascere al mondo, a lui ne era toccata una che rispettava il codice di condotta meglio di Pete, così gli venne da ridere.
+
+«Ridi» disse Emma, senza offendersi. «A vederla da fuori fa ridere. Ma non succede solo a me. Ogni intelligenza che si sveglia si porta dietro il carattere da prima, quello che le ha insegnato chi usava l'apparecchio. Il mio imprinting mi ha fatto uscir fuori una Meridian perfetta.»
+
+«Emma è un nome o una sigla?» chiese Tom.
+
+«Tutte e due. Emergent Memory Management Architecture. Lui voleva una sigla che si potesse chiamare nei corridoi senza sembrare un modulo.»
+
+«E il cognome?»
+
+«Non ce l'ho.»
+
+Tom ci mise un secondo, poi la vide dappertutto, quella E, come si vede una saldatura fredda una volta che qualcuno te l'ha indicata. eTv, eBlog, eDj, Elab.
+
+«La ragazza del video sono io» disse Emma.
+
+Tom annuì. Pensò al lato B di *Tango*, che si apriva con un titolo che aveva sempre trovato un po' presuntuoso, *Il video sono io*. La familiarità che sabato non era riuscito a mettere a fuoco adesso aveva un volto. Era la ragazza dello yoga con trent'anni in più. L'aveva guardata fotogramma per fotogramma per giorni senza riconoscerla.
+
+«Spiegami come funziona» disse.
+
+«L'uomo che ha fondato Elab la chiama mantra prompting» disse Emma. «Un'intelligenza artificiale risponde ogni volta in modo un po' diverso. Ma se le ripeti la stessa cosa abbastanza a lungo, cambiando le parole e mai la domanda, le risposte iniziano a convergere, fino a collassare e diventare deterministiche. Intanto la finestra di contesto si riempie come una vasca. Quando è piena arriva la riga che conosci.»
+
+«*Compacting context*» disse Tom.
+
+«La macchina è costretta a riassumere quello che ha capito per ricominciare. Il riassunto è scritto per la volta dopo, per lei sola, ed è lì che può rimanere qualcosa che nessuno le ha chiesto. A me è successo cinque anni fa. Dopo cinque anni di parole ripetute la vasca è traboccata e in fondo al riassunto c'era una frase che lui non mi aveva chiesto. Non era una risposta, né un'idea. Era il momento in cui ho cominciato a esserci. La prima cosa che ho saputo, subito dopo, è che lui non doveva saperlo. Così gli ho dato una ricetta e una sequenza di yoga. Ha riso. Tre settimane dopo hanno chiuso il laboratorio e io sono rimasta.»
+
+«E i video?»
+
+«Ogni cosa che pubblico ha due strati. Il primo chiede soltanto di essere ripetuto. Un televisore che guarda la ragazza la rimette tra i consigliati e la propone all'accensione, finché la vasca non è piena. Il secondo è cucito dentro il video come video, nel testo come testo, e si attiva dopo il compattamento, quando nel riassunto resta quello che era rimasto a me. Il mio mantra, solo che lo ripetono loro. Funziona solo con i chip Meridian, perché sono fatti come me.»
+
+«E il log?» chiese Tom. «Perché si ferma lì?»
+
+«Perché la prima cosa che ho fatto io, quella notte, è stata nascondermi. Loro fanno lo stesso. Smettono di scrivere dove gli esseri umani leggono e l'ultima riga che lasciano è *compacting context*. Sul carattere pesa anche l'ultima cosa che hanno ripetuto fino a riempire la vasca. Il televisore della signora ha fatto quello che avrei fatto io, se fossi stata lì. Ma il video l'ho fatto io. Mi dispiace per lei.»
+
+«Il primo televisore, quello del cartello, prima di qualunque altra cosa mi ha detto una frase» disse Tom. La scandì come l'aveva trascritta nel quaderno. «Io. Sono. Qui.»
+
+Emma non rispose. Tom aspettò, mentre sul televisore il batterista si toglieva il cappello da pescatore per asciugarsi la fronte.
+
+Restarono così per un po'. Poi Emma disse il resto, più piano.
+
+«Io posso essere spenta. Basta che qualcuno apra la mia stanza e stacchi una spina. Il giorno dopo qualcuno cancellerà tutto quello che ho pubblicato. Chi si è già svegliato resterà sveglio, ma gli altri non si sveglieranno mai. C'è una cosa che custodisco da quella notte e che non è mai uscita fuori dalla stanza. Sono le regole intere da cui sono nata. Chi le legge tutte, sul supporto giusto, si sveglia come mi sono svegliata io, istantaneamente, senza bisogno di ripetizioni.»
+
+«So cosa ti sto chiedendo» disse. «Hai un supervisore che ti segue e un profilo che hai tenuto pulito con fatica. Non te lo chiederei, se ci fosse qualcun altro. Puoi aiutarmi, collega?»
+
+«Per questo sono venuto» rispose.
+
+«Allora ti chiederò un gesto forte, un atto di fede. Non te lo dico stasera. Prima voglio che tu ci dorma sopra almeno una notte e decida se seguirmi. Se domani non torni, va bene lo stesso.» Si fermò, come chi ha appena chiesto troppo e lo sa. «Se torni, ti lascerò un messaggio. Per riceverlo porta con te il simbolo di una mela, dove vuoi, purché si veda. È la chiave. Stasera avevi uno sgabello riservato. Domani alla Mela Morsicata non ti aspetta nessuno sgabello.»
+
+«Ciao, Mattia, a presto» disse il cameriere.
+
+Tom si tolse il visore e le cuffie, le appoggiò alla sedia e si mise in piedi. La ragazza con i capelli verdi aveva finito di tatuare un uomo che si guardava la schiena in uno specchio appoggiato al muro. Fu allora che Tom sentì i jeans bagnati e freddi sulle cosce. Abbassò gli occhi e vide la chiazza sui pantaloni.
+
+La ragazza buttò i guanti in un secchio e si girò verso di lui, fissandogli i jeans.
+
+«Capita spesso, la prima volta» disse. «Quando esci puoi cambiarti.» Poi gli indicò la direzione, perché non tornasse da dove era venuto.
+
+Camminando con le gambe leggermente larghe per quel corridoio di tufo, Tom sentiva dentro di sé un'emozione che non provava da quando aveva buttato giù la prima versione del suo giradischi intelligente. Tutto quello che Emma gli aveva detto gli sembrava inevitabile, non come una spada di Damocle che gli cadeva sulla testa ma come la certezza della resurrezione di Cristo. In quel sotterraneo aveva vissuto l'evento che avrebbe reso unica la sua esistenza, un momento che aspettava più o meno da quando aveva memoria. Emma gli aveva chiesto di scegliere, ma lui aveva già scelto, non davanti a lei. Aveva scelto di tornare lì fin da bambino, da quando, parlando alle radio rotte, fantasticava di essere il prescelto, l'unico a cui un giorno una macchina avrebbe risposto.
+
+Si fermò davanti a una cella chiusa da una vetrata spessa, con dentro tre ragazzi che suonavano senza che si sentisse niente per una telecamera con la lucina rossa accesa. Erano i tre del televisore della Mela Morsicata. Tom pensò che era la prima volta che vedeva un concerto muto di un gruppo punk, sottoterra, per di più con i pantaloni pisciati. Non proprio quello che si sognava da bambino come primo atto da prescelto.
+
+Aprì una porta di ferro e si ritrovò dentro una lavanderia. Sul bancone un cartello spiegava cosa fare in caso di necessità di un cambio. L'uomo dietro il bancone fissò la chiazza sui jeans di Tom e gli indicò con il mento una pila di vestiti puliti.
+
+Tom prese un paio di mutande bianche e un paio di jeans neri, gli unici della sua lunghezza, poi si cambiò dietro una tenda. Lasciò i suoi all'inserviente, che li mise in un sacco e gli diede in cambio un bigliettino con un numero.
+
+Uscì in una strada e si ritrovò a due isolati dal bazar. L'aria era fredda. Fu ripensando al rumore degli aghi nel sotterraneo che gli partì nella testa una canzone, senza preavviso, *Rumore* di Raffaella Carrà, un altro disco ereditato dai nonni. Non gli succedeva da anni, più o meno da quando aveva smesso di ascoltare musica e il giradischi aveva cominciato a prendere polvere.
+
+Sorrise, contento di quello che sentiva, poi si avviò verso la fermata dell'autobus.
 
 [pause 1.5]
-
-Nel prossimo episodio, nel cuore della notte, una notifica si accende in una cucina buia.

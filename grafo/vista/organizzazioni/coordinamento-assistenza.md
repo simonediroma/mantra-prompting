@@ -6,7 +6,7 @@ Chi richiede il reset diagnostico completo del caso zero. Compare solo come dici
 
 ## Caratteristiche
 
-- «Motivo: reset diagnostico completo richiesto da coordinamento assistenza» *(cap. 2 r. 36)*
+- «Motivo: reset diagnostico completo richiesto da coordinamento assistenza» *(cap. 2 r. 37)*
 
 ## Cosa NON dice il testo
 
@@ -15,7 +15,7 @@ Chi richiede il reset diagnostico completo del caso zero. Compare solo come dici
 ## Relazioni
 
 - → parte di [Meridian](../organizzazioni/meridian.md)
-- → ordina il reset di [Televisore del primo contatto (caso zero)](../oggetti/tv-caso-zero.md) *(cap. 2 r. 36)*
+- → ordina il reset di [Televisore del primo contatto (caso zero)](../oggetti/tv-caso-zero.md) *(cap. 2 r. 37)*
 
 ## Catena degli eventi
 

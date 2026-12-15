@@ -1,0 +1,66 @@
+# Pubblica docs/ su GitHub Pages con gli MP3 degli episodi.
+# Gli MP3 non stanno in git: si rimontano qui dalla cache di ElevenLabs (podcast/cache/),
+# senza chiamate all'API. Se un paragrafo non è in cache la build si ferma (PODCAST_OFFLINE).
+name: Pubblica sito e podcast
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Strumenti audio
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q ffmpeg
+          pip install numpy
+
+      - name: Rimonta gli episodi pubblicati dalla cache
+        env:
+          PODCAST_OFFLINE: "1"
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, shutil, subprocess, sys
+          from pathlib import Path
+          registry = json.loads(Path("podcast/episodes.json").read_text(encoding="utf-8"))
+          names = sorted(registry)
+          subprocess.run([sys.executable, "export_podcast.py", "build", *[n + ".md" for n in names]], check=True)
+          site = Path("_site")
+          shutil.copytree("docs", site, ignore=shutil.ignore_patterns("episodes"))
+          (site / "episodes").mkdir()
+          for n in names:
+              mp3 = Path("podcast/episodes") / f"{n}.mp3"
+              shutil.copy2(mp3, site / "episodes" / mp3.name)
+              md5 = hashlib.md5(mp3.read_bytes()).hexdigest()[:12]
+              if md5 != registry[n].get("md5"):
+                  print(f"::warning::{n}: l'MP3 rimontato non è identico a quello registrato (feed: length {registry[n].get('length')}, ora {mp3.stat().st_size})")
+          print(f"{len(names)} episodi pronti")
+          PY
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

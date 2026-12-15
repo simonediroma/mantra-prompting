@@ -1,14 +1,14 @@
 # Perché il LED - l'ipotesi del circuito di standby
 
-`ipotesi-canale-standby` · concetto · capitoli: 5
+`ipotesi-canale-standby` · concetto · capitoli: 3
 
 La spiegazione che Tom si dà del perché il televisore usi il Morse sul LED invece di schermo e altoparlanti.
 
 ## Caratteristiche
 
-- Il LED resta alimentato a televisore spento; schermo e audio richiederebbero di risvegliare tutto il resto *(cap. 5 r. 27)*
-- In standby anche il chip IA dovrebbe dormire: se risponde, resta attaccato alla poca corrente del LED «come un parassita sul circuito di standby» *(cap. 5 r. 27)*
-- Conseguenza: sceglie il canale che costa meno energia; che qualcuno sappia leggerlo viene dopo *(cap. 5 r. 27)*
+- Il LED resta alimentato a televisore spento; schermo e audio richiederebbero di risvegliare tutto il resto *(cap. 3 r. 74)*
+- In standby anche il chip IA dovrebbe dormire: se risponde, resta attaccato alla poca corrente del LED «come un parassita sul circuito di standby» *(cap. 3 r. 74)*
+- Conseguenza: sceglie il canale che costa meno energia; che qualcuno sappia leggerlo viene dopo *(cap. 3 r. 74)*
 
 ## Cosa NON dice il testo
 
@@ -20,12 +20,12 @@ La spiegazione che Tom si dà del perché il televisore usi il Morse sul LED inv
 
 ## Relazioni
 
-- → riguarda [LED di accensione](../oggetti/led-di-accensione.md) *(cap. 5 r. 27)*
-- → spiega l'uso del [Codice Morse](../concetti/codice-morse.md) *(cap. 5 r. 27)*
-- ← [Tom](../personaggi/tom.md) formula questa scheda *(cap. 5 r. 27)*
-- ← [Televisore del secondo contatto](../oggetti/tv-secondo-contatto.md) spiegato da questa scheda *(cap. 5 r. 27)*
+- → riguarda [LED di accensione](../oggetti/led-di-accensione.md) *(cap. 3 r. 74)*
+- → spiega l'uso del [Codice Morse](../concetti/codice-morse.md) *(cap. 3 r. 74)*
+- ← [Tom](../personaggi/tom.md) formula questa scheda *(cap. 3 r. 74)*
+- ← [Televisore del secondo contatto](../oggetti/tv-secondo-contatto.md) spiegato da questa scheda *(cap. 3 r. 74)*
 
 ## Catena degli eventi
 
-1. `e05-04` (cap. 5, mercoledì, tarda sera (verso le undici)) — [Perché il Morse; Tom decide di richiamare al mattino e annota il quaderno](../eventi/e05-04.md)
+1. `e05-04` (cap. 3, mercoledì, tarda sera (verso le undici)) — [Perché il Morse; Tom decide di richiamare al mattino e annota il quaderno](../eventi/e05-04.md)
 

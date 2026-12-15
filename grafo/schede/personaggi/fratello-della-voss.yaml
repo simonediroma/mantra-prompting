@@ -1,11 +1,11 @@
 id: fratello-della-voss
 nome: Fratello della signora Voss
-capitoli: [6]
+capitoli: [4]
 sintesi: "Autore del post che annuncia la morte della sorella."
 caratteristiche:
-  - {testo: "Scrive «poche righe asciutte»: «Il cuore ha ceduto mentre faceva il suo yoga, la mattina, come ogni giorno. Non ha voluto ascoltare nessuno.»", fonte: "c6:31"}
+  - {testo: "Scrive «poche righe asciutte»: «Il cuore ha ceduto mentre faceva il suo yoga, la mattina, come ogni giorno. Non ha voluto ascoltare nessuno.»", fonte: "c4:32"}
 non_detto:
   - {testo: "Nome non indicato. Il testo non dice se sia lui l'«erede designato» del registro."}
 relazioni:
-  - {verso: post-del-fratello, tipo: "ha scritto", fonte: "c6:31"}
+  - {verso: post-del-fratello, tipo: "ha scritto", fonte: "c4:32"}
 

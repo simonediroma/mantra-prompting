@@ -1,15 +1,15 @@
 id: anticipo-di-quindici-minuti
 nome: I quindici minuti di anticipo
-capitoli: [4, 5, 9, 15]
-sintesi: "Tom arriva sempre in azienda un quarto d'ora prima del turno. Nel cap. 4 li spende, per una volta, per la telefonata."
+capitoli: [3, 5, 9]
+sintesi: "Tom arriva sempre in azienda un quarto d'ora prima del turno. Nel cap. 3 li spende, per una volta, per la telefonata."
 caratteristiche:
-  - {testo: "Servono a sistemarsi alla postazione con calma", fonte: "c4:11"}
-  - {testo: "Bruciati dalla telefonata fino all'ultimo secondo", fonte: "c4:57"}
+  - {testo: "Servono a sistemarsi alla postazione con calma", fonte: "c3:12"}
+  - {testo: "Bruciati dalla telefonata fino all'ultimo secondo", fonte: "c3:58"}
 
-  - {testo: "Esito del cap. 4: Tom arriva con due minuti di ritardo", fonte: "c5:9"}
-  - {testo: "Il mattino dopo ha di nuovo il «consueto quarto d'ora», che si assottiglia per la seconda volta in due giorni", fonte: "c5:35, c5:41"}
-  - {testo: "«Intoccabili come ogni mattina»: per avere tempo Tom anticipa la sveglia di un'ora, e esce comunque col solito quarto d'ora", fonte: "c9:9, c9:21"}
-  - {testo: "Scopo dichiarato: un quarto d'ora in cui non succede niente", fonte: "c15:9"}
-  - {testo: "Nei cap. 4 e 5 Tom sacrifica i quindici minuti per indagare (le due telefonate alla signora Voss): un'eccezione voluta, non una contraddizione con «intoccabili come ogni mattina»", fonte: "c4:11, c5:35, c9:9"}
+  - {testo: "Esito del cap. 3: Tom arriva con due minuti di ritardo", fonte: "c3:56"}
+  - {testo: "Il mattino dopo ha di nuovo il «consueto quarto d'ora», che si assottiglia per la seconda volta in due giorni", fonte: "c3:82, c3:88"}
+  - {testo: "«Intoccabili come ogni mattina»: per avere tempo Tom anticipa la sveglia di un'ora, e esce comunque col solito quarto d'ora", fonte: "c5:18, c5:30"}
+  - {testo: "Scopo dichiarato: un quarto d'ora in cui non succede niente", fonte: "c9:9"}
+  - {testo: "Nei cap. 3 Tom sacrifica i quindici minuti per indagare (le due telefonate alla signora Voss): un'eccezione voluta, non una contraddizione con «intoccabili come ogni mattina»", fonte: "c3:12, c3:82, c5:18"}
 non_detto:
-  - {testo: "Il cap. 5 si chiude prima di dire se Tom arrivi in ritardo anche il secondo giorno."}
+  - {testo: "Il cap. 3 si chiude prima di dire se Tom arrivi in ritardo anche il secondo giorno."}

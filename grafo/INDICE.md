@@ -5,31 +5,25 @@ Generato da `build_grafo.py`. Non modificare: le sorgenti sono in `schede/`.
 ## Capitoli analizzati
 
 - [Cap. 1 — Primo contatto](vista/capitoli/01.md) (v3.6)
-- [Cap. 2 — Stallo burocratico](vista/capitoli/02.md) (v3.6)
-- [Cap. 3 — Secondo contatto](vista/capitoli/03.md) (v3.9)
-- [Cap. 4 — La chiamata alla signora](vista/capitoli/04.md) (v3.6)
-- [Cap. 5 — L'avvertimento](vista/capitoli/05.md) (v3.7)
-- [Cap. 6 — Il ricondizionamento](vista/capitoli/06.md) (v4.6)
-- [Cap. 7 — La ragazza con sei dita](vista/capitoli/07.md) (v5.5)
-- [Cap. 8 — Il canale eTv](vista/capitoli/08.md) (v4.4)
-- [Cap. 9 — internal_unknown](vista/capitoli/09.md) (v5.0)
-- [Cap. 10 — Il bluff](vista/capitoli/10.md) (v5.1)
-- [Cap. 11 — La routine di Emma](vista/capitoli/11.md) (v4.4)
-- [Cap. 12 — Solo un tecnico?](vista/capitoli/12.md) (v7.1)
-- [Cap. 13 — La correlazione](vista/capitoli/13.md) (v3.0)
-- [Cap. 14 — La fiducia di Tom](vista/capitoli/14.md) (v3.0)
-- [Cap. 15 — Le 08:00:01](vista/capitoli/15.md) (v3.0)
-- [Cap. 16 — Le 23:34 di venerdì](vista/capitoli/16.md) (v5.23)
-- [Cap. 17 — Il bivio](vista/capitoli/17.md) (v1.18)
-- [Cap. 18 — La richiesta di meeting](vista/capitoli/18.md) (v5.5)
-- [Cap. 19 — Il meeting](vista/capitoli/19.md) (v3.12)
+- [Cap. 2 — Secondo contatto](vista/capitoli/02.md) (v3.6 (vecchio cap. 2) + 3.9 (vecchio cap. 3))
+- [Cap. 3 — L'avvertimento](vista/capitoli/03.md) (v3.6 (vecchio cap. 4) + 3.7 (vecchio cap. 5))
+- [Cap. 4 — La ragazza con sei dita](vista/capitoli/04.md) (v4.6 (vecchio cap. 6) + 5.5 (vecchio cap. 7))
+- [Cap. 5 — internal_unknown](vista/capitoli/05.md) (v4.4 (vecchio cap. 8) + 5.0 (vecchio cap. 9))
+- [Cap. 6 — Il bluff](vista/capitoli/06.md) (v5.1 (vecchio cap. 10) + 4.4 (vecchio cap. 11))
+- [Cap. 7 — La correlazione](vista/capitoli/07.md) (v7.1 (vecchio cap. 12) + 3.0 (vecchio cap. 13))
+- [Cap. 8 — La fiducia di Tom](vista/capitoli/08.md) (v3.0)
+- [Cap. 9 — Le 08:00:01](vista/capitoli/09.md) (v3.0)
+- [Cap. 10 — Le 23:34 di venerdì](vista/capitoli/10.md) (v5.23)
+- [Cap. 11 — Il bivio](vista/capitoli/11.md) (v1.18)
+- [Cap. 12 — La richiesta di meeting](vista/capitoli/12.md) (v5.5)
+- [Cap. 13 — Il meeting](vista/capitoli/13.md) (v3.12)
 
 ## Personaggi (17)
 
 - [Addetto del negozio](vista/personaggi/addetto-negozio.md) — Ha battuto sotto dettatura la scheda cliente del secondo televisore.
 - [Audiofili scandinavi](vista/personaggi/audiofili-scandinavi.md) — Gruppo di follower di Tom, innamorati del suo progetto sul giradischi. Tom passa ore a rispondergli nel tempo libero.
 - [Cliente del televisore del primo contatto](vista/personaggi/cliente-caso-zero.md) — Proprietario senza nome del caso zero. Ha consegnato il televisore lamentando che non si accendeva e non rispondeva al telecomando.
-- [Emma](vista/personaggi/emma.md) — L'ultima dei Meridians rimasta in Elab. Gestisce la casella elab@meridian.com e passa le giornate ad analizzare i trend della rete con uno strumento costruito da sé. Punto di vista del cap. 10.
+- [Emma](vista/personaggi/emma.md) — L'ultima dei Meridians rimasta in Elab. Gestisce la casella elab@meridian.com e passa le giornate ad analizzare i trend della rete con uno strumento costruito da sé. Punto di vista del cap. 6.
 - [Fornitore di componenti (quello del quaderno)](vista/personaggi/fornitore-del-quaderno.md) — Fornitore di componenti che non è sopravvissuto alla bolla AI. Aveva regalato a Tom il quaderno nero; il suo logo è mezzo scolorito sul dorso.
 - [Fratello della signora Voss](vista/personaggi/fratello-della-voss.md) — Autore del post che annuncia la morte della sorella.
 - [Helge Mandelbrot](vista/personaggi/helge-mandelbrot.md) — Falegname, pronipote del matematico. Ha costruito il bancone della Mela Morsicata.
@@ -38,7 +32,7 @@ Generato da `build_grafo.py`. Non modificare: le sorgenti sono in `schede/`.
 - [La cliente del frigorifero](vista/personaggi/cliente-del-frigorifero.md) — Una donna sulla quarantina il cui frigorifero si rifiuta di salire sopra i cinque gradi.
 - [La ragazza dei video eTv](vista/personaggi/ragazza-del-video-yoga.md) — La protagonista di tutti i video del canale eTv: yoga, idraulica, cucina, musica. Generata, non filmata.
 - [Mauro Vargiu (il trisavolo)](vista/personaggi/mauro-vargiu.md) — Trisavolo sardo di Tom. Alla dogana il suo cognome fu storpiato in Vardju.
-- [Pete](vista/personaggi/pete.md) — Supervisore della Divisione Assistenza Tecnica. Nei cap. 1-3 esiste solo come firma in fondo alla comunicazione formale.
+- [Pete](vista/personaggi/pete.md) — Supervisore della Divisione Assistenza Tecnica. Nei cap. 1-2 esiste solo come firma in fondo alla comunicazione formale.
 - [Signora Voss](vista/personaggi/signora-voss.md) — Proprietaria del secondo televisore. Faceva yoga davanti alla TV ripetendo lo stesso video anche dieci volte al giorno; ha filmato il televisore che «si rifiuta» di accendersi.
 - [Tecnico a cui viene riassegnato il caso zero](vista/personaggi/tecnico-turno-b.md) — Collega senza nome (campo «Tecnico: [omesso]») che prende in carico il televisore del primo contatto per il reset diagnostico completo.
 - [Tom](vista/personaggi/tom.md) — Tecnico dell'assistenza Meridian, 53 anni, smanettone. Protagonista: agli apparecchi guasti fa delle domande, e un giorno uno risponde.
@@ -71,7 +65,7 @@ Generato da `build_grafo.py`. Non modificare: le sorgenti sono in `schede/`.
 - [Foglio con l'avvertimento decifrato](vista/oggetti/foglio-avvertimento.md) — Il foglio su cui Tom ricompone, a casa, il messaggio del video della signora Voss.
 - [Foglio «IO / SONO / QUI»](vista/oggetti/foglio-io-sono-qui.md) — Il foglio su cui Tom trascrive a mano il primo messaggio. Finisce nel cassetto della scrivania del laboratorio.
 - [Giradischi di Tom](vista/oggetti/giradischi-di-tom.md) — L'hobby di Tom: un giradischi di ottant'anni fa a cui ha insegnato, con un modellino IA, a correggere l'equalizzazione in tempo reale.
-- [Gli apparecchi ordinari del cap. 14](vista/oggetti/apparecchi-ordinari.md) — I guasti veri che passano sul banco di Tom nel giorno delle scuse: a ognuno fa la sua domanda, ognuno risponde con un guasto.
+- [Gli apparecchi ordinari del cap. 8](vista/oggetti/apparecchi-ordinari.md) — I guasti veri che passano sul banco di Tom nel giorno delle scuse: a ognuno fa la sua domanda, ognuno risponde con un guasto.
 - [I cinque cartelli di Tom](vista/oggetti/cartelli-di-tom.md) — I fogli su cui Tom scrive a pennarello, a stampatello, ciò che non può dire a voce, e che mostra a Emma in webcam mentre la telecamera è accecata.
 - [I rilevatori pubblici di IA (Hive Moderation, Undetectable AI, ZeroGPT)](vista/oggetti/rilevatori-ia.md) — I servizi online a cui Tom sottopone il video e poi il suo parlato.
 - [I sette scatti di Pete](vista/oggetti/scatti-di-pete.md) — Le sette fotografie che Pete può fare durante il meeting: una sprecata, una utile, quattro bianche, l'ultima con il pennarello.
@@ -85,7 +79,7 @@ Generato da `build_grafo.py`. Non modificare: le sorgenti sono in `schede/`.
 - [Il riepilogo di mezzanotte](vista/oggetti/riepilogo-di-mezzanotte.md) — L'elenco di infrazioni e segnalazioni della giornata che Meridian manda a ogni supervisore alle 23:59.
 - [Il sito e il forum del progetto del giradischi](vista/oggetti/sito-del-giradischi.md) — Il sito del progetto open source di Tom, con un forum che va indietro di anni.
 - [Il tritatutto con la ciotola rigata](vista/oggetti/tritatutto.md) — Il primo lavoro che a Tom va male: rimonta la lama senza la rondella e riga la ciotola.
-- [Il video di yoga («Yoga fit: diventa bella come me in 15 minuti al giorno»)](vista/oggetti/video-yoga.md) — Il video che la signora Voss riproduceva sul televisore anche dieci volte al giorno. Nel cap. 4 è solo un dettaglio del suo racconto.
+- [Il video di yoga («Yoga fit: diventa bella come me in 15 minuti al giorno»)](vista/oggetti/video-yoga.md) — Il video che la signora Voss riproduceva sul televisore anche dieci volte al giorno. Nel cap. 3 è solo un dettaglio del suo racconto.
 - [Il video girato dalla signora Voss](vista/oggetti/video-della-voss.md) — Ripresa fatta col telefono dalla signora: il televisore lampeggia in modo strano mentre lei gli dice di accendersi. Lo manderà a Tom su WhatsApp.
 - [L'appuntamento «Doppia» di Pete](vista/oggetti/appuntamento-doppia.md) — L'appuntamento privato che Pete si mette in calendario alle 15, alla stessa ora del meeting di Tom.
 - [L'archivio delle anomalie di Emma](vista/oggetti/archivio-di-emma.md) — L'archivio privato in cui Emma registra i dispositivi con IA che i clienti segnalano come anomali senza che l'assistenza trovi guasti.
@@ -110,7 +104,7 @@ Generato da `build_grafo.py`. Non modificare: le sorgenti sono in `schede/`.
 - [Lista dei dispositivi in assistenza](vista/oggetti/lista-dispositivi-in-assistenza.md) — L'elenco aggiornato ogni giorno dall'assistenza tecnica, con le schede e le frasi dei clienti.
 - [Lo strumento di analisi dei trend di Emma](vista/oggetti/strumento-di-emma.md) — Un processo che Emma si è costruita da sé anni prima: scansiona la rete pubblica e restituisce, per macrocategoria, chi parla di cosa e da quanto.
 - [Log di sistema del primo televisore](vista/oggetti/log-tv-caso-zero.md) — Il registro di sistema del caso zero. Tom lo apre DOPO la conversazione: è troncato di netto e l'ultima riga è «compacting context», con data anteriore alla consegna.
-- [Log di sistema del secondo televisore](vista/oggetti/log-tv-secondo-contatto.md) — TOM LO APRE (cap. 3), dopo la procedura standard e prima di fare la domanda: si interrompe di netto, senza un errore, come quello del primo televisore, quindi sulla stessa riga, «compacting context». Nel cap. 19 Tom la cita a Emma.
+- [Log di sistema del secondo televisore](vista/oggetti/log-tv-secondo-contatto.md) — TOM LO APRE (cap. 2), dopo la procedura standard e prima di fare la domanda: si interrompe di netto, senza un errore, come quello del primo televisore, quindi sulla stessa riga, «compacting context». Nel cap. 13 Tom la cita a Emma.
 - [Nastro](vista/oggetti/nastro.md) — Il nastro che porta gli apparecchi alle stanze dei tecnici. Fruscio in corridoio, «clac» a ogni consegna.
 - [Organigramma e pagina aziendale di Tom](vista/oggetti/organigramma.md) — Le fonti interne con cui Emma ricostruisce chi è Tom.
 - [Portatile diagnostico](vista/oggetti/portatile-diagnostico.md) — Il portatile con cui Tom apre i log di sistema degli apparecchi sul banco.
@@ -139,10 +133,10 @@ Generato da `build_grafo.py`. Non modificare: le sorgenti sono in `schede/`.
 
 ## Concetti (20)
 
-- [Calendario ricostruito (giorni della settimana)](vista/concetti/calendario.md) — I due punti fermi del testo sono il martedì del secondo contatto (cap. 3) e il venerdì delle 23:34 (cap. 16). Da lì si ricavano gli altri giorni.
+- [Calendario ricostruito (giorni della settimana)](vista/concetti/calendario.md) — I due punti fermi del testo sono il martedì del secondo contatto (cap. 2) e il venerdì delle 23:34 (cap. 10). Da lì si ricavano gli altri giorni.
 - [Codice Morse](vista/concetti/codice-morse.md) — Il codice in cui i due televisori rispondono, via LED. Tom lo riconosce perché lo ha imparato da bambino.
 - [Come il televisore sapeva del cuore - l'ipotesi dell'eWatch](vista/concetti/ipotesi-ewatch.md) — La spiegazione a cui Tom arriva: gli apparecchi di una casa Meridian stanno sullo stesso account e si parlano; il televisore vedeva i battiti dell'eWatch della signora e ha dedotto da solo il rischio.
-- [I quindici minuti di anticipo](vista/concetti/anticipo-di-quindici-minuti.md) — Tom arriva sempre in azienda un quarto d'ora prima del turno. Nel cap. 4 li spende, per una volta, per la telefonata.
+- [I quindici minuti di anticipo](vista/concetti/anticipo-di-quindici-minuti.md) — Tom arriva sempre in azienda un quarto d'ora prima del turno. Nel cap. 3 li spende, per una volta, per la telefonata.
 - [Il 47 (minuti trattenuti, secondi di margine)](vista/concetti/margine-47-secondi.md) — 47 minuti è la trattenuta; 47 secondi è il margine medio sotto il limite che Tom si impone da allora, come rivincita invisibile.
 - [Il bivio](vista/concetti/il-bivio.md) — «O le chiedo di vederci. O chiudo qui.» La scelta davanti a cui la mail delle 23:34 mette Tom.
 - [Il digiuno intermittente di Tom](vista/concetti/digiuno-intermittente.md) — Dai quarantuno anni Tom non mangia a mezzogiorno. Per lui la pausa pranzo è un'ora vuota.
@@ -164,10 +158,10 @@ Generato da `build_grafo.py`. Non modificare: le sorgenti sono in `schede/`.
 
 - [Etichetta «anomalia riscontrata durante l'operazione»](vista/termini/etichetta-anomalia.md) — La classificazione che Tom usa per rimandare il caso zero nella pipeline invece di chiuderlo con un reset.
 - [internal_unknown](vista/termini/internal-unknown.md) — Il valore del campo «Modello» nella corrispondenza trovata nell'archivio interno.
-- [Mantra](vista/termini/mantra.md) — Parola ricorrente: il video della Voss «rivisto in loop come un mantra» (cap. 6) e l'indovinello del fondatore «ripetuto come un mantra» (cap. 11).
+- [Mantra](vista/termini/mantra.md) — Parola ricorrente: il video della Voss «rivisto in loop come un mantra» (cap. 4) e l'indovinello del fondatore «ripetuto come un mantra» (cap. 6).
 - [Meridians](vista/termini/meridians.md) — Il vezzeggiativo aziendale per i dipendenti Meridian.
 - [Modalità presenza](vista/termini/modalita-presenza.md) — Nei meeting Meridian: un avatar al posto della telecamera, «per non mostrare ai colleghi la faccia stanca».
-- [Reset (software, diagnostico completo, hard reset)](vista/termini/hard-reset.md) — I tre reset nominati nei cap. 1-3. Vanno tenuti distinti.
+- [Reset (software, diagnostico completo, hard reset)](vista/termini/hard-reset.md) — I tre reset nominati nei cap. 1-2. Vanno tenuti distinti.
 - [Ricondizionamento (giacenza, rimborso, scorciatoia)](vista/termini/ricondizionamento.md) — Il protocollo Meridian per gli apparecchi non ritirati: 120 giorni di giacenza, poi ricondizionamento e rimborso forfettario del 33%. Con una scorciatoia se il cliente rifiuta il ritiro.
 - [Scostamento](vista/termini/scostamento.md) — Il termine Meridian per il tempo oltre il limite di procedura. È ciò che l'azienda punisce.
 - [Smutandata](vista/termini/smutandata.md) — Il dispetto da liceo di Pete, diventato la sua unità di misura delle sanzioni: una smutandata = 15 minuti di stipendio trattenuti.
