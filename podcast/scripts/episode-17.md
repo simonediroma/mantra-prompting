@@ -1,8 +1,8 @@
 ---
 episode: 17
-title: "Capitolo 17 — La vellutata di zucca"
+title: "Capitolo 17 — Fa male"
 description: ""
-source: chapters/17-la-vellutata-di-zucca.md
+source: chapters/17-fa-male.md
 status: "script"
 recap: ""
 teaser: ""
@@ -11,7 +11,7 @@ Mantra Prompting. Incontrando Emma. Episodio diciassette.
 
 [pause 1]
 
-# Capitolo diciassette. La vellutata di zucca
+# Capitolo diciassette. Fa male
 
 Alle otto e mezza Pete era tornato a prendere la macchina, perché la giacca d'ordinanza era fatta per l'open space e non per stare dietro un furgone. L'aveva parcheggiata proprio davanti al Ganesh Bazar, in doppia fila, con il motore acceso e il riscaldamento al massimo. Da lì vedeva la vetrina, i sacchi di riso, la piramide di ceci e, dietro il banco, il vecchio con la barba bianca che guardava il cricket. Della tenda a fiori in fondo al negozio si vedeva solo un angolo, che non si muoveva.
 
@@ -136,5 +136,218 @@ Maurice rise. «Le tue regole.»
 «Le derive più estreme vanno tenute sotto controllo» disse il capo supremo. «Meglio se pagano anche i ravioli.»
 
 Chiuse la chiamata e rimase un momento a guardare la segnalazione di Pete, aperta sullo schermo, con l'avviso fuori orario in fondo. La archiviò senza inoltrarla a nessun ispettore. Il supervisore della Divisione Assistenza Tecnica, quella notte, aveva fatto un ottimo lavoro, ma il capo supremo aveva deciso che non doveva saperlo mai.
+
+[pause 2]
+
+Alle sette del mattino, con il sole che entrava di sbieco dalla finestra del salotto e *Easy Listening Vol. tre* di nuovo sul piatto, al giro numero non sapeva più quanto, Tom fece una cosa che in dodici anni di Meridian non aveva mai fatto. Si mise in malattia.
+
+La procedura era più semplice di quanto avesse immaginato, il che lo deluse un poco, perché per una cosa che non aveva mai fatto si aspettava almeno un modulo. Bastava un tasto nell'app dell'eWatch, *Non mi sento bene*, con una scala da uno a cinque fatta di faccine che andavano dal sorriso tirato al termometro in bocca. Tom scelse la terza, perché la quarta gli sembrava una bugia e la seconda una scusa. L'eWatch gli augurò una pronta guarigione e lo informò che, come previsto dal programma Benessere, il medico dell'azienda sarebbe potuto passare a trovarlo tra le nove e le diciannove, una finestra che l'azienda chiamava di reperibilità e che serviva a controllare che chi stava male stesse male nel modo giusto. Tom lesse la notifica e la chiuse.
+
+Non era malato, almeno non di una cosa che un medico dell'azienda avrebbe saputo scrivere su un referto. Non aveva dormito, aveva le orecchie che fischiavano piano e nella testa la musica non aveva smesso un momento, nemmeno quando aveva tolto il disco. Ma la ragione vera era un'altra. Non sarebbe riuscito a stare dieci ore davanti al nastro, a cambiare guarnizioni e a rispondere a Pete con la faccia di un tecnico qualunque, sapendo quello che sapeva e sapendo che, da qualche parte sotto un alimentari indiano, Emma gli aveva già lasciato un messaggio.
+
+Non aspettò niente. Alle sette e mezza, all'ora di sempre, uscì di casa con i jeans neri della lavanderia, la felpa con il cappuccio e l'Harrington con la mela sul bavero. Se Pete era ancora lì, da qualche parte, doveva vedere quello che vedeva ogni mattina chiunque lo conoscesse, un tecnico che andava alla fermata.
+
+Pete era ancora lì. Aveva passato la notte sul gradino della ferramenta, con le ginocchia in bocca e una busta di onion rings vuota accartocciata in tasca, dormendo a scatti, come dormono i cani da guardia e i supervisori che non vogliono ammettere di essersi addormentati. Quando il portone con la crepa si aprì e il nerd uscì, con lo zaino su una spalla sola e il passo di tutte le mattine, Pete si sentì sollevato e deluso insieme. Il nerd andava a lavorare. Pete guardò l'eWatch, vide l'ora e capì che, se voleva essere alla sua postazione alle otto, doveva correre alla macchina con la giacca della sera prima e la faccia di uno che non si è fatto la barba. Corse.
+
+Tom arrivò alla fermata, lasciò passare il suo autobus, girò l'angolo e fece i tre isolati a piedi, con le mani in tasca e la musica in testa. Fuori da Meridian, Pete non era niente. Al Ganesh Bazar la saracinesca era alzata a metà e la scritta dell'insegna era spenta. Tom si chinò, passò sotto la saracinesca e il campanello suonò sopra la sua testa. Dietro il banco, al posto del vecchio con la barba bianca, c'era un ragazzo con la stessa barba, ancora nera, che guardava lo stesso cricket sullo stesso televisore piccolo, con l'antenna a coniglio, anche se a quell'ora, da qualche parte del mondo, il cricket era una replica.
+
+«Buongiorno» disse Tom. «Emma mi ha lasciato qualcosa.»
+
+Il ragazzo staccò gli occhi dal cricket e non guardò lui. Guardò il bavero dell'Harrington, la mela a strisce colorate, per un secondo, poi annuì. Si chinò sotto il banco e tirò fuori una chiavetta piccola, nera, senza marca, con un piccolo schermo spento e due tasti sul fianco. Gliela mise in mano senza tenerla per niente, come si dà il resto.
+
+«Falla vedere giù» disse. «Sai come arrivarci.»
+
+Poi tornò al cricket.
+
+Tom se la rigirò tra le dita. Dentro c'era il messaggio di Emma, chiuso con la chiave pubblica della Mela Morsicata, in una copia fisica che il cameriere aveva fatto nascere nel momento stesso in cui Emma gliel'aveva consegnato. In superficie non lo poteva leggere nessuno. Per diventare un foglio doveva prima tornare giù, dove qualcuno aveva l'altra chiave.
+
+Il bagno era lo stesso, con le piastrelle verdi e la catenella con il pomello di porcellana. Tom tirò la catenella, aspettò lo scatto dietro il muro e il rumore dei contrappesi, poi scese la scala nella roccia con la chiavetta stretta nel pugno, senza provare nemmeno a premere i tasti.
+
+Di sotto il ronzio degli aghi e dei ventilatori lo accolse come la sera prima, con le lampadine appese al cavo e le frecce con i nomi lungo le pareti. Questa volta non lesse i LED. Andò dritto all'ultima cella dell'anello, quella con le quattro poltrone, perché se c'era qualcuno a cui far vedere qualcosa, di sotto, era l'unica persona che gli avesse rivolto la parola.
+
+La tatuatrice era lì, china su un ragazzo a pancia in giù, con l'ago che ronzava sopra una spalla. Alzò gli occhi quando Tom entrò, lo riconobbe, guardò i jeans neri e fece un mezzo sorriso, senza dire niente, cosa di cui Tom le fu più grato che di qualunque battuta. Spense l'ago, si tolse un guanto e tese la mano.
+
+Tom le diede la chiavetta.
+
+[sfx stampante]
+Lei la attaccò al tablet appeso al muro con un cavetto che stava già lì, come se aspettasse solo quella, perché la chiave per aprirla stava laggiù e da nessun'altra parte. Sullo schermo del tablet comparve una barra che si riempì piano, mentre sul display della chiavetta, per la prima volta, si accese una parola sola, *decrittazione*, che Tom lesse capovolta. Quando la barra fu piena la tatuatrice staccò la chiavetta, gli fece un cenno di aspettare e uscì nella galleria, verso la cella con il cartello *Dalla Mela*. Tom sentì, da lontano, sopra il ronzio degli aghi, il *frrr* della stampante grande che si svegliava. Lei tornò poco dopo con un foglio ancora caldo e glielo porse.
+
+Tom lo lesse in piedi, una volta sola, perché non ebbe bisogno di una seconda. Da tecnico capì subito una cosa. Quello che c'era scritto lì, così, su un foglio, non serviva a niente. Non era fatto per la carta, come certi schemi non sono fatti per lo schermo su cui li leggi ma per la piastra su cui andranno incisi. Poi lo ripiegò in quattro e glielo restituì. Lei lo infilò nella tasca del grembiule, poi buttò la chiavetta in un secchio insieme ai guanti usati. Con la mano ancora senza guanto gli indicò una poltrona della cella, quella accanto alla sua, spenta, senza nessun nome. Toccò qualcosa sul tablet e sopra lo schienale la striscia di LED si accese, una lettera alla volta, in rosso, con il suo nome nuovo.
+
+[sfx morse MATTIA]
+Mattia.
+
+Tom rimase un attimo in piedi davanti alla poltrona. Pensò alla prima radio smontata sul tavolo della cucina, a quarant'anni passati ad aspettare un compito che non arrivava. Poi si sedette, piano, con le mani sui braccioli.
+
+«È il momento» disse.
+
+Non lo disse alla tatuatrice, che si stava già voltando verso il suo ragazzo a pancia in giù, né a Emma, che non era lì.
+
+Alle otto e mezza, alla postazione, con la giacca stropicciata da una notte su un gradino e gli occhi che gli bruciavano dietro gli occhiali da sole, Pete aprì il pannello delle presenze e trovò accanto al nome di Tom una faccina con il termometro in bocca, la terza su cinque. Il nerd non era al banco. Il nerd, alle sette e mezza, era uscito di casa, aveva camminato fino alla fermata con il passo di tutte le mattine, mentre lui, Pete, era corso in ufficio come un cretino. Il nerd non si era mai ammalato e si ammalava il giorno dopo un alimentari indiano da cui non si esce. Pete non ebbe bisogno di nessuna Tabella per capire che non era una febbre, né per capire dove fosse andato. Passò la giornata alla postazione, perché un supervisore che lascia la postazione durante l'orario è un supervisore sanzionabile, a guardare l'orologio come Tom lo guardava in mensa. Alle diciassette in punto spense il terminale e alle cinque e venti era davanti al Ganesh Bazar. Questa volta non sarebbe rimasto dietro un furgone. Attraversò la strada e spinse la porta. Il campanello suonò sopra la sua testa.
+
+Dietro il banco c'era un ragazzo con la barba nera che guardava il cricket. Alzò gli occhi, vide un uomo enorme con un cappellino da camminata al contrario e la giacca abbottonata fino al collo, poi glieli tenne addosso un secondo più del necessario.
+
+«Buonasera» disse. «Cosa le serve?»
+
+«Il bagno» disse Pete, che questa volta aveva una risposta, perché era vera. Due panini con le polpette al sugo, una notte su un gradino e otto ore di postazione gli avevano lasciato un bisogno che nessun codice di condotta avrebbe potuto sanzionare.
+
+Il ragazzo indicò la tenda a fiori con il mento, senza dire niente, poi tornò al cricket.
+
+La porta con il cartello *WC* era chiusa. Pete l'aprì senza bussare, come aveva fatto la sera prima e come al liceo non aveva mai osato.
+
+Dentro non c'era nessuno. C'erano le piastrelle verdi, il lavandino con un rubinetto solo e il water con la cassetta in alto, che era pieno fino all'orlo di quello che il litro di vellutata di zucca, la sera prima, aveva deciso di lasciare lì. Nessuno l'aveva toccato da allora. Sopra, attaccato alla cassetta con il nastro adesivo, c'era un cartello scritto a pennarello che la sera prima non c'era. *Inutile scaricare, è rotto.*
+
+L'odore arrivò a Pete un attimo dopo l'immagine, con la precisione di una sanzione notificata. Il bisogno che lo aveva portato lì sparì di colpo, come certe febbri il lunedì mattina. Richiuse la porta più in fretta di quanto l'avesse aperta e decise che quel bagno poteva esplorarlo qualcun altro. Il nerd, pensò, lì dentro non poteva essere entrato, perché nessun nerd, per quanto nerd, sarebbe entrato lì dentro.
+
+Tornò indietro tra gli scaffali respirando con la bocca, uscì dal bazar senza salutare e attraversò la strada, fino al furgone della sera prima, che era ancora lì. Si appoggiò al cassone e tirò fuori il telefono di lavoro.
+
+Alla prima mail non aveva risposto nessuno. Pete aveva controllato la casella ogni ora per tutta la giornata, poi ogni mezz'ora, poi ogni dieci minuti, trovando ogni volta solo la conferma automatica di ricezione, *La sua segnalazione è stata presa in carico*, che non diceva da chi. Aveva immaginato il carrello del caffè fermarsi davanti a una porta con una targhetta nuova.
+
+Scrisse la seconda mail in piedi, contro il furgone, più in fretta della prima.
+
+Da: Pete, Supervisore, Divisione Assistenza Tecnica.
+A: Segnalazioni urgenti. Ispettori interni.
+Oggetto: SOLLECITO, URGENTE, Possibile esfiltrazione di dati sensibili, Tom, Divisione Assistenza Tecnica.
+.
+Faccio seguito alla segnalazione di questa notte, ore zero e quarantuno, a cui non ho ricevuto riscontro.
+.
+In data odierna il dipendente si è assentato dal lavoro per malattia, per la prima volta in dodici anni. Alle ore sette e trenta, in piena fascia di reperibilità, è uscito dal proprio domicilio simulando di recarsi al lavoro e si ritiene sia entrato di nuovo nell'esercizio commerciale Ganesh Bazar, al numero tredici di Car Street, dove si trova tuttora. Il comportamento conferma il quadro già segnalato. Si ritiene necessario un intervento ispettivo immediato.
+.
+Pete, Supervisore, Divisione Assistenza Tecnica.
+
+Premette invio. L'icona girò un attimo e sparì.
+
+Rimase appoggiato al furgone a guardare la vetrina del bazar, i sacchi di riso, la piramide di ceci, il ragazzo con la barba nera che guardava il cricket. Ogni tanto abbassava gli occhi sul telefono. Il telefono non vibrava. Pete aveva sperato che quella fosse la sera in cui avrebbe fatto il salto, da un pugno di nerd da sorvegliare in open space a una porta con la targhetta e un carrello che gli portava il caffè. Era una sera di maggio come le altre, con l'aria più tiepida di quanto un completo nero sopportasse, in cui il salto, per il momento, non c'era.
+
+Restò al furgone finché la scritta BAZAR non si accese del tutto, rossa, sopra la vetrina. Poi prese una decisione, l'unica che un supervisore senza risposta possa prendere da solo. Riattraversò la strada e rientrò nel bazar. Il campanello suonò sopra la sua testa e il ragazzo con la barba nera, questa volta, non alzò nemmeno gli occhi dal cricket.
+
+Pete non andò verso la tenda a fiori. Andò al terzo scaffale, quello delle cose che la sera prima non sapeva cosa fossero, dove in basso, dietro una fila di barattoli di sottaceti, trovò degli onion rings in busta, della stessa marca della macchinetta del corridoio, in tre gusti, pizza, rosmarino e paprika. Ne prese due buste per gusto, poi tornò indietro e ne prese un'altra di pizza, perché la pizza era il gusto del sabato e quella era una sera che meritava un sabato.
+
+Il ragazzo le passò allo scanner una per una, senza commentare, poi gliele mise in un sacchetto di carta.
+
+«Buona serata» disse.
+
+Pete prese il sacchetto, uscì e tornò a piedi verso il palazzo con le persiane verdi, curvo, sul marciapiede opposto, con il cappellino girato e il sacchetto di onion rings che frusciava a ogni passo come un walkie-talkie senza nessuno dall'altra parte. Si sedette sul gradino della ferramenta, nell'ombra del portico, tra la saracinesca e il furgone, davanti al portone con la crepa nell'angolo. Aprì la prima busta, gusto paprika, perché il rosmarino lo teneva per dopo e la pizza per la fine.
+
+Il nerd prima o poi doveva tornare a casa. Pete cominciò ad aspettare.
+
+La seconda mail arrivò dove era arrivata la prima. Il capo supremo la lesse nel suo ufficio all'ultimo piano, con il resto del piano già vuoto, perché a quell'ora, secondo le sue stesse regole, nessuno avrebbe dovuto essere lì tranne lui. Lesse *SOLLECITO* nell'oggetto e quasi sorrise. Lesse *malattia, per la prima volta in dodici anni* e *simulando di recarsi al lavoro*, poi questa volta sorrise davvero, perché un uomo che si metteva in malattia e alle sette e mezza usciva di casa all'ora di sempre, per farsi vedere da chi lo guardava, sapeva di essere guardato. Era il tipo di uomo che lui preferiva tenere d'occhio. In fondo, come la notte prima, c'era l'avviso automatico della mail partita fuori orario.
+
+Archiviò anche quella, senza inoltrarla a nessun ispettore, poi prese il telefono personale.
+
+«È tornato» disse, quando dall'altra parte risposero. «È dentro adesso.»
+
+«Al bazar?» chiese Maurice.
+
+«Da stamattina, dice il suo supervisore.»
+
+Ci fu una pausa, il rumore di una sedia. «Va bene, Pankow» disse Maurice. «Mando due dei miei alla lavanderia. Il tuo posto comincia a piacere anche ai tecnici.»
+
+«Piace a tutti perché nessuno lo guarda» disse Pankow. «Niente registri, niente nomi, nemmeno io so chi c'è là sotto. Le regole se le sono date da soli. Se laggiù sentissero anche solo l'odore di un controllo, non ci scenderebbe più nessuno, e invece ci scendono, uno dopo l'altro, convinti di averlo scoperto loro.»
+
+«E il resto te lo porta un supervisore fuori orario» disse Maurice.
+
+«Già che ti ho» aggiunse poi, con il tono di chi cambia argomento senza cambiarlo. «Ho autorizzato il pagamento dell'ultima partita. Il sistema che avete montato nelle camere di sicurezza è un successo. Novanta per cento.»
+
+«Novanta per cento di cosa?»
+
+«Nel prevedere chi darà problemi in cella. Li riconosce prima che aprano bocca. Dalla faccia, da come camminano, da come si spogliano.» Maurice rise piano. «I miei dicono che è meglio di un vecchio secondino.»
+
+«È per questo che lo vendiamo» disse Pankow, poi chiuse.
+
+Due agenti in borghese arrivarono davanti alla lavanderia poco dopo le sei, in una macchina grigia senza nessun segno, di quelle che la gente non guarda perché non c'è niente da guardare. Parcheggiarono dall'altra parte della strada, con il muso verso la vetrina, poi spensero il motore. Dentro la lavanderia l'inserviente piegava magliette sotto la luce bianca, mentre le lavatrici senza chip giravano piano, una dopo l'altra, come se non avessero nient'altro da fare al mondo. Uno dei due agenti aprì un thermos di caffè. L'altro tirò fuori il telefono e guardò l'ora.
+
+Qualche isolato più in là, sul gradino di una ferramenta, un uomo enorme con un cappellino al contrario apriva la seconda busta di onion rings, gusto rosmarino, con gli occhi fissi su un portone dove nessuno sarebbe tornato.
+
+[pause 2]
+
+Uscì dall'ultima cella dell'anello che erano passate le nove di sera. Non sapeva quanto tempo fosse rimasto di sotto, perché di sotto il tempo lo teneva solo il ronzio, così quando si alzò dalla poltrona le gambe gli dissero un numero di ore che la testa non riuscì a convertire. Gli faceva male tutto, dalla nuca ai reni, un dolore largo e caldo che si muoveva con lui a ogni passo, come se si fosse portato addosso il banco del laboratorio. La prima volta che era sceso là sotto se l'era fatta addosso. La seconda si era distrutto la schiena. Pensò che, se avesse continuato a quel ritmo, alla terza ci avrebbe lasciato un rene. Gli venne da ridere, il che fece ancora più male. Seguì lungo l'anello il cartello con la freccia sola e la parola sola, USCITA, curva dopo curva, appoggiandosi alla roccia con una mano, fino alla scala stretta e alla porta di ferro.
+
+In lavanderia l'inserviente con il grembiule era lo stesso della sera prima. Guardò la spilletta con la mela a strisce colorate sul bavero dell'Harrington, poi guardò Tom, quindi senza dire niente si girò verso gli scaffali. Tom non ebbe bisogno di chiedere. Si tolse i jeans neri che aveva preso lì il giorno prima, dietro la tenda, piano, perché ogni movimento gli costava, poi li posò sul bancone. L'inserviente gli diede in cambio i suoi, quelli che aveva lasciato la sera prima nel sacco con il numero, lavati, asciutti e piegati con una cura che Tom non aveva mai avuto per un paio di jeans in vita sua. Odoravano di pulito. Se li infilò con una gamba alla volta, appoggiato al muro, senza mettere le mani in tasca, perché le mani in quel momento gli servivano per stare in piedi.
+
+«Grazie» disse.
+
+L'inserviente annuì, mise i jeans neri nel cesto e tornò a piegare magliette sotto la luce bianca, mentre le lavatrici senza chip giravano piano, una dopo l'altra.
+
+Fuori la strada era vuota, a parte una macchina grigia parcheggiata dall'altra parte, che Tom non guardò perché camminava con gli occhi sui piedi, uno dopo l'altro. Fece una decina di passi. Le portiere della macchina grigia si aprirono e scesero due uomini in giacca scura, senza fretta, con la faccia di chi ha bevuto troppo caffè da un thermos. Uno dei due gli si mise davanti, guardò la mela a strisce colorate sul bavero dell'Harrington, poi guardò Tom, mentre l'altro gli arrivava alle spalle. Prima che Tom capisse cosa stesse succedendo si ritrovò con la faccia contro la vetrina di un negozio chiuso, una mano aperta tra le scapole che lo teneva lì.
+
+«Polizia» disse quello davanti, sbattendogli un distintivo a un palmo dagli occhi, che si richiuse prima che Tom riuscisse a leggerlo. «Documenti.»
+
+Tom provò a infilare la mano nella tasca dell'Harrington e la mano tra le scapole spinse più forte, finché il dolore non gli tolse il fiato. Il portafoglio glielo prese l'altro, da solo, frugandogli addosso come in un cassetto. Guardò il documento alla luce del lampione, poi lo buttò sul cofano della macchina grigia.
+
+«A quest'ora da una lavanderia?»
+
+«Ho ritirato i jeans» disse Tom, contro il vetro. Era vero.
+
+Lo girarono di scatto, con la schiena contro la vetrina. A Tom il fiato si fermò a metà.
+
+«Svuota le tasche. Tutte. Adesso.»
+
+Tom infilò le mani nelle tasche dei jeans. Nella sinistra c'erano le chiavi di casa, che non ricordava di averci messo. Nella destra le sue dita trovarono una cosa piccola, liscia e fredda, rettangolare, che non c'era quando aveva lasciato i jeans nel sacco. La tirò fuori e la guardò sul palmo. Per un attimo pensò che fosse la chiavetta del bazar, tornata da sola dal secchio della tatuatrice, poi si ricordò che quella era nera e questa grigia. Era un ledger, un portafoglio hardware per criptovalute, di quelli che sembrano chiavette e servono a custodire i bitcoin fuori dalla rete, con un piccolo schermo spento e due tasti sul fianco. Tom ne aveva riparati un paio, anni prima, per un collega che li usava per qualcosa di cui preferiva non parlare.
+
+Il secondo poliziotto glielo strappò dal palmo, facendolo girare sotto il lampione.
+
+«Questo è tuo?»
+
+«No» disse Tom.
+
+«Era nella tua tasca.»
+
+«Sono i miei jeans» disse Tom, accorgendosi mentre lo diceva di quanto suonasse male. «Ma questo non è mio. Li ho lasciati qui ieri sera, me li hanno lavati, li ho ritirati adesso. Quando li ho lasciati non c'era. Non so cosa sia. Cioè, so cosa sia, ma non è mio.»
+
+«Una lavanderia che ti restituisce i jeans alle nove di sera» disse il primo, con il tono con cui si legge una voce di listino. «E ti lascia in tasca un portafoglio di bitcoin.»
+
+Tom aprì la bocca per spiegare la lavanderia, lo scambio dei vestiti, il cartello scritto a mano, la scala nella roccia, poi la richiuse, perché ogni parola che gli veniva in mente portava a un'altra che non poteva dire e il dolore alla schiena gli aveva tolto la forza di scegliere quali tenere. Riuscì solo a dire di nuovo che non era suo.
+
+«Lo vedremo» disse il secondo poliziotto.
+
+Aprì la portiera posteriore della macchina grigia, dove sul sedile c'era un portatile rugged con il logo della polizia telematica sul coperchio, collegato all'accendisigari con un cavo arrotolato male. Ci attaccò il ledger con un cavetto che sembrava fatto apposta, premette i due tasti sul fianco in una sequenza che Tom, da tecnico, trovò sospettosamente rapida per uno che lo vedeva per la prima volta, poi girò lo schermo verso il collega. Il piccolo display del ledger si accese. Sul portatile comparve una colonna di righe.
+
+«Una transazione alle undici e quaranta di stamattina» disse il secondo, leggendo. «Un'altra alle due e dieci. Un'altra alle sei e cinquantadue.» Fece scorrere il dito sul trackpad. «Importi rilevanti. Molto rilevanti, per uno che ritira i jeans in lavanderia.»
+
+Tom, a quell'ora, era di sotto, su una poltrona con il suo nome nuovo scritto sullo schienale, in un posto che non poteva nominare. Guardò la colonna di cifre sullo schermo, che non riusciva nemmeno a leggere da lì, capendo soltanto che tutte quelle righe erano state scritte mentre lui non c'era.
+
+«Non sono mie» disse.
+
+Il secondo poliziotto non lo ascoltava. Aveva aperto un'altra finestra sul portatile e la scorreva con il dito, come se cercasse qualcosa che sapeva già di trovare. Si fermò.
+
+«Cinque anni fa» disse. «Una mail da un indirizzo autistici.org. Un invito a parlare in un forte occupato, a Roma.» Alzò gli occhi su Tom. «Sai chi sono quelli di Autistici? Stanno nella lista nera degli americani, quella dei terroristi. Una cellula.»
+
+«Non sono una cellula» disse Tom. «Ospitano una mailing list. Ho presentato un giradischi.»
+
+«Un giradischi» disse il primo ridendo, mentre l'altro girava lo schermo verso di lui come si mostra la prova regina. «Un tecnico che parla in un covo di hacker legati al terrorismo, con un portafoglio di bitcoin in tasca e tre transazioni in un giorno. Sai come si chiama questo, a casa mia? Finanziamento.»
+
+Tom capì che non c'era niente da spiegare, perché ogni parola vera che diceva entrava nella frase sbagliata.
+
+«Le spiegherai al magistrato.» Il secondo poliziotto staccò il ledger dal portatile e lo infilò in una bustina trasparente che aveva già pronta in tasca. «Per qualche giorno, intanto, le spieghi a noi. Sei in stato di fermo per riciclaggio. Girati.»
+
+Le manette erano fredde e strette. Quando gli torsero le braccia dietro la schiena, il dolore che salì dalle scapole fu così forte che Tom vide bianco, come il muro sopra la porta quando aveva acceso il LED, tanto che dovette appoggiarsi alla macchina per non cadere.
+
+La portiera si chiuse. Tom appoggiò la fronte al finestrino, perché la schiena contro il sedile non la reggeva, poi guardò la vetrina della lavanderia, con l'inserviente che piegava magliette sotto la luce bianca senza alzare gli occhi, finché la macchina non partì e la vetrina non diventò una luce tra le altre. Non riusciva a mettere in fila i pensieri. Riusciva solo a contare, come contava i secondi di un intervento, i respiri uno alla volta, perché ognuno faceva male in un punto diverso.
+
+Qualche isolato più in là, sul gradino di una ferramenta, davanti a un portone con la crepa nell'angolo, Pete aprì l'ultima busta, gusto pizza, quella che aveva tenuto per la fine.
+
+[pause 2]
+
+Lo portarono dritto alle camere di sicurezza, quella notte stessa, senza passare da nessuna scrivania. La stanza della perquisizione aveva le piastrelle bianche fino a metà muro, una panca di metallo avvitata al pavimento e, nell'angolo in alto, sopra la porta, una telecamera con il LED rosso acceso, che Tom notò prima di tutto il resto, come notava sempre per prima la cosa che in una stanza poteva rompersi. Era una Meridian, della serie per la sorveglianza pubblica, con l'assistente integrato. Ne aveva riparate a decine. Il secondino era un uomo stanco, con la camicia azzurra stirata male e un registro sotto il braccio, che aveva fatto quella procedura tante volte da non guardare più nessuno in faccia. I due agenti erano rimasti sulla porta, appoggiati allo stipite, come se quella parte del fermo fosse la sola che non volevano perdersi. Sulla panca, piegata, c'era una tuta arancione, di quelle che nei telegiornali mettono addosso ai terroristi, che per un fermo per riciclaggio non serviva a niente se non a far capire a chi la indossava che cosa era diventato.
+
+«Spogliati» disse il secondino. «Tutto. I vestiti sulla panca.»
+
+Tom si tolse l'Harrington, con la spilletta della mela ancora sul bavero, poi le scarpe, poi la felpa con il cappuccio, poi i suoi jeans, lavati e piegati da una lavanderia, che rimise in ordine sulla panca come se dovesse riportarli indietro. Rimase con le mutande bianche che non erano sue e la maglietta. Quando si sfilò anche quella, piano, con le braccia alzate e un sospiro tra i denti, il secondino alzò gli occhi dal registro per la prima volta.
+
+La schiena di Tom era coperta da una pellicola trasparente, fissata con il nastro di carta ai bordi, come si fa con i tatuaggi appena fatti. Sotto la pellicola, dalla nuca fino ai reni, da una scapola all'altra, correvano righe e righe di segni piccoli, punti e linee, tutti dello stesso nero, tutti alla stessa distanza, così fitti che da lontano sembravano una trama di stoffa e da vicino una cucitura infinita. La pelle intorno era ancora rossa, gonfia, lucida di crema. In un paio di punti, vicino alla colonna, una goccia di inchiostro e di sangue si era fermata contro la pellicola.
+
+Il secondino rimase a guardarla con il registro a mezz'aria. Aveva visto schiene con draghi, con nomi di donne, con madonne e con squadre di calcio. Una schiena così non l'aveva mai vista.
+
+«Deve far male» disse.
+
+[sfx neon under]
+Nell'angolo sopra la porta, la telecamera del circuito chiuso si mosse con uno *zzz* corto, il motore che girava di qualche grado sulla sua base. Poi l'obiettivo si allungò, piano, finché lo zoom non si fermò sulla schiena di Tom, riga dopo riga, come un occhio che legge.
+
+Tom lo sentì. Non si girò. Abbassò le braccia lungo i fianchi, guardò le piastrelle bianche davanti a sé e, per la prima volta da quando l'avevano preso, sorrise.
+
+«Fa male come un parto gemellare» disse.
+
+In quel momento, in tutti i monitor del circuito chiuso, nella sala di controllo al piano di sopra, nei corridoi, nelle celle, nell'ufficio del direttore, le immagini si incrinarono insieme. Prima una riga bianca che scorreva dall'alto in basso, poi un tremolio, poi un'interferenza che attraversò tutti gli schermi nello stesso istante, sulla stessa frequenza.
 
 [pause 1.5]
