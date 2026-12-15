@@ -115,15 +115,15 @@ Non funzionò. Al secondo pezzo era in piedi, al quarto aveva cambiato disco. Pa
 
 Verso le tre si ricordò della mela. Emma non gli aveva detto quale, solo che si vedesse. In fondo al cassetto dei cavi c'era una vecchia spilletta della Apple, quella con la mela a strisce colorate, regalo di un audiofilo all'hackmeeting. In un'azienda che vietava i loghi vecchi perfino ai propri dipendenti, il logo vecchio di un'altra azienda era quasi una dichiarazione politica. La appuntò al bavero dell'Harrington blu e se lo mise subito, alle tre di notte, in casa, come se qualcuno potesse venire a controllare.
 
-Al lavoro, quel giorno, non ci sarebbe andato. Non sarebbe riuscito a stare dieci ore davanti al nastro sapendo che, sotto un alimentari indiano, Emma gli aveva già lasciato un messaggio. Alle sette e mezza, all'ora di sempre, uscì con i jeans neri della lavanderia e l'Harrington con la mela sul bavero. Se Pete era ancora lì, doveva vedere un tecnico che andava alla fermata.
+Al lavoro, quel giorno, non ci sarebbe andato. Non sarebbe riuscito a stare dieci ore davanti al nastro sapendo che, sotto un alimentari indiano, Emma gli aveva già lasciato un messaggio. Alle sette e mezza, all'ora di sempre, uscì con i jeans neri della lavanderia e l'Harrington con la mela sul bavero. Se Pete era ancora lì, doveva vedere un tecnico che prendeva l'autobus di sempre.
 
 [pause 2]
 
-Pete era ancora lì. Aveva passato la notte sul gradino, dormendo a scatti, come dormono i cani da guardia e i supervisori che non vogliono ammettere di essersi addormentati. Quando il nerd uscì con il passo di tutte le mattine, Pete si sentì sollevato e deluso insieme. Il nerd andava a lavorare. Se voleva essere alla sua postazione alle otto, doveva correre. Corse.
+Pete era ancora lì. Aveva passato la notte sul gradino, dormendo a scatti, come dormono i cani da guardia e i supervisori che non vogliono ammettere di essersi addormentati. Quando il nerd uscì con il passo di tutte le mattine e salì sull'autobus di sempre, Pete si sentì sollevato e deluso insieme. Il nerd andava a lavorare. Se voleva essere alla sua postazione alle otto, doveva correre. Corse alla macchina.
 
 [pause 2]
 
-Tom lasciò passare il suo autobus, girò l'angolo e fece i tre isolati a piedi. Al Ganesh Bazar, dietro il banco, al posto del vecchio c'era un ragazzo con la stessa barba, ancora nera, che guardava lo stesso cricket.
+Tom scese alla fermata successiva, girò l'angolo e fece a piedi la strada fino al bazar. Al Ganesh Bazar, dietro il banco, al posto del vecchio c'era un ragazzo con la stessa barba, ancora nera, che guardava lo stesso cricket.
 
 «Buongiorno» disse Tom. «Emma mi ha lasciato qualcosa.»
 
