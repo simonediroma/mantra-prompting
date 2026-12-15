@@ -13,15 +13,13 @@ Mantra Prompting. Incontrando Emma. Episodio sedici.
 
 # Capitolo sedici. Mattia
 
-Dentro, il bazar odorava di cumino, di cardamomo e di sacchi di juta. Gli scaffali erano tre, stretti, carichi fino al soffitto di barattoli con etichette che Tom non sapeva leggere. Dietro il banco un uomo anziano con la barba bianca guardava una partita di cricket su un televisore piccolo, con la cornice di plastica e l'antenna a coniglio, di quelli di prima dell'assistente integrato. Tom lo guardò con la simpatia di un tecnico per l'unico televisore della città che non si sarebbe mai rifiutato di accendersi.
+Dentro, il bazar odorava di cumino, di cardamomo e di sacchi di juta. Gli scaffali erano tre, stretti, carichi fino al soffitto di barattoli con etichette che Tom non sapeva leggere. Dietro il banco un uomo anziano con la barba bianca guardava una partita di cricket su un televisore piccolo, con la cornice di plastica e l'antenna a coniglio, di quelli di prima dell'assistente integrato. Tom lo guardò con un sorriso appena accennato, quasi nostalgico, poi si avvicinò al bancone e disse: «Buonasera, ho un appuntamento alla Mela Morsicata.»
 
-«Buonasera» disse. «Ho un appuntamento alla Mela Morsicata.»
-
-Detto ad alta voce, tra i ceci e il riso basmati, gli sembrò la frase più stupida che avesse mai pronunciato, più ancora di quelle che sabato aveva dettato alla trascrizione. Il vecchio non staccò gli occhi dal cricket. Tirò fuori da sotto il banco un blocchetto di ricevute e una penna legata a uno spago.
+Il vecchio non staccò gli occhi dal cricket. Tirò fuori da sotto il banco un blocchetto di ricevute e una penna legata a uno spago.
 
 «Nome?»
 
-Tom aprì la bocca per dire il suo e la richiuse. Fuori dalla vetrina l'insegna gialla aveva la prima parola spenta e la seconda accesa, rossa, BAZAR.
+Fuori dalla vetrina l'insegna gialla aveva la prima parola spenta e la seconda accesa, rossa, BAZAR.
 
 «Mattia» disse.
 
@@ -31,7 +29,7 @@ Il bagno era grande quanto un ripostiglio, con le piastrelle verdi, un lavandino
 
 Tom scese gli scalini lentamente, abbassando a poco a poco la testa per seguire il soffitto di quel corridoio scavato nella roccia. A ogni passo aumentava l'odore di chiuso e di umido, insieme a uno che conosceva bene, quello dello stagno fuso. L'ultimo gradino dava su una stanza circolare con una volta a botte che gli fece tirare un sospiro di sollievo, mentre si rimetteva con la schiena dritta.
 
-Già dal primo passo nello stanzone tondo, con la testa Tom corse a un luogo che anni prima aveva frequentato per qualche giorno, il Forte Prenestino. Uno dei suoi follower audiofili aveva segnalato il progetto del giradischi sulla mailing list di Autistici/Inventati, da dove più o meno all'istante gli era arrivata una mail, da un indirizzo che finiva in autistici.org, con la proposta di presentarlo all'hackmeeting di Roma, organizzato nei sotterranei del CSOA Forte Prenestino. Tom aveva accettato e aveva passato tre giorni a mangiare, dormire e vivere tra le mura del forte, immerso tra persone che come lui le cose le capivano aprendole. Quel posto gli ricordava quei giorni e, più andava avanti, più era convinto di essere finito nell'unico luogo dove doveva stare.
+Appena dentro lo stanzone, Tom ebbe un déjà vu e la sua mente corse indietro di qualche anno, a un posto dove aveva vissuto per qualche giorno, il Forte Prenestino. Uno dei suoi follower audiofili aveva segnalato il progetto del giradischi sulla mailing list di Autistici/Inventati, da dove più o meno all'istante gli era arrivata una mail, da un indirizzo che finiva in autistici.org, con la proposta di presentarlo all'hackmeeting di Roma, organizzato nei sotterranei del CSOA Forte Prenestino. Tom aveva accettato e aveva passato tre giorni a mangiare, dormire e vivere tra le mura del forte, immerso tra persone che come lui le cose le capivano aprendole. Quel posto gli ricordava quei giorni e, più andava avanti, più era convinto di essere finito nell'unico luogo dove doveva stare.
 
 Ai lati c'erano due celle. Una era piena di armadi rack con i server installati, che a giudicare dalla frenesia dei LED erano anche molto indaffarati. Nell'altra, di fronte, un uomo con gli occhiali da saldatura armeggiava con qualcosa che fumava. Dietro di lui c'erano scaffali pieni di schede madri messe in verticale come libri, alimentatori, case di vecchi computer e scatole di chip, tra cui Tom vide anche qualcosa con il vecchio logo di Meridian. Dalla stanza dei server partivano fasci di cavi di rete fissati al soffitto, che correvano verso il corridoio di fronte a lui. Una lampada a destra del corridoio illuminava un cartello scritto a mano che diceva: *Per la Mela, di qua.*
 
