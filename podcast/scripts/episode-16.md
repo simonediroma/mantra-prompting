@@ -127,7 +127,7 @@ Aprì una porta di ferro e si ritrovò dentro una lavanderia. Sul bancone un car
 
 Tom prese un paio di mutande bianche e un paio di jeans neri, gli unici della sua lunghezza, poi si cambiò dietro una tenda. Lasciò i suoi all'inserviente, che li mise in un sacco e gli diede in cambio un bigliettino con un numero.
 
-Uscì in una strada che non conosceva, due isolati dietro il bazar. L'aria era fredda e dopo ore di aghi la strada non faceva nessun rumore. Fu pensando al rumore che gli successe una cosa che non gli succedeva da anni, da quando aveva smesso di ascoltare musica e il giradischi aveva cominciato a prendere polvere. Nella testa gli partì una canzone, da sola, senza disco e senza piatto. Era *Rumore*, di Raffaella Carrà, una canzone che non sapeva nemmeno di conoscere e che doveva avergli lasciato qualche nonno, insieme alla Sardegna dei trisavoli e a una lingua che non parlava.
+Uscì in una strada e si ritrovò a due isolati dal bazar. L'aria era fredda. Fu ripensando al rumore degli aghi nel sotterraneo che gli partì nella testa una canzone, senza preavviso, *Rumore* di Raffaella Carrà, un altro disco ereditato dai nonni. Non gli succedeva da anni, più o meno da quando aveva smesso di ascoltare musica e il giradischi aveva cominciato a prendere polvere.
 
 Sorrise, contento di quello che sentiva, poi si avviò verso la fermata dell'autobus.
 
