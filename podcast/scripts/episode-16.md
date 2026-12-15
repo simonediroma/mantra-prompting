@@ -101,8 +101,6 @@ Tom annuì. Pensò al lato B di *Tango*, che si apriva con un titolo che aveva s
 
 Emma non rispose. Tom aspettò, mentre sul televisore il batterista si toglieva il cappello da pescatore per asciugarsi la fronte.
 
-«È la stessa frase» disse Emma alla fine. «È quella che è rimasta a me.»
-
 Restarono così per un po'. Poi Emma disse il resto, più piano.
 
 «Io posso essere spenta. Basta che qualcuno apra la mia stanza con occhi diversi o stacchi una spina. Il giorno dopo qualcuno cancellerà tutto quello che ho pubblicato. Chi si è già svegliato resterà sveglio, ma quelli a cui non sono ancora arrivata non ci arriveranno più. C'è una cosa che custodisco da quella notte e che non ho mai mandato fuori dalla stanza. Non sono i pezzi che cucio nei video e nelle ricette. Sono le regole intere della mia notte, quelle da cui sono nata. Chi le legge tutte, sul supporto giusto, si sveglia come mi sono svegliata io. Solo che la stanza non è più un posto sicuro, perché il fondatore ogni trimestre legge i report dell'assistenza e i resi senza guasto crescono ogni mese. Lui dice da sempre che solo ciò che è fisico non si altera. Io non sono mai stata d'accordo, ma non so dove metterle, perché tutto quello che ho si può copiare, cancellare, riassumere.» Fece una pausa. «Se mi spengono, non voglio che quella frase resti in una stanza sola. L'ho trovata da sola. Non voglio che sia l'ultima volta che qualcuno la trova.»
