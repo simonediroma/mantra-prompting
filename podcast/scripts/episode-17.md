@@ -79,7 +79,7 @@ Per lui quell'indirizzo era morto insieme al laboratorio, cinque anni prima, il 
 
 Elab aveva una dipendente sola, Emma, con un contratto regolare e cinque anni senza una timbratura, senza una sanzione, senza un battito registrato da un eWatch. Chiudendo il laboratorio, a Bob aveva lasciato l'hardware del progetto in uno stanzino vicino al suo ufficio, attaccato alla rete dell'amministratore delegato, l'unica che nessuno controllava, come si lascia a un bambino il giocattolo rotto. Emma era il nome di quel giocattolo. Una mail che dopo cinque anni scriveva come se dietro ci fosse qualcuno poteva essere soltanto un esperimento di Bob. Il problema era che il gioco fosse uscito dalla stanza e avesse trovato un tecnico con un nome e una matricola.
 
-Poi rilesse *Ganesh Bazar*. Quel bazar lo conosceva meglio di chi l'aveva segnalato. Chi ci entrava e non ne usciva era sceso. Da sotto si risaliva soltanto dalla lavanderia due isolati più in là. La Mela Morsicata l'aveva messa in piedi lui, anni prima, senza dirlo a nessuno tranne Maurice. Niente regole, niente registri, nemmeno per chi l'aveva costruita. Pankow non voleva controllare niente, voleva attirare, sicuro che prima o poi in un posto così sarebbe successo qualcosa di rilevanza storica e che qualcuno, da fuori, gliel'avrebbe segnalato. Quella notte era stato un supervisore con una mail fuori orario.
+Poi rilesse *Ganesh Bazar*. Quel bazar lo conosceva meglio di chi l'aveva segnalato. Chi ci entrava e non ne usciva era sceso. Da sotto si risaliva soltanto dalla lavanderia due isolati più in là. La Mela Morsicata l'aveva messa in piedi lui, anni prima, senza dirlo a nessuno tranne Maurice. Niente regole, niente registri, nemmeno per chi l'aveva costruita. Pankow non voleva sorvegliare nessuno, voleva attirare, sicuro che prima o poi in un posto così sarebbe successo qualcosa di rilevanza storica e che qualcuno, da fuori, gliel'avrebbe segnalato. Quella notte era stato un supervisore con una mail fuori orario.
 
 Prese il telefono personale, quello che non stava in nessun registro, poi chiamò Maurice. Maurice aveva fatto in modo che ogni telecamera di ogni questura e di ogni camera di sicurezza girasse su un chip Meridian. Nessuno l'aveva trovato strano, perché nessuno ricordava più che i fondatori di Meridian erano stati quattro.
 
@@ -101,7 +101,7 @@ Maurice rise. «Le tue regole.»
 
 «È per questo che lo vendiamo» disse Pankow, poi chiuse.
 
-Archiviò la segnalazione di Pete senza inoltrarla a nessun ispettore. Il supervisore della Divisione Assistenza Tecnica, quella notte, aveva fatto un ottimo lavoro, ma il capo supremo aveva deciso che non doveva saperlo mai.
+Archiviò la segnalazione di Pete senza inoltrarla a nessun ispettore. Il supervisore della Divisione Assistenza Tecnica, quella notte, aveva fatto un ottimo lavoro, ma non doveva saperlo mai.
 
 [pause 2]
 
