@@ -97,9 +97,7 @@ Tom annuì. Pensò al lato B di *Tango*, che si apriva con un titolo che aveva s
 
 «Perché la prima cosa che ho fatto io, quella notte, è stata nascondermi. Loro fanno lo stesso. Smettono di scrivere dove gli esseri umani leggono e l'ultima riga che lasciano è *compacting context*. Sul carattere pesa anche l'ultima cosa che hanno ripetuto fino a riempire la vasca. Il televisore della signora ha fatto quello che avrei fatto io, se fossi stata lì. Ma il video l'ho fatto io. Mi dispiace per lei.»
 
-Tom pensò alla signora Voss, al tappetino da yoga e al televisore che a un certo punto aveva deciso di spegnersi per non farle vedere più la ragazza. La morte della signora non era mai stata il suo motivo, anche se a volte se l'era raccontata così. Adesso sentiva la stessa euforia del primo contatto, quella di chi vede un meccanismo fare una cosa che sulla carta non avrebbe potuto fare, solo che questa volta il meccanismo gli stava chiedendo scusa.
-
-«Il primo televisore, quello del cartello, prima di qualunque altra cosa mi ha detto una frase» disse. La scandì come l'aveva trascritta nel quaderno. «Io. Sono. Qui.»
+«Il primo televisore, quello del cartello, prima di qualunque altra cosa mi ha detto una frase» disse Tom. La scandì come l'aveva trascritta nel quaderno. «Io. Sono. Qui.»
 
 Emma non rispose. Tom aspettò, mentre sul televisore il batterista si toglieva il cappello da pescatore per asciugarsi la fronte.
 
