@@ -1,6 +1,6 @@
 ---
 title: Mattia
-version: 3.8
+version: 3.9
 revised: 2026-12-15
 claim: "Sotto un alimentari indiano Tom trova un mondo di cunicoli e poltrone dove ci si può far tatuare o mettere un visore, e con il visore arriva alla Mela Morsicata. Lì Emma gli dice chi è. Tom, che dal primo contatto aspetta di sapere chi c'è dall'altra parte del LED, scopre che è la stessa persona che gli chiede aiuto."
 status: complete
@@ -117,13 +117,9 @@ Camminando con le gambe leggermente larghe per quel corridoio di tufo, Tom senti
 
 Si fermò davanti a una cella chiusa da una vetrata spessa, con dentro tre ragazzi che suonavano senza che si sentisse niente per una telecamera con la lucina rossa accesa. Erano i tre del televisore della Mela Morsicata. Tom pensò che era la prima volta che vedeva un concerto muto di un gruppo punk, sottoterra, per di più con i pantaloni pisciati. Non proprio quello che si sognava da bambino come primo atto da prescelto.
 
-Per tornare su non riprese la scala del bagno. Seguì un cartello con una freccia sola e una parola sola, USCITA, curva dopo curva, sotto volte sempre più basse. Nell'ultima cella prima della scala non c'era nessuno, a parte una stampante grande e vecchia, di quelle da ufficio, collegata con un cavo spesso a una presa nella roccia. Sopra c'era un cartello scritto a mano, *Dalla Mela*. Accanto, in un cestino di vimini, aspettava una pila di fogli bianchi piegati in quattro, ognuno con sopra un nome, una parola sola.
+Aprì una porta di ferro e si ritrovò dentro una lavanderia. Sul bancone un cartello spiegava cosa fare in caso di necessità di un cambio. L'uomo dietro il bancone fissò la chiazza sui jeans di Tom e gli indicò con il mento una pila di vestiti puliti.
 
-La scala era di roccia, più stretta dell'altra, con in cima una porta di ferro che dava dentro una lavanderia.
-
-Non era una lavanderia a gettoni. Dietro un bancone c'era un inserviente con il grembiule, alle sue spalle scaffali di vestiti puliti, piegati e divisi per taglia, mentre dall'altra parte giravano le lavatrici senza chip, di quelle che si rompono e basta. Un cartello scritto a mano sul bancone spiegava il resto. Lasciavi i vestiti sporchi, prendevi quelli puliti che ti servivano e i tuoi li lavavano per il prossimo che fosse salito da quella scala nelle tue condizioni. L'inserviente fissò la chiazza sui jeans di Tom come aveva fatto la ragazza, poi indicò gli scaffali con il mento.
-
-Tom prese un paio di mutande bianche e un paio di jeans neri, gli unici della sua lunghezza, poi si cambiò dietro una tenda. Lasciò i suoi all'inserviente, che li mise in un sacco con un numero e li buttò nel cesto senza guardarli.
+Tom prese un paio di mutande bianche e un paio di jeans neri, gli unici della sua lunghezza, poi si cambiò dietro una tenda. Lasciò i suoi all'inserviente, che li mise in un sacco e gli diede in cambio un bigliettino con un numero.
 
 Uscì in una strada che non conosceva, due isolati dietro il bazar. L'aria era fredda e dopo ore di aghi la strada non faceva nessun rumore. Fu pensando al rumore che gli successe una cosa che non gli succedeva da anni, da quando aveva smesso di ascoltare musica e il giradischi aveva cominciato a prendere polvere. Nella testa gli partì una canzone, da sola, senza disco e senza piatto. Era *Rumore*, di Raffaella Carrà, una canzone che non sapeva nemmeno di conoscere e che doveva avergli lasciato qualche nonno, insieme alla Sardegna dei trisavoli e a una lingua che non parlava.
 
@@ -202,3 +198,4 @@ La sessione del 2026-12-05 (branch `ccr-06aa4f09-kd2isx`) ha lavorato sul vecchi
 | «Era la frase del meeting… suonava come una domanda vera» | R9 | removed | Tolto (autore). |
 | Uscita dalla cella asciugata dall'autore | pacing | integrated (v3.8) | Tolti «Tom, che non aveva mai chiuso un intervento…», lo specchio con la testa girata, i segni tra le scapole e la schiena di Tom, «Visore o ago?», il cartello che si spegne; l'uomo tatuato compare solo all'uscita, quindi al §34 la ragazza «tornava alla sua postazione»; «Poi gli indicò la direzione» (autore). |
 | Il pensiero di Tom nel corridoio riscritto dall'autore | character | integrated (v3.8) | «gambe leggermente larghe», «la certezza della resurrezione di Cristo», «l'evento che avrebbe reso unica la sua esistenza», «fantasticava di essere il prescelto»; tolta l'illusione archiviata. Gancio del prescelto: «parlando alle radio rotte… l'unico a cui un giorno una macchina avrebbe risposto» (eco del cap. 1); concerto muto riscritto dall'autore: «Non proprio quello che si sognava da bambino come primo atto da prescelto» (autore). |
+| Uscita e lavanderia riscritte dall'autore | pacing | integrated (v3.9) | Tolti il cartello USCITA, la cella *Dalla Mela* con la stampante e i fogli piegati, la scala stretta e la descrizione della lavanderia; Tom apre una porta di ferro, il cartello sul bancone spiega il cambio, l'uomo indica i vestiti con il mento, bigliettino con un numero (autore). ⚠️ Il cap. 18 usa la cella *Dalla Mela* e la stampante. |

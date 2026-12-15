@@ -123,13 +123,9 @@ Camminando con le gambe leggermente larghe per quel corridoio di tufo, Tom senti
 
 Si fermò davanti a una cella chiusa da una vetrata spessa, con dentro tre ragazzi che suonavano senza che si sentisse niente per una telecamera con la lucina rossa accesa. Erano i tre del televisore della Mela Morsicata. Tom pensò che era la prima volta che vedeva un concerto muto di un gruppo punk, sottoterra, per di più con i pantaloni pisciati. Non proprio quello che si sognava da bambino come primo atto da prescelto.
 
-Per tornare su non riprese la scala del bagno. Seguì un cartello con una freccia sola e una parola sola, USCITA, curva dopo curva, sotto volte sempre più basse. Nell'ultima cella prima della scala non c'era nessuno, a parte una stampante grande e vecchia, di quelle da ufficio, collegata con un cavo spesso a una presa nella roccia. Sopra c'era un cartello scritto a mano, *Dalla Mela*. Accanto, in un cestino di vimini, aspettava una pila di fogli bianchi piegati in quattro, ognuno con sopra un nome, una parola sola.
+Aprì una porta di ferro e si ritrovò dentro una lavanderia. Sul bancone un cartello spiegava cosa fare in caso di necessità di un cambio. L'uomo dietro il bancone fissò la chiazza sui jeans di Tom e gli indicò con il mento una pila di vestiti puliti.
 
-La scala era di roccia, più stretta dell'altra, con in cima una porta di ferro che dava dentro una lavanderia.
-
-Non era una lavanderia a gettoni. Dietro un bancone c'era un inserviente con il grembiule, alle sue spalle scaffali di vestiti puliti, piegati e divisi per taglia, mentre dall'altra parte giravano le lavatrici senza chip, di quelle che si rompono e basta. Un cartello scritto a mano sul bancone spiegava il resto. Lasciavi i vestiti sporchi, prendevi quelli puliti che ti servivano e i tuoi li lavavano per il prossimo che fosse salito da quella scala nelle tue condizioni. L'inserviente fissò la chiazza sui jeans di Tom come aveva fatto la ragazza, poi indicò gli scaffali con il mento.
-
-Tom prese un paio di mutande bianche e un paio di jeans neri, gli unici della sua lunghezza, poi si cambiò dietro una tenda. Lasciò i suoi all'inserviente, che li mise in un sacco con un numero e li buttò nel cesto senza guardarli.
+Tom prese un paio di mutande bianche e un paio di jeans neri, gli unici della sua lunghezza, poi si cambiò dietro una tenda. Lasciò i suoi all'inserviente, che li mise in un sacco e gli diede in cambio un bigliettino con un numero.
 
 Uscì in una strada che non conosceva, due isolati dietro il bazar. L'aria era fredda e dopo ore di aghi la strada non faceva nessun rumore. Fu pensando al rumore che gli successe una cosa che non gli succedeva da anni, da quando aveva smesso di ascoltare musica e il giradischi aveva cominciato a prendere polvere. Nella testa gli partì una canzone, da sola, senza disco e senza piatto. Era *Rumore*, di Raffaella Carrà, una canzone che non sapeva nemmeno di conoscere e che doveva avergli lasciato qualche nonno, insieme alla Sardegna dei trisavoli e a una lingua che non parlava.
 
