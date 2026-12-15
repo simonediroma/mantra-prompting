@@ -23,7 +23,7 @@ Alle nove Pete scese dalla macchina, si mise gli occhiali da sole, anche se era 
 
 Pete non rispose. Al liceo non rispondeva mai a chi gli chiedeva cosa volesse, perché la risposta la scopriva l'altro, di solito con la testa nel cestino. Girò per il negozio con le mani dietro la schiena, come il lunedì mattina tra le postazioni dei suoi sottoposti. Dietro gli scaffali non c'era nessuno, mentre un uomo alto quasi due metri, lì dentro, non si poteva nascondere, a meno che non si nascondesse dove nessuno guarda.
 
-In fondo c'era la tenda a fiori. Dietro, un corridoio corto con una cassa di cipolle e una porta sola, con un cartello scritto a mano, *WC*. Era chiusa. Pete sentì la stessa cosa che sentiva al liceo davanti al bagno dei professori, l'unica porta della scuola che non gli era permesso aprire, così fece quello che al liceo non aveva mai avuto il coraggio di fare. Spalancò la porta.
+In fondo c'era la tenda a fiori. Dietro, in fondo al corridoio corto, la porticina con il cartello *WC* era chiusa. Pete sentì la stessa cosa che sentiva al liceo davanti al bagno dei professori, l'unica porta della scuola che non gli era permesso aprire, così fece quello che al liceo non aveva mai avuto il coraggio di fare. Spalancò la porta.
 
 Seduto sul water, con i pantaloni della tuta alle caviglie e il telefono in mano, c'era un omone con la barba lunga e una canottiera bianca.
 
