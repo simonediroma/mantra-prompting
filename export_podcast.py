@@ -957,18 +957,24 @@ def feed(project_dir):
             entry = registry.setdefault(script.stem, {})
             digest, size = hashlib.md5(mp3.read_bytes()).hexdigest()[:12], mp3.stat().st_size
             changed = entry["md5"] != digest if "md5" in entry else entry.get("length") not in (None, size)
+            published = project_dir / "podcast" / "published" / script.name
             if changed:
                 entry["rev"] = entry.get("rev", 0) + 1   # re-rendered audio: new URL, or Spotify keeps the old file
             entry.update(length=size, seconds=int(audio_duration(mp3)), md5=digest)
             # The copy of the script this MP3 was rendered from: the Pages workflow rebuilds
             # the published audio from podcast/published/, not from the (newer) podcast/scripts/.
-            (project_dir / "podcast" / "published").mkdir(exist_ok=True)
-            shutil.copy2(script, project_dir / "podcast" / "published" / script.name)
+            # Only a new or re-rendered MP3 updates it, so an unchanged MP3 keeps its script.
+            if changed or not published.exists():
+                published.parent.mkdir(exist_ok=True)
+                shutil.copy2(script, published)
             if "pub" not in entry:
                 last = max((e["pub"] for e in registry.values() if "pub" in e), default=0)
                 entry["pub"] = int(max(datetime.now(timezone.utc).timestamp(), last + 3600))
     registry_path.write_text(json.dumps(registry, indent=2, sort_keys=True) + "\n", encoding="utf-8")
-    scripts = [s for s in episode_scripts(project_dir, []) if s.stem in registry]
+    # Titles and descriptions of published episodes come from the script they were rendered from.
+    scripts = [project_dir / "podcast" / "published" / s.name
+               if (project_dir / "podcast" / "published" / s.name).exists() else s
+               for s in episode_scripts(project_dir, []) if s.stem in registry]
     items = []
     for script in scripts:
         entry = registry[script.stem]
@@ -1005,6 +1011,7 @@ def feed(project_dir):
     <language>{escape(config.get('language', 'en'))}</language>
     <link>{escape(settings.get('link') or base)}</link>
     <atom:link href="{feed_url}" rel="self" type="application/rss+xml"/>
+    <itunes:new-feed-url>{feed_url}</itunes:new-feed-url>
     <itunes:author>{author}</itunes:author>
     <itunes:owner><itunes:name>{author}</itunes:name><itunes:email>{escape(settings.get('owner_email') or '')}</itunes:email></itunes:owner>
     <itunes:image href="{cover}"/>
