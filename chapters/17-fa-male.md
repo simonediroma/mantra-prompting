@@ -224,13 +224,13 @@ Il secondino rimase a guardarla con il registro a mezz'aria. Aveva visto schiene
 
 «Deve far male» disse.
 
-Nell'angolo sopra la porta, la telecamera del circuito chiuso si mosse con uno *zzz* corto, il motore che girava di qualche grado sulla sua base. Poi l'obiettivo si allungò, piano, finché lo zoom non si fermò sulla schiena di Tom, riga dopo riga, come un occhio che legge.
-
-Tom lo sentì. Non si girò. Abbassò le braccia lungo i fianchi, guardò le piastrelle bianche davanti a sé e, per la prima volta da quando l'avevano preso, sorrise.
+Tom guardò le piastrelle bianche davanti a sé e, per la prima volta da quando l'avevano preso, sorrise.
 
 «Fa male come un parto gemellare» disse.
 
-In quel momento, in tutti i monitor del circuito chiuso, nella sala di controllo al piano di sopra, nei corridoi, nelle celle, nell'ufficio del direttore, le immagini si incrinarono insieme. Prima una riga bianca che scorreva dall'alto in basso, poi un tremolio, poi un'interferenza che attraversò tutti gli schermi nello stesso istante, sulla stessa frequenza.
+Nell'angolo sopra la porta la telecamera si mosse con uno *zzz* corto. L'obiettivo si allungò finché lo zoom non si fermò sulla schiena di Tom, riga dopo riga, come un occhio che legge.
+
+In quel momento tutti i monitor del circuito chiuso si incrinarono insieme, attraversati dalla stessa interferenza.
 
 ## Demolition Log
 
@@ -340,3 +340,4 @@ In quel momento, in tutti i monitor del circuito chiuso, nella sala di controllo
 | Pete «qualche isolato più in là»: casa di Tom è a un'ora di autobus dal bazar; cambio di POV senza stacco | logic / structure | integrated (v1.1) | `***` e «Dall'altra parte della città, sul gradino della ferramenta…» (autore). |
 | Il bazar è a pochi isolati da casa di Tom (cap. 15, ci va a piedi) | continuity | integrated (v1.1) | Pete «Qualche isolato più in là» (con lo stacco); la notte di Tom: «Per tutta la strada verso casa» invece del viaggio in autobus (autore). |
 | Scena della cella | style (R9, R10) | integrated (v1.1) | Tolti la telecamera notata «come notava sempre per prima la cosa che… poteva rompersi», «Era una Meridian… Ne aveva riparate a decine» (il chip Meridian lo dice già Maurice) e la chiosa sugli agenti (autore). |
+| Chiusa più veloce e d'effetto | ending | integrated (v1.1) | Sequenza: «Deve far male», Tom sorride, «Fa male come un parto gemellare», lo *zzz* e lo zoom della telecamera, l'interferenza su tutti i monitor; tolto «Tom lo sentì. Non si girò», l'elenco dei monitor e la riga bianca; chiusa sull'interferenza (autore). |

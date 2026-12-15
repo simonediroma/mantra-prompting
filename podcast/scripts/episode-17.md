@@ -226,13 +226,13 @@ Il secondino rimase a guardarla con il registro a mezz'aria. Aveva visto schiene
 
 «Deve far male» disse.
 
-[sfx neon under]
-Nell'angolo sopra la porta, la telecamera del circuito chiuso si mosse con uno *zzz* corto, il motore che girava di qualche grado sulla sua base. Poi l'obiettivo si allungò, piano, finché lo zoom non si fermò sulla schiena di Tom, riga dopo riga, come un occhio che legge.
-
-Tom lo sentì. Non si girò. Abbassò le braccia lungo i fianchi, guardò le piastrelle bianche davanti a sé e, per la prima volta da quando l'avevano preso, sorrise.
+Tom guardò le piastrelle bianche davanti a sé e, per la prima volta da quando l'avevano preso, sorrise.
 
 «Fa male come un parto gemellare» disse.
 
-In quel momento, in tutti i monitor del circuito chiuso, nella sala di controllo al piano di sopra, nei corridoi, nelle celle, nell'ufficio del direttore, le immagini si incrinarono insieme. Prima una riga bianca che scorreva dall'alto in basso, poi un tremolio, poi un'interferenza che attraversò tutti gli schermi nello stesso istante, sulla stessa frequenza.
+[sfx neon under]
+Nell'angolo sopra la porta la telecamera si mosse con uno *zzz* corto. L'obiettivo si allungò finché lo zoom non si fermò sulla schiena di Tom, riga dopo riga, come un occhio che legge.
+
+In quel momento tutti i monitor del circuito chiuso si incrinarono insieme, attraversati dalla stessa interferenza.
 
 [pause 1.5]
