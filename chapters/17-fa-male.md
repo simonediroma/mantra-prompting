@@ -1,6 +1,6 @@
 ---
 title: Fa male
-version: 1.4
+version: 1.6
 revised: 2026-12-15
 claim: "Il finale a punti di vista alternati. Pete consegna senza saperlo Tom a Pankow, che scambia Emma per un esperimento di Bob e chiama Maurice; Tom legge il messaggio di Emma, capisce che non è fatto per la carta e si siede sulla sedia MATTIA; all'uscita dalla lavanderia lo fermano con un ledger in tasca. In cella la sua schiena porta il prompt madre in Morse, l'unico supporto che non si copia, e la prima telecamera che lo legge si incrina insieme a tutte le altre."
 status: draft
@@ -104,7 +104,7 @@ Archiviò la segnalazione di Pete senza inoltrarla a nessun ispettore. Il superv
 
 Quella notte Tom non dormì. Per tutta la strada verso casa le canzoni nella sua testa non si erano fermate un momento. Dopo *Rumore* ne erano arrivate altre, pezzi di dischi che non metteva sul piatto da anni, come se qualcuno avesse rialzato un interruttore che lui credeva saldato in posizione spenta.
 
-Entrato in casa, andò dritto al giradischi e mise sul piatto *Easy Listening Vol. 3*, archi morbidi e cori senza parole che i suoi nonni mettevano la domenica pomeriggio per far addormentare chiunque fosse seduto sul divano.
+Entrato in casa, andò dritto al giradischi, mise sul piatto *Easy Tempo Vol. 3* e fece partire subito *Nago* di Luis Bacalov, per provare a calmarsi.
 
 «Calibra l'audio» disse. «Sono qui, sul divano.»
 
@@ -231,6 +231,13 @@ In quel momento tutti i monitor del circuito chiuso si incrinarono insieme, attr
 Tom guardò le piastrelle bianche davanti a sé e, per la prima volta da quando l'avevano preso, sorrise.
 
 ## Demolition Log
+
+### Il disco — 2026-12-15 (v1.5-v1.6)
+
+| Issue | Category | Status | Resolution |
+|---|---|---|---|
+| Il disco della notte di Tom aveva un titolo generico | world | integrated (v1.5) | *Easy Tempo Vol. 3* (Various, *Further Cinematic Easy Listening Experiences*, Right Tempo, 1996): colonne sonore italiane easy listening, archi e cori senza parole (autore) |
+| Il disco non fa addormentare nessuno | world | integrated (v1.6) | Tolti archi, cori e divano dei nonni: «mise sul piatto *Easy Tempo Vol. 3* e fece partire subito *Nago* di Luis Bacalov, per provare a calmarsi.» (autore) |
 
 ### Controllo libro, gruppo 3 — 2026-12-15 (v1.4)
 
