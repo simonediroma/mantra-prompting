@@ -75,7 +75,7 @@ HO UN VIDEO DELLA VOSS IN CUI È PALESE
 
 C'È UN ALTRO TELEVISORE, MA NON SO COSA GUARDASSE PRIMA DI SMETTERE DI LOGGARE
 
-Emma lo lesse una volta e capì perché Tom l'aveva scritto per ultimo. La signora non era l'inizio. Prima di lei, da qualche parte, un altro apparecchio aveva fatto la stessa cosa per qualcuno che guardava qualcosa. Di quel qualcosa Tom non aveva trovato traccia. Forse era qualcosa di suo. Aprì la bocca per chiedere quando e dove. Fu allora che dall'angolo sopra la porta, nel microfono di Tom, arrivò un *clic*.
+Emma lo lesse una volta e capì perché Tom l'aveva scritto per ultimo. La signora non era l'inizio. Prima di lei, da qualche parte, un altro apparecchio aveva fatto la stessa cosa per qualcuno che guardava qualcosa. Di quel qualcosa Tom non aveva trovato traccia. Forse era qualcosa di suo. Stava per chiedere quando e dove. Fu allora che dall'angolo sopra la porta, nel microfono di Tom, arrivò un *clic*.
 
 Tom lo riconobbe senza girarsi. Era il filtro della telecamera della sorveglianza, lo stesso *clic* del mattino, quando lui aveva spento il neon e lei se l'era tolto da davanti per vederci al buio. Adesso, con tutta quella luce, aveva deciso che era tornato giorno e se lo rimetteva, come fanno tutte, per non restare accecate. Aveva resistito più di quanto si aspettasse e meno di quanto gli servisse. Abbassò il cartello sul banco, a faccia in giù, con il pennarello che gli scappò di mano e rotolò, mentre con la sinistra rialzava l'interruttore. Il bagliore sul muro si spense.
 
