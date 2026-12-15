@@ -208,7 +208,9 @@ Tom capì che ogni parola vera che diceva entrava nella frase sbagliata.
 
 Quando gli torsero le braccia dietro la schiena per le manette, il dolore che salì dalle scapole fu così forte che Tom vide bianco.
 
-Qualche isolato più in là, sul gradino della ferramenta, davanti a un portone dove nessuno sarebbe tornato, Pete aprì l'ultima busta di onion rings, gusto pizza, quella che aveva tenuto per la fine.
+[pause 2]
+
+Dall'altra parte della città, sul gradino della ferramenta, davanti a un portone dove nessuno sarebbe tornato, Pete aprì l'ultima busta di onion rings, gusto pizza, quella che aveva tenuto per la fine.
 
 [pause 2]
 

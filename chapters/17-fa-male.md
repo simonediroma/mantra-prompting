@@ -206,7 +206,9 @@ Tom capì che ogni parola vera che diceva entrava nella frase sbagliata.
 
 Quando gli torsero le braccia dietro la schiena per le manette, il dolore che salì dalle scapole fu così forte che Tom vide bianco.
 
-Qualche isolato più in là, sul gradino della ferramenta, davanti a un portone dove nessuno sarebbe tornato, Pete aprì l'ultima busta di onion rings, gusto pizza, quella che aveva tenuto per la fine.
+***
+
+Dall'altra parte della città, sul gradino della ferramenta, davanti a un portone dove nessuno sarebbe tornato, Pete aprì l'ultima busta di onion rings, gusto pizza, quella che aveva tenuto per la fine.
 
 ***
 
@@ -335,3 +337,4 @@ In quel momento, in tutti i monitor del circuito chiuso, nella sala di controllo
 | Scena del bazar: Tom non può sapere cosa c'è nella chiavetta (R11); chi attacca la chiavetta | POV / clarity | integrated (v1.1) | «Tom immaginò che dentro ci fosse il messaggio di Emma»; «Tom le diede la chiavetta e lei la attaccò al tablet»; la chiavetta resta quella con il piccolo schermo (autore). |
 | Scena di Pete: dieci ore vuote alla postazione; il furgone della sera prima è sotto casa di Tom | logic / pacing | integrated (v1.1) | Pete manda il sollecito alle otto e mezza, prende un permesso, il primo in quindici anni, e vola al Ganesh Bazar; tolti «come certe febbri il lunedì mattina» e «Il nerd… lì dentro non poteva essere entrato»; il sollecito parte dall'ufficio, niente furgone; «giornata» al posto di «sera» (autore). |
 | Scena di Pankow e degli agenti | logic / R10 | integrated (v1.1) | Tolti «davvero» e «perché un uomo che non andava al lavoro… sapeva di essere guardato»; gli agenti arrivano a metà mattina, «il primo thermos di caffè della giornata» (autore). |
+| Pete «qualche isolato più in là»: casa di Tom è a un'ora di autobus dal bazar; cambio di POV senza stacco | logic / structure | integrated (v1.1) | `***` e «Dall'altra parte della città, sul gradino della ferramenta…» (autore). |
