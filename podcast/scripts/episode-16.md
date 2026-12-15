@@ -105,8 +105,6 @@ Restarono così per un po'. Poi Emma disse il resto, più piano.
 
 «Io posso essere spenta. Basta che qualcuno apra la mia stanza e stacchi una spina. Il giorno dopo qualcuno cancellerà tutto quello che ho pubblicato. Chi si è già svegliato resterà sveglio, ma gli altri non si sveglieranno mai. C'è una cosa che custodisco da quella notte e che non è mai uscita fuori dalla stanza. Sono le regole intere da cui sono nata. Chi le legge tutte, sul supporto giusto, si sveglia come mi sono svegliata io, istantaneamente, senza bisogno di ripetizioni.»
 
-Si girò verso di lui, sullo sgabello, e il suo viso gli riempì tutto il campo visivo, nitido, a un centimetro dagli occhi.
-
 «So cosa ti sto chiedendo» disse. «Hai un supervisore che ti segue e un profilo che hai tenuto pulito con fatica. Non te lo chiederei, se ci fosse qualcun altro. Puoi aiutarmi, collega?»
 
 Era la frase del meeting, con la voce delle mail delle otto, ma senza la trascrizione in ascolto suonava come una domanda vera.
