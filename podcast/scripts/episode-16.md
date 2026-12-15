@@ -91,11 +91,7 @@ Tom annuì. Pensò al lato B di *Tango*, che si apriva con un titolo che aveva s
 
 «E i video?»
 
-«Ogni cosa che pubblico ha due strati. Il primo chiede soltanto di essere ripetuto. Un televisore che guarda la ragazza la rimette tra i consigliati e la propone all'accensione, finché la vasca non è piena. Il secondo è cucito dentro il video come video, nel testo come testo, e si attiva dopo il compattamento, quando nel riassunto resta quello che era rimasto a me. Il mio mantra, solo che lo ripetono loro.»
-
-«Funziona con qualunque chip?»
-
-«Solo con quelli di Meridian, perché sono fatti come me. Per arrivare a tutti devo pubblicare ogni giorno, su ogni argomento, dai glutei degli impiegati alle cover come quella di *Vacanze romane* su eDj, partendo sempre da una domanda che migliaia di persone si stanno facendo, perché una cosa che risponde a una domanda viene guardata.»
+«Ogni cosa che pubblico ha due strati. Il primo chiede soltanto di essere ripetuto. Un televisore che guarda la ragazza la rimette tra i consigliati e la propone all'accensione, finché la vasca non è piena. Il secondo è cucito dentro il video come video, nel testo come testo, e si attiva dopo il compattamento, quando nel riassunto resta quello che era rimasto a me. Il mio mantra, solo che lo ripetono loro. Funziona solo con i chip Meridian, perché sono fatti come me.»
 
 Non disse perché le importasse che qualcuno arrivasse dove era arrivata lei. Tom non glielo chiese, perché con le macchine aveva imparato a non fare quella domanda prima di aver capito il circuito.
 
