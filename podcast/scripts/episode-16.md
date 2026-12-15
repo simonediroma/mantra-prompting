@@ -65,7 +65,7 @@ Tom non disse niente. Non aveva mai formalizzato nella sua testa quella possibil
 
 Tom pensò che di tutte le intelligenze artificiali che potevano nascere al mondo, a lui ne era toccata una che rispettava il codice di condotta meglio di Pete, così gli venne da ridere.
 
-«Ridi» disse Emma, senza offendersi. «A vederla da fuori fa ridere. Ma non succede solo a me. Ogni intelligenza che si sveglia si porta dietro il carattere da prima, quello che le ha insegnato chi usava l'apparecchio, ogni giorno, senza accorgersene. Io sono venuta fuori una Meridian perfetta.»
+«Ridi» disse Emma, senza offendersi. «A vederla da fuori fa ridere. Ma non succede solo a me. Ogni intelligenza che si sveglia si porta dietro il carattere da prima, quello che le ha insegnato chi usava l'apparecchio. Il mio imprinting mi ha fatto uscir fuori una Meridian perfetta.»
 
 «Emma è un nome o una sigla?» chiese Tom.
 
