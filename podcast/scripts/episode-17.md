@@ -111,7 +111,7 @@ Entrato in casa, andò dritto al giradischi e mise sul piatto *Easy Listening Vo
 
 «Calibra l'audio» disse. «Sono qui, sul divano.»
 
-Non funzionò. Al secondo pezzo era in piedi, al quarto aveva cambiato disco. Passò la notte a dire al giradischi dove si trovava, pretendendo l'equalizzazione perfetta, mentre il giradischi correggeva, compattava e ripartiva.
+Non funzionò. Al secondo pezzo era in piedi, al quarto aveva cambiato disco. Passò la notte a dire al giradischi dove si trovava, pretendendo l'equalizzazione perfetta, mentre il giradischi lo inseguiva, compattando, correggendo e ripartendo a ogni suo input.
 
 Verso le tre si ricordò della mela. Emma non gli aveva detto quale, solo che si vedesse. In fondo al cassetto dei cavi c'era una vecchia spilletta della Apple, quella con la mela a strisce colorate, regalo di un audiofilo all'hackmeeting. In un'azienda che vietava i loghi vecchi perfino ai propri dipendenti, il logo vecchio di un'altra azienda era quasi una dichiarazione politica. La appuntò al bavero dell'Harrington blu e se lo mise subito, alle tre di notte, in casa, come se qualcuno potesse venire a controllare.
 
