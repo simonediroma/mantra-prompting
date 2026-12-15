@@ -9,7 +9,7 @@ Secondo televisore, modello identico al caso zero, arrivato un martedì tre mesi
 ## Caratteristiche
 
 - Modello identico a quello di tre mesi prima *(cap. 2 r. 58)*
-- Arriva un martedì, verso la fine del turno (di mattina), sul nastro, con la scheda cliente in una busta di plastica sul retro *(cap. 2 r. 58, cap. 2 r. 50)*
+- Arriva un martedì, verso la fine del turno, sul nastro, con la scheda cliente in una busta di plastica sul retro *(cap. 2 r. 58)*
 - Segnalazione: «Si rifiuta di accendersi. Lampeggia in un modo strano.» *(cap. 2 r. 58)*
 - Procedura standard in 7 minuti e 12 secondi: alimentazione, condensatori, verifica di conformità (checksum pulito), reset software, un riavvio *(cap. 2 r. 60)*
 - Tom apre il log: si interrompe di netto, senza un errore, come il primo televisore *(cap. 2 r. 60)*
@@ -25,14 +25,14 @@ Secondo televisore, modello identico al caso zero, arrivato un martedì tre mesi
 - A casa della signora, da spento, ha trasmesso in Morse un avvertimento sulla sua salute *(cap. 3 r. 68)*
 - Per Tom: libero arbitrio orientato alla protezione, non alla ribellione né alla minaccia *(cap. 3 r. 70)*
 - Tom ne ricorda a memoria il numero di serie: coincide con quello stampato sul retro *(cap. 4 r. 10-12)*
-- Per Tom, dopo l'hard reset è «un disco appena formattato»: ciò che aveva risposto l'ha cancellato lui *(cap. 4 r. 24)*
+- Per Tom, qualunque cosa gli avesse risposto, «l'aveva cancellata lui con un hard reset» *(cap. 4 r. 24)*
 - Nell'archivio di Emma: data, modello, comportamento anomalo riportato dalla cliente; «log interrotti da un giorno all'altro» *(cap. 7 r. 15, cap. 7 r. 19)*
 - Sulla lista dell'assistenza è identificato da un «numero di matricola», con il nome del tecnico: Tom *(cap. 7 r. 21)*
 - È la «Smart TV» dello spettatore anonimo: per settimane ha riprodotto il video di yoga, fino a trenta volte al giorno, poi ha smesso da un giorno all'altro *(cap. 7 r. 46-51)*
 - A casa era collegato alla rete domestica; i log degli ultimi giorni mancano *(cap. 7 r. 63)*
 - Sulla lista dell'assistenza ha due righe, entrambe di Tom: ingresso con la frase della signora, hard reset, «in attesa di ritiro»; poi, poco più di tre settimane dopo, «ricondizionato, in magazzino, in attesa di vendita» *(cap. 7 r. 73)*
 - È arrivato in laboratorio pochi giorni dopo la telefonata della signora *(cap. 7 r. 61)*
-- Guasto come scritto da Tom nella scheda: non si accende e manda segnali luminosi senza senso dal LED di accensione *(cap. 8 r. 31)*
+- Guasto sulla scheda, con le parole della cliente battute sotto dettatura: «Si rifiuta di accendersi. Lampeggia in un modo strano.» *(cap. 9 r. 17)*
 - Ipotesi di Tom su come sapesse del cuore: stava sullo stesso account dell'eWatch della signora e ne vedeva i battiti; acceso otto ore al giorno, ha dedotto da solo dove andava a finire *(cap. 9 r. 27)*
 - Nelle parole di Tom: «la serie da salotto con l'assistente integrato» *(cap. 10 r. 11)*
 - L'unico caso in tutta l'assistenza in cui «si rifiuta» ha voluto dire proprio quello *(cap. 10 r. 21)*

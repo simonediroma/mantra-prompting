@@ -11,7 +11,7 @@ Un frigorifero Meridian con chip IA che si rifiuta di superare i cinque gradi. T
 - Unica anomalia in scheda: mancano i log degli ultimi giorni *(cap. 6 r. 50)*
 - Riconsegnato dopo hard reset *(cap. 6 r. 50)*
 - Nei giorni prima della chiamata all'assistenza, un solo utente ha aperto decine di volte la stessa pagina di eBlog sugli smoothie *(cap. 6 r. 52)*
-- Emma l'aveva preso «per un capriccio, quasi per una cosa buffa da annotare»; ora lo rilegge accanto al caso Voss *(cap. 7 r. 55, cap. 7 r. 63)*
+- Emma l'aveva «annotato e basta»; ora le torna in mente accanto al caso Voss *(cap. 7 r. 55)*
 
 ## Cosa NON dice il testo
 

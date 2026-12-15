@@ -19,9 +19,8 @@ Il video che la signora Voss riproduceva sul televisore anche dieci volte al gio
 - Trovato così: una ventina di video filtrati a mano, shortlist di cinque dall'assistente IA, scelta per la parola «bella» *(cap. 4 r. 48-54)*
 - A un quarto di velocità rivela il piede con sei dita: è generato, non girato *(cap. 4 r. 58-62)*
 - Caricato dal canale eTv *(cap. 4 r. 66)*
-- Piano di Tom: scoprire con quale intelligenza artificiale sia stato generato («ogni strumento ha i suoi clienti») *(cap. 5 r. 12)*
+- Piano di Tom: scoprire con quale intelligenza artificiale sia stato generato («lo strumento, chiunque fosse, aveva dei clienti») *(cap. 5 r. 12)*
 - Parlato d'apertura: «Ciao, sono qui per darti la routine che ha cambiato la mia vita e può cambiare anche la tua. Se vuoi il massimo risultato, guardami a velocità doppia. Fidati, funziona meglio! Bastano quindici minuti al giorno, sette e mezzo a velocità doppia. Il corpo non mente mai: vedrai i risultati già dalla prima settimana.» *(cap. 5 r. 26)*
-- Ha musica di sottofondo e un ultimo consiglio prima dei saluti *(cap. 5 r. 24)*
 - Hive Moderation sul video intero: «contenuto reale, nessuna evidenza di generazione artificiale» *(cap. 5 r. 20)*
 - Nell'archivio Meridian: corrispondenza trovata. Generato 6 mesi fa, autore unknown, modello internal_unknown, contatto elab@meridian.com *(cap. 5 r. 40-44)*
 - «Un prodotto Meridian, pubblicato su un canale che di Meridian non portava il nome, finito sul televisore Meridian di una cliente Meridian» *(cap. 5 r. 46)*

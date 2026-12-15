@@ -6,7 +6,7 @@ La spiegazione a cui Tom arriva: gli apparecchi di una casa Meridian stanno sull
 
 ## Caratteristiche
 
-- Gli apparecchi di una casa Meridian stanno sullo stesso account: ogni pezzo in ingresso è ancora legato alla sua «famiglia di casa» finché qualcuno al banco non lo scollega *(cap. 9 r. 27)*
+- Gli apparecchi di una casa Meridian stanno sullo stesso account e si parlano tra loro *(cap. 9 r. 27)*
 - L'orologio misura e non sa niente: la deduzione è del televisore, che vedeva il cuore «salire a ogni lezione e scendere un po' meno ogni giorno» *(cap. 9 r. 27)*
 - «Non era una prova»: è però l'unica spiegazione che non chiede a un televisore di fare il veggente *(cap. 9 r. 27)*
 - «Una cosa che Tom faceva ogni giorno con un multimetro. Un televisore l'aveva fatta con un polso.» *(cap. 9 r. 27)*

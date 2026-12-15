@@ -14,7 +14,7 @@ La stanza in cui Emma lavora da sola.
 - Il corridoio è silenzioso già dieci minuti prima delle diciassette *(cap. 6 r. 56)*
 - Alle dieci passa in corridoio il carrello del caffè («cri-cri»), che davanti alla sua porta non si ferma mai *(cap. 7 r. 65)*
 - Le porte del corridoio si richiudono dopo la pausa pranzo e una dopo l'altra alle cinque *(cap. 10 r. 9, cap. 10 r. 23)*
-- Durante e dopo il meeting nel corridoio non passa nessuno; nessuno le ha detto che il meeting era trascritto *(cap. 13 r. 31, cap. 13 r. 83)*
+- Nessuno le ha detto che il meeting era trascritto: lo capisce durante la call *(cap. 13 r. 31)*
 
 ## Cosa NON dice il testo
 

@@ -1485,7 +1485,7 @@
   {
    "id": "e04-05",
    "tipo": "evento",
-   "nome": "Tom chiude, si giudica un principiante e corre all'autobus",
+   "nome": "Tom chiude e corre all'autobus",
    "capitoli": [
     3
    ]
@@ -2265,13 +2265,6 @@
   },
   {
    "da": "emma",
-   "a": "estories",
-   "tipo": "produce i contenuti di",
-   "nota": "",
-   "fonte": "c6:44"
-  },
-  {
-   "da": "emma",
    "a": "archivio-di-emma",
    "tipo": "tiene",
    "nota": "",
@@ -3021,13 +3014,6 @@
   },
   {
    "da": "carrello-del-ricondizionamento",
-   "a": "ricondizionamento",
-   "tipo": "serve al",
-   "nota": "",
-   "fonte": "c4:10"
-  },
-  {
-   "da": "carrello-del-ricondizionamento",
    "a": "sede-assistenza",
    "tipo": "si trova in",
    "nota": "",
@@ -3235,13 +3221,6 @@
    "tipo": "trasmette in",
    "nota": "",
    "fonte": "c1:31"
-  },
-  {
-   "da": "lista-dispositivi-in-assistenza",
-   "a": "divisione-assistenza-tecnica",
-   "tipo": "aggiornata da",
-   "nota": "",
-   "fonte": "c6:48"
   },
   {
    "da": "log-tv-caso-zero",
@@ -5478,7 +5457,7 @@
   },
   {
    "da": "e06-01",
-   "a": "carrello-del-ricondizionamento",
+   "a": "nastro",
    "tipo": "coinvolge",
    "nota": "",
    "fonte": ""
@@ -6641,13 +6620,6 @@
   {
    "da": "e11-02",
    "a": "edj",
-   "tipo": "coinvolge",
-   "nota": "",
-   "fonte": ""
-  },
-  {
-   "da": "e11-02",
-   "a": "estories",
    "tipo": "coinvolge",
    "nota": "",
    "fonte": ""

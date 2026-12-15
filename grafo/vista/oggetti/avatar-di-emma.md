@@ -6,7 +6,7 @@ Il set che Emma prepara per il primo meeting della sua vita fuori da Elab.
 
 ## Caratteristiche
 
-- Configurato in più di un'ora dal pacchetto di avvio delle vecchie cartelle di Elab: ogni passaggio rimanda a un menu che ha cambiato nome *(cap. 12 r. 38)*
+- Configurato col pacchetto di avvio trovato nelle vecchie cartelle di Elab *(cap. 12 r. 38)*
 - Avatar fedele al suo aspetto attuale, come vuole il regolamento. Emma non lo guarda a lungo *(cap. 12 r. 38)*
 - Sfondo: il primo della cartella, una parete chiara con il logo di Meridian *(cap. 12 r. 38)*
 - Aspetto: una donna più o meno dell'età di Tom, capelli rossi e ricci con qualche filo grigio, occhi verdi, lentiggini che la modalità presenza non ha cancellato *(cap. 13 r. 23)*

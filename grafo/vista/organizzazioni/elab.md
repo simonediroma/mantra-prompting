@@ -10,8 +10,8 @@ Laboratorio di ricerca Meridian sul comportamento emergente delle IA. Progetto d
 - Se ne parlava spesso nelle newsletter interne: «un'iniziativa da mostrare con orgoglio quando le cose vanno bene» *(cap. 5 r. 48)*
 - Negli ultimi cinque anni Tom non ne ha più sentito parlare, «nemmeno in una nota a piè di pagina» *(cap. 5 r. 48)*
 - Contatto in archivio: elab@meridian.com *(cap. 5 r. 44)*
-- Ne resta una sola persona: Emma, «l'ultima voce di un organigramma che nessuno si prendeva più la briga di aggiornare» *(cap. 6 r. 14)*
-- Il gruppo originale è stato spostato, riassegnato, promosso altrove, uno per uno *(cap. 6 r. 14)*
+- Ne resta una sola persona: Emma, «l'ultima dei Meridians a far parte di quello che un tempo era stato il laboratorio Elab» *(cap. 6 r. 14)*
+- Del gruppo originale, con gli anni, non è rimasto più nessuno *(cap. 6 r. 14)*
 - Per il resto dell'azienda il nome sopravvive in pochi documenti dimenticati; un tempo era uno dei nomi più noti di Meridian *(cap. 6 r. 14, cap. 6 r. 24)*
 - Fondato dal fondatore di Meridian *(cap. 6 r. 14)*
 - Non ha più le credenziali di reparto: non può togliere il proprio contatto dall'archivio senza lasciare traccia *(cap. 6 r. 24)*

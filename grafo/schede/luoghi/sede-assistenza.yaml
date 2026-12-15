@@ -3,9 +3,9 @@ nome: Sede Meridian dell'assistenza
 capitoli: [1, 2, 3, 8, 9]
 sintesi: "L'edificio dove lavora Tom: corridoio, stanze dei tecnici, nastro, varco con controlli."
 caratteristiche:
-  - {testo: "Corridoio da cui si sentono terminale e nastro; ci passa Pete", fonte: "c2:10, c2:26"}
+  - {testo: "Corridoio; ci passa Pete", fonte: "c2:26"}
   - {testo: "«Le stanze dei tecnici»: ogni tecnico ha la sua", fonte: "c2:10"}
-  - {testo: "Varco con controlli casuali", fonte: "c2:54"}
+  - {testo: "Varco dove si passa il badge", fonte: "c3:56"}
   - {testo: "Al varco si passa il badge; il sistema di accesso registra l'orario", fonte: "c3:56"}
   - {testo: "Alla pausa pranzo le porte delle stanze singole si aprono una dopo l'altra e i colleghi vanno in mensa", fonte: "c8:35"}
   - {testo: "Il corridoio dell'assistenza: al mattino odora di detergente e aria ferma; pavimento di linoleum; a un capo ci sono le scale", fonte: "c9:9, c9:23"}

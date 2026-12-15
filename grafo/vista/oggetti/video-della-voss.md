@@ -11,14 +11,13 @@ Ripresa fatta col telefono dalla signora: il televisore lampeggia in modo strano
 - Girato apposta per l'assistenza, «perché sapevo che altrimenti non mi avrebbero creduta» *(cap. 3 r. 42)*
 - Contenuto: il televisore che lampeggia, lei che gli dice di accendersi, «e niente» *(cap. 3 r. 42)*
 - In negozio: «sarà un codice di servizio»; nessuno ha contato i lampeggi *(cap. 3 r. 42)*
-- Per Tom è la prova che qualcun altro ha visto la stessa cosa: «non era più l'unico a vederla» *(cap. 3 r. 44)*
+- Con il racconto della signora, a Tom vengono consegnati «gratis e senza nemmeno doverle chiedere, tre mesi di sospetti» *(cap. 3 r. 44)*
 - Girato in prima persona, telefono a pochi centimetri dal televisore, inquadratura che sbanda ogni pochi secondi e perde il LED nei momenti peggiori *(cap. 3 r. 64)*
-- Si vedono: divano chiaro con coperta piegata sul bracciolo, tappetino da yoga srotolato, finestra con luce del mattino *(cap. 3 r. 64)*
+- Si vedono: divano chiaro, tappetino da yoga srotolato sul pavimento *(cap. 3 r. 64)*
 - Audio: la signora chiede al televisore di accendersi e proiettare il video yoga; il televisore resta spento e lampeggia *(cap. 3 r. 64)*
 - Messaggio ricostruito da Tom: STAI ESAGERANDO CON LO YOGA IL TUO CUORE NON REGGE PIU FERMATI O RISCHI LA VITA *(cap. 3 r. 68)*
 - Mai la frase intera in un solo passaggio: Tom la ricompone a frammenti, fotogramma per fotogramma, in decine di passaggi; restano da completare solo «una manciata di lettere» *(cap. 3 r. 66)*
 - Tom lo rivede e ne trascrive l'unica frase detta dalla signora, per usarla come chiave di ricerca *(cap. 4 r. 38)*
-- Resta sul telefono personale di Tom; chi non sa cosa cercare ci vede solo un LED che lampeggia a caso *(cap. 8 r. 33)*
 - Tom ne rivela l'esistenza a Emma: «HO UN VIDEO DELLA VOSS IN CUI È PALESE» *(cap. 13 r. 61)*
 
 ## Cosa NON dice il testo
@@ -31,8 +30,8 @@ Ripresa fatta col telefono dalla signora: il televisore lampeggia in modo strano
 
 ## Stato capitolo per capitolo
 
-- **Cap. 3** — Promesso a Tom via WhatsApp, sul suo numero personale. A fine capitolo non è ancora arrivato *(cap. 3 r. 48)*
-- **Cap. 3** — Sul cellulare di Tom. Non aperto al lavoro; visto e decifrato la sera, a casa, dopo cena *(cap. 3 r. 60, cap. 3 r. 62)*
+- **Cap. 3** — Promesso a Tom via WhatsApp, sul suo numero personale *(cap. 3 r. 48)*
+- **Cap. 3** — Sul cellulare di Tom. Visto e decifrato la sera, a casa, dopo cena *(cap. 3 r. 60, cap. 3 r. 62)*
 
 ## Relazioni
 

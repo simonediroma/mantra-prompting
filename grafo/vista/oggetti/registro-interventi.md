@@ -13,7 +13,7 @@ Il registro in cui Tom, per abitudine, cerca l'unità del giorno prima e ne scop
 - Voce 1 sul televisore Voss: «cliente ricontattata, rifiuta il ritiro ("non lo voglio più in casa"): richiesto il rimborso previsto (33% del valore di acquisto).» *(cap. 4 r. 18)*
 - Voce 2, pochi giorni dopo: «causale: decesso cliente, verificata su documentazione fornita. Pagamento reindirizzato a erede designato.» *(cap. 4 r. 20)*
 - Lo consulta anche Emma: vi legge rifiuto del ritiro, rimborso, decesso, erede *(cap. 7 r. 73)*
-- «Un registro che chiunque poteva aprire» *(cap. 8 r. 31)*
+- Emma ammette di aver letto la morte della cliente nel registro «come avrebbe potuto chiunque» *(cap. 10 r. 23)*
 - La morte della cliente sta qui e non sulla lista dell'assistenza; chiunque potrebbe leggerla *(cap. 10 r. 13, cap. 10 r. 23)*
 
 ## Relazioni

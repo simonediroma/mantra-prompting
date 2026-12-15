@@ -2,11 +2,6 @@ id: carrello-del-ricondizionamento
 nome: Carrello del ricondizionamento
 capitoli: [4]
 sintesi: "Porta al banco di Tom i lotti di apparecchi da ricondizionare."
-caratteristiche:
-  - {testo: "Si annuncia dal corridoio con un «cri-cri» di ruote", fonte: "c4:10"}
-  - {testo: "Odore di plastica tiepida e detergente, che Tom riconosce prima di vederlo", fonte: "c4:10"}
-  - {testo: "Nel cap. 4 porta una decina di apparecchi, tutti con etichetta gialla sul retro", fonte: "c4:10"}
 relazioni:
-  - {verso: ricondizionamento, tipo: "serve al", fonte: "c4:10"}
   - {verso: sede-assistenza, tipo: "si trova in"}
 

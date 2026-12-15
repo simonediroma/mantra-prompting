@@ -14,7 +14,7 @@ caratteristiche:
   - {testo: "Per lei il televisore «non voleva» accendersi: «uno che si rifiuta», «come se ce l'avesse con me»", fonte: "c3:36"}
   - {testo: "Ha girato col telefono un video del televisore, apposta per l'assistenza; lo riguarda ogni tanto; lo ha già raccontato ad altri", fonte: "c3:42"}
   - {testo: "Usa WhatsApp; ha il numero personale di Tom (quello da cui lui ha chiamato)", fonte: "c3:48"}
-  - {testo: "Più presa dalla voglia di raccontare che attenta alla coerenza: non nota la gaffe di Tom, o non lo dà a vedere", fonte: "c3:26, c3:54"}
+  - {testo: "Più presa dalla voglia di raccontare che attenta alla coerenza: non nota la gaffe di Tom, o non lo dà a vedere", fonte: "c3:26"}
   - {testo: "Nel video la sua voce ha il tono paziente di chi l'ha già ripetuto altre volte quel giorno: «Dai, accenditi, e proiettami il video yoga di quella bella ragazza con cui mi alleno.»", fonte: "c3:64"}
   - {testo: "Mano tutt'altro che ferma mentre riprende", fonte: "c3:64"}
   - {testo: "Per Tom è «una donna che non poteva capirlo» (il Morse)", fonte: "c3:72"}
@@ -28,13 +28,13 @@ caratteristiche:
   - {testo: "Per Tom è «una donna sulla cinquantina», come lascia intuire la foto nel post del fratello", fonte: "c4:50"}
   - {testo: "Ricordata dai parenti su un piccolo giornale locale come «un'amante dell'attività fisica praticata in casa, morta mentre portava avanti la sua passione»", fonte: "c7:17"}
   - {testo: "Il suo caso era già nell'archivio di Emma: log interrotti da un giorno all'altro, hard reset poco dopo, una cliente che descrive un rifiuto", fonte: "c7:15"}
-  - {testo: "Dal pannello di eTv: per settimane una decina di riproduzioni al giorno a 2x, poi fino a trenta («quasi quattro ore al giorno davanti allo schermo»)", fonte: "c7:47, c7:51"}
+  - {testo: "Dal pannello di eTv: per settimane una decina di riproduzioni al giorno a 2x, poi «venti, venticinque, trenta», fino a interrompersi", fonte: "c7:47, c7:51"}
   - {testo: "Il giorno dopo l'ultima riproduzione ha telefonato all'assistenza «per dire che non le obbediva più»", fonte: "c7:53"}
-  - {testo: "È morta «sul suo tappetino, nello stesso salotto», qualche settimana dopo, quando il televisore non era più in casa da tempo", fonte: "c7:61, c7:63"}
-  - {testo: "La sua segnalazione, come la riporta Tom: un apparecchio che non si accendeva e mandava segnali luminosi senza senso dal LED", fonte: "c8:31"}
+  - {testo: "È morta «mentre faceva yoga», quando il televisore non era più in casa da tempo", fonte: "c7:61"}
+  - {testo: "La sua segnalazione, battuta sotto dettatura da un addetto del negozio: «Si rifiuta di accendersi. Lampeggia in un modo strano.»", fonte: "c9:17"}
   - {testo: "Al telefono aveva messo in fila da sola le due possibilità, ridendo: il modo di dire o il fatto. «Non non riusciva. Proprio non voleva.»", fonte: "c9:19, c9:31"}
   - {testo: "Il suo eWatch contava i battiti; per Tom è da lì che il televisore sapeva del cuore", fonte: "c9:27"}
-  - {testo: "Al telefono rideva del televisore «come si ride di un gatto che non vuole scendere dall'armadio»: non si sentiva minacciata", fonte: "c12:16"}
+  - {testo: "Al telefono «rideva di quel televisore che non voleva accendersi»", fonte: "c12:16"}
   - {testo: "Per Pete è «la vecchia»", fonte: "c12:46"}
   - {testo: "Tom la nomina a Emma sui cartelli: «LA VOSS»", fonte: "c13:53, c13:61"}
 non_detto:

@@ -6,7 +6,7 @@ caratteristiche:
   - {testo: "Batte «sotto dettatura» due frasi sulla scheda", fonte: "c2:58"}
   - {testo: "In negozio le dicono che «per loro era tutto a posto»", fonte: "c3:32"}
   - {testo: "Chi ha visto il video in negozio ha dato un'occhiata veloce: «sarà un codice di servizio, niente di grave», senza contare i lampeggi", fonte: "c3:42"}
-  - {testo: "Ha battuto la scheda «con le maiuscole dove capitava»", fonte: "c9:17"}
+  - {testo: "Ha battuto le due frasi della scheda sotto dettatura", fonte: "c9:17"}
 non_detto:
   - {testo: "Il testo non dice se chi ha battuto la scheda (cap. 2) e chi ha guardato il video (cap. 3) siano la stessa persona."}
 relazioni:

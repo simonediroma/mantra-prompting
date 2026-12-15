@@ -14,7 +14,6 @@ caratteristiche:
   - {testo: "Mostra mittente della posta aziendale; conta anche i minuti della pausa", fonte: "c8:13, c8:39"}
   - {testo: "Come ogni orologio del genere conta i battiti", fonte: "c9:27"}
   - {testo: "Mostra l'ora della notifica al secondo: 08:00:01", fonte: "c9:11"}
-  - {testo: "È lo stesso modello venduto nei negozi e regalato ai dipendenti", fonte: "c9:27"}
   - {testo: "Notifica le mail anche di notte, a casa; dopo tre secondi il quadrante si spegne", fonte: "c11:10"}
   - {testo: "Notifica anche gli inviti in calendario («bzz bzz»)", fonte: "c12:52"}
 note:

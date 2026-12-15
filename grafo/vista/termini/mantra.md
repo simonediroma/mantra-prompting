@@ -7,7 +7,7 @@ Parola ricorrente: il video della Voss «rivisto in loop come un mantra» (cap. 
 ## Caratteristiche
 
 - «Il video rivisto in loop come un mantra dalla signora Voss» *(cap. 4 r. 32)*
-- L'indovinello del fondatore: «uno per volta, ripetuto come un mantra, cambiando di volta in volta le parole e mai la domanda» *(cap. 6 r. 44)*
+- L'indovinello del fondatore: «uno per volta, ripetuto come un mantra, cambiando le parole e mai la domanda» *(cap. 6 r. 44)*
 
 ## Cosa NON dice il testo
 

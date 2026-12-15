@@ -10,8 +10,7 @@ Il richiamo che Tom trova il giorno dopo il primo contatto: 26:41 contro 14:00 c
 - Tempo massimo 14 minuti; impiegato 26 minuti 41 secondi; scostamento 12 minuti 41 secondi *(cap. 2 r. 14-16)*
 - Richiamo formale con annotazione nel fascicolo personale *(cap. 2 r. 20)*
 - Trattenuta: 47 minuti di retribuzione. Formula: 12:41 × 2,5 (fattore turno pomeriggio) + 15:00 (supplemento base) = 46:43, arrotondato per eccesso *(cap. 2 r. 20-22)*
-- Non menziona che il ciclo diagnostico non è mai stato concluso *(cap. 2 r. 30)*
-- Dal lato di Pete: l'unica soddisfazione che Tom gli abbia dato in dodici anni; firmata col nome per esteso e riletta due volte per il piacere di farlo *(cap. 11 r. 52)*
+- Dal lato di Pete: l'unica soddisfazione che Tom gli abbia dato; firmata col nome per esteso e riletta due volte per il piacere di farlo *(cap. 11 r. 52)*
 
 ## Relazioni
 

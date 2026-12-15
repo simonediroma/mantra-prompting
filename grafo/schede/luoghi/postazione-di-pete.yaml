@@ -3,7 +3,7 @@ nome: La postazione di Pete (open space dei supervisori)
 capitoli: [12, 13]
 sintesi: "Dove lavora Pete: una postazione uguale alle altre in un open space."
 caratteristiche:
-  - {testo: "Scrivania, tastiera, mouse, sedia con le rotelle, pannello divisorio verso il vicino di banco", fonte: "c12:42"}
+  - {testo: "Scrivania, mouse, sedia con le rotelle, pannello divisorio verso il vicino di banco", fonte: "c12:42, c12:46"}
   - {testo: "Tutti i supervisori lavorano così; gli ispettori hanno uffici con la porta", fonte: "c12:42"}
   - {testo: "Nel corridoio c'è una macchinetta degli snack", fonte: "c12:42"}
   - {testo: "Il sabato pomeriggio metà dei neon sono spenti e la macchinetta non viene rifornita", fonte: "c13:12"}

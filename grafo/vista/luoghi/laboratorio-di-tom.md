@@ -10,17 +10,17 @@ La stanza singola sul retro dell'assistenza dove Tom ripara. Isolata, senza fine
 
 - Sul retro dell'assistenza, isolato dal resto dell'edificio da una porta che Tom tiene chiusa *(cap. 1 r. 41)*
 - Pareti insonorizzate *(cap. 1 r. 11)*
-- Luce fredda; neon che fa la stessa luce a gennaio e ad aprile; nessuna finestra *(cap. 1 r. 11, cap. 2 r. 50)*
+- Luce fredda; neon che fa «la stessa luce di gennaio in qualunque mese» *(cap. 1 r. 11, cap. 9 r. 9)*
 - Ronzio basso dell'alimentatore da banco; odore di flussante che non se ne va mai *(cap. 1 r. 11)*
-- Apparecchi sul banco fuori dalla rete aziendale, a parte il cavo della diagnostica; senza altoparlanti *(cap. 1 r. 41)*
+- Apparecchi sul banco fuori dalla rete aziendale, a parte il cavo della diagnostica *(cap. 1 r. 41)*
 - Banco di lavoro; sgabelli da laboratorio troppo bassi per Tom *(cap. 1 r. 11, cap. 1 r. 13, cap. 2 r. 62)*
 - Scrivania con un cassetto che si incastra a metà corsa *(cap. 2 r. 42)*
 - Dietro una parete passa il nastro, che consegna gli apparecchi *(cap. 2 r. 46)*
-- Il terminale del turno si sente dal corridoio prima di aprire la porta *(cap. 2 r. 10)*
-- Il carrello del ricondizionamento entra dalla porta *(cap. 4 r. 10)*
+- Tom sente l'accordo del terminale del turno dal suo banco, sotto il fruscio del nastro che porta gli apparecchi verso le stanze dei tecnici *(cap. 2 r. 10)*
+- Gli apparecchi del ricondizionamento arrivano al banco sul nastro, che spunta dalla parete *(cap. 4 r. 10)*
 - Nell'ultima ora di turno il corridoio si svuota; il neon sopra il banco resta l'unico acceso in quell'ala; porta a doppia mandata *(cap. 5 r. 34)*
 - C'è uno sgabello girevole tra banco e computer; un panno per gli attrezzi *(cap. 8 r. 15)*
-- Lo sgabello è «troppo basso»; il panno degli attrezzi piegato in quattro; piano del banco d'acciaio; un cassetto dei ricambi *(cap. 9 r. 9, cap. 9 r. 29, cap. 9 r. 25)*
+- Lo sgabello è «troppo basso»; il panno dove Tom posa i pezzi aprendo; un cassetto dei ricambi *(cap. 9 r. 9, cap. 9 r. 29, cap. 9 r. 25)*
 - Telecamera di sorveglianza avvitata al muro nell'angolo sopra lo stipite della porta *(cap. 12 r. 57, cap. 12 r. 61)*
 - Lampada da banco a braccio, quella delle saldature; cassetto dei componenti di recupero; sgabello con poggiapiedi *(cap. 12 r. 10, cap. 12 r. 61)*
 - Scaffali dei ricambi alle spalle di Tom, con una fila di barattoli di viti; una webcam sul terminale *(cap. 13 r. 10, cap. 13 r. 19)*

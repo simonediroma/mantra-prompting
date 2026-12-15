@@ -8,7 +8,7 @@ Il codice in cui i due televisori rispondono, via LED. Tom lo riconosce perché 
 
 - Primo messaggio, come stampato nel testo: «.. --- / ... --- -. --- / --.- ..- ..» *(cap. 1 r. 33)*
 - Tom lo «sente» più che vederlo: corto e lungo, col fischio della valvola *(cap. 1 r. 31)*
-- Usato dal televisore anche con chi non può leggerlo: che qualcuno dall'altra parte lo capisca «veniva dopo» *(cap. 3 r. 72)*
+- Usato dal televisore anche con una donna che non poteva capirlo; la risposta che Tom si dà: il LED resta alimentato in standby, «il canale che costava meno energia» *(cap. 3 r. 72)*
 
 ## Relazioni
 

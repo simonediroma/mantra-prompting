@@ -6,7 +6,7 @@ Falegname, pronipote del matematico. Ha costruito il bancone della Mela Morsicat
 
 ## Caratteristiche
 
-- Produce «mobili di lunghezza infinita» per dimostrare in modo tangibile le teorie del prozio *(cap. 10 r. 29)*
+- Pronipote del famoso matematico; di mestiere falegname, produce «mobili di lunghezza infinita» *(cap. 10 r. 29)*
 - I proprietari furono mandati da lui da uno dei primi frequentatori *(cap. 10 r. 29)*
 
 ## Relazioni

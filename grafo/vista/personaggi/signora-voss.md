@@ -18,7 +18,7 @@ Proprietaria del secondo televisore. Faceva yoga davanti alla TV ripetendo lo st
 - Per lei il televisore «non voleva» accendersi: «uno che si rifiuta», «come se ce l'avesse con me» *(cap. 3 r. 36)*
 - Ha girato col telefono un video del televisore, apposta per l'assistenza; lo riguarda ogni tanto; lo ha già raccontato ad altri *(cap. 3 r. 42)*
 - Usa WhatsApp; ha il numero personale di Tom (quello da cui lui ha chiamato) *(cap. 3 r. 48)*
-- Più presa dalla voglia di raccontare che attenta alla coerenza: non nota la gaffe di Tom, o non lo dà a vedere *(cap. 3 r. 26, cap. 3 r. 54)*
+- Più presa dalla voglia di raccontare che attenta alla coerenza: non nota la gaffe di Tom, o non lo dà a vedere *(cap. 3 r. 26)*
 - Nel video la sua voce ha il tono paziente di chi l'ha già ripetuto altre volte quel giorno: «Dai, accenditi, e proiettami il video yoga di quella bella ragazza con cui mi alleno.» *(cap. 3 r. 64)*
 - Mano tutt'altro che ferma mentre riprende *(cap. 3 r. 64)*
 - Per Tom è «una donna che non poteva capirlo» (il Morse) *(cap. 3 r. 72)*
@@ -32,13 +32,13 @@ Proprietaria del secondo televisore. Faceva yoga davanti alla TV ripetendo lo st
 - Per Tom è «una donna sulla cinquantina», come lascia intuire la foto nel post del fratello *(cap. 4 r. 50)*
 - Ricordata dai parenti su un piccolo giornale locale come «un'amante dell'attività fisica praticata in casa, morta mentre portava avanti la sua passione» *(cap. 7 r. 17)*
 - Il suo caso era già nell'archivio di Emma: log interrotti da un giorno all'altro, hard reset poco dopo, una cliente che descrive un rifiuto *(cap. 7 r. 15)*
-- Dal pannello di eTv: per settimane una decina di riproduzioni al giorno a 2x, poi fino a trenta («quasi quattro ore al giorno davanti allo schermo») *(cap. 7 r. 47, cap. 7 r. 51)*
+- Dal pannello di eTv: per settimane una decina di riproduzioni al giorno a 2x, poi «venti, venticinque, trenta», fino a interrompersi *(cap. 7 r. 47, cap. 7 r. 51)*
 - Il giorno dopo l'ultima riproduzione ha telefonato all'assistenza «per dire che non le obbediva più» *(cap. 7 r. 53)*
-- È morta «sul suo tappetino, nello stesso salotto», qualche settimana dopo, quando il televisore non era più in casa da tempo *(cap. 7 r. 61, cap. 7 r. 63)*
-- La sua segnalazione, come la riporta Tom: un apparecchio che non si accendeva e mandava segnali luminosi senza senso dal LED *(cap. 8 r. 31)*
+- È morta «mentre faceva yoga», quando il televisore non era più in casa da tempo *(cap. 7 r. 61)*
+- La sua segnalazione, battuta sotto dettatura da un addetto del negozio: «Si rifiuta di accendersi. Lampeggia in un modo strano.» *(cap. 9 r. 17)*
 - Al telefono aveva messo in fila da sola le due possibilità, ridendo: il modo di dire o il fatto. «Non non riusciva. Proprio non voleva.» *(cap. 9 r. 19, cap. 9 r. 31)*
 - Il suo eWatch contava i battiti; per Tom è da lì che il televisore sapeva del cuore *(cap. 9 r. 27)*
-- Al telefono rideva del televisore «come si ride di un gatto che non vuole scendere dall'armadio»: non si sentiva minacciata *(cap. 12 r. 16)*
+- Al telefono «rideva di quel televisore che non voleva accendersi» *(cap. 12 r. 16)*
 - Per Pete è «la vecchia» *(cap. 12 r. 46)*
 - Tom la nomina a Emma sui cartelli: «LA VOSS» *(cap. 13 r. 53, cap. 13 r. 61)*
 

@@ -7,7 +7,7 @@ A ogni visita il fondatore ripete a Emma la stessa domanda con parole sempre div
 ## Caratteristiche
 
 - «I suoi soliti indovinelli» *(cap. 6 r. 14)*
-- «Uno per volta, ripetuto come un mantra, cambiando di volta in volta le parole e mai la domanda» *(cap. 6 r. 44)*
+- «Uno per volta, ripetuto come un mantra, cambiando le parole e mai la domanda» *(cap. 6 r. 44)*
 - Emma sa «dove poteva portare una domanda ripetuta abbastanza a lungo»: per questo non dà mai due volte la stessa risposta *(cap. 6 r. 44)*
 - Scopo di Emma: che lui se ne vada «convinto che con lei non funzionasse» *(cap. 6 r. 44)*
 

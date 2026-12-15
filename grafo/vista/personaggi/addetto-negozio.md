@@ -9,7 +9,7 @@ Ha battuto sotto dettatura la scheda cliente del secondo televisore.
 - Batte «sotto dettatura» due frasi sulla scheda *(cap. 2 r. 58)*
 - In negozio le dicono che «per loro era tutto a posto» *(cap. 3 r. 32)*
 - Chi ha visto il video in negozio ha dato un'occhiata veloce: «sarà un codice di servizio, niente di grave», senza contare i lampeggi *(cap. 3 r. 42)*
-- Ha battuto la scheda «con le maiuscole dove capitava» *(cap. 9 r. 17)*
+- Ha battuto le due frasi della scheda sotto dettatura *(cap. 9 r. 17)*
 
 ## Cosa NON dice il testo
 

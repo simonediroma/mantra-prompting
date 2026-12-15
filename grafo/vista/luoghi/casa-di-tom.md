@@ -9,7 +9,7 @@ Dove Tom lavora al giradischi di notte e, dal cap. 2 in poi, trascrive ogni sera
 - Scrivania con lampada da tavolo (la sola luce che accende per scrivere) *(cap. 2 r. 54)*
 - Pila di manuali di elettronica con cui ha imparato il mestiere; il quaderno le sta accanto *(cap. 2 r. 54)*
 - Alle due di notte, con un saldatore in mano, lavora al giradischi *(cap. 1 r. 15)*
-- Collegata al lavoro da un autobus *(cap. 2 r. 50)*
+- Collegata al lavoro da un autobus *(cap. 3 r. 54)*
 - Cucina con un tavolo; al mattino la luce entra di taglio *(cap. 3 r. 14)*
 - La fermata dell'autobus è a due isolati *(cap. 3 r. 54)*
 - Cena in cucina, lava il piatto, spegne la luce; poi scrivania, sola lampada accesa, una pila di libri *(cap. 3 r. 62)*
@@ -17,7 +17,6 @@ Dove Tom lavora al giradischi di notte e, dal cap. 2 in poi, trascrive ogni sera
 - Una stanza sola che fa da studio, salotto e magazzino; ci stanno scrivania, giradischi, computer *(cap. 4 r. 42, cap. 4 r. 48)*
 - Libreria di dischi ben fornita: uno dei pochi oggetti che occupa più spazio dei manuali di elettronica *(cap. 4 r. 42)*
 - Dopo le undici di sera la stanza si è raffreddata *(cap. 5 r. 12)*
-- Al mattino presto è fredda: il riscaldamento «non ha ancora capito che qualcuno è sveglio» *(cap. 5 r. 18)*
 - Camera con comodino; cucina con pavimento freddo, frigorifero che ronza, lavello, tavolo col computer *(cap. 11 r. 10-12, cap. 11 r. 24)*
 
 ## Relazioni
@@ -36,7 +35,7 @@ Dove Tom lavora al giradischi di notte e, dal cap. 2 in poi, trascrive ogni sera
 1. `e04-02` (cap. 3, la mattina dopo (mercoledì), nei quindici minuti di anticipo prima di uscire) — [Tom chiama la signora Voss fingendosi il controllo qualità](../eventi/e04-02.md)
 1. `e04-03` (cap. 3, durante la telefonata) — [La signora racconta - «proprio non voleva»](../eventi/e04-03.md)
 1. `e04-04` (cap. 3, durante la telefonata) — [«Ho un video, sa?» - la signora lo manderà su WhatsApp](../eventi/e04-04.md)
-1. `e04-05` (cap. 3, fine della telefonata, anticipo esaurito) — [Tom chiude, si giudica un principiante e corre all'autobus](../eventi/e04-05.md)
+1. `e04-05` (cap. 3, fine della telefonata, anticipo esaurito) — [Tom chiude e corre all'autobus](../eventi/e04-05.md)
 1. `e05-03` (cap. 3, mercoledì sera, dopo cena) — [Tom decifra il video - STAI ESAGERANDO CON LO YOGA…](../eventi/e05-03.md)
 1. `e05-04` (cap. 3, mercoledì, tarda sera (verso le undici)) — [Perché il Morse; Tom decide di richiamare al mattino e annota il quaderno](../eventi/e05-04.md)
 1. `e05-05` (cap. 3, giovedì mattina, nel quarto d'ora di anticipo) — [La signora Voss non risponde](../eventi/e05-05.md)

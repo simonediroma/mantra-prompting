@@ -8,7 +8,7 @@ Da dove la signora risponde al telefono e dove stava il televisore.
 
 - Una stanza con una radio accesa *(cap. 3 r. 18)*
 - Qui faceva yoga davanti al televisore *(cap. 3 r. 32)*
-- Salotto «qualunque»: divano chiaro con una coperta piegata sul bracciolo, tappetino da yoga srotolato sul pavimento, finestra con la luce del mattino; il televisore *(cap. 3 r. 64)*
+- Salotto «qualunque»: divano chiaro, tappetino da yoga srotolato sul pavimento; il televisore *(cap. 3 r. 64)*
 - Nella foto del post: la signora in piedi nel salotto, televisore spento alle spalle *(cap. 4 r. 30)*
 
 ## Cosa NON dice il testo

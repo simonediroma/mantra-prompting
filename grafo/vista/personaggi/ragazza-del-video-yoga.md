@@ -11,7 +11,7 @@ La protagonista di tutti i video del canale eTv: yoga, idraulica, cucina, musica
 - «Una ragazza che sembrava avere vent'anni ed era così brava a spiegare gli esercizi» *(cap. 3 r. 32)*
 - «Quella bella ragazza con cui mi alleno» *(cap. 3 r. 64)*
 - Guarda dritto in camera, sorriso professionale «ripetuto altre mille volte»: «Se vuoi il massimo risultato, guardami a velocità doppia. Fidati, funziona meglio!» *(cap. 4 r. 56)*
-- Bellezza levigata, uniforme, quasi patinata, da copertina ritoccata *(cap. 4 r. 58)*
+- Bellezza levigata, uniforme, quasi patinata *(cap. 4 r. 58)*
 - Al minuto tre e qualche secondo, in un affondo laterale, il piede sinistro ha sei dita per due fotogrammi consecutivi: cinque, sei, di nuovo cinque *(cap. 4 r. 60-62)*
 - Conclusione di Tom: un corpo mai filmato, solo generato *(cap. 4 r. 62)*
 - Compare in ogni video del canale, «esperta apparentemente di qualunque cosa» *(cap. 5 r. 10)*

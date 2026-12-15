@@ -7,7 +7,7 @@ I servizi online a cui Tom sottopone il video e poi il suo parlato.
 ## Caratteristiche
 
 - Hive Moderation: l'unico tra i più noti che accetta un video intero. Verdetto in pochi secondi: contenuto reale *(cap. 5 r. 18-20)*
-- Spiegazione di Tom: addestrato su artefatti visivi, texture, movimento; non su un glitch anatomico di due fotogrammi in quindici minuti *(cap. 5 r. 22)*
+- Per Tom il problema «doveva essere nello strumento, non nel video» *(cap. 5 r. 22)*
 - Sul testo: Undetectable AI, ZeroGPT e Hive. «Probabilità alta», «molto probabile», e uno sul reale di poco *(cap. 5 r. 28)*
 - Nessuno indica il modello: «origine non determinabile» *(cap. 5 r. 28)*
 

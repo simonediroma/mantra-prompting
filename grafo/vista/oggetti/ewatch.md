@@ -17,7 +17,6 @@ L'orologio che Meridian ha regalato a tutti i dipendenti quell'inverno, presto d
 - Mostra mittente della posta aziendale; conta anche i minuti della pausa *(cap. 8 r. 13, cap. 8 r. 39)*
 - Come ogni orologio del genere conta i battiti *(cap. 9 r. 27)*
 - Mostra l'ora della notifica al secondo: 08:00:01 *(cap. 9 r. 11)*
-- È lo stesso modello venduto nei negozi e regalato ai dipendenti *(cap. 9 r. 27)*
 - Notifica le mail anche di notte, a casa; dopo tre secondi il quadrante si spegne *(cap. 11 r. 10)*
 - Notifica anche gli inviti in calendario («bzz bzz») *(cap. 12 r. 52)*
 

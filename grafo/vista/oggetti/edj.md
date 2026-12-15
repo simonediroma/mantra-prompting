@@ -6,7 +6,7 @@ Il profilo musicale su cui Emma pubblica cover generate.
 
 ## Caratteristiche
 
-- Cover riarrangiata in chiave moderna di una canzone electro-pop anni Ottanta, in voga tra gli audiofili per testare gli impianti hi-fi; con immagine di copertina generata *(cap. 6 r. 40)*
+- Cover riarrangiata di una canzone electro-pop anni Ottanta, in voga tra gli audiofili per testare gli impianti hi-fi; pubblicata su Mixcloud *(cap. 6 r. 40)*
 
 ## Osservazioni di lettura (non errori)
 

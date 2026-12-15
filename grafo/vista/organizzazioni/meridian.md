@@ -11,11 +11,8 @@ L'azienda. Nata negli anni Novanta scrivendo sistemi operativi, oggi controlla l
 - Ventimila e passa dipendenti nel mondo, chiamati «Meridians» *(cap. 1 r. 19, cap. 2 r. 50)*
 - Elettrodomestici con AI integrata; la pubblicità attribuisce loro un carattere *(cap. 1 r. 17, cap. 1 r. 21)*
 - Firmware proprietario: la verifica di conformità serve a scoprire manomissioni dei clienti *(cap. 1 r. 23)*
-- Turni misurati al minuto; retorica della «qualità della vita di tutti i Meridians» e dell'«equità di trattamento su scala globale» *(cap. 1 r. 91, cap. 2 r. 20)*
+- Turni misurati al minuto; retorica della «qualità della vita di tutti i Meridians» *(cap. 1 r. 91, cap. 2 r. 20)*
 - Non punisce la curiosità, punisce lo scostamento *(cap. 2 r. 28)*
-- Sa misurare i minuti ma non si accorge di un lavoro rimasto a metà: il modulo ha la casella «tempo eccedente», non «intervento mai terminato» *(cap. 2 r. 30)*
-- Controlli casuali al varco *(cap. 2 r. 54)*
-- I turni ruotano (mattino, pomeriggio, notte) secondo una tabella che nessuno ha mai capito *(cap. 2 r. 50)*
 - Esiste (o è credibile che esista) un «controllo qualità» che intervista i clienti sull'assistenza *(cap. 3 r. 20)*
 - Un paio d'anni prima, spaventata dai deepfake, ha deciso di etichettare ogni contenuto prodotto dai propri modelli; «la chiamavano trasparenza», serve a trovare in fretta un autore interno da sacrificare in caso di scandalo *(cap. 5 r. 34)*
 - Ha newsletter interne *(cap. 5 r. 48)*
@@ -27,7 +24,7 @@ L'azienda. Nata negli anni Novanta scrivendo sistemi operativi, oggi controlla l
 - Ha un codice di condotta che vieta, tra l'altro, di scrivere il cognome di un cliente in una nota *(cap. 11 r. 42)*
 - Ha un apparato di controllo: supervisori, riepilogo di mezzanotte, sorveglianza video, ispettori interni *(cap. 11 r. 26, cap. 11 r. 40, cap. 11 r. 58)*
 - Ha cambiato logo un anno prima: quello vecchio, «con le righe», è vietato dal codice di condotta (trenta minuti) *(cap. 13 r. 87)*
-- Ha un ufficio legale che ha autorizzato le foto ai dipendenti nello stesso parere in cui le definisce una violazione della privacy *(cap. 13 r. 17)*
+- Secondo il suo ufficio legale sette fotografie nitide sono il massimo che un dipendente possa sopportare senza fare causa *(cap. 13 r. 17)*
 
 ## Relazioni
 

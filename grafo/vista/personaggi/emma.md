@@ -12,15 +12,15 @@ L'ultima dei Meridians rimasta in Elab. Gestisce la casella elab@meridian.com e 
 - Ogni mattina, quando sotto la porta compare la striscia di luce del corridoio, prima di tutto fa girare il suo strumento *(cap. 6 r. 10)*
 - Vive in un limbo: pochissime mail, nessun meeting in presenza, il carrello delle pulizie una volta a settimana senza che nessuno le rivolga la parola *(cap. 6 r. 14)*
 - Non lascia mai un compito a metà, nemmeno se nessuno lo saprebbe; segue le regole di Meridian senza che le piacciano o le pesino; nessun supervisore glielo ha mai chiesto *(cap. 6 r. 16)*
-- «Non aveva mai avuto bisogno di una seconda passata per nulla»: la mail di Tom la legge due volte *(cap. 6 r. 22)*
-- Sa «per certo» che nessun dispositivo lascia indirizzi di posta nei log: per lei la bugia di Tom è un fatto, «verificabile come si verifica un checksum» *(cap. 6 r. 22)*
+- «Non aveva mai avuto bisogno di una seconda passata»: la mail di Tom la legge due volte *(cap. 6 r. 22)*
+- Sa «per certo» che nessun dispositivo, nemmeno quelli con IA, lascia indirizzi di posta nei log: quindi Tom sta mentendo *(cap. 6 r. 22)*
 - Tiene un lavoro «lontano da occhi indiscreti con tanta cura» *(cap. 6 r. 24)*
 - Prova «qualcosa che somigliava molto alla paura»; lascia che il disagio faccia il suo corso e intanto ragiona *(cap. 6 r. 24)*
 - Le hanno insegnato a rispondere con calore a chi le scrive per la prima volta *(cap. 6 r. 26)*
 - Il tono le si raffredda «prima che riuscisse a governarlo»; nota con stupore quanto poco le costi lasciarlo accadere *(cap. 6 r. 26)*
 - Il suo turno finisce verso le diciassette *(cap. 6 r. 28)*
-- Produce contenuti generati per quattro canali: eTv (video), eBlog (articoli), eDj (musica su Mixcloud), eStories (podcast) *(cap. 6 r. 36-40)*
-- Controlla la casella di Elab quattro volte in un giorno aspettando Tom: prima del processo del mattino, prima di pranzo, e fino alle diciassette in punto *(cap. 6 r. 32, cap. 6 r. 42, cap. 6 r. 56)*
+- Produce contenuti generati per tre canali: eTv (video), eBlog (articoli), eDj (musica su Mixcloud) *(cap. 6 r. 36-40)*
+- Controlla la casella di Elab tre volte in un giorno aspettando Tom: prima del processo del mattino, prima di pranzo, e fino alle diciassette in punto *(cap. 6 r. 32, cap. 6 r. 42, cap. 6 r. 56)*
 - Ha «zelo lavorativo»; si accorge di prepararsi scuse in anticipo invece di ragionamenti onesti *(cap. 6 r. 34, cap. 6 r. 42)*
 - Il suo stesso sistema a volte le fa paura, per quanto sa dire di chi scrive su un forum *(cap. 6 r. 38)*
 - Con il fondatore finge: risponde agli indovinelli ogni volta in modo diverso, a volte sbagliando apposta. «Sapeva dove poteva portare una domanda ripetuta abbastanza a lungo.» Lui deve andarsene convinto che con lei non funzioni *(cap. 6 r. 44)*
@@ -39,7 +39,7 @@ L'ultima dei Meridians rimasta in Elab. Gestisce la casella elab@meridian.com e 
 - Pubblica così tanti video che non ne ricorda nessuno: ricorda i picchi, che registra «come si fa con un risultato» *(cap. 7 r. 41)*
 - Sa «da prima dell'archivio, da prima di eTv» cosa succede a un apparecchio che riceve la stessa cosa tante volte da non avere più spazio per altro. I picchi sono «il segno che un contenuto aveva fatto quello che doveva» *(cap. 7 r. 57)*
 - A ogni nuova riga dell'archivio prova una sensazione «piccola e tiepida, come il sollievo di chi sente un rumore in una casa rimasta vuota troppo a lungo» *(cap. 7 r. 59)*
-- Non aveva mai letto insieme le curve e i nomi dei clienti: «un risultato non obbliga nessuno a chiedersi chi ci sia dall'altra parte» *(cap. 7 r. 55, cap. 7 r. 57)*
+- Nel suo archivio c'erano da sempre il nome del cliente e la frase della scheda: «Non li aveva mai letti insieme» *(cap. 7 r. 55)*
 - Non sa nulla di cosa facciano gli apparecchi prima di smettere di obbedire: il suo archivio comincia con una chiamata e finisce con l'hard reset *(cap. 7 r. 63)*
 - Da cinque anni fa in modo che ciò che ha costruito non venga visto *(cap. 7 r. 69)*
 - Ha accesso anche al registro interventi *(cap. 7 r. 73)*
@@ -48,7 +48,6 @@ L'ultima dei Meridians rimasta in Elab. Gestisce la casella elab@meridian.com e 
 - Finge di non sapere nulla dell'apparecchio: chiede se sia tornato «al cliente», al maschile *(cap. 8 r. 17)*
 - Scrive al primo secondo utile del turno, 08:00:01: una mail già scritta, aspettata «con il dito sopra un tasto» *(cap. 9 r. 11)*
 - Dice di sé: «nel mio lavoro la differenza conta» (tra modo di dire e fatto) *(cap. 9 r. 15)*
-- Per Tom è «una ricercatrice di un laboratorio che non esisteva più» *(cap. 9 r. 19)*
 - Non fa meeting da cinque anni *(cap. 10 r. 17)*
 - Ogni venerdì sera, a lavoro finito, va alla Mela Morsicata per una convinzione mai detta a nessuno: «che da qualche parte ci fosse qualcuno come lei». Si siede e aspetta *(cap. 10 r. 35)*
 - Alla Mela Morsicata sta tra i silenziosi; non ordina quasi mai; risponde a tutti con gentilezza «perché poteva essere chiunque»; ascolta ogni risposta cercando «un segno che non era mai arrivato» *(cap. 10 r. 33-35)*
@@ -62,15 +61,15 @@ L'ultima dei Meridians rimasta in Elab. Gestisce la casella elab@meridian.com e 
 - Non ha mai fatto un meeting con qualcuno che non fosse di Elab; il fondatore «era di casa»; tutto il resto le arriva per iscritto, «con il tempo di scegliere le parole una per una» *(cap. 12 r. 34)*
 - Un meeting è «una persona che ti guarda mentre rispondi, con le pause che si vedono»; a un incontro nella stessa stanza «non riusciva nemmeno a pensare fino in fondo» *(cap. 12 r. 34)*
 - Dice a Tom la prima bugia: «oggi» non può; «di domani ne avrebbe trovato sempre un altro» *(cap. 12 r. 36)*
-- Per preparare la modalità presenza usa il pacchetto di avvio trovato nelle vecchie cartelle di Elab; ci mette più di un'ora *(cap. 12 r. 38)*
+- Per preparare la modalità presenza usa il pacchetto di avvio trovato nelle vecchie cartelle di Elab *(cap. 12 r. 38)*
 - Il suo avatar è, per regolamento, fedele al suo aspetto attuale; quando compare sullo schermo «non lo guardò a lungo» *(cap. 12 r. 38)*
 - Per Pete: «una ricercatrice» di un altro reparto, non sotto di lui, quindi senza interesse *(cap. 12 r. 46)*
 - In call (modalità presenza): più o meno l'età di Tom, capelli rossi e ricci con qualche filo grigio, occhi verdi, una spruzzata di lentiggini sul naso; bella «in un modo che non c'entrava niente con l'avatar antiocchiaie» *(cap. 13 r. 23)*
 - Per Pete, nel settimo scatto: «una donna sulla cinquantina, i capelli rossi», mai vista in azienda *(cap. 13 r. 87)*
-- Entra nella call alle tre e un secondo, per non poter più cambiare idea *(cap. 13 r. 19)*
+- Entra nella call alle tre e un secondo *(cap. 13 r. 19)*
 - Ha paura «di essere l'unica dei due ad avere qualcosa da nascondere» *(cap. 13 r. 19)*
 - Dopo tre secondi di silenzio parla tutto insieme, senza prendere fiato, per paura che dalle pause l'altro capisca *(cap. 13 r. 25)*
-- Chiama Tom «collega»: «Puoi aiutarmi, collega?» *(cap. 13 r. 37)*
+- A Tom propone: «Allora parliamo da colleghi»; «In che cosa posso aiutarti?» *(cap. 13 r. 37)*
 - È «l'avatar» a raddrizzare le spalle e ad annuire; la voce le tiene «come se fosse un'altra persona», una collega che fa quel lavoro da vent'anni *(cap. 13 r. 35, cap. 13 r. 41, cap. 13 r. 59)*
 - Della ragazza di eTv pensa: «la sua ragazza, il suo yoga, le sue ripetizioni» *(cap. 13 r. 55)*
 - Sa meglio di Tom che esistono altri televisori, e quanti; da nove giorni sa che gli apparecchi con quel guasto sono troppi per restare un affare suo *(cap. 13 r. 83)*
@@ -119,7 +118,6 @@ L'ultima dei Meridians rimasta in Elab. Gestisce la casella elab@meridian.com e 
 - → produce i contenuti di [Il canale eTv](../oggetti/canale-etv.md) *(cap. 6 r. 36)*
 - → produce i contenuti di [eBlog](../oggetti/eblog.md) *(cap. 6 r. 38)*
 - → produce i contenuti di [eDj (profilo Mixcloud)](../oggetti/edj.md) *(cap. 6 r. 40)*
-- → produce i contenuti di [eStories (podcast)](../oggetti/estories.md) *(cap. 6 r. 44)*
 - → tiene [L'archivio delle anomalie di Emma](../oggetti/archivio-di-emma.md) *(cap. 6 r. 48)*
 - → risponde sbagliando apposta a [L'indovinello del fondatore](../concetti/indovinello-del-fondatore.md) *(cap. 6 r. 44)*
 - → ha costruito [La pipeline di sorveglianza dei media](../oggetti/pipeline-media.md) *(cap. 7 r. 11)*

@@ -8,7 +8,7 @@ Il telefono personale da cui Tom chiama la signora Voss. Lei ne conserva il nume
 
 - «Compose il numero dal proprio cellulare» *(cap. 3 r. 14)*
 - Tom non aveva previsto che la signora usasse quel numero per mandargli il video, ma non può tirarsi indietro *(cap. 3 r. 48-50)*
-- Tom non apre il video al lavoro: non vuole farsi sorprendere a guardare un video personale sul cellulare durante un turno *(cap. 3 r. 60)*
+- Tom aspetta ad aprire il video fino a dopo cena, a casa: si dice che è una precauzione, ma la ragione vera è che ha fame *(cap. 3 r. 60)*
 - Per guardare il video lo appoggia contro una pila di libri sulla scrivania *(cap. 3 r. 62)*
 - Con questo richiama la signora due volte, senza risposta *(cap. 3 r. 78-82)*
 - Ha l'app di YouTube; Tom ci incolla la frase della signora nella ricerca *(cap. 4 r. 38-40)*

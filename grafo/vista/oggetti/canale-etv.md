@@ -9,11 +9,11 @@ Il canale YouTube che ha caricato il video di yoga generato. Un'operazione siste
 - Nome del canale: eTv *(cap. 4 r. 66)*
 - Video citati: sturare un lavandino senza idraulico; pasta al forno «che nessuno indovinerebbe essere senza glutine»; una cover acustica con voce impeccabile, senza imperfezioni; lo yoga *(cap. 5 r. 10)*
 - La stessa ragazza protagonista di ogni video, esperta di qualunque cosa *(cap. 5 r. 10)*
-- Descrizioni vuote o quasi: una riga generica identica sotto ogni video; nessun link, sito, social, «chi sono», biografia, nome; nessun logo ricorrente nelle copertine *(cap. 5 r. 10)*
-- Decine di migliaia di visualizzazioni per video, pochi iscritti: «la gente guardava e se ne andava» *(cap. 5 r. 10)*
-- Lettura di Tom: a chi lo gestisce interessa solo che i video vengano visti il più possibile; forse nicchie scelte per la resa pubblicitaria (solo un sospetto) *(cap. 5 r. 10)*
-- Pubblicazione senza ritmo: giorni saltati, raffiche di tre video in un'ora, settimane di silenzio. Contraddice l'obiettivo delle visualizzazioni *(cap. 5 r. 10)*
-- «Un supermercato aperto di notte con tutte le luci accese e nessuno alla cassa»: «qualcuno, o qualcosa» produce contenuti su scala senza lasciare traccia *(cap. 5 r. 10)*
+- Descrizioni vuote: «senza un link, senza un nome, senza un logo» *(cap. 5 r. 10)*
+- Decine di migliaia di visualizzazioni per video, pochi iscritti *(cap. 5 r. 10)*
+- Lettura di Tom: a chi lo gestisce non interessa che qualcuno si ricordi della ragazza, solo che i video vengano visti *(cap. 5 r. 10)*
+- «Eppure» le date di pubblicazione non seguono nessun calendario: raffiche di tre video in un'ora, poi settimane di silenzio *(cap. 5 r. 10)*
+- «Un'operazione, sistematica quanto anonima, un supermercato aperto di notte con tutte le luci accese e nessuno alla cassa» *(cap. 5 r. 10)*
 - Pubblica almeno un contenuto generato da un modello interno Meridian, senza portare il nome di Meridian *(cap. 5 r. 46)*
 - È uno dei canali per cui Emma produce: il tutorial sul rinforzo lombare per impiegati è «contenuto perfetto per eTv» *(cap. 6 r. 36)*
 - Tra i suoi video ci sono quelli di yoga, «fatti per essere seguiti in casa, davanti a uno schermo grande» *(cap. 7 r. 23)*

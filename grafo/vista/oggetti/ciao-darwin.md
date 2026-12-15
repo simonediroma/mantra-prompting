@@ -6,7 +6,7 @@ Il programma che genera il falso trend del sifone analizzato da Emma; è anche q
 
 ## Caratteristiche
 
-- In una puntata un «secchione» batte un «palestrato» risolvendo un principio di allagamento del palco in cinquantasei secondi; rimbalza nei forum di mezzo mondo *(cap. 6 r. 12)*
+- In una puntata un «secchione» batte un «palestrato» risolvendo un principio di allagamento del palco in cinquantasei secondi *(cap. 6 r. 12)*
 - Effetto: più di cento account in poche ore chiedono come stringere un sifone che perde senza attrezzi in meno di due minuti *(cap. 6 r. 12)*
 - Pete lo guarda sul divano: «fighi» contro «sfigati» *(cap. 11 r. 38)*
 - Emma elimina dalla lista tutti i topic di idraulica riconducibili all'«ultima puntata» *(cap. 6 r. 34)*

@@ -6,7 +6,7 @@ Dove lavora Pete: una postazione uguale alle altre in un open space.
 
 ## Caratteristiche
 
-- Scrivania, tastiera, mouse, sedia con le rotelle, pannello divisorio verso il vicino di banco *(cap. 12 r. 42)*
+- Scrivania, mouse, sedia con le rotelle, pannello divisorio verso il vicino di banco *(cap. 12 r. 42, cap. 12 r. 46)*
 - Tutti i supervisori lavorano così; gli ispettori hanno uffici con la porta *(cap. 12 r. 42)*
 - Nel corridoio c'è una macchinetta degli snack *(cap. 12 r. 42)*
 - Il sabato pomeriggio metà dei neon sono spenti e la macchinetta non viene rifornita *(cap. 13 r. 12)*

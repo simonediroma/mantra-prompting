@@ -11,7 +11,7 @@ L'hobby di Tom: un giradischi di ottant'anni fa a cui ha insegnato, con un model
 - Ha un «modellino IA» che ogni tanto si ferma a riassumere i dati: nel suo log compare «compacting context», visto da Tom decine di volte *(cap. 1 r. 87)*
 - Spiegato a una festa svuota la stanza in novanta secondi *(cap. 1 r. 15)*
 - Sta nella stanza unica di casa; coperto da uno strato di polvere «che si accumula solo quando qualcosa viene evitato apposta» *(cap. 4 r. 42)*
-- Comando vocale: «Calibra l'audio, sono qui.» Il sistema ottimizza l'equalizzazione sulla posizione di Tom *(cap. 4 r. 42)*
+- Comando vocale: «Calibra l'audio, sono qui.» *(cap. 4 r. 42)*
 - Costruito con l'aiuto di un assistente IA *(cap. 4 r. 50)*
 - Spento da Tom prima di andare a dormire *(cap. 5 r. 14)*
 - È un progetto open source, con un sito e un forum attivi da anni *(cap. 7 r. 33-35)*

@@ -7,7 +7,7 @@ Il passaggio con cui Emma trasforma i topic selezionati in contenuti per i suoi 
 ## Caratteristiche
 
 - Riceve i topic scelti da Emma tra quelli estratti dallo strumento di analisi *(cap. 6 r. 34)*
-- Nel cap. 6: tre topic → un tutorial video (eTv), un articolo di oltre mille parole (eBlog), una cover con immagine di copertina (eDj) *(cap. 6 r. 36-40)*
+- Nel cap. 6: tre topic → un tutorial video (eTv), un articolo di oltre mille parole (eBlog), una cover riarrangiata (eDj) *(cap. 6 r. 36-40)*
 
 ## Cosa NON dice il testo
 

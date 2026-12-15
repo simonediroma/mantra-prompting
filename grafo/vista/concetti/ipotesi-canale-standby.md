@@ -7,8 +7,7 @@ La spiegazione che Tom si dà del perché il televisore usi il Morse sul LED inv
 ## Caratteristiche
 
 - Il LED resta alimentato a televisore spento; schermo e audio richiederebbero di risvegliare tutto il resto *(cap. 3 r. 72)*
-- In standby anche il chip IA dovrebbe dormire: se risponde, resta attaccato alla poca corrente del LED «come un parassita sul circuito di standby» *(cap. 3 r. 74)*
-- Conseguenza: sceglie il canale che costa meno energia; che qualcuno sappia leggerlo viene dopo *(cap. 3 r. 72)*
+- Conseguenza: «Quella cosa aveva usato il canale che costava meno energia» *(cap. 3 r. 72)*
 
 ## Cosa NON dice il testo
 

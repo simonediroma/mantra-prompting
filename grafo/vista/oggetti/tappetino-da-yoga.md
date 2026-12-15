@@ -8,7 +8,7 @@ Srotolato sul pavimento del salotto, compare di sfuggita nel video girato dalla 
 
 - «Un tappetino da yoga srotolato sul pavimento» *(cap. 3 r. 64)*
 - Nella foto dell'articolo è arrotolato in un angolo del salotto; è il dettaglio che fa pensare Emma ai video di yoga di eTv *(cap. 7 r. 13, cap. 7 r. 23)*
-- La signora è morta «sul suo tappetino» *(cap. 7 r. 61)*
+- La signora è morta «mentre faceva yoga» *(cap. 7 r. 61)*
 
 ## Relazioni
 

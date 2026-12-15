@@ -9,7 +9,7 @@ Il foglio su cui Tom trascrive a mano il primo messaggio. Finisce nel cassetto d
 - Scritto a penna, in stampatello un po' storto *(cap. 1 r. 35, cap. 1 r. 91)*
 - Piegato in quattro *(cap. 2 r. 42)*
 - «La sola prova al mondo, ormai, che qualcosa fosse davvero successo in quella stanza» *(cap. 2 r. 42)*
-- Nel cap. 2 è «la sola prova al mondo, ormai» di ciò che è successo in quella stanza; dal cap. 3 a dare a Tom la certezza di non essersi inventato tutto è il quaderno *(cap. 2 r. 42, cap. 2 r. 54)*
+- Nel cap. 2 è «la sola prova al mondo, ormai» che qualcosa sia davvero successo in quella stanza *(cap. 2 r. 42)*
 
 ## Cosa NON dice il testo
 

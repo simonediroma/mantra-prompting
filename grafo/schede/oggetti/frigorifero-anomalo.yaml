@@ -8,7 +8,7 @@ caratteristiche:
   - {testo: "Unica anomalia in scheda: mancano i log degli ultimi giorni", fonte: "c6:50"}
   - {testo: "Riconsegnato dopo hard reset", fonte: "c6:50"}
   - {testo: "Nei giorni prima della chiamata all'assistenza, un solo utente ha aperto decine di volte la stessa pagina di eBlog sugli smoothie", fonte: "c6:52"}
-  - {testo: "Emma l'aveva preso «per un capriccio, quasi per una cosa buffa da annotare»; ora lo rilegge accanto al caso Voss", fonte: "c7:55, c7:63"}
+  - {testo: "Emma l'aveva «annotato e basta»; ora le torna in mente accanto al caso Voss", fonte: "c7:55"}
 non_detto:
   - {testo: "Chi lo abbia riparato e resettato non è detto. Non si parla di LED né di Morse."}
   - {testo: "Che l'utente delle pageview sia la cliente del frigorifero è l'accostamento di Emma; il testo non lo afferma."}

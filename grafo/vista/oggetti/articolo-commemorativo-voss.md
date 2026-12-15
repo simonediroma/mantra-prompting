@@ -9,7 +9,7 @@ Il ricordo scritto dai parenti su un piccolo giornale locale, con una foto della
 - Pubblicato il giorno prima del cap. 7 su un piccolo giornale locale *(cap. 7 r. 13)*
 - Foto «scelta con cura»: la donna sorride nel salotto, tappetino da yoga arrotolato in un angolo, televisore Meridian ben visibile alle spalle, eWatch al polso *(cap. 7 r. 13)*
 - La ricorda come amante dell'attività fisica in casa, «morta mentre portava avanti la sua passione» *(cap. 7 r. 17)*
-- La foto è «vecchia, scelta dai parenti»; resta aperta sullo schermo di Emma *(cap. 7 r. 61)*
+- La foto è «scelta con cura, di quelle che una famiglia tiene da parte per mostrare qualcuno felice»; resta aperta sullo schermo di Emma *(cap. 7 r. 13, cap. 7 r. 61)*
 
 ## Cosa NON dice il testo
 

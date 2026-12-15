@@ -20,7 +20,7 @@ Il «sistema matematico» privato con cui Pete traduce le infrazioni Meridian in
 - In Tabella: meeting inutile = doppia smutandata, 30 minuti *(cap. 12 r. 50)*
 - Fuori Tabella: una consulenza tecnica chiesta a un laboratorio di ricerca non ha «nessuna riga, nemmeno quella del cognome». Zero minuti *(cap. 13 r. 85)*
 - Ha un'intestazione: «TABELLA DI CONVERSIONE · uso personale». È quindi un documento scritto, non solo un'idea *(cap. 11 r. 31)*
-- Abbreviata «la Tabella» nei cap. 12 e 13 *(cap. 12 r. 48, cap. 13 r. 85)*
+- Abbreviata «la Tabella» nel cap. 12 *(cap. 12 r. 48)*
 - Verificato sui cap. 1-10: né la Tabella né la smutandata compaiono prima del cap. 11
 - Meeting inutile (fuori dalla lista di riparazioni): doppia smutandata, trenta minuti. Ma «per essere sanzionato, doveva prima esserci» *(cap. 12 r. 50)*
 

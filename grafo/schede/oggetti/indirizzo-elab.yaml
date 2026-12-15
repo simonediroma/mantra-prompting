@@ -5,7 +5,7 @@ sintesi: "L'indirizzo che l'archivio interno indica come contatto del contenuto 
 caratteristiche:
   - {testo: "Campo «Contatto» della corrispondenza trovata", fonte: "c5:44"}
 
-  - {testo: "Casella gestita da Emma. Da anni riceve solo posta automatica, newsletter mai cancellate, notifiche di sistema notturne", fonte: "c6:18"}
+  - {testo: "Casella gestita da Emma. Da anni riceve solo posta automatica, newsletter mai cancellate, notifiche di sistema", fonte: "c6:18"}
   - {testo: "La mail di Tom è la prima «vera», con mittente Meridian riconoscibile, da moltissimo tempo", fonte: "c6:18"}
   - {testo: "Il contatto nell'archivio «l'aveva scritto il sistema, anni prima»", fonte: "c6:24"}
   - {testo: "Emma la controlla per tutto il giorno; alle diciassette la chiude vuota", fonte: "c6:56"}

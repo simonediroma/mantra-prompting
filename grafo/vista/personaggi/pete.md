@@ -8,11 +8,10 @@ Supervisore della Divisione Assistenza Tecnica. Nei cap. 1-2 esiste solo come fi
 
 - Firma: «Pete, Supervisore, Divisione Assistenza Tecnica» *(cap. 2 r. 24)*
 - Si manifesta quasi solo per iscritto *(cap. 2 r. 26)*
-- Ha «piccoli giochi sadici da supervisore» *(cap. 2 r. 26)*
 - Paragonato a un piccione: non avverte prima e non si volta a controllare il danno *(cap. 2 r. 26)*
 - Non nominato nel cap. 3, ma è «il supervisore» a cui un ritardo di pochi minuti darebbe «un nuovo pretesto» *(cap. 3 r. 54)*
 - Non nominato nel cap. 3: sotto i cinque minuti il ritardo non gli viene comunicato *(cap. 3 r. 56)*
-- Per Tom è il supervisore che sa «trasformare in un provvedimento» una chiamata fuori procedura; una mail in pausa gli basterebbe per aprire una pratica *(cap. 8 r. 33, cap. 8 r. 37)*
+- Per Tom è il supervisore che sa «trasformare in un provvedimento» una chiamata fuori procedura *(cap. 8 r. 33)*
 - Prima apparizione in scena, senza parole. Completo nero, camicia bianca, «una schiena larga quanto un armadio a due ante e più o meno della stessa forma» *(cap. 9 r. 23)*
 - Passo pesante, un po' strascicato sul tallone *(cap. 9 r. 23)*
 - Davanti alla porta accostata di Tom rallenta, gira la testa di qualche grado verso l'interno, non si ferma, non dice nulla; prosegue verso le scale *(cap. 9 r. 23)*
@@ -24,7 +23,7 @@ Supervisore della Divisione Assistenza Tecnica. Nei cap. 1-2 esiste solo come fi
 - Dal liceo non è mai uscito davvero: era Biff di Ritorno al futuro. «Pratico più che intelligente» *(cap. 11 r. 28)*
 - Guarda Ciao Darwin tifando per i «fighi»; usa «smutandata» anche per apprezzamenti lascivi sulle concorrenti *(cap. 11 r. 38)*
 - Legge il riepilogo di mezzanotte alle 23:59 in punto, «come altri leggono l'oroscopo»; gli altri supervisori lo leggono il mattino o mai *(cap. 11 r. 40)*
-- Non sopporta Tom perché è il tecnico più pulito della divisione: non gli lascia niente da fare. La sanzione dei 47 minuti è l'unica soddisfazione in dodici anni: l'ha firmata col nome per esteso e riletta due volte *(cap. 11 r. 52)*
+- Non sopporta Tom perché è il tecnico più pulito della divisione: non gli lascia niente da fare. La sanzione dei 47 minuti è l'unica soddisfazione che Tom gli abbia dato: l'ha firmata col nome per esteso e riletta due volte *(cap. 11 r. 52)*
 - Può leggere una mail solo quando è nella casella di un suo sottoposto, cioè dopo che Tom l'ha aperta; del mittente «fuori giurisdizione» non vede il contenuto *(cap. 11 r. 54)*
 - Odia il tetto dei sessanta minuti; sogna la sanzione che solo gli ispettori possono dare. Può solo accumulare fino a chiedere un'ispezione *(cap. 11 r. 58)*
 - Del sistema di sorveglianza vede solo screenshot, non i video *(cap. 11 r. 58)*
@@ -80,7 +79,7 @@ Supervisore della Divisione Assistenza Tecnica. Nei cap. 1-2 esiste solo come fi
 ## Catena degli eventi
 
 1. `e02-01` (cap. 2, il giorno dopo il primo contatto, inizio turno) — [Tom riceve la comunicazione formale di scostamento](../eventi/e02-01.md)
-1. `e04-05` (cap. 3, fine della telefonata, anticipo esaurito) — [Tom chiude, si giudica un principiante e corre all'autobus](../eventi/e04-05.md)
+1. `e04-05` (cap. 3, fine della telefonata, anticipo esaurito) — [Tom chiude e corre all'autobus](../eventi/e04-05.md)
 1. `e05-01` (cap. 3, mercoledì, inizio turno di mattina) — [Tom arriva con due minuti di ritardo](../eventi/e05-01.md)
 1. `e14-03` (cap. 8, il resto della mattina) — [Tom mette in fila cosa dire e cosa tacere](../eventi/e14-03.md)
 1. `e15-03` (cap. 9, subito dopo) — [Pete passa davanti alla porta e rallenta](../eventi/e15-03.md)

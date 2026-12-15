@@ -7,7 +7,6 @@ Il tempo massimo consentito per un ciclo diagnostico completo. Superarlo genera 
 ## Caratteristiche
 
 - 14 minuti per ciclo diagnostico completo *(cap. 2 r. 14)*
-- Il modulo prevede «tempo eccedente» ma non «intervento mai terminato» *(cap. 2 r. 30)*
 - 7:12 è «metà del tempo consentito»; ne restano «quasi sette» *(cap. 2 r. 60)*
 - Esistono slot diversi: ventuno minuti (sette in più) per gli interventi con pezzi da cambiare *(cap. 8 r. 13)*
 - Slot di diciotto minuti per il tritatutto: i quattordici del ciclo più quattro per i pezzi *(cap. 9 r. 25)*

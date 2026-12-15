@@ -6,7 +6,7 @@ caratteristiche:
   - {testo: "Scritto a penna, in stampatello un po' storto", fonte: "c1:35, c1:91"}
   - {testo: "Piegato in quattro", fonte: "c2:42"}
   - {testo: "«La sola prova al mondo, ormai, che qualcosa fosse davvero successo in quella stanza»", fonte: "c2:42"}
-  - {testo: "Nel cap. 2 è «la sola prova al mondo, ormai» di ciò che è successo in quella stanza; dal cap. 3 a dare a Tom la certezza di non essersi inventato tutto è il quaderno", fonte: "c2:42, c2:54"}
+  - {testo: "Nel cap. 2 è «la sola prova al mondo, ormai» che qualcosa sia davvero successo in quella stanza", fonte: "c2:42"}
 stato:
   - {cap: 1, testo: "Sul banco, davanti a Tom", fonte: "c1:91"}
   - {cap: 2, testo: "Nel cassetto della scrivania del laboratorio, sotto vecchi manuali tecnici e procedurali", fonte: "c2:44"}

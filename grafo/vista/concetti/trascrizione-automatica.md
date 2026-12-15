@@ -8,7 +8,7 @@ L'opzione con cui un supervisore riceve, parola per parola, ciò che si dice nel
 
 - Sta nelle impostazioni dei meeting della divisione, accanto al nome di ogni tecnico. Pete non l'aveva mai usata: nessuno dei suoi tecnici fa meeting *(cap. 12 r. 65)*
 - Attivata per Tom e per quel solo appuntamento: alle quattro la trascrizione sarà nella casella di Pete *(cap. 12 r. 65)*
-- Emma non ne è avvisata; Tom lo sa «oppure lo temeva» *(cap. 13 r. 31)*
+- Emma non ne è avvisata; Tom «si aspettava di essere ascoltato» *(cap. 13 r. 31)*
 
 ## Relazioni
 

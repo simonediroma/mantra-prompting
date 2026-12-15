@@ -6,7 +6,7 @@ Fondatore di Meridian e di Elab. L'unico che ogni tanto va a trovare Emma.
 
 ## Caratteristiche
 
-- Ha contribuito a creare Meridian «quando era poco più che un'idea su una lavagna» *(cap. 6 r. 14)*
+- È il fondatore «non solo di Elab ma di Meridian stessa» *(cap. 6 r. 14)*
 - Con Emma è sempre gentile, la intrattiene con «i suoi soliti indovinelli», sembra sinceramente contento di andarla a trovare quando trova il tempo *(cap. 6 r. 14)*
 - Passa poco dopo mezzogiorno, senza preavviso, «come sempre»; si lascia cadere nella poltrona davanti a Emma *(cap. 6 r. 44)*
 - Due chiacchiere che non salta mai (come va, la riunione durata il doppio), anche quando ha dieci minuti in tutto *(cap. 6 r. 44)*
