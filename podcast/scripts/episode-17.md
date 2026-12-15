@@ -115,9 +115,7 @@ Non funzionò. Al secondo pezzo era in piedi, al quarto aveva cambiato disco. Pa
 
 Verso le tre si ricordò della mela. Emma non gli aveva detto quale, solo che si vedesse. In fondo al cassetto dei cavi c'era una vecchia spilletta della Apple, quella con la mela a strisce colorate, regalo di un audiofilo all'hackmeeting. In un'azienda che vietava i loghi vecchi perfino ai propri dipendenti, il logo vecchio di un'altra azienda era quasi una dichiarazione politica. La appuntò al bavero dell'Harrington blu e se lo mise subito, alle tre di notte, in casa, come se qualcuno potesse venire a controllare.
 
-Alle sette del mattino, con *Easy Listening Vol. tre* di nuovo sul piatto, fece una cosa che in dodici anni di Meridian non aveva mai fatto. Si mise in malattia. Bastava un tasto nell'app dell'eWatch, *Non mi sento bene*, con una scala di faccine che andava dal sorriso tirato al termometro in bocca. Scelse la terza, perché la quarta gli sembrava una bugia e la seconda una scusa. L'eWatch gli augurò una pronta guarigione e lo informò che il medico dell'azienda sarebbe potuto passare tra le nove e le diciannove, una finestra che serviva a controllare che chi stava male stesse male nel modo giusto.
-
-Non sarebbe riuscito a stare dieci ore davanti al nastro sapendo che, sotto un alimentari indiano, Emma gli aveva già lasciato un messaggio. Alle sette e mezza, all'ora di sempre, uscì con i jeans neri della lavanderia e l'Harrington con la mela sul bavero. Se Pete era ancora lì, doveva vedere un tecnico che andava alla fermata.
+Al lavoro, quel giorno, non ci sarebbe andato. Non sarebbe riuscito a stare dieci ore davanti al nastro sapendo che, sotto un alimentari indiano, Emma gli aveva già lasciato un messaggio. Alle sette e mezza, all'ora di sempre, uscì con i jeans neri della lavanderia e l'Harrington con la mela sul bavero. Se Pete era ancora lì, doveva vedere un tecnico che andava alla fermata.
 
 [pause 2]
 
@@ -150,7 +148,7 @@ Non lo disse alla ragazza, che stava già riaccendendo l'ago, né a Emma, che no
 
 [pause 2]
 
-Alle otto e mezza, alla postazione, con la giacca stropicciata e gli occhi che gli bruciavano, Pete trovò accanto al nome di Tom una faccina con il termometro in bocca. Il nerd non si era mai ammalato e si ammalava il giorno dopo un alimentari indiano da cui non si esce. Pete non ebbe bisogno di nessuna Tabella per capire dove fosse andato. Passò la giornata alla postazione, perché un supervisore che la lascia durante l'orario è sanzionabile. Alle diciassette in punto spense il terminale e alle cinque e venti era di nuovo al Ganesh Bazar.
+Alle otto e mezza, alla postazione, con la giacca stropicciata e gli occhi che gli bruciavano, Pete trovò accanto al nome di Tom una casella vuota, senza timbratura e senza giustificazione. Il nerd non aveva mai saltato un giorno e lo saltava il giorno dopo un alimentari indiano da cui non si esce. Pete non ebbe bisogno di nessuna Tabella per capire dove fosse andato. Passò la giornata alla postazione, perché un supervisore che la lascia durante l'orario è sanzionabile. Alle diciassette in punto spense il terminale e alle cinque e venti era di nuovo al Ganesh Bazar.
 
 «Il bagno» disse al ragazzo con la barba nera, perché questa volta una risposta l'aveva ed era vera. Due panini con le polpette, una notte su un gradino e otto ore di postazione gli avevano lasciato un bisogno che nessun codice di condotta avrebbe potuto sanzionare.
 
@@ -160,7 +158,7 @@ Alla prima mail non aveva risposto nessuno. Appoggiato al furgone della sera pri
 
 Oggetto: SOLLECITO, URGENTE, Possibile esfiltrazione di dati sensibili, Tom, Divisione Assistenza Tecnica.
 .
-Faccio seguito alla segnalazione di questa notte, ore zero e quarantuno, a cui non ho ricevuto riscontro. In data odierna il dipendente si è assentato per malattia, per la prima volta in dodici anni. Alle ore sette e trenta, in piena fascia di reperibilità, è uscito dal proprio domicilio simulando di recarsi al lavoro e si ritiene sia entrato di nuovo nel Ganesh Bazar, dove si trova tuttora. Si ritiene necessario un intervento ispettivo immediato.
+Faccio seguito alla segnalazione di questa notte, ore zero e quarantuno, a cui non ho ricevuto riscontro. In data odierna il dipendente non si è presentato al lavoro, senza giustificazione, per la prima volta in dodici anni. Alle ore sette e trenta è uscito dal proprio domicilio simulando di recarsi al lavoro e si ritiene sia entrato di nuovo nel Ganesh Bazar, dove si trova tuttora. Si ritiene necessario un intervento ispettivo immediato.
 
 Il telefono non vibrava. Pete aveva sperato che quella fosse la sera in cui avrebbe fatto il salto, da un pugno di nerd da sorvegliare in open space a una porta con la targhetta e un carrello che gli portava il caffè. Il salto, per il momento, non c'era.
 
@@ -168,7 +166,7 @@ Rientrò nel bazar solo per prendere, dietro i sottaceti, gli onion rings in bus
 
 [pause 2]
 
-Il sollecito arrivò dove era arrivata la prima mail. Pankow lesse *malattia, per la prima volta in dodici anni* e *simulando di recarsi al lavoro*, poi sorrise davvero, perché un uomo che si metteva in malattia e usciva di casa all'ora di sempre sapeva di essere guardato. Archiviò anche quella e mandò a Maurice due parole. *È tornato.*
+Il sollecito arrivò dove era arrivata la prima mail. Pankow lesse *senza giustificazione, per la prima volta in dodici anni* e *simulando di recarsi al lavoro*, poi sorrise davvero, perché un uomo che non andava al lavoro e usciva di casa all'ora di sempre sapeva di essere guardato. Archiviò anche quella e mandò a Maurice due parole. *È tornato.*
 
 Due agenti in borghese arrivarono davanti alla lavanderia poco dopo le sei, in una macchina grigia di quelle che la gente non guarda perché non c'è niente da guardare. Parcheggiarono dall'altra parte della strada e spensero il motore. Uno dei due aprì un thermos di caffè.
 
