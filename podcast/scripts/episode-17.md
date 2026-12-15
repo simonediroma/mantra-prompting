@@ -107,7 +107,7 @@ Archiviò la segnalazione di Pete senza inoltrarla a nessun ispettore. Il superv
 
 Quella notte Tom non dormì. Per tutta la strada verso casa le canzoni nella sua testa non si erano fermate un momento. Dopo *Rumore* ne erano arrivate altre, pezzi di dischi che non metteva sul piatto da anni, come se qualcuno avesse rialzato un interruttore che lui credeva saldato in posizione spenta.
 
-Entrato in casa, andò dritto al giradischi e mise sul piatto *Easy Listening Vol. tre*, archi morbidi e cori senza parole che i suoi nonni mettevano la domenica pomeriggio per far addormentare chiunque fosse seduto sul divano.
+Entrato in casa, andò dritto al giradischi e mise sul piatto *Easy Tempo Vol. tre*, archi morbidi e cori senza parole che i suoi nonni mettevano la domenica pomeriggio per far addormentare chiunque fosse seduto sul divano.
 
 «Calibra l'audio» disse. «Sono qui, sul divano.»
 
