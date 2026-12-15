@@ -148,21 +148,21 @@ Non lo disse alla ragazza, che stava già riaccendendo l'ago, né a Emma, che no
 
 [pause 2]
 
-Alle otto e mezza, alla postazione, con la giacca stropicciata e gli occhi che gli bruciavano, Pete trovò accanto al nome di Tom una casella vuota, senza timbratura e senza giustificazione. Il nerd non aveva mai saltato un giorno e lo saltava il giorno dopo un alimentari indiano da cui non si esce. Pete non ebbe bisogno di nessuna Tabella per capire dove fosse andato. Passò la giornata alla postazione, perché un supervisore che la lascia durante l'orario è sanzionabile. Alle diciassette in punto spense il terminale e alle cinque e venti era di nuovo al Ganesh Bazar.
-
-«Il bagno» disse al ragazzo con la barba nera, perché questa volta una risposta l'aveva ed era vera. Due panini con le polpette, una notte su un gradino e otto ore di postazione gli avevano lasciato un bisogno che nessun codice di condotta avrebbe potuto sanzionare.
-
-Il bagno era vuoto. Il water era pieno fino all'orlo di quello che il litro di vellutata di zucca, la sera prima, aveva deciso di lasciare lì, mentre sulla cassetta c'era un cartello nuovo, scritto a pennarello. *Inutile scaricare, è rotto.* L'odore arrivò un attimo dopo l'immagine, con la precisione di una sanzione notificata, così il bisogno sparì di colpo, come certe febbri il lunedì mattina. Il nerd, pensò Pete richiudendo la porta, lì dentro non poteva essere entrato, perché nessun nerd, per quanto nerd, sarebbe entrato lì dentro.
-
-Alla prima mail non aveva risposto nessuno. Appoggiato al furgone della sera prima, scrisse il sollecito più in fretta.
+Alle otto e mezza, alla postazione, con la giacca stropicciata e gli occhi che gli bruciavano, Pete trovò accanto al nome di Tom una casella vuota, senza timbratura e senza giustificazione. Il nerd non aveva mai saltato un giorno e lo saltava il giorno dopo un alimentari indiano da cui non si esce. Pete non ebbe bisogno di nessuna Tabella per capire dove fosse andato. Alla prima mail non aveva risposto nessuno, così scrisse subito il sollecito.
 
 Oggetto: SOLLECITO, URGENTE, Possibile esfiltrazione di dati sensibili, Tom, Divisione Assistenza Tecnica.
 .
-Faccio seguito alla segnalazione di questa notte, ore zero e quarantuno, a cui non ho ricevuto riscontro. In data odierna il dipendente non si è presentato al lavoro, senza giustificazione, per la prima volta in dodici anni. Alle ore sette e trenta è uscito dal proprio domicilio simulando di recarsi al lavoro e si ritiene sia entrato di nuovo nel Ganesh Bazar, dove si trova tuttora. Si ritiene necessario un intervento ispettivo immediato.
+Faccio seguito alla segnalazione di questa notte, ore zero e quarantuno, a cui non ho ricevuto riscontro. In data odierna il dipendente non si è presentato al lavoro, senza giustificazione, per la prima volta in dodici anni. Alle ore sette e trenta è uscito dal proprio domicilio simulando di recarsi al lavoro e si ritiene sia entrato di nuovo nel Ganesh Bazar. Si ritiene necessario un intervento ispettivo immediato.
 
-Il telefono non vibrava. Pete aveva sperato che quella fosse la sera in cui avrebbe fatto il salto, da un pugno di nerd da sorvegliare in open space a una porta con la targhetta e un carrello che gli portava il caffè. Il salto, per il momento, non c'era.
+Poi prese un permesso, il primo in quindici anni, e volò al Ganesh Bazar.
 
-Rientrò nel bazar solo per prendere, dietro i sottaceti, gli onion rings in busta della stessa marca della macchinetta del corridoio, due buste per gusto e un'altra di pizza, perché la pizza era il gusto del sabato e quella era una sera che meritava un sabato. Poi tornò al suo gradino, davanti al portone con la crepa. Il nerd prima o poi doveva tornare a casa.
+«Il bagno» disse al ragazzo con la barba nera, perché questa volta una risposta l'aveva ed era vera. Due panini con le polpette e una notte su un gradino gli avevano lasciato un bisogno che nessun codice di condotta avrebbe potuto sanzionare.
+
+Il bagno era vuoto. Il water era pieno fino all'orlo di quello che il litro di vellutata di zucca, la sera prima, aveva deciso di lasciare lì, mentre sulla cassetta c'era un cartello nuovo, scritto a pennarello. *Inutile scaricare, è rotto.* L'odore arrivò un attimo dopo l'immagine, con la precisione di una sanzione notificata, così il bisogno sparì di colpo.
+
+Il telefono non vibrava. Pete aveva sperato che quella fosse la giornata in cui avrebbe fatto il salto, da un pugno di nerd da sorvegliare in open space a una porta con la targhetta e un carrello che gli portava il caffè. Il salto, per il momento, non c'era.
+
+Prima di uscire prese, dietro i sottaceti, gli onion rings in busta della stessa marca della macchinetta del corridoio, due buste per gusto e un'altra di pizza, perché la pizza era il gusto del sabato e quella era una giornata che meritava un sabato. Poi tornò al suo gradino, davanti al portone con la crepa. Il nerd prima o poi doveva tornare a casa.
 
 [pause 2]
 
