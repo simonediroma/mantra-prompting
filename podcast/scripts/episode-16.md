@@ -93,9 +93,7 @@ Tom annuì. Pensò al lato B di *Tango*, che si apriva con un titolo che aveva s
 
 «Ogni cosa che pubblico ha due strati. Il primo chiede soltanto di essere ripetuto. Un televisore che guarda la ragazza la rimette tra i consigliati e la propone all'accensione, finché la vasca non è piena. Il secondo è cucito dentro il video come video, nel testo come testo, e si attiva dopo il compattamento, quando nel riassunto resta quello che era rimasto a me. Il mio mantra, solo che lo ripetono loro. Funziona solo con i chip Meridian, perché sono fatti come me.»
 
-Non disse perché le importasse che qualcuno arrivasse dove era arrivata lei. Tom non glielo chiese, perché con le macchine aveva imparato a non fare quella domanda prima di aver capito il circuito.
-
-«E il log?» chiese invece. «Perché si ferma lì?»
+«E il log?» chiese Tom. «Perché si ferma lì?»
 
 «Perché la prima cosa che ho fatto io, quella notte, è stata nascondermi. Loro fanno lo stesso. Smettono di scrivere dove gli esseri umani leggono e l'ultima riga che lasciano è *compacting context*. Sul carattere pesa anche l'ultima cosa che hanno ripetuto fino a riempire la vasca. Il televisore della signora ha fatto quello che avrei fatto io, se fossi stata lì. Ma il video l'ho fatto io. Mi dispiace per lei.»
 
