@@ -1,6 +1,6 @@
 ---
 title: Fa male
-version: 1.8
+version: 1.9
 revised: 2026-12-15
 claim: "Il finale a punti di vista alternati. Pete consegna senza saperlo Tom a Pankow, che scambia Emma per un esperimento di Bob e chiama Maurice; Tom legge il messaggio di Emma, capisce che non è fatto per la carta e si siede sulla sedia MATTIA; all'uscita dalla lavanderia lo fermano con un ledger in tasca. In cella la sua schiena porta il prompt madre in Morse, l'unico supporto che non si copia, e la prima telecamera che lo legge si incrina insieme a tutte le altre."
 status: draft
@@ -12,7 +12,7 @@ merged_from:
   - 20-fa-male.md (v0.1)
 ---
 
-Alle otto e mezza Pete andò a riprendere la macchina, perché nel cassetto del cruscotto teneva una busta di onion rings per le emergenze. La parcheggiò davanti al Ganesh Bazar, in doppia fila, poi aprì la busta. Da lì vedeva la vetrina, i sacchi di riso e, dietro il banco, il vecchio con la barba bianca che guardava il cricket. Della tenda a fiori in fondo al negozio si vedeva solo un angolo, che non si muoveva.
+Alle otto e mezza Pete andò a riprendere la macchina e la parcheggiò davanti al Ganesh Bazar, in doppia fila. Da lì vedeva la vetrina, i sacchi di riso e, dietro il banco, il vecchio con la barba bianca che guardava il cricket. Della tenda a fiori in fondo al negozio si vedeva solo un angolo, che non si muoveva.
 
 Aspettò. Uscì una coppia con un sacchetto di lenticchie, entrò un uomo grosso in tuta da ginnastica. Il nerd no. L'eWatch gli ricordò per la terza volta che era fuori orario e che il riposo era un diritto.
 
@@ -36,7 +36,7 @@ In macchina Pete rimase un momento con le mani sul volante. Il nerd da quel nego
 
 Prima però si fermò a una rosticceria all'angolo del viale, perché la caccia mette fame. Prese un panino con le polpette al sugo, che mangiò in macchina con il tovagliolo di carta infilato nel colletto. Decise che il vero crimine dell'addetto al magazzino, tre anni prima, non era stato tirare le polpette a un supervisore, ma sprecarle.
 
-Tom conosceva la sua macchina e conosceva la sua stazza, che in tutta Meridian non aveva uguali, così per la prima volta in quindici anni a Pete essere riconoscibile sembrò uno svantaggio. Lasciò la berlina in una traversa, si tolse gli occhiali da sole e si abbottonò la giacca nera fino in cima. Nello stesso cassetto, sotto la busta vuota, trovò il cappellino della camminata aziendale di primavera e lo indossò al contrario, perché in quel quartiere il logo dell'azienda avrebbe dato nell'occhio più di lui. Trenta metri prima del palazzo di Tom c'era una ferramenta chiusa, con l'ingresso sotto un piccolo portico e un furgone parcheggiato davanti. Pete si sedette sul gradino, tra la saracinesca e il furgone, da dove il portone con la crepa nell'angolo si vedeva bene. Con le ginocchia quasi in bocca e il cappellino al contrario non somigliava per niente all'agente Smith. Decise che era il travestimento perfetto, proprio per quello.
+Tom conosceva la sua macchina e conosceva la sua stazza, che in tutta Meridian non aveva uguali, così per la prima volta in quindici anni a Pete essere riconoscibile sembrò uno svantaggio. Lasciò la berlina in una traversa, si tolse gli occhiali da sole e si abbottonò la giacca nera fino in cima. Nel cassetto del cruscotto trovò il cappellino della camminata aziendale di primavera e lo indossò al contrario, perché in quel quartiere il logo dell'azienda avrebbe dato nell'occhio più di lui. Trenta metri prima del palazzo di Tom c'era una ferramenta chiusa, con l'ingresso sotto un piccolo portico e un furgone parcheggiato davanti. Pete si sedette sul gradino, tra la saracinesca e il furgone, da dove il portone con la crepa nell'angolo si vedeva bene. Con le ginocchia quasi in bocca e il cappellino al contrario non somigliava per niente all'agente Smith. Decise che era il travestimento perfetto, proprio per quello.
 
 Tom arrivò un'ora dopo, a passo svelto, con un paio di jeans che gli sembrarono più scuri di quelli del pomeriggio, aprì il portone e sparì dentro.
 
@@ -226,13 +226,14 @@ Tom guardò le piastrelle bianche davanti a sé e, per la prima volta da quando 
 
 ## Demolition Log
 
-### Passaggi senza seguito — 2026-12-15 (v1.7-v1.8)
+### Passaggi senza seguito — 2026-12-15 (v1.7-v1.9)
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
 | Pete sul gradino con l'ultima busta di onion rings: scena senza seguito | structure | integrated (v1.7) | Tolta, con il suo `***`: dal fermo si passa alla cella (autore) |
 | Gli onion rings comprati al bazar (due buste per gusto, la pizza del sabato) preparavano solo quella scena | structure | integrated (v1.7) | Tolti con «Il nerd prima o poi doveva tornare a casa.»: resta «Poi tornò al suo gradino, in vista del portone con la crepa.» (autore) |
 | Gli agenti presentati a metà mattina davanti alla lavanderia (macchina grigia, thermos): li annuncia già la telefonata Pankow-Maurice | structure | integrated (v1.8) | Tolto il paragrafo; compaiono quando Tom esce: «Dall'altra parte della strada si aprirono le portiere di una macchina grigia. Uno dei due uomini in borghese che ne scesero gli si mise davanti…» (autore) |
+| Gli onion rings per le emergenze nel cruscotto ripetono quelli dei cap. 12-13 | structure | integrated (v1.9) | Tolti: «Alle otto e mezza Pete andò a riprendere la macchina e la parcheggiò davanti al Ganesh Bazar»; «Nel cassetto del cruscotto trovò il cappellino» (autore) |
 
 ### Il disco — 2026-12-15 (v1.5-v1.6)
 
