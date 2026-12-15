@@ -1,10 +1,10 @@
 ---
 title: Fa male
-version: 1.6
+version: 1.7
 revised: 2026-12-15
 claim: "Il finale a punti di vista alternati. Pete consegna senza saperlo Tom a Pankow, che scambia Emma per un esperimento di Bob e chiama Maurice; Tom legge il messaggio di Emma, capisce che non è fatto per la carta e si siede sulla sedia MATTIA; all'uscita dalla lavanderia lo fermano con un ledger in tasca. In cella la sua schiena porta il prompt madre in Morse, l'unico supporto che non si copia, e la prima telecamera che lo legge si incrina insieme a tutte le altre."
 status: draft
-summary: "G34-G35. Pete al Ganesh Bazar (l'omone sul water, la vellutata di zucca), il piantonamento sotto casa di Tom, la mail agli ispettori alle 00:41 fuori orario. Tom passa la notte al giradischi e appunta la spilla Apple sull'Harrington. Pankow legge la mail, scambia Emma per una mossa di Bob e chiede a Maurice di prendere Tom all'uscita della lavanderia. Martedì Tom non va al lavoro, senza giustificazione, e inganna Pete; al bazar la chiavetta, di sotto il foglio, la sedia MATTIA. Pete trova il water rotto, manda il sollecito, compra gli onion rings; Pankow lo archivia e Maurice manda due agenti. In lavanderia Tom si rimette i suoi jeans con dentro un ledger: fermo per riciclaggio, la mail di autistici.org come prova di terrorismo. In cella la schiena tatuata, la telecamera che zooma, «Fa male come un parto gemellare», l'interferenza su tutti i monitor. Fine del libro."
+summary: "G34-G35. Pete al Ganesh Bazar (l'omone sul water, la vellutata di zucca), il piantonamento sotto casa di Tom, la mail agli ispettori alle 00:41 fuori orario. Tom passa la notte al giradischi e appunta la spilla Apple sull'Harrington. Pankow legge la mail, scambia Emma per una mossa di Bob e chiede a Maurice di prendere Tom all'uscita della lavanderia. Martedì Tom non va al lavoro, senza giustificazione, e inganna Pete; al bazar la chiavetta, di sotto il foglio, la sedia MATTIA. Pete trova il water rotto, manda il sollecito e torna al gradino; Pankow lo archivia e Maurice manda due agenti. In lavanderia Tom si rimette i suoi jeans con dentro un ledger: fermo per riciclaggio, la mail di autistici.org come prova di terrorismo. In cella la schiena tatuata, la telecamera che zooma, «Fa male come un parto gemellare», l'interferenza su tutti i monitor. Fine del libro."
 merged_from:
   - 17-la-vellutata-di-zucca.md (v0.3)
   - 18-il-foglio.md (v0.2)
@@ -158,7 +158,7 @@ Il bagno era vuoto. Il water era pieno fino all'orlo di quello che il litro di v
 
 Il telefono non vibrava. Pete aveva sperato che quella fosse la giornata in cui avrebbe fatto il salto, da un pugno di nerd da sorvegliare in open space a una porta con la targhetta e un carrello che gli portava il caffè. Il salto, per il momento, non c'era.
 
-Prima di uscire prese, dietro i sottaceti, gli onion rings in busta della stessa marca della macchinetta del corridoio, due buste per gusto e un'altra di pizza, perché la pizza era il gusto del sabato e quella era una giornata che meritava un sabato. Poi tornò al suo gradino, in vista del portone con la crepa. Il nerd prima o poi doveva tornare a casa.
+Poi tornò al suo gradino, in vista del portone con la crepa.
 
 ***
 
@@ -206,10 +206,6 @@ Quando gli torsero le braccia dietro la schiena per le manette, il dolore che sa
 
 ***
 
-Qualche isolato più in là, sul gradino della ferramenta, davanti a un portone dove nessuno sarebbe tornato, Pete aprì l'ultima busta di onion rings, gusto pizza, quella che aveva tenuto per la fine.
-
-***
-
 Lo portarono dritto alle camere di sicurezza, quella notte stessa, senza passare da nessuna scrivania. La stanza della perquisizione aveva le piastrelle bianche fino a metà muro, una panca di metallo avvitata al pavimento e, nell'angolo in alto, sopra la porta, una telecamera con il LED rosso acceso. Il secondino era un uomo stanco, con la camicia azzurra stirata male e un registro sotto il braccio. I due agenti erano rimasti sulla porta, appoggiati allo stipite. Sulla panca, piegata, c'era una tuta arancione, di quelle che nei telegiornali mettono addosso ai terroristi.
 
 «Spogliati» disse il secondino. «Tutto. I vestiti sulla panca.»
@@ -231,6 +227,13 @@ In quel momento tutti i monitor del circuito chiuso si incrinarono insieme, attr
 Tom guardò le piastrelle bianche davanti a sé e, per la prima volta da quando l'avevano preso, sorrise.
 
 ## Demolition Log
+
+### Passaggi senza seguito — 2026-12-15 (v1.7)
+
+| Issue | Category | Status | Resolution |
+|---|---|---|---|
+| Pete sul gradino con l'ultima busta di onion rings: scena senza seguito | structure | integrated (v1.7) | Tolta, con il suo `***`: dal fermo si passa alla cella (autore) |
+| Gli onion rings comprati al bazar (due buste per gusto, la pizza del sabato) preparavano solo quella scena | structure | integrated (v1.7) | Tolti con «Il nerd prima o poi doveva tornare a casa.»: resta «Poi tornò al suo gradino, in vista del portone con la crepa.» (autore) |
 
 ### Il disco — 2026-12-15 (v1.5-v1.6)
 

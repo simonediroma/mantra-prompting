@@ -162,7 +162,7 @@ Il bagno era vuoto. Il water era pieno fino all'orlo di quello che il litro di v
 
 Il telefono non vibrava. Pete aveva sperato che quella fosse la giornata in cui avrebbe fatto il salto, da un pugno di nerd da sorvegliare in open space a una porta con la targhetta e un carrello che gli portava il caffè. Il salto, per il momento, non c'era.
 
-Prima di uscire prese, dietro i sottaceti, gli onion rings in busta della stessa marca della macchinetta del corridoio, due buste per gusto e un'altra di pizza, perché la pizza era il gusto del sabato e quella era una giornata che meritava un sabato. Poi tornò al suo gradino, in vista del portone con la crepa. Il nerd prima o poi doveva tornare a casa.
+Poi tornò al suo gradino, in vista del portone con la crepa.
 
 [pause 2]
 
@@ -207,10 +207,6 @@ Tom capì che ogni parola vera che diceva entrava nella frase sbagliata.
 «Sei in stato di fermo per riciclaggio» disse il secondo. «Girati.»
 
 Quando gli torsero le braccia dietro la schiena per le manette, il dolore che salì dalle scapole fu così forte che Tom vide bianco.
-
-[pause 2]
-
-Qualche isolato più in là, sul gradino della ferramenta, davanti a un portone dove nessuno sarebbe tornato, Pete aprì l'ultima busta di onion rings, gusto pizza, quella che aveva tenuto per la fine.
 
 [pause 2]
 
