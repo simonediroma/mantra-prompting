@@ -130,11 +130,11 @@ Il ragazzo guardò la mela a strisce sul bavero dell'Harrington, poi annuì. Da 
 
 «Falla vedere giù» disse. «Sai come arrivarci.»
 
-Dentro c'era il messaggio di Emma, chiuso con la chiave della Mela Morsicata. In superficie non lo poteva leggere nessuno.
+Tom immaginò che dentro ci fosse il messaggio di Emma.
 
 Tom tirò la catenella del bagno, aspettò lo scatto dietro il muro e scese. Di sotto il ronzio degli aghi lo accolse come la sera prima. Nella cella delle sedie da dentista la ragazza con il caschetto verde, china su un ragazzo a pancia in giù, alzò gli occhi, guardò i jeans neri e fece un mezzo sorriso, senza dire niente. Spense l'ago, si tolse un guanto e tese la mano.
 
-Attaccò la chiavetta al tablet appeso al muro. Sul piccolo schermo si accese, per la prima volta, una parola sola, *decrittazione*. Quando la barra fu piena, la ragazza gli fece cenno di seguirla in una cella poco più in là, vuota, a parte una stampante grande e vecchia, di quelle da ufficio, sotto un cartello scritto a mano, *Dalla Mela*. La stampante si svegliò con un *frrr* e restituì un foglio ancora caldo.
+Tom le diede la chiavetta e lei la attaccò al tablet appeso al muro. Sul piccolo schermo si accese, per la prima volta, una parola sola, *decrittazione*. Quando la barra fu piena, la ragazza gli fece cenno di seguirla in una cella poco più in là, vuota, a parte una stampante grande e vecchia, di quelle da ufficio, sotto un cartello scritto a mano, *Dalla Mela*. La stampante si svegliò con un *frrr* e restituì un foglio ancora caldo.
 
 Tom lo lesse in piedi, una volta sola. Da tecnico capì subito che quello che c'era scritto lì, così, su un foglio, non serviva a niente. Non era fatto per la carta, come certi schemi non sono fatti per lo schermo su cui li leggi ma per la piastra su cui andranno incisi. Lo ripiegò in quattro e glielo restituì.
 
@@ -332,3 +332,4 @@ In quel momento, in tutti i monitor del circuito chiuso, nella sala di controllo
 | Scena di Pankow: «non voleva controllare niente» contro «vanno tenute sotto controllo»; «il capo supremo» per Pankow | logic / R12 / R9 | integrated (v1.1) | «non voleva sorvegliare nessuno»; chiusa «aveva fatto un ottimo lavoro, ma non doveva saperlo mai» (autore). |
 | Tom si metteva in malattia alle sette: Pete, suo supervisore, l'avrebbe saputo subito; e la svolta della sua vita non va coperta con una malattia | character / logic | integrated (v1.1) | Tolta la malattia: Tom non va al lavoro e basta («Al lavoro, quel giorno, non ci sarebbe andato»); Pete alle otto e mezza trova la casella vuota, senza timbratura e senza giustificazione; sollecito e lettura di Pankow adeguati (autore). |
 | Come Tom gioca Pete la mattina | logic | integrated (v1.1) | Tom sale sull'autobus di sempre, Pete lo vede e corre alla macchina, Tom scende alla fermata successiva e va a piedi al bazar (autore). |
+| Scena del bazar: Tom non può sapere cosa c'è nella chiavetta (R11); chi attacca la chiavetta | POV / clarity | integrated (v1.1) | «Tom immaginò che dentro ci fosse il messaggio di Emma»; «Tom le diede la chiavetta e lei la attaccò al tablet»; la chiavetta resta quella con il piccolo schermo (autore). |
