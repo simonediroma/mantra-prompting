@@ -1,5 +1,6 @@
 # Pubblica docs/ su GitHub Pages con gli MP3 degli episodi.
-# Gli MP3 non stanno in git: si rimontano qui dalla cache di ElevenLabs (podcast/cache/),
+# Gli MP3 non stanno in git: si rimontano qui dalla cache di ElevenLabs (podcast/cache/)
+# a partire dai copioni pubblicati (podcast/published/, scritti da `export_podcast.py feed`),
 # senza chiamate all'API. Se un paragrafo non è in cache la build si ferma (PODCAST_OFFLINE).
 name: Pubblica sito e podcast
 
@@ -38,7 +39,8 @@ jobs:
           from pathlib import Path
           registry = json.loads(Path("podcast/episodes.json").read_text(encoding="utf-8"))
           names = sorted(registry)
-          subprocess.run([sys.executable, "export_podcast.py", "build", *[n + ".md" for n in names]], check=True)
+          # podcast/published/ holds the script each published MP3 was rendered from
+          subprocess.run([sys.executable, "export_podcast.py", "build", *[f"podcast/published/{n}.md" for n in names]], check=True)
           site = Path("_site")
           shutil.copytree("docs", site, ignore=shutil.ignore_patterns("episodes"))
           (site / "episodes").mkdir()

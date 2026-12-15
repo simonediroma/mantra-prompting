@@ -960,6 +960,10 @@ def feed(project_dir):
             if changed:
                 entry["rev"] = entry.get("rev", 0) + 1   # re-rendered audio: new URL, or Spotify keeps the old file
             entry.update(length=size, seconds=int(audio_duration(mp3)), md5=digest)
+            # The copy of the script this MP3 was rendered from: the Pages workflow rebuilds
+            # the published audio from podcast/published/, not from the (newer) podcast/scripts/.
+            (project_dir / "podcast" / "published").mkdir(exist_ok=True)
+            shutil.copy2(script, project_dir / "podcast" / "published" / script.name)
             if "pub" not in entry:
                 last = max((e["pub"] for e in registry.values() if "pub" in e), default=0)
                 entry["pub"] = int(max(datetime.now(timezone.utc).timestamp(), last + 3600))
