@@ -473,7 +473,7 @@ Questa è la parte da consultare **prima** di scrivere una scena nuova.
 | **10.6** | ❓ Da mostrare | La risposta di Emma (fine cap. 6) non è mai stata mostrata né letta da Tom in scena | Va letta da Tom (regola POV 🎭): il posto naturale è un flashback breve nel cap. 8, quando decide di fidarsi |
 | **10.7** | ❓ Promessa aperta | L'**eWatch** come spiegazione di come il TV sapesse del rischio è promesso "dopo il cap. 4" e non è ancora arrivato | Collocarlo nel cap. 8 o 9, quando Tom ricostruisce il caso per Emma: è il momento in cui la domanda torna naturale |
 | **10.8** | ❓ Personaggio | Il **fratello erede** compare solo nei registri, senza nome né voce | Lasciarlo così finché la trama non lo richiede (già annotato in `la-signora.md`) |
-| **10.9** | ❓ Struttura | L'alternanza POV serrata parte dal cap. 18: non è deciso se resti la regola fino alla fine | Decidere prima di scrivere il cap. 12 |
+| **10.9** | ❓ Struttura | L'alternanza POV serrata parte dal cap. 12 (ex 18): ✅ **risolto** (2026-12-15), resta fino alla fine; il cap. 17 *Fa male* è tutto a punti di vista alternati con `***` | — |
 | **10.10** | ⏳ Da non bruciare | Il glitch a sei dita nell'avatar di Emma | Non nel cap. 13 (al primo meeting solo il vecchio logo): Libro 2, solo se alla storia servirà (autore, 2026-11-13) |
 
 ---
