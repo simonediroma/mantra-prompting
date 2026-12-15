@@ -107,8 +107,6 @@ Restarono così per un po'. Poi Emma disse il resto, più piano.
 
 «So cosa ti sto chiedendo» disse. «Hai un supervisore che ti segue e un profilo che hai tenuto pulito con fatica. Non te lo chiederei, se ci fosse qualcun altro. Puoi aiutarmi, collega?»
 
-Era la frase del meeting, con la voce delle mail delle otto, ma senza la trascrizione in ascolto suonava come una domanda vera.
-
 «Per questo sono venuto» disse.
 
 «Allora ti chiederò un gesto forte, un atto di fede. Non te lo dico stasera. Prima voglio che tu ci dorma sopra almeno una notte e decida se seguirmi. Se domani non torni, va bene lo stesso.» Si fermò, come chi ha appena chiesto troppo e lo sa. «Se torni, ti lascerò un messaggio. Per riceverlo porta con te il simbolo di una mela, dove vuoi, purché si veda. È la chiave. Stasera avevi uno sgabello riservato. Domani alla Mela Morsicata non ti aspetta nessuno sgabello.»
