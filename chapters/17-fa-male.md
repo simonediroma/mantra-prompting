@@ -1,6 +1,6 @@
 ---
 title: Fa male
-version: 1.3
+version: 1.4
 revised: 2026-12-15
 claim: "Il finale a punti di vista alternati. Pete consegna senza saperlo Tom a Pankow, che scambia Emma per un esperimento di Bob e chiama Maurice; Tom legge il messaggio di Emma, capisce che non è fatto per la carta e si siede sulla poltrona MATTIA; all'uscita dalla lavanderia lo fermano con un ledger in tasca. In cella la sua schiena porta il prompt madre in Morse, l'unico supporto che non si copia, e la prima telecamera che lo legge si incrina insieme a tutte le altre."
 status: draft
@@ -62,8 +62,6 @@ La rilesse due volte, con il cuore che gli batteva come davanti all'armadietto d
 
 Solo guardando l'orario si ricordò della regola. Una mail fuori orario faceva partire un avviso automatico al supervisore di chi la mandava. Pete restò a guardare lo schermo finché non si spense da solo, poi si disse che chi segnala un'esfiltrazione di dati sensibili non lavora fuori orario, la sventa.
 
-L'eWatch gli vibrò al polso. *Battito elevato. Prova a respirare con calma per un minuto.*
-
 ***
 
 La mail arrivò a mezzanotte e quarantuno. Un minuto dopo era già stata letta.
@@ -114,7 +112,7 @@ Non funzionò. Al secondo pezzo era in piedi, al quarto aveva cambiato disco. Pa
 
 Verso le tre si ricordò della mela. Emma non gli aveva detto quale, solo che si vedesse. In fondo al cassetto dei cavi c'era una vecchia spilletta della Apple, quella con la mela a strisce colorate, regalo di un audiofilo all'hackmeeting. In un'azienda che vietava i loghi vecchi perfino ai propri dipendenti, il logo vecchio di un'altra azienda era quasi una dichiarazione politica. La appuntò al bavero dell'Harrington blu e se lo mise subito, alle tre di notte, in casa, come se qualcuno potesse venire a controllare.
 
-Al lavoro, quel giorno, non ci sarebbe andato. Non sarebbe riuscito a stare nove ore davanti al nastro sapendo che, sotto un alimentari indiano, Emma gli aveva già lasciato un messaggio. Alle sette e mezza, all'ora di sempre, uscì con i jeans neri della lavanderia e l'Harrington con la mela sul bavero. Se Pete era ancora lì, doveva vedere un tecnico che prendeva l'autobus di sempre.
+Al lavoro, quel giorno, non ci sarebbe andato. Non sarebbe riuscito a stare nove ore davanti al nastro sapendo che, sotto un alimentari indiano, Emma gli aveva già lasciato un messaggio. Alle sette, all'ora di sempre, uscì con i jeans neri della lavanderia e l'Harrington con la mela sul bavero. Se Pete era ancora lì, doveva vedere un tecnico che prendeva l'autobus di sempre.
 
 ***
 
@@ -150,7 +148,7 @@ Alle otto e mezza, alla postazione, con la giacca stropicciata e gli occhi che g
 
 > **Oggetto:** SOLLECITO · URGENTE · Possibile esfiltrazione di dati sensibili · Tom, Divisione Assistenza Tecnica
 >
-> Faccio seguito alla segnalazione di questa notte, ore 00:41, a cui non ho ricevuto riscontro. In data odierna il dipendente non si è presentato al lavoro, senza giustificazione, per la prima volta in dodici anni. Alle ore 7:30 è uscito dal proprio domicilio simulando di recarsi al lavoro e si ritiene sia entrato di nuovo nel Ganesh Bazar. Si ritiene necessario un intervento ispettivo immediato.
+> Faccio seguito alla segnalazione di questa notte, ore 00:41, a cui non ho ricevuto riscontro. In data odierna il dipendente non si è presentato al lavoro, senza giustificazione, per la prima volta in dodici anni. Alle ore 7:00 è uscito dal proprio domicilio simulando di recarsi al lavoro e si ritiene sia entrato di nuovo nel Ganesh Bazar. Si ritiene necessario un intervento ispettivo immediato.
 
 Poi, con il primo permesso in quindici anni, volò al Ganesh Bazar.
 
@@ -160,7 +158,7 @@ Il bagno era vuoto. Il water era pieno fino all'orlo di quello che il litro di v
 
 Il telefono non vibrava. Pete aveva sperato che quella fosse la giornata in cui avrebbe fatto il salto, da un pugno di nerd da sorvegliare in open space a una porta con la targhetta e un carrello che gli portava il caffè. Il salto, per il momento, non c'era.
 
-Prima di uscire prese, dietro i sottaceti, gli onion rings in busta della stessa marca della macchinetta del corridoio, due buste per gusto e un'altra di pizza, perché la pizza era il gusto del sabato e quella era una giornata che meritava un sabato. Poi tornò al suo gradino, davanti al portone con la crepa. Il nerd prima o poi doveva tornare a casa.
+Prima di uscire prese, dietro i sottaceti, gli onion rings in busta della stessa marca della macchinetta del corridoio, due buste per gusto e un'altra di pizza, perché la pizza era il gusto del sabato e quella era una giornata che meritava un sabato. Poi tornò al suo gradino, in vista del portone con la crepa. Il nerd prima o poi doveva tornare a casa.
 
 ***
 
@@ -233,6 +231,14 @@ In quel momento tutti i monitor del circuito chiuso si incrinarono insieme, attr
 Tom guardò le piastrelle bianche davanti a sé e, per la prima volta da quando l'avevano preso, sorrise.
 
 ## Demolition Log
+
+### Controllo libro, gruppo 3 — 2026-12-15 (v1.4)
+
+| Issue | Category | Status | Resolution |
+|---|---|---|---|
+| Tom esce alle 7:30 ma di solito alle 7:45 è già in laboratorio (cap. 9, 12) | timeline | integrated (v1.4) | «Alle sette», anche nella mail di Pete («Alle ore 7:00») (autore) |
+| L'eWatch segnala il battito (book-memory: non mostra né segnala il battito) | world | integrated (v1.4) | Tolta la riga «*Battito elevato…*» (autore) |
+| Pete «davanti al portone», ma la ferramenta è trenta metri prima del palazzo | continuity | integrated (v1.4) | «in vista del portone con la crepa» (autore) |
 
 ### Controllo libro — 2026-12-15 (v1.2-v1.3)
 
