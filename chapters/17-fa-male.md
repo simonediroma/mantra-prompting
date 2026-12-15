@@ -154,7 +154,7 @@ Alle otto e mezza, alla postazione, con la giacca stropicciata e gli occhi che g
 
 Poi prese un permesso, il primo in quindici anni, e volò al Ganesh Bazar.
 
-«Il bagno» disse al ragazzo con la barba nera, perché questa volta una risposta l'aveva ed era vera. Due panini con le polpette e una notte su un gradino gli avevano lasciato un bisogno che nessun codice di condotta avrebbe potuto sanzionare.
+«Il bagno» disse al ragazzo con la barba nera. Due panini con le polpette e una notte su un gradino gli avevano lasciato un bisogno che nessun codice di condotta avrebbe potuto sanzionare.
 
 Il bagno era vuoto. Il water era pieno fino all'orlo di quello che il litro di vellutata di zucca, la sera prima, aveva deciso di lasciare lì, mentre sulla cassetta c'era un cartello nuovo, scritto a pennarello. *Inutile scaricare, è rotto.* L'odore arrivò un attimo dopo l'immagine, con la precisione di una sanzione notificata, così il bisogno sparì di colpo.
 
