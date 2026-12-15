@@ -166,7 +166,7 @@ Prima di uscire prese, dietro i sottaceti, gli onion rings in busta della stessa
 
 Il sollecito arrivò dove era arrivata la prima mail. Pankow lesse *senza giustificazione, per la prima volta in dodici anni* e *simulando di recarsi al lavoro*, poi sorrise. Archiviò anche quella e mandò a Maurice due parole. *È tornato.*
 
-Due agenti in borghese arrivarono davanti alla lavanderia poco dopo le sei, in una macchina grigia di quelle che la gente non guarda perché non c'è niente da guardare. Parcheggiarono dall'altra parte della strada e spensero il motore. Uno dei due aprì un thermos di caffè.
+Due agenti in borghese arrivarono davanti alla lavanderia a metà mattina, in una macchina grigia di quelle che la gente non guarda perché non c'è niente da guardare. Parcheggiarono dall'altra parte della strada e spensero il motore. Uno dei due aprì il primo thermos di caffè della giornata.
 
 ***
 
@@ -334,3 +334,4 @@ In quel momento, in tutti i monitor del circuito chiuso, nella sala di controllo
 | Come Tom gioca Pete la mattina | logic | integrated (v1.1) | Tom sale sull'autobus di sempre, Pete lo vede e corre alla macchina, Tom scende alla fermata successiva e va a piedi al bazar (autore). |
 | Scena del bazar: Tom non può sapere cosa c'è nella chiavetta (R11); chi attacca la chiavetta | POV / clarity | integrated (v1.1) | «Tom immaginò che dentro ci fosse il messaggio di Emma»; «Tom le diede la chiavetta e lei la attaccò al tablet»; la chiavetta resta quella con il piccolo schermo (autore). |
 | Scena di Pete: dieci ore vuote alla postazione; il furgone della sera prima è sotto casa di Tom | logic / pacing | integrated (v1.1) | Pete manda il sollecito alle otto e mezza, prende un permesso, il primo in quindici anni, e vola al Ganesh Bazar; tolti «come certe febbri il lunedì mattina» e «Il nerd… lì dentro non poteva essere entrato»; il sollecito parte dall'ufficio, niente furgone; «giornata» al posto di «sera» (autore). |
+| Scena di Pankow e degli agenti | logic / R10 | integrated (v1.1) | Tolti «davvero» e «perché un uomo che non andava al lavoro… sapeva di essere guardato»; gli agenti arrivano a metà mattina, «il primo thermos di caffè della giornata» (autore). |
