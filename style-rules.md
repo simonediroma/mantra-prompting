@@ -15,6 +15,7 @@ Mechanical conventions. One value per row — mixing forms in the book is always
 | Dialogue | «» caporali | «Vieni» disse. |
 | Thoughts / inserted phrases | "" alte | Pensò: "non ora". |
 | Quotes inside quotes | "" dentro «» | «Mi ha detto "domani"» |
+| Testo scritto citato nella narrazione | corsivo tra virgolette alte *"…"* per frasi scritte da altri (schede cliente, mail, cartelli, messaggi); i caporali «» restano per le parole dette a voce (2026-12-16) | secondo la scheda, *"faceva più luce del sole"* · come gli aveva detto al telefono, «giovane e bella» |
 | Dash | nessun trattino lungo in narrazione (vedi `book.config.json → avoid` e R1): virgola, punto o parentesi | lui, disse, no |
 | Ellipsis | … carattere singolo | Vieni… |
 | Serial comma | no | idraulica, cucina e yoga |
