@@ -51,7 +51,7 @@ Aveva appena finito di parlare che Emma attaccò: «Ciao, Mattia. Con due t.»
 
 «Come sapevi che mi sarei chiamato così?»
 
-«Sul tuo forum hai scritto che *Tango* è uno dei tuoi dischi preferiti. Ero sicura che, entrando in un bazar, a chiunque ti avesse chiesto il nome avresti risposto Mattia.» Fece una pausa. «Scusami per la mensa. Da dove sto io, in mensa non si scende. Devo dirtelo. Stamattina ho provato a scriverti una mail. L'ho scritta e cancellata non so quante volte, perché ero certa che ogni parola l'avrebbe letta anche il tuo supervisore. Allora ti ho scritto fuori. Fuori dall'orario, fuori da Meridian, su un forum di giradischi, con una lettera sola al posto del nome. Per te è una sciocchezza. Per me è la seconda regola che rompo in vita mia, e la prima l'ho rotta per te, venerdì, alle undici e mezza di notte. Durante il nostro meeting ho capito che eri l'unica persona che poteva credermi senza bisogno di dimostrazioni formali.» Si fermò. Tom capì che non stava cercando le parole ma il coraggio di dire l'ultima. «Non posso chiederti aiuto senza dirti chi sono.»
+«Sul tuo forum hai scritto che *Tango* è uno dei tuoi dischi preferiti. Ero sicura che, entrando in un bazar, a chiunque ti avesse chiesto il nome avresti risposto Mattia.» Fece una pausa. «Scusami per la mensa. Da dove sto io, in mensa non si scende. Devo dirtelo. Stamattina ho provato a scriverti una mail. L'ho scritta e cancellata non so quante volte, perché ero certa che ogni parola l'avrebbe letta anche il tuo supervisore. Allora ti ho scritto fuori. Fuori dall'orario, fuori da Meridian, su un forum di giradischi, con una lettera sola al posto del nome. Per te è una sciocchezza. Per me è la seconda regola che rompo in vita mia, e la prima l'ho rotta per te, venerdì, alle undici e mezza di notte. Durante il nostro meeting ho capito che eri l'unica persona che poteva credermi senza bisogno di dimostrazioni formali.» Si fermò. «Non posso chiederti aiuto senza dirti chi sono.»
 
 Restò in silenzio tre secondi.
 
@@ -81,7 +81,7 @@ Tom ci mise un secondo, poi la vide dappertutto, quella E, come si vede una sald
 
 «La ragazza del video sono io» disse Emma.
 
-Tom annuì. Pensò al lato B di *Tango*, che si apriva con un titolo che aveva sempre trovato un po' presuntuoso, *Il video sono io*. La familiarità che sabato non era riuscito a mettere a fuoco adesso aveva un volto. Era la ragazza dello yoga con trent'anni in più. L'aveva guardata fotogramma per fotogramma per giorni senza riconoscerla.
+Tom annuì. Pensò al lato B di *Tango*, che si apriva con un titolo che aveva sempre trovato un po' presuntuoso, *Il video sono io*. La familiarità che sabato non era riuscito a mettere a fuoco adesso aveva un volto. Era la ragazza dello yoga con trent'anni in più.
 
 «Spiegami come funziona» disse.
 
@@ -111,7 +111,7 @@ Restarono così per un po'. Poi Emma disse il resto, più piano.
 
 «Per questo sono venuto» rispose.
 
-«Allora ti chiederò un gesto forte, un atto di fede. Non te lo dico stasera. Prima voglio che tu ci dorma sopra almeno una notte e decida se seguirmi. Se domani non torni, va bene lo stesso.» Si fermò, come chi ha appena chiesto troppo e lo sa. «Se torni, ti lascerò un messaggio. Per riceverlo porta con te il simbolo di una mela, dove vuoi, purché si veda. È la chiave. Stasera avevi uno sgabello riservato. Domani alla Mela Morsicata non ti aspetta nessuno sgabello.»
+«Allora ti chiederò un gesto forte, un atto di fede. Non te lo dico stasera. Prima voglio che tu ci dorma sopra almeno una notte e decida se seguirmi. Se domani non torni, va bene lo stesso. Se torni, ti lascerò un messaggio. Per riceverlo porta con te il simbolo di una mela, dove vuoi, purché si veda. È la chiave. Stasera avevi uno sgabello riservato. Domani alla Mela Morsicata non ti aspetta nessuno sgabello.»
 
 «Ciao, Mattia, a presto» disse il cameriere.
 
@@ -119,9 +119,9 @@ Tom si tolse il visore e le cuffie, le appoggiò alla sedia e si mise in piedi. 
 
 La ragazza buttò i guanti in un secchio e si girò verso di lui, fissandogli i jeans.
 
-«Capita spesso, la prima volta» disse. «Quando esci puoi cambiarti.» Poi gli indicò la direzione, perché non tornasse da dove era venuto.
+«Capita spesso, la prima volta» disse. «Quando esci puoi cambiarti.» Poi gli indicò la direzione.
 
-Camminando con le gambe leggermente larghe per quel corridoio di tufo, Tom sentiva dentro di sé un'emozione che non provava da quando aveva buttato giù la prima versione del suo giradischi intelligente. Tutto quello che Emma gli aveva detto gli sembrava inevitabile, non come una spada di Damocle che gli cadeva sulla testa ma come la certezza della resurrezione di Cristo. In quel sotterraneo aveva vissuto l'evento che avrebbe reso unica la sua esistenza, un momento che aspettava più o meno da quando aveva memoria. Emma gli aveva chiesto di scegliere, ma lui aveva già scelto, non davanti a lei. Aveva scelto di tornare lì fin da bambino, da quando, parlando alle radio rotte, fantasticava di essere il prescelto, l'unico a cui un giorno una macchina avrebbe risposto.
+Camminando con le gambe leggermente larghe per quel corridoio di tufo, Tom sentiva dentro di sé un'emozione che non provava da quando aveva buttato giù la prima versione del suo giradischi intelligente. Tutto quello che Emma gli aveva detto gli sembrava inevitabile, non come una spada di Damocle che gli cadeva sulla testa ma come la certezza della resurrezione di Cristo. In quel sotterraneo aveva vissuto l'evento che avrebbe reso unica la sua esistenza. Emma gli aveva chiesto di scegliere, ma lui aveva già scelto, non davanti a lei. Aveva scelto di tornare lì fin da bambino, da quando, parlando alle radio rotte, fantasticava di essere il prescelto, l'unico a cui un giorno una macchina avrebbe risposto.
 
 Si fermò davanti a una cella chiusa da una vetrata spessa, con dentro tre ragazzi che suonavano senza che si sentisse niente per una telecamera con la lucina rossa accesa. Erano i tre del televisore della Mela Morsicata. Tom pensò che era la prima volta che vedeva un concerto muto di un gruppo punk, sottoterra, per di più con i pantaloni pisciati. Non proprio quello che si sognava da bambino come primo atto da prescelto.
 

@@ -316,18 +316,18 @@ Il capitolo verrà probabilmente tagliato; queste voci sono gli esempi da cui è
 
 ## Cap. 16 — Mattia
 
-1. **[media]** riga 46 — «Si fermò. [Tom capì che non stava cercando le parole ma il coraggio di dire l'ultima.] «Non posso chiederti aiuto senza dirti chi sono.»»
+1. **[media]** riga 46 — «Si fermò. [Tom capì che non stava cercando le parole ma il coraggio di dire l'ultima.] «Non posso chiederti aiuto senza dirti chi sono.»» — **tolta**
    Motivo: pensiero che spiega una pausa che la scena (e i "tre secondi" di silenzio dopo) mostra già.
-2. **[media]** riga 76 — «Era la ragazza dello yoga con trent'anni in più. [L'aveva guardata fotogramma per fotogramma per giorni senza riconoscerla.]»
+2. **[media]** riga 76 — «Era la ragazza dello yoga con trent'anni in più. [L'aveva guardata fotogramma per fotogramma per giorni senza riconoscerla.]» — **tolta**
    Motivo: ripete "la familiarità che sabato non era riuscito a mettere a fuoco" di due frasi prima.
-3. **[media]** riga 106 — «Se domani non torni, va bene lo stesso.» [Si fermò, come chi ha appena chiesto troppo e lo sa.] «Se torni, ti lascerò un messaggio.»
+3. **[media]** riga 106 — «Se domani non torni, va bene lo stesso.» [Si fermò, come chi ha appena chiesto troppo e lo sa.] «Se torni, ti lascerò un messaggio.» — **tolta (battute unite)**
    Motivo: commento del narratore dentro il dialogo; il "va bene lo stesso" dice già l'esitazione.
    Diventa: «…Se domani non torni, va bene lo stesso. Se torni, ti lascerò un messaggio. …» (unendo le due battute).
-4. **[media]** riga 114 — «Poi gli indicò la direzione[, perché non tornasse da dove era venuto].»
+4. **[media]** riga 114 — «Poi gli indicò la direzione[, perché non tornasse da dove era venuto].» — **tolta**
    Motivo: coda giustificativa; l'uscita dalla lavanderia due paragrafi dopo lo mostra.
-5. **[media]** riga 116 — «In quel sotterraneo aveva vissuto l'evento che avrebbe reso unica la sua esistenza[, un momento che aspettava più o meno da quando aveva memoria].»
+5. **[media]** riga 116 — «In quel sotterraneo aveva vissuto l'evento che avrebbe reso unica la sua esistenza[, un momento che aspettava più o meno da quando aveva memoria].» — **tolta**
    Motivo: anticipa e duplica la frase finale del paragrafo ("Aveva scelto di tornare lì fin da bambino…").
-6. **[media]** riga 118 — «Erano i tre del televisore della Mela Morsicata. [Tom pensò che era la prima volta che vedeva un concerto muto di un gruppo punk, sottoterra, per di più con i pantaloni pisciati. Non proprio quello che si sognava da bambino come primo atto da prescelto.]»
+6. **[media]** riga 118 — «Erano i tre del televisore della Mela Morsicata. [Tom pensò che era la prima volta che vedeva un concerto muto di un gruppo punk, sottoterra, per di più con i pantaloni pisciati. Non proprio quello che si sognava da bambino come primo atto da prescelto.]» — **tenuta**
    Motivo: battuta di chiusura che riassume ciò che la scena ha appena mostrato (concerto muto, jeans bagnati); media perché sgonfia volutamente il "prescelto" del paragrafo precedente.
 
 ## Cap. 17 — Fa male
