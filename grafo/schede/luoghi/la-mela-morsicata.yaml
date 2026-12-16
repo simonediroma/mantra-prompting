@@ -25,7 +25,7 @@ note:
 stato:
   - {cap: 15, testo: "Lunedì sera: Tom ed Emma al bancone", fonte: "c15:44-116"}
 aperti:
-  - {testo: "Nel cap. 10 il nome lo hanno scelto «i proprietari» (c10:25); nel cap. 16 l'ha messa in piedi Pankow da solo (c16:81). Proprietari di facciata o incongruenza?"}
+  - {testo: "Nel cap. 10 il nome lo hanno scelto «i proprietari» (c10:25); nel cap. 16 l'ha messa in piedi Pankow da solo (c16:81). I proprietari sono quelli di facciata: ironia drammatica voluta (autore, 2026-12-16)."}
 relazioni:
   - {verso: cameriere-della-mela, tipo: "luogo di lavoro di", fonte: "c10:31"}
   - {verso: helge-mandelbrot, tipo: "ha il bancone costruito da", fonte: "c10:29"}

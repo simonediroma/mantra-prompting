@@ -17,11 +17,8 @@ caratteristiche:
   - {testo: "Un invito in calendario si può accettare senza scrivere una parola", fonte: "c12:40"}
   - {testo: "Emma non scrive a Tom dalla posta aziendale: ogni parola l'avrebbe letta il supervisore", fonte: "c15:54"}
   - {testo: "Pankow ha inventato il divieto di scrivere mail fuori orario e l'avviso automatico", fonte: "c16:71, c16:77"}
-  - {testo: "Cap. 16: «Una mail fuori orario faceva partire un avviso automatico al supervisore di chi la mandava»", fonte: "c16:65"}
-non_detto:
+  - {testo: "Cap. 16: «Una mail fuori orario faceva partire un avviso al supervisore di chi la riceveva, ma anche a quello di chi la mandava»", fonte: "c16:65"}
 
 note:
   - {testo: "L'avviso per una mail fuori orario va al supervisore di chi la RICEVE (c16 r. 45): Emma, scrivendo alle 23:34, espone Tom, non se stessa."}
   - {testo: "Se ogni mail verso un indirizzo nuovo compare nel riepilogo e ogni thread di un sottoposto è leggibile, la prudenza di Tom sull'ora d'invio (cap. 8) lo protegge dall'infrazione ma non dalla lettura: lo capisce solo nel cap. 11 (r. 20)."}
-aperti:
-  - {testo: "Cap. 10: l'avviso va al supervisore «di chi la riceveva» (c10:45), e su questo si regge il cap. 11. Cap. 16: «al supervisore di chi la mandava» (c16:65). Due avvisi o contraddizione?"}

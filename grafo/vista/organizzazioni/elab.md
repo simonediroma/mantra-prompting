@@ -11,7 +11,7 @@ Laboratorio di ricerca Meridian sul comportamento emergente delle IA. Progetto d
 - Negli ultimi cinque anni Tom non ne ha più sentito parlare, «nemmeno in una nota a piè di pagina» *(cap. 5 r. 48)*
 - Contatto in archivio: elab@meridian.com *(cap. 5 r. 44)*
 - Ne resta una sola persona: Emma, «l'ultima dei Meridians a far parte di quello che un tempo era stato il laboratorio Elab» *(cap. 6 r. 14)*
-- Del gruppo originale, con gli anni, non è rimasto più nessuno *(cap. 6 r. 14)*
+- Del gruppo originale non è rimasto più nessuno *(cap. 6 r. 14)*
 - Per il resto dell'azienda il nome sopravvive in pochi documenti dimenticati; un tempo era uno dei nomi più noti di Meridian *(cap. 6 r. 14, cap. 6 r. 24)*
 - Fondato dal fondatore di Meridian *(cap. 6 r. 14)*
 - Non ha più le credenziali di reparto: non può togliere il proprio contatto dall'archivio senza lasciare traccia *(cap. 6 r. 24)*
@@ -25,10 +25,6 @@ Laboratorio di ricerca Meridian sul comportamento emergente delle IA. Progetto d
 - Emma: «Tre settimane dopo hanno chiuso il laboratorio e io sono rimasta» *(cap. 15 r. 92)*
 - Pankow ha firmato la lettera di chiusura cinque anni prima; per lui l'indirizzo era morto con il laboratorio *(cap. 16 r. 77)*
 - Nell'archivio dei dipendenti ha una dipendente sola, Emma; l'hardware è in uno stanzino sulla rete dell'amministratore delegato, «l'unica che nessuno controllava» *(cap. 16 r. 79)*
-
-## Punti aperti / da verificare
-
-- Cap. 6: «Del gruppo originale, con gli anni, non era rimasto più nessuno» (c6:14). Cap. 14-16: il laboratorio è di Bob solo e chiude di colpo con la lettera di Pankow (c14:42, c16:77).
 
 ## Relazioni
 

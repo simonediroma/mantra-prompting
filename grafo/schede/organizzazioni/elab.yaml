@@ -8,7 +8,7 @@ caratteristiche:
   - {testo: "Negli ultimi cinque anni Tom non ne ha più sentito parlare, «nemmeno in una nota a piè di pagina»", fonte: "c5:48"}
   - {testo: "Contatto in archivio: elab@meridian.com", fonte: "c5:44"}
   - {testo: "Ne resta una sola persona: Emma, «l'ultima dei Meridians a far parte di quello che un tempo era stato il laboratorio Elab»", fonte: "c6:14"}
-  - {testo: "Del gruppo originale, con gli anni, non è rimasto più nessuno", fonte: "c6:14"}
+  - {testo: "Del gruppo originale non è rimasto più nessuno", fonte: "c6:14"}
   - {testo: "Per il resto dell'azienda il nome sopravvive in pochi documenti dimenticati; un tempo era uno dei nomi più noti di Meridian", fonte: "c6:14, c6:24"}
   - {testo: "Fondato dal fondatore di Meridian", fonte: "c6:14"}
   - {testo: "Non ha più le credenziali di reparto: non può togliere il proprio contatto dall'archivio senza lasciare traccia", fonte: "c6:24"}
@@ -22,9 +22,6 @@ caratteristiche:
   - {testo: "Emma: «Tre settimane dopo hanno chiuso il laboratorio e io sono rimasta»", fonte: "c15:92"}
   - {testo: "Pankow ha firmato la lettera di chiusura cinque anni prima; per lui l'indirizzo era morto con il laboratorio", fonte: "c16:77"}
   - {testo: "Nell'archivio dei dipendenti ha una dipendente sola, Emma; l'hardware è in uno stanzino sulla rete dell'amministratore delegato, «l'unica che nessuno controllava»", fonte: "c16:79"}
-non_detto:
-aperti:
-  - {testo: "Cap. 6: «Del gruppo originale, con gli anni, non era rimasto più nessuno» (c6:14). Cap. 14-16: il laboratorio è di Bob solo e chiude di colpo con la lettera di Pankow (c14:42, c16:77)."}
 relazioni:
   - {verso: meridian, tipo: "laboratorio di", fonte: "c5:48"}
   - {verso: indirizzo-elab, tipo: "risponde a", fonte: "c5:44"}

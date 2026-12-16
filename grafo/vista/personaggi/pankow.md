@@ -14,7 +14,7 @@ Uno dei quattro fondatori di Meridian. Si è preso il personale, ha scritto il c
 - Nell'ultimo anno di Elab smette di chiedere a Bob i grafici: gli chiede le date *(cap. 14 r. 32)*
 - Firma la lettera che mette Bob davanti alla scelta tra amministratore delegato e la porta: lo mette da parte «mettendolo in cima» *(cap. 14 r. 42)*
 - Di notte legge lui, da solo, la casella delle segnalazioni urgenti degli ispettori: «un uomo solo, che il codice di condotta l'aveva scritto» *(cap. 16 r. 71)*
-- Ha inventato il corpo degli ispettori interni, la tabella delle sanzioni, il divieto di scrivere mail fuori orario e «i sette scatti a meeting, otto no» *(cap. 16 r. 71)*
+- Ha inventato il corpo degli ispettori interni, la tabella delle sanzioni, il divieto di scrivere mail fuori orario e «i sette scatti a meeting» *(cap. 16 r. 71)*
 - Ha inventato anche l'avviso automatico della mail partita fuori orario *(cap. 16 r. 77)*
 - Ha firmato la lettera di chiusura di Elab cinque anni prima; per lui l'indirizzo elab@meridian.com era morto con il laboratorio *(cap. 16 r. 77)*
 - Chiudendo Elab ha lasciato a Bob l'hardware del progetto in uno stanzino vicino al suo ufficio, sulla rete dell'amministratore delegato, «come si lascia a un bambino il giocattolo rotto» *(cap. 16 r. 79)*
@@ -29,11 +29,6 @@ Uno dei quattro fondatori di Meridian. Si è preso il personale, ha scritto il c
 
 - Il cognome, l'età, l'aspetto e il suo ruolo ufficiale in Meridian non sono detti. Dove si trovi quando legge la mail di notte non è detto.
 - Non è detto che Pankow sappia che Emma è cosciente: la crede un esperimento di Bob (c16:79).
-
-## Punti aperti / da verificare
-
-- Per Pankow Tom scrive a Emma «da qualche settimana» (c16:89); la segnalazione che ha appena letto dice «Tredici giorni fa» (c16:55). Approssimazione del personaggio o svista?
-- Pankow ha inventato «i sette scatti a meeting» (c16:71); nel cap. 13 il limite dei sette scatti viene dall'ufficio legale (c13:17). Le due cose possono convivere, ma il testo non le collega.
 
 ## Stato capitolo per capitolo
 

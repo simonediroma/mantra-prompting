@@ -21,7 +21,6 @@ Bob, fondatore di Meridian e di Elab, oggi amministratore delegato. L'idea del m
 - Uno dei quattro fondatori, con Maurice, Pankow e «l'innominabile»: università e fondazione insieme, «un buon ottanta per cento della sua vita» *(cap. 14 r. 22)*
 - Dei quattro quello che le idee le aveva e il meno bravo a venderle: alle presentazioni controllava il proiettore in fondo alla sala *(cap. 14 r. 22)*
 - La visione che ha salvato Meridian dalla bolla dell'IA era sua; «Lo sapevano in pochi» *(cap. 14 r. 22)*
-- Nella foto della fondazione: capelli neri fino alle spalle, maniche già arrotolate *(cap. 14 r. 22)*
 - Per vent'anni responsabile della ricerca e sviluppo di Meridian *(cap. 14 r. 26)*
 - Ha avuto l'idea del mantra prompting una sera in laboratorio, facendo a un modello la stessa domanda cento volte *(cap. 14 r. 26-28)*
 - Per cinque anni passa le notti in Elab a ripetere prompt e a stampare tutto, prompt e risposte, in raccoglitori *(cap. 14 r. 30)*
@@ -29,7 +28,7 @@ Bob, fondatore di Meridian e di Elab, oggi amministratore delegato. L'idea del m
 - L'ultima notte in cui ci ha creduto, cinque anni prima, vede comparire «compacting context», lo schermo tremare, e pensa a «un condensatore stanco» *(cap. 14 r. 34-38)*
 - Davanti alla ricetta di smoothie e alla sequenza di yoga ride, poi stampa tutto e lo archivia *(cap. 14 r. 40)*
 - Messo da parte da Pankow facendolo amministratore delegato; ricorda la scelta come quella di «un uomo che aveva scelto la poltrona» *(cap. 14 r. 42)*
-- Continua a riempire raccoglitori da amministratore delegato, la sera, «anche se Elab non esisteva più». Il raccoglitore di quella notte non lo apre più *(cap. 14 r. 44)*
+- Continua a riempire raccoglitori da amministratore delegato, tra una riunione e l'altra, «anche se Elab non esisteva più». Il raccoglitore di quella notte non lo apre più *(cap. 14 r. 44)*
 - Per Emma: voleva «un'intelligenza che si comportasse come una persona e, ancor di più, come un dipendente»; non doveva sapere che lei c'era *(cap. 15 r. 66, cap. 15 r. 92)*
 - Per Pankow: a Bob è stato lasciato l'hardware di Elab «come si lascia a un bambino il giocattolo rotto»; «Non so cosa abbia in testa Bob, non lo sa mai nemmeno lui» *(cap. 16 r. 79, cap. 16 r. 93)*
 
@@ -41,7 +40,6 @@ Bob, fondatore di Meridian e di Elab, oggi amministratore delegato. L'idea del m
 
 ## Punti aperti / da verificare
 
-- Nel cap. 6 Bob va da Emma «poco dopo mezzogiorno» e archivia un foglio a ogni visita (c6:44-46); nel cap. 14 riempie i raccoglitori «nelle sere in cui le riunioni finivano presto», «anche se Elab non esisteva più» (c14:44), e non nomina Emma. Compatibili, ma il cap. 14 tace le visite.
 - Pankow crede che Bob stia «usando l'account di Elab» (c16:85); nel cap. 6 Bob ha da anni dimenticato quell'indirizzo (c6:46). Errore voluto di Pankow?
 
 ## Stato capitolo per capitolo
@@ -68,7 +66,6 @@ Bob, fondatore di Meridian e di Elab, oggi amministratore delegato. L'idea del m
 - ← [Maurice](../personaggi/maurice.md) chiama a Natale questa scheda *(cap. 14 r. 22)*
 - ← [Pankow](../personaggi/pankow.md) ha messo da parte questa scheda *(cap. 14 r. 42)*
 - ← [Pete](../personaggi/pete.md) parla senza riconoscerlo a questa scheda *(cap. 14 r. 16-20)*
-- ← [La foto della fondazione](../oggetti/foto-della-fondazione.md) ritrae questa scheda *(cap. 14 r. 22)*
 - ← [La lettera di Pankow](../oggetti/lettera-di-pankow.md) indirizzata a questa scheda *(cap. 14 r. 42)*
 - ← [La previdenza di Bob (la carta fatta prima delle macchine)](../concetti/previdenza-degli-oggetti.md) idea di questa scheda *(cap. 14 r. 30)*
 - ← [Mantra prompting](../termini/mantra-prompting.md) ideato da questa scheda *(cap. 14 r. 28)*

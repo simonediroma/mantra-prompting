@@ -28,7 +28,7 @@ Il noodle bar dove Emma passa ogni venerdì sera. Un bancone senza fine, nessuno
 
 ## Punti aperti / da verificare
 
-- Nel cap. 10 il nome lo hanno scelto «i proprietari» (c10:25); nel cap. 16 l'ha messa in piedi Pankow da solo (c16:81). Proprietari di facciata o incongruenza?
+- Nel cap. 10 il nome lo hanno scelto «i proprietari» (c10:25); nel cap. 16 l'ha messa in piedi Pankow da solo (c16:81). I proprietari sono quelli di facciata: ironia drammatica voluta (autore, 2026-12-16).
 
 ## Osservazioni di lettura (non errori)
 

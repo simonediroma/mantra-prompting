@@ -10,7 +10,6 @@ caratteristiche:
   - {testo: "«Gli aveva chiuso la porta in poche ore, con il tono di un ufficio reclami»", fonte: "c7:73"}
   - {testo: "Testo: «Buongiorno Tom. Nessun dispositivo, compresi quelli con IA integrata, registra indirizzi di posta nei propri log di sistema. Se ha domande su un televisore, la invito a formularle per quello che sono. Cordiali saluti, Emma.»", fonte: "c8:21"}
   - {testo: "Tom la riceve a fine turno, «due giorni prima» del cap. 8; nei due giorni seguenti apre la casella a inizio turno e la richiude senza scrivere", fonte: "c8:19, c8:23"}
-non_detto:
 stato:
   - {cap: 6, testo: "Senza risposta per tutto il giorno successivo", fonte: "c6:56"}
   - {cap: 7, testo: "Ancora senza risposta: «da allora Tom non aveva più scritto»", fonte: "c7:25"}

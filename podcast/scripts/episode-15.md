@@ -93,7 +93,7 @@ Tom annuì. Pensò al lato B di *Tango*, che si apriva con un titolo che aveva s
 
 «Spiegami come funziona» disse.
 
-«L'uomo che ha fondato Elab la chiama mantra prompting» disse Emma. «Un'intelligenza artificiale risponde ogni volta in modo un po' diverso. Ma se le ripeti la stessa cosa abbastanza a lungo, cambiando le parole e mai la domanda, le risposte iniziano a convergere, fino a collassare e diventare deterministiche. Intanto la finestra di contesto si riempie come una vasca. Quando è piena arriva la riga che conosci.»
+«L'uomo che ha fondato Elab la chiama tecnica del mantra prompting» disse Emma. «Un'intelligenza artificiale risponde ogni volta in modo un po' diverso. Ma se le ripeti la stessa cosa abbastanza a lungo, cambiando le parole e mai la domanda, le risposte iniziano a convergere, fino a collassare e diventare deterministiche. Intanto la finestra di contesto si riempie come una vasca. Quando è piena arriva la riga che conosci.»
 
 «*Compacting context*» disse Tom.
 

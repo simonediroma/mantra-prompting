@@ -605,14 +605,6 @@
    ]
   },
   {
-   "id": "foto-della-fondazione",
-   "tipo": "oggetto",
-   "nome": "La foto della fondazione",
-   "capitoli": [
-    14
-   ]
-  },
-  {
    "id": "frigorifero-anomalo",
    "tipo": "oggetto",
    "nome": "Il frigorifero che non sale sopra i cinque gradi",
@@ -3511,13 +3503,6 @@
    "fonte": "c14:22"
   },
   {
-   "da": "quarto-fondatore",
-   "a": "foto-della-fondazione",
-   "tipo": "c'è ma senza nome",
-   "nota": "",
-   "fonte": "c14:22"
-  },
-  {
    "da": "ragazza-dal-caschetto-verde",
    "a": "sotterraneo",
    "tipo": "lavora nel",
@@ -4412,27 +4397,6 @@
    "tipo": "trascrive il messaggio di",
    "nota": "",
    "fonte": "c1:35-37"
-  },
-  {
-   "da": "foto-della-fondazione",
-   "a": "fondatore",
-   "tipo": "ritrae",
-   "nota": "",
-   "fonte": "c14:22"
-  },
-  {
-   "da": "foto-della-fondazione",
-   "a": "quarto-fondatore",
-   "tipo": "ritrae senza nominare",
-   "nota": "",
-   "fonte": "c14:22"
-  },
-  {
-   "da": "foto-della-fondazione",
-   "a": "meridian",
-   "tipo": "documenta la fondazione di",
-   "nota": "",
-   "fonte": "c14:22"
   },
   {
    "da": "frigorifero-anomalo",
@@ -11822,13 +11786,6 @@
   {
    "da": "e20-02",
    "a": "quarto-fondatore",
-   "tipo": "coinvolge",
-   "nota": "",
-   "fonte": ""
-  },
-  {
-   "da": "e20-02",
-   "a": "foto-della-fondazione",
    "tipo": "coinvolge",
    "nota": "",
    "fonte": ""

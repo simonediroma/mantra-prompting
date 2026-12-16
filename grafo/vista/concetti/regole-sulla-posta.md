@@ -20,11 +20,7 @@ In Meridian contano l'ora e il luogo da cui parte una mail. Emma e Tom le usano 
 - Un invito in calendario si può accettare senza scrivere una parola *(cap. 12 r. 40)*
 - Emma non scrive a Tom dalla posta aziendale: ogni parola l'avrebbe letta il supervisore *(cap. 15 r. 54)*
 - Pankow ha inventato il divieto di scrivere mail fuori orario e l'avviso automatico *(cap. 16 r. 71, cap. 16 r. 77)*
-- Cap. 16: «Una mail fuori orario faceva partire un avviso automatico al supervisore di chi la mandava» *(cap. 16 r. 65)*
-
-## Punti aperti / da verificare
-
-- Cap. 10: l'avviso va al supervisore «di chi la riceveva» (c10:45), e su questo si regge il cap. 11. Cap. 16: «al supervisore di chi la mandava» (c16:65). Due avvisi o contraddizione?
+- Cap. 16: «Una mail fuori orario faceva partire un avviso al supervisore di chi la riceveva, ma anche a quello di chi la mandava» *(cap. 16 r. 65)*
 
 ## Osservazioni di lettura (non errori)
 

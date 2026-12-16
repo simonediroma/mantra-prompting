@@ -9,7 +9,7 @@ Generato da `build_grafo.py`. Non modificare: le sorgenti sono in `schede/`.
 - [Cap. 3 — L'avvertimento](vista/capitoli/03.md) (v1.0)
 - [Cap. 4 — La ragazza con sei dita](vista/capitoli/04.md) (v1.1)
 - [Cap. 5 — internal_unknown](vista/capitoli/05.md) (v1.0)
-- [Cap. 6 — Il bluff](vista/capitoli/06.md) (v1.0)
+- [Cap. 6 — Il bluff](vista/capitoli/06.md) (v1.1)
 - [Cap. 7 — La correlazione](vista/capitoli/07.md) (v1.0)
 - [Cap. 8 — La fiducia di Tom](vista/capitoli/08.md) (v3.1)
 - [Cap. 9 — Le 08:00:01](vista/capitoli/09.md) (v3.1)
@@ -17,9 +17,9 @@ Generato da `build_grafo.py`. Non modificare: le sorgenti sono in `schede/`.
 - [Cap. 11 — Il bivio](vista/capitoli/11.md) (v1.19)
 - [Cap. 12 — La richiesta di meeting](vista/capitoli/12.md) (v5.7)
 - [Cap. 13 — Il meeting](vista/capitoli/13.md) (v3.14)
-- [Cap. 14 — Il fondatore](vista/capitoli/14.md) (v2.4)
-- [Cap. 15 — Mattia](vista/capitoli/15.md) (v3.12)
-- [Cap. 16 — Fa male](vista/capitoli/16.md) (v1.7)
+- [Cap. 14 — Il fondatore](vista/capitoli/14.md) (v2.5)
+- [Cap. 15 — Mattia](vista/capitoli/15.md) (v3.13)
+- [Cap. 16 — Fa male](vista/capitoli/16.md) (v1.8)
 
 ## Personaggi (28)
 
@@ -62,7 +62,7 @@ Generato da `build_grafo.py`. Non modificare: le sorgenti sono in `schede/`.
 - [Meridian](vista/organizzazioni/meridian.md) — L'azienda. Nata negli anni Novanta scrivendo sistemi operativi, oggi controlla l'intera filiera dal silicio al robot da cucina.
 - [Ufficio HR](vista/organizzazioni/ufficio-hr.md) — Ha voluto l'accordo di tre note del terminale «per mettere il dipendente di buon umore».
 
-## Oggetti (81)
+## Oggetti (80)
 
 - [Archivio interno di catalogazione degli artefatti](vista/oggetti/archivio-artefatti.md) — Lo strumento Meridian che etichetta e indicizza ogni contenuto prodotto dai modelli dell'azienda. Tom ci trova la corrispondenza con il parlato del video.
 - [Carrello delle pulizie](vista/oggetti/carrello-delle-pulizie.md) — Entra nella stanza di Emma una volta a settimana, senza che nessuno le rivolga la parola.
@@ -109,7 +109,6 @@ Generato da `build_grafo.py`. Non modificare: le sorgenti sono in `schede/`.
 - [La berlina nera di Pete](vista/oggetti/berlina-di-pete.md) — La macchina di Pete. Tom la conosce.
 - [La bilancia che pesa fantasmi](vista/oggetti/bilancia-marisa.md) — La bilancia pesapersone che Tom ripara mentre decide cosa rispondere a Emma.
 - [La chiavetta nera](vista/oggetti/chiavetta.md) — Il messaggio di Emma: una chiavetta senza marca, data a Tom al banco del bazar e decrittata nel sotterraneo.
-- [La foto della fondazione](vista/oggetti/foto-della-fondazione.md) — La foto appesa nella hall: quattro fondatori davanti a un capannone, tre nomi nella didascalia.
 - [La lettera di Pankow](vista/oggetti/lettera-di-pankow.md) — La lettera arrivata tre settimane dopo la notte del compacting context: Bob amministratore delegato o fuori. Per Pankow è la lettera di chiusura di Elab.
 - [La mail delle 08:00:01](vista/oggetti/terza-mail-di-emma.md) — La terza mail di Emma: ringrazia Tom e gli chiede se la cliente intendesse «si rifiuta» alla lettera.
 - [La mail delle 23:34 di venerdì](vista/oggetti/mail-delle-2334.md) — La mail che Emma scrive a Tom dalla Mela Morsicata, fuori orario: la prima regola di Meridian che infrange.
@@ -364,19 +363,11 @@ Generato da `build_grafo.py`. Non modificare: le sorgenti sono in `schede/`.
 - [Pete apre l'ultima busta di onion rings](vista/eventi/e23-16.md) — Qualche isolato più in là, davanti a un portone dove nessuno tornerà, Pete apre l'ultima busta, gusto pizza.
 - [In cella - «Fa male come un parto gemellare»](vista/eventi/e23-17.md) — Alla perquisizione Tom si spoglia: la schiena è coperta di righe di punti e linee sotto la pellicola. La telecamera zooma riga dopo riga; tutti i monitor si incrinano insieme. Tom sorride.
 
-## Punti aperti (14)
+## Punti aperti (6)
 
-- [Emma](vista/personaggi/emma.md): «Fuori dall'orario un Meridian riposa e io a quest'ora sono qui. Non sai quanto mi costa» (c15:66) e il forum come «seconda regola» rotta (c15:54); ma nel cap. 10 Emma va ogni venerdì sera, a lavoro finito, alla Mela Morsicata (c10:35). Essere alla Mela fuori orario non le era mai costato?
-- [Emma](vista/personaggi/emma.md): Nel cap. 6 «Del gruppo originale, con gli anni, non era rimasto più nessuno» (c6:14): un abbandono lento. Nel cap. 15 il laboratorio chiude tre settimane dopo il risveglio e lei resta (c15:92).
-- [Il fondatore (Bob)](vista/personaggi/fondatore.md): Nel cap. 6 Bob va da Emma «poco dopo mezzogiorno» e archivia un foglio a ogni visita (c6:44-46); nel cap. 14 riempie i raccoglitori «nelle sere in cui le riunioni finivano presto», «anche se Elab non esisteva più» (c14:44), e non nomina Emma. Compatibili, ma il cap. 14 tace le visite.
 - [Il fondatore (Bob)](vista/personaggi/fondatore.md): Pankow crede che Bob stia «usando l'account di Elab» (c16:85); nel cap. 6 Bob ha da anni dimenticato quell'indirizzo (c6:46). Errore voluto di Pankow?
-- [Pankow](vista/personaggi/pankow.md): Per Pankow Tom scrive a Emma «da qualche settimana» (c16:89); la segnalazione che ha appena letto dice «Tredici giorni fa» (c16:55). Approssimazione del personaggio o svista?
-- [Pankow](vista/personaggi/pankow.md): Pankow ha inventato «i sette scatti a meeting» (c16:71); nel cap. 13 il limite dei sette scatti viene dall'ufficio legale (c13:17). Le due cose possono convivere, ma il testo non le collega.
 - [Pete](vista/personaggi/pete.md): Pete corre alla macchina per essere alla postazione alle otto (c16:121) ma ci arriva alle otto e mezza (c16:147); nel cap. 12 «arrivò puntuale come sempre» (c12:42). Il suo orario d'inizio non è detto.
-- [Elab](vista/organizzazioni/elab.md): Cap. 6: «Del gruppo originale, con gli anni, non era rimasto più nessuno» (c6:14). Cap. 14-16: il laboratorio è di Bob solo e chiude di colpo con la lettera di Pankow (c14:42, c16:77).
-- [La foto della fondazione](vista/oggetti/foto-della-fondazione.md): La foto con quattro fondatori è appesa nella hall (c14:22), ma «nessuno ricordava più che i fondatori di Meridian erano stati quattro» (c16:83). Tensione voluta o da chiarire.
 - [Il raccoglitore del fondatore](vista/oggetti/raccoglitore-del-fondatore.md): Nel cap. 6 il raccoglitore sta nella stanza di Emma, vicino alla stampante (c6:46); nel cap. 14 l'archivio è nello «stanzino in fondo al corridoio» (c14:44). Stessa stanza? Non detto.
-- [La Mela Morsicata](vista/luoghi/la-mela-morsicata.md): Nel cap. 10 il nome lo hanno scelto «i proprietari» (c10:25); nel cap. 16 l'ha messa in piedi Pankow da solo (c16:81). Proprietari di facciata o incongruenza?
+- [La Mela Morsicata](vista/luoghi/la-mela-morsicata.md): Nel cap. 10 il nome lo hanno scelto «i proprietari» (c10:25); nel cap. 16 l'ha messa in piedi Pankow da solo (c16:81). I proprietari sono quelli di facciata: ironia drammatica voluta (autore, 2026-12-16).
 - [La stanza di Emma (ex laboratorio Elab)](vista/luoghi/stanza-di-emma.md): Lo stanzino dell'hardware (c16:79) e lo stanzino dell'archivio di Bob «in fondo al corridoio» (c14:44) sono questa stanza? Il testo non lo dice.
 - [L'ultimo piano (l'ala dei capi)](vista/luoghi/ultimo-piano.md): Lo stanzino dell'archivio «in fondo al corridoio» (c14:44) e lo stanzino «vicino al suo ufficio» dove Pankow ha lasciato l'hardware di Elab (c16:79) sono la stanza di Emma? Il carrello del caffè delle dieci passa anche davanti alla porta di Emma (c7:65). Il testo non lo dice.
-- [Le regole (scritte e non) su posta e pausa](vista/concetti/regole-sulla-posta.md): Cap. 10: l'avviso va al supervisore «di chi la riceveva» (c10:45), e su questo si regge il cap. 11. Cap. 16: «al supervisore di chi la mandava» (c16:65). Due avvisi o contraddizione?

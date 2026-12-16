@@ -11,7 +11,6 @@ caratteristiche:
 stato:
   - {cap: 9, testo: "Senza risposta: Tom scrive «Ciao Emma,» e cancella", fonte: "c9:31"}
   - {cap: 10, testo: "Senza risposta per sei giorni", fonte: "c10:23"}
-aperti:
 relazioni:
   - {verso: risposta-di-tom, tipo: "risponde a", fonte: "c9:15"}
   - {verso: scheda-cliente-secondo-tv, tipo: "cita", fonte: "c9:15"}

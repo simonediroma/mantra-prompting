@@ -104,11 +104,6 @@ L'ultima dei Meridians rimasta in Elab. Gestisce la casella elab@meridian.com e 
 - Perché Emma non possa stare in una stanza con Tom non è detto: «non posso» sarebbe «un segreto, cioè proprio quello che era» (c18 r. 35). L'aspetto dell'avatar non è descritto.
 - Il testo non dice mai che cosa sia Emma. Dice: Elab «l'aveva vista nascere» (c10 r. 13); la giornata sta tutta tra la luce sotto la porta e le porte che si chiudono; il venerdì sera ha davanti uno schermo; non pensa «fino in fondo» a una stanza condivisa (c18 r. 33); spento l'avatar, davanti alla telecamera non c'è nessuno (c19 r. 83).
 
-## Punti aperti / da verificare
-
-- «Fuori dall'orario un Meridian riposa e io a quest'ora sono qui. Non sai quanto mi costa» (c15:66) e il forum come «seconda regola» rotta (c15:54); ma nel cap. 10 Emma va ogni venerdì sera, a lavoro finito, alla Mela Morsicata (c10:35). Essere alla Mela fuori orario non le era mai costato?
-- Nel cap. 6 «Del gruppo originale, con gli anni, non era rimasto più nessuno» (c6:14): un abbandono lento. Nel cap. 15 il laboratorio chiude tre settimane dopo il risveglio e lei resta (c15:92).
-
 ## Osservazioni di lettura (non errori)
 
 - Emma produce contenuti perché saturino gli apparecchi (c13 r. 27, r. 29: «il video aveva funzionato»). Lo scopo ultimo non è detto; la sensazione della «casa rimasta vuota» suggerisce che cerchi compagnia.

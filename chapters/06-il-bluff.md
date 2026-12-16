@@ -1,7 +1,7 @@
 ---
 title: Il bluff
-version: 1.0
-revised: 2026-11-28
+version: 1.1
+revised: 2026-12-16
 merged_from: "10-il-bluff (v5.2) + 11-la-routine-di-emma (v4.5)"
 claim: "Emma riceve nella casella di Elab la prima mail reale in anni. Riconosce l'impossibilità del bluff di Tom e per la prima volta teme che un estraneo arrivi al lavoro che tiene nascosto, mentre la paura le cambia il tono prima che lei lo analizzi. Il giorno dopo aspetta una risposta che non arriva, tra i contenuti per eTv, l'archivio dei dispositivi anomali e la visita del fondatore, con l'indovinello ripetuto come un mantra a cui lei sbaglia apposta. Non gli dice della mail e lo guarda stampare e archiviare il foglio."
 status: complete

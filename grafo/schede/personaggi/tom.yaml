@@ -133,7 +133,6 @@ stato:
 note:
   - {testo: "Nel cap. 5 Tom evita ogni traccia nell'archivio; la sera stessa manda da un indirizzo Meridian riconoscibile una mail con una bugia tecnica verificabile (c10 r. 17-21). Il testo non mostra come sia arrivato a questa scelta: il cap. 6 è dal punto di vista di Emma."}
   - {testo: "Dove finiscano i cinque cartelli dopo il meeting non è detto: l'ultimo resta a faccia in giù sul banco (c19 r. 71)."}
-non_detto:
 relazioni:
   - {verso: meridian, tipo: "lavora per", fonte: "c1:17"}
   - {verso: divisione-assistenza-tecnica, tipo: "tecnico della", fonte: "c2:24"}

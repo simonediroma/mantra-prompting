@@ -20,9 +20,6 @@ Il canale YouTube che ha caricato il video di yoga generato. Un'operazione siste
 - Emma ne ha un pannello di controllo *(cap. 7 r. 41)*
 - Il pannello si congratula per «la costanza delle pubblicazioni» *(cap. 7 r. 41)*
 - Per Tom: un canale senza nome di cui risponde un indirizzo Meridian. Non sa se sia un progetto aziendale o qualcosa che Emma porta avanti da sola *(cap. 8 r. 37)*
-
-## Cosa NON dice il testo
-
 - Numero totale dei video, data di apertura del canale e numero esatto di iscritti non sono indicati.
 
 ## Osservazioni di lettura (non errori)

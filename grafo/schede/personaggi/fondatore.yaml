@@ -17,7 +17,6 @@ caratteristiche:
   - {testo: "Uno dei quattro fondatori, con Maurice, Pankow e «l'innominabile»: università e fondazione insieme, «un buon ottanta per cento della sua vita»", fonte: "c14:22"}
   - {testo: "Dei quattro quello che le idee le aveva e il meno bravo a venderle: alle presentazioni controllava il proiettore in fondo alla sala", fonte: "c14:22"}
   - {testo: "La visione che ha salvato Meridian dalla bolla dell'IA era sua; «Lo sapevano in pochi»", fonte: "c14:22"}
-  - {testo: "Nella foto della fondazione: capelli neri fino alle spalle, maniche già arrotolate", fonte: "c14:22"}
   - {testo: "Per vent'anni responsabile della ricerca e sviluppo di Meridian", fonte: "c14:26"}
   - {testo: "Ha avuto l'idea del mantra prompting una sera in laboratorio, facendo a un modello la stessa domanda cento volte", fonte: "c14:26-28"}
   - {testo: "Per cinque anni passa le notti in Elab a ripetere prompt e a stampare tutto, prompt e risposte, in raccoglitori", fonte: "c14:30"}
@@ -25,7 +24,7 @@ caratteristiche:
   - {testo: "L'ultima notte in cui ci ha creduto, cinque anni prima, vede comparire «compacting context», lo schermo tremare, e pensa a «un condensatore stanco»", fonte: "c14:34-38"}
   - {testo: "Davanti alla ricetta di smoothie e alla sequenza di yoga ride, poi stampa tutto e lo archivia", fonte: "c14:40"}
   - {testo: "Messo da parte da Pankow facendolo amministratore delegato; ricorda la scelta come quella di «un uomo che aveva scelto la poltrona»", fonte: "c14:42"}
-  - {testo: "Continua a riempire raccoglitori da amministratore delegato, la sera, «anche se Elab non esisteva più». Il raccoglitore di quella notte non lo apre più", fonte: "c14:44"}
+  - {testo: "Continua a riempire raccoglitori da amministratore delegato, tra una riunione e l'altra, «anche se Elab non esisteva più». Il raccoglitore di quella notte non lo apre più", fonte: "c14:44"}
   - {testo: "Per Emma: voleva «un'intelligenza che si comportasse come una persona e, ancor di più, come un dipendente»; non doveva sapere che lei c'era", fonte: "c15:66, c15:92"}
   - {testo: "Per Pankow: a Bob è stato lasciato l'hardware di Elab «come si lascia a un bambino il giocattolo rotto»; «Non so cosa abbia in testa Bob, non lo sa mai nemmeno lui»", fonte: "c16:79, c16:93"}
 non_detto:
@@ -33,7 +32,6 @@ non_detto:
   - {testo: "Il testo dell'indovinello non è riportato. Cosa stampi alle visite non è detto."}
   - {testo: "Il cap. 14 non nomina Emma: non dice se Bob sappia che lei è nata da quella notte. Per Emma «lui non doveva saperlo» (c15:92)."}
 aperti:
-  - {testo: "Nel cap. 6 Bob va da Emma «poco dopo mezzogiorno» e archivia un foglio a ogni visita (c6:44-46); nel cap. 14 riempie i raccoglitori «nelle sere in cui le riunioni finivano presto», «anche se Elab non esisteva più» (c14:44), e non nomina Emma. Compatibili, ma il cap. 14 tace le visite."}
   - {testo: "Pankow crede che Bob stia «usando l'account di Elab» (c16:85); nel cap. 6 Bob ha da anni dimenticato quell'indirizzo (c6:46). Errore voluto di Pankow?"}
 stato:
   - {cap: 6, testo: "In scena: visita Emma a mezzogiorno", fonte: "c6:44-46"}

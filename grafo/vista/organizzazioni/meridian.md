@@ -50,7 +50,6 @@ L'azienda. Nata negli anni Novanta scrivendo sistemi operativi, oggi controlla l
 - ← [Gli ispettori interni](../organizzazioni/ispettori-interni.md) parte di questa scheda
 - ← [La polizia](../organizzazioni/polizia.md) usa i chip di questa scheda *(cap. 16 r. 83)*
 - ← [Ufficio HR](../organizzazioni/ufficio-hr.md) parte di questa scheda
-- ← [La foto della fondazione](../oggetti/foto-della-fondazione.md) documenta la fondazione di questa scheda *(cap. 14 r. 22)*
 - ← [Il frigorifero che non sale sopra i cinque gradi](../oggetti/frigorifero-anomalo.md) prodotto da questa scheda
 - ← [Le telecamere delle camere di sicurezza](../oggetti/telecamere-delle-camere-di-sicurezza.md) girano su chip di questa scheda *(cap. 16 r. 83)*
 - ← [Televisore del primo contatto (caso zero)](../oggetti/tv-caso-zero.md) prodotto da questa scheda *(cap. 1 r. 21)*

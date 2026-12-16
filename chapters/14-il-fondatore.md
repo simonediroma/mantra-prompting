@@ -1,7 +1,7 @@
 ---
 title: Il fondatore
-version: 2.4
-revised: 2026-11-28
+version: 2.5
+revised: 2026-12-16
 claim: "Il fondatore, l'uomo più potente di Meridian, ha costruito la sua carriera su quella che crede la sconfitta della sua vita. Il mantra prompting, l'idea di una sera, gli ha dato cinque anni di Elab senza risultati e una notte in cui lo schermo ha tremato per un istante: lui l'ha preso per un condensatore stanco, poi una ricetta e una sequenza di yoga, che ha stampato e archiviato come tutto, convinto che un giorno la carta fatta prima delle macchine sarà l'unica sicuramente vera."
 status: complete
 summary: "G34, lunedì. Alle dieci il carrello del caffè nell'ala dei capi; Pete, salito a chiedere il modulo per l'intervento ispettivo, dice «Anch'io un giorno avrò un carrello che mi porta il caffè» davanti a Bob, che riconosce solo in ascensore. I quattro fondatori: Bob (il creativo), Pankow (interventista), Maurice (pragmatico) e il quarto, di cui non parla nessuno. Poi il capitolo va nel passato: come a Bob è venuta l'idea del mantra prompting dieci anni prima, i cinque anni di Elab senza risultati, la notte di cinque anni fa (`compacting context`, il glitch sul terminale preso per un condensatore stanco, lo smoothie e lo yoga stampati e archiviati), la lettera firmata da Pankow che lo mette da parte facendolo CEO. L'archivio di carta e la tesi sugli oggetti fisici."

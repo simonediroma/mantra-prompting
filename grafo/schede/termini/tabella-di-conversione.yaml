@@ -23,7 +23,6 @@ caratteristiche:
 non_detto:
   - {testo: "Il rapporto con la formula ufficiale del cap. 2 (scostamento × fattore turno + 15 minuti di supplemento base) non è spiegato: il supplemento base di 15 minuti coincide con una smutandata semplice, ma il testo non fa il collegamento."}
   - {testo: "Dove Pete la tenga (carta, telefono, file) non è detto."}
-aperti:
 relazioni:
   - {verso: pete, tipo: "ideata da", fonte: "c11:28"}
   - {verso: tom, tipo: "applicata da Pete a", fonte: "c11:58"}

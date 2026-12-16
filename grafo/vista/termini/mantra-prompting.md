@@ -13,10 +13,6 @@ Il nome che Bob dà all'idea su cui ha fondato Elab: ripetere a un modello la st
 - Per Emma: le risposte iniziano a convergere «fino a collassare e diventare deterministiche»; intanto la finestra di contesto «si riempie come una vasca» *(cap. 15 r. 88)*
 - Bob ride: gli ha dato «proprio il corso di yoga che aveva sempre avuto paura di sembrare» *(cap. 14 r. 40)*
 
-## Osservazioni di lettura (non errori)
-
-- Bob lo chiama così «solo a se stesso» (c14:28), ma Emma conosce il nome: «L'uomo che ha fondato Elab la chiama mantra prompting» (c15:88). Il testo non dice come lo sappia.
-
 ## Relazioni
 
 - → ideato da [Il fondatore (Bob)](../personaggi/fondatore.md) *(cap. 14 r. 28)*

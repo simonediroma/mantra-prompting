@@ -10,7 +10,6 @@ caratteristiche:
   - {testo: "Macrocategoria in più: giardinaggio", fonte: "c6:38"}
   - {testo: "Sa profilare un forum: «donne tra i venti e i quarant'anni, con una relazione stabile e monogama in corso»", fonte: "c6:38"}
   - {testo: "I topic selezionati passano alla pipeline di produzione dei contenuti", fonte: "c6:34"}
-non_detto:
 
 relazioni:
   - {verso: pipeline-di-produzione, tipo: "alimenta", fonte: "c6:34"}

@@ -5,9 +5,7 @@ sintesi: "Il quarto dei fondatori di Meridian. È nella foto della fondazione ma
 caratteristiche:
   - {testo: "Bob lo chiama «l'innominabile»", fonte: "c14:22"}
   - {testo: "«Del quarto non parlava nessuno»", fonte: "c14:22"}
-  - {testo: "Nella foto della fondazione i fondatori sono quattro, ma nella didascalia i nomi sono tre: al posto del quarto «uno spazio vuoto lungo quanto un nome»", fonte: "c14:22"}
 non_detto:
   - {testo: "Nome, aspetto e motivo del silenzio non sono detti. Il cap. 16 ricorda solo che «i fondatori di Meridian erano stati quattro» (c16:83)."}
 relazioni:
   - {verso: meridian, tipo: "cofondatore di", fonte: "c14:22"}
-  - {verso: foto-della-fondazione, tipo: "c'è ma senza nome", fonte: "c14:22"}
