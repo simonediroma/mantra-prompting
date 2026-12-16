@@ -119,24 +119,24 @@ Fra parentesi quadre la parte da togliere. **forte** = stesso tipo dell'esempio 
    Motivo: coda giustificativa con "perché" (dà però un dato di frequenza).
 
 ## Cap. 9 — Le 08:00:01
-1. **[forte]** riga 23 — «Nel palmo di corridoio che la porta lasciava vedere passò prima una spalla, poi tutto il resto[, con calma, perché ce n'era parecchio].»
+1. **[forte]** riga 23 — «Nel palmo di corridoio che la porta lasciava vedere passò prima una spalla, poi tutto il resto[, con calma, perché ce n'era parecchio].» — **tolta**
    Motivo: stessa battuta sulla stazza di Pete dell'esempio "cioè di pochi centimetri".
    Diventa: «…passò prima una spalla, poi tutto il resto.»
-2. **[forte]** riga 23 — «La mail era ancora aperta sullo schermo. [Aveva lasciato la porta accostata per vedere se qualcuno non passava e basta. La prima persona che ci era passata davanti aveva rallentato.]»
+2. **[forte]** riga 23 — «La mail era ancora aperta sullo schermo. [Aveva lasciato la porta accostata per vedere se qualcuno non passava e basta. La prima persona che ci era passata davanti aveva rallentato.]» — **tolta**
    Motivo: ripete l'intenzione già detta a riga 9 e la scena appena vista.
-3. **[forte]** riga 9 — «Per un quarto d'ora non successe niente[, che era proprio quello per cui arrivava con un quarto d'ora di anticipo].»
+3. **[forte]** riga 9 — «Per un quarto d'ora non successe niente[, che era proprio quello per cui arrivava con un quarto d'ora di anticipo].» — **tolta**
    Motivo: battuta di chiusura che spiega un'abitudine già nota.
-4. **[forte]** riga 27 — «Non era una prova. [Tom se lo disse con le parole precise, perché era una di quelle cose che una persona ha voglia di credere.]»
+4. **[forte]** riga 27 — «Non era una prova. [Tom se lo disse con le parole precise, perché era una di quelle cose che una persona ha voglia di credere.]» — **tolta**
    Motivo: coda "perché" + sentenza generalizzante.
-5. **[media]** riga 11 — «…quindi sapeva che una mail partita al primo secondo utile è una mail già scritta. [Qualcuno, dall'altra parte, aveva aspettato le otto con il dito sopra un tasto.]»
+5. **[media]** riga 11 — «…quindi sapeva che una mail partita al primo secondo utile è una mail già scritta. [Qualcuno, dall'altra parte, aveva aspettato le otto con il dito sopra un tasto.]» — **tolta**
    Motivo: ripete in immagine la deduzione appena fatta.
-6. **[media]** riga 23 — «Completo nero, camicia bianca, una schiena larga quanto un armadio a due ante[ e più o meno della stessa forma].»
+6. **[media]** riga 23 — «Completo nero, camicia bianca, una schiena larga quanto un armadio a due ante[ e più o meno della stessa forma].» — **tolta**
    Motivo: battuta in coda alla similitudine.
-7. **[media]** riga 27 — «Da lì a tirare una riga fino in fondo non serviva un miracolo, serviva pazienza. [Un televisore acceso otto ore al giorno ne aveva.]» e in chiusura «[Una cosa che Tom faceva ogni giorno con un multimetro. Un televisore l'aveva fatta con un polso.]»
+7. **[media]** riga 27 — «Da lì a tirare una riga fino in fondo non serviva un miracolo, serviva pazienza. [Un televisore acceso otto ore al giorno ne aveva.]» e in chiusura «[Una cosa che Tom faceva ogni giorno con un multimetro. Un televisore l'aveva fatta con un polso.]» — **7a tolta, 7b tenuta**
    Motivo: battute del narratore che ripetono l'intuizione (la seconda chiude il paragrafo con effetto; valutare).
-8. **[media]** riga 29 — «Sul fondo della ciotola era rimasto un cerchio opaco di graffi che non c'era quando era arrivata. [Il cliente l'avrebbe notato la prima volta che ci avesse messo dentro una cipolla.]»
+8. **[media]** riga 29 — «Sul fondo della ciotola era rimasto un cerchio opaco di graffi che non c'era quando era arrivata. [Il cliente l'avrebbe notato la prima volta che ci avesse messo dentro una cipolla.]» — **tenuta**
    Motivo: battuta che commenta il danno già mostrato.
-9. **[media]** riga 11 — «Al suo banco non arrivò niente[, ma capitava, perché il nastro aveva le sue code e le sue priorità].»
+9. **[media]** riga 11 — «Al suo banco non arrivò niente[, ma capitava, perché il nastro aveva le sue code e le sue priorità].» — **tolta**
    Motivo: coda giustificativa.
 
 ## Cap. 10 — Le 23:34 di venerdì
