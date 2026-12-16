@@ -332,29 +332,29 @@ Il capitolo verrà probabilmente tagliato; queste voci sono gli esempi da cui è
 
 ## Cap. 17 — Fa male
 
-1. **[forte]** riga 43 — «gli chiese se voleva il solito, cosa che a Pete fece piacere e insieme lo preoccupò[, perché un uomo che in una sera diventa il solito di qualcuno non sta tenendo un profilo basso].»
+1. **[forte]** riga 43 — «gli chiese se voleva il solito, cosa che a Pete fece piacere e insieme lo preoccupò[, perché un uomo che in una sera diventa il solito di qualcuno non sta tenendo un profilo basso].» — **tolta**
    Motivo: sentenza "un uomo che… non sta…", identica per costruzione all'esempio guida.
-2. **[forte]** riga 63 — «Pete restò a guardare lo schermo finché non si spense da solo[, poi si disse che chi segnala un'esfiltrazione di dati sensibili non lavora fuori orario, la sventa].»
+2. **[forte]** riga 63 — «Pete restò a guardare lo schermo finché non si spense da solo[, poi si disse che chi segnala un'esfiltrazione di dati sensibili non lavora fuori orario, la sventa].» — **tolta**
    Motivo: aforisma autogiustificativo, stesso tipo di «Se lo disse due volte…»; lo schermo che si spegne chiude meglio.
-3. **[forte]** riga 39 — «non somigliava per niente all'agente Smith. [Decise che era il travestimento perfetto, proprio per quello.]»
+3. **[forte]** riga 39 — «non somigliava per niente all'agente Smith. [Decise che era il travestimento perfetto, proprio per quello.]» — **tolta**
    Motivo: battuta del narratore in fondo al paragrafo che ripete il concetto appena mostrato.
-4. **[forte]** riga 131 — «[Tom immaginò che dentro ci fosse il messaggio di Emma.]»
+4. **[forte]** riga 131 — «[Tom immaginò che dentro ci fosse il messaggio di Emma.]» — **tolta**
    Motivo: pensiero che spiega all'ascoltatore ciò che ha già capito (Emma aveva promesso un messaggio, la chiavetta arriva con la mela).
-5. **[forte]** riga 201 — «[Tom capì che ogni parola vera che diceva entrava nella frase sbagliata.]»
+5. **[forte]** riga 201 — «[Tom capì che ogni parola vera che diceva entrava nella frase sbagliata.]» — **tolta**
    Motivo: ripete la riga 191 ("ogni parola che gli veniva in mente portava a un'altra che non poteva dire") e la battuta del poliziotto "Finanziamento" che lo ha appena mostrato.
-6. **[media]** riga 37 — «Prima però si fermò a una rosticceria all'angolo del viale[, perché la caccia mette fame].»
+6. **[media]** riga 37 — «Prima però si fermò a una rosticceria all'angolo del viale[, perché la caccia mette fame].» — **tolta**
    Motivo: coda giustificativa di un gesto chiaro; media perché è anche caratterizzazione di Pete.
-7. **[media]** riga 47 — «Pete capì di avere abbastanza. Non per una sanzione[, perché un tecnico che di sera entra in un alimentari non vale nemmeno una smutandata], ma per qualcosa di più grande.»
+7. **[media]** riga 47 — «Pete capì di avere abbastanza. Non per una sanzione[, perché un tecnico che di sera entra in un alimentari non vale nemmeno una smutandata], ma per qualcosa di più grande.» — **tolta**
    Motivo: sentenza "un tecnico che…" inserita in mezzo alla frase; appesantisce all'ascolto.
-8. **[media]** riga 59 — «Tolse un aggettivo, *sospetto*[, perché un ispettore gli aggettivi li mette da sé], poi premette invio.»
+8. **[media]** riga 59 — «Tolse un aggettivo, *sospetto*[, perché un ispettore gli aggettivi li mette da sé], poi premette invio.» — **tolta**
    Motivo: coda giustificativa-aforisma; media perché è caratterizzazione.
-9. **[media]** riga 101 — «Archiviò la segnalazione di Pete senza inoltrarla a nessun ispettore. [Il supervisore della Divisione Assistenza Tecnica, quella notte, aveva fatto un ottimo lavoro, ma non doveva saperlo mai.]»
+9. **[media]** riga 101 — «Archiviò la segnalazione di Pete senza inoltrarla a nessun ispettore. [Il supervisore della Divisione Assistenza Tecnica, quella notte, aveva fatto un ottimo lavoro, ma non doveva saperlo mai.]» — **tenuta**
    Motivo: battuta di chiusura che commenta l'archiviazione già raccontata.
-10. **[media]** riga 113 — «regalo di un audiofilo all'hackmeeting. [In un'azienda che vietava i loghi vecchi perfino ai propri dipendenti, il logo vecchio di un'altra azienda era quasi una dichiarazione politica.]»
+10. **[media]** riga 113 — «regalo di un audiofilo all'hackmeeting. [In un'azienda che vietava i loghi vecchi perfino ai propri dipendenti, il logo vecchio di un'altra azienda era quasi una dichiarazione politica.]» — **tolta**
     Motivo: commento ironico del narratore che non serve alla trama.
-11. **[media]** riga 119 — «dormendo a scatti, come dormono i cani da guardia[ e i supervisori che non vogliono ammettere di essersi addormentati].»
+11. **[media]** riga 119 — «dormendo a scatti, come dormono i cani da guardia[ e i supervisori che non vogliono ammettere di essersi addormentati].» — **tolta**
     Motivo: coda ironica generalizzante dopo una similitudine che bastava.
-12. **[media]** riga 161 — «due buste per gusto e un'altra di pizza[, perché la pizza era il gusto del sabato e quella era una giornata che meritava un sabato].»
+12. **[media]** riga 161 — «due buste per gusto e un'altra di pizza[, perché la pizza era il gusto del sabato e quella era una giornata che meritava un sabato].» — **tolta**
     Motivo: coda giustificativa; il fatto che la tenga "per la fine" (riga 209) dice già che è speciale.
-13. **[media]** riga 221 — «Aveva visto schiene con draghi, con nomi di donne, con madonne e con squadre di calcio. [Una schiena così non l'aveva mai vista.]»
+13. **[media]** riga 221 — «Aveva visto schiene con draghi, con nomi di donne, con madonne e con squadre di calcio. [Una schiena così non l'aveva mai vista.]» — **tenuta**
     Motivo: chiusa che esplicita ciò che l'elenco e il registro a mezz'aria mostrano già.

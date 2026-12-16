@@ -37,17 +37,17 @@ Pete chiuse la porta, non perché gliel'avesse detto l'omone, si disse, ma perch
 
 In macchina Pete rimase un momento con le mani sul volante. Il nerd da quel negozio non era uscito, ma prima o poi doveva tornare a casa. Decise di aspettarlo sotto casa sua.
 
-Prima però si fermò a una rosticceria all'angolo del viale, perché la caccia mette fame. Prese un panino con le polpette al sugo, che mangiò in macchina con il tovagliolo di carta infilato nel colletto. Decise che il vero crimine dell'addetto al magazzino, tre anni prima, non era stato tirare le polpette a un supervisore, ma sprecarle.
+Prima però si fermò a una rosticceria all'angolo del viale. Prese un panino con le polpette al sugo, che mangiò in macchina con il tovagliolo di carta infilato nel colletto. Decise che il vero crimine dell'addetto al magazzino, tre anni prima, non era stato tirare le polpette a un supervisore, ma sprecarle.
 
-Tom conosceva la sua macchina e conosceva la sua stazza, che in tutta Meridian non aveva uguali, così per la prima volta in quindici anni a Pete essere riconoscibile sembrò uno svantaggio. Lasciò la berlina in una traversa, si tolse gli occhiali da sole e si abbottonò la giacca nera fino in cima. Nello stesso cassetto, sotto la busta vuota, trovò il cappellino della camminata aziendale di primavera e lo indossò al contrario, perché in quel quartiere il logo dell'azienda avrebbe dato nell'occhio più di lui. Trenta metri prima del palazzo di Tom c'era una ferramenta chiusa, con l'ingresso sotto un piccolo portico e un furgone parcheggiato davanti. Pete si sedette sul gradino, tra la saracinesca e il furgone, da dove il portone con la crepa nell'angolo si vedeva bene. Con le ginocchia quasi in bocca e il cappellino al contrario non somigliava per niente all'agente Smith. Decise che era il travestimento perfetto, proprio per quello.
+Tom conosceva la sua macchina e conosceva la sua stazza, che in tutta Meridian non aveva uguali, così per la prima volta in quindici anni a Pete essere riconoscibile sembrò uno svantaggio. Lasciò la berlina in una traversa, si tolse gli occhiali da sole e si abbottonò la giacca nera fino in cima. Nello stesso cassetto, sotto la busta vuota, trovò il cappellino della camminata aziendale di primavera e lo indossò al contrario, perché in quel quartiere il logo dell'azienda avrebbe dato nell'occhio più di lui. Trenta metri prima del palazzo di Tom c'era una ferramenta chiusa, con l'ingresso sotto un piccolo portico e un furgone parcheggiato davanti. Pete si sedette sul gradino, tra la saracinesca e il furgone, da dove il portone con la crepa nell'angolo si vedeva bene. Con le ginocchia quasi in bocca e il cappellino al contrario non somigliava per niente all'agente Smith.
 
 Tom arrivò un'ora dopo, a passo svelto, con un paio di jeans che gli sembrarono più scuri di quelli del pomeriggio, aprì il portone e sparì dentro.
 
-Verso mezzanotte a Pete venne fame di nuovo. Tornò alla rosticceria e prese un altro panino con le polpette. Il ragazzo al banco lo riconobbe nonostante il cappellino e gli chiese se voleva il solito, cosa che a Pete fece piacere e insieme lo preoccupò, perché un uomo che in una sera diventa il solito di qualcuno non sta tenendo un profilo basso.
+Verso mezzanotte a Pete venne fame di nuovo. Tornò alla rosticceria e prese un altro panino con le polpette. Il ragazzo al banco lo riconobbe nonostante il cappellino e gli chiese se voleva il solito, cosa che a Pete fece piacere e insieme lo preoccupò.
 
 Tornando, passò dietro il palazzo. Al terzo piano c'era una sola finestra accesa, con un'ombra lunga che dietro le tende si spostava, si fermava, tornava indietro. A tratti gli sembrò di sentire un coro senza parole.
 
-Sul gradino, con l'ultimo boccone di polpetta, Pete capì di avere abbastanza. Non per una sanzione, perché un tecnico che di sera entra in un alimentari non vale nemmeno una smutandata, ma per qualcosa di più grande. Prese il telefono di lavoro, abbassò la luce dello schermo al minimo e scrisse agli ispettori interni, alla casella delle segnalazioni urgenti, che nessuno usava mai, perché una segnalazione agli ispettori era come tirare l'allarme antincendio. Se poi l'incendio non c'era, bruciavi tu.
+Sul gradino, con l'ultimo boccone di polpetta, Pete capì di avere abbastanza. Non per una sanzione, ma per qualcosa di più grande. Prese il telefono di lavoro, abbassò la luce dello schermo al minimo e scrisse agli ispettori interni, alla casella delle segnalazioni urgenti, che nessuno usava mai, perché una segnalazione agli ispettori era come tirare l'allarme antincendio. Se poi l'incendio non c'era, bruciavi tu.
 
 Da: Pete, Supervisore, Divisione Assistenza Tecnica.
 A: Segnalazioni urgenti. Ispettori interni.
@@ -59,11 +59,11 @@ In data odierna, fuori dall'orario di lavoro, il dipendente è entrato nell'eser
 .
 Pete, Supervisore, Divisione Assistenza Tecnica.
 
-La rilesse due volte, con il cuore che gli batteva come davanti all'armadietto di un nerd al liceo. Tolse un aggettivo, *sospetto*, perché un ispettore gli aggettivi li mette da sé, poi premette invio.
+La rilesse due volte, con il cuore che gli batteva come davanti all'armadietto di un nerd al liceo. Tolse un aggettivo, *sospetto*, poi premette invio.
 
 Inviata, A: Segnalazioni urgenti, Ispettori interni, martedì, zero e quarantuno.
 
-Solo guardando l'orario si ricordò della regola. Una mail fuori orario faceva partire un avviso automatico al supervisore di chi la mandava. Pete restò a guardare lo schermo finché non si spense da solo, poi si disse che chi segnala un'esfiltrazione di dati sensibili non lavora fuori orario, la sventa.
+Solo guardando l'orario si ricordò della regola. Una mail fuori orario faceva partire un avviso automatico al supervisore di chi la mandava. Pete restò a guardare lo schermo finché non si spense da solo.
 
 [pause 2]
 
@@ -113,13 +113,13 @@ Entrato in casa, andò dritto al giradischi, mise sul piatto *Ìsi Tempo Vol. tr
 
 Non funzionò. Al secondo pezzo era in piedi, al quarto aveva cambiato disco. Passò la notte a dire al giradischi dove si trovava, pretendendo l'equalizzazione perfetta, mentre il giradischi lo inseguiva, compattando, correggendo e ripartendo a ogni suo input.
 
-Verso le tre si ricordò della mela. Emma non gli aveva detto quale, solo che si vedesse. In fondo al cassetto dei cavi c'era una vecchia spilletta della Apple, quella con la mela a strisce colorate, regalo di un audiofilo all'hackmeeting. In un'azienda che vietava i loghi vecchi perfino ai propri dipendenti, il logo vecchio di un'altra azienda era quasi una dichiarazione politica. La appuntò al bavero dell'Harrington blu e se lo mise subito, alle tre di notte, in casa, come se qualcuno potesse venire a controllare.
+Verso le tre si ricordò della mela. Emma non gli aveva detto quale, solo che si vedesse. In fondo al cassetto dei cavi c'era una vecchia spilletta della Apple, quella con la mela a strisce colorate, regalo di un audiofilo all'hackmeeting. La appuntò al bavero dell'Harrington blu e se lo mise subito, alle tre di notte, in casa, come se qualcuno potesse venire a controllare.
 
 Al lavoro, quel giorno, non ci sarebbe andato. Non sarebbe riuscito a stare nove ore davanti al nastro sapendo che, sotto un alimentari indiano, Emma gli aveva già lasciato un messaggio. Alle sette, all'ora di sempre, uscì con i jeans neri della lavanderia e l'Harrington con la mela sul bavero. Se Pete era ancora lì, doveva vedere un tecnico che prendeva l'autobus di sempre.
 
 [pause 2]
 
-Pete era ancora lì. Aveva passato la notte sul gradino, dormendo a scatti, come dormono i cani da guardia e i supervisori che non vogliono ammettere di essersi addormentati. Quando il nerd uscì con il passo di tutte le mattine e salì sull'autobus di sempre, Pete si sentì sollevato e deluso insieme. Il nerd andava a lavorare. Se voleva essere alla sua postazione alle otto, doveva correre. Corse alla macchina.
+Pete era ancora lì. Aveva passato la notte sul gradino, dormendo a scatti, come dormono i cani da guardia. Quando il nerd uscì con il passo di tutte le mattine e salì sull'autobus di sempre, Pete si sentì sollevato e deluso insieme. Il nerd andava a lavorare. Se voleva essere alla sua postazione alle otto, doveva correre. Corse alla macchina.
 
 [pause 2]
 
@@ -130,8 +130,6 @@ Tom scese alla fermata successiva, girò l'angolo e fece a piedi la strada fino 
 Il ragazzo guardò la mela a strisce sul bavero dell'Harrington, poi annuì. Da sotto il banco tirò fuori una chiavetta nera, senza marca, con un piccolo schermo spento. Gliela mise in mano come si dà il resto.
 
 «Falla vedere giù» disse. «Sai come arrivarci.»
-
-Tom immaginò che dentro ci fosse il messaggio di Emma.
 
 Tom tirò la catenella del bagno, aspettò lo scatto dietro il muro e scese. Di sotto il ronzio degli aghi lo accolse come la sera prima. Nella cella delle sedie da dentista la ragazza con il caschetto verde, china su un ragazzo a pancia in giù, alzò gli occhi, guardò i jeans neri e fece un mezzo sorriso, senza dire niente. Spense l'ago, si tolse un guanto e tese la mano.
 
@@ -162,7 +160,7 @@ Il bagno era vuoto. Il water era pieno fino all'orlo di quello che il litro di v
 
 Il telefono non vibrava. Pete aveva sperato che quella fosse la giornata in cui avrebbe fatto il salto, da un pugno di nerd da sorvegliare in open space a una porta con la targhetta e un carrello che gli portava il caffè. Il salto, per il momento, non c'era.
 
-Prima di uscire prese, dietro i sottaceti, gli ànion rings in busta della stessa marca della macchinetta del corridoio, due buste per gusto e un'altra di pizza, perché la pizza era il gusto del sabato e quella era una giornata che meritava un sabato. Poi tornò al suo gradino, in vista del portone con la crepa. Il nerd prima o poi doveva tornare a casa.
+Prima di uscire prese, dietro i sottaceti, gli ànion rings in busta della stessa marca della macchinetta del corridoio, due buste per gusto e un'altra di pizza. Poi tornò al suo gradino, in vista del portone con la crepa. Il nerd prima o poi doveva tornare a casa.
 
 [pause 2]
 
@@ -201,8 +199,6 @@ Il secondo poliziotto attaccò il lèdger a un portatile sul sedile posteriore d
 «Ospitano una mailing list» disse Tom. «Ho presentato un giradischi.»
 
 «Un giradischi» disse il primo ridendo. «Un tecnico che parla in un covo di hacker, con un portafoglio di bitcoin in tasca e tre transazioni in un giorno. Sai come si chiama questo, a casa mia? Finanziamento.»
-
-Tom capì che ogni parola vera che diceva entrava nella frase sbagliata.
 
 «Sei in stato di fermo per riciclaggio» disse il secondo. «Girati.»
 
