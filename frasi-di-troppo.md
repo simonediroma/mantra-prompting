@@ -79,13 +79,13 @@ Fra parentesi quadre la parte da togliere. **forte** = stesso tipo dell'esempio 
    Motivo: riassume ciò che il box ha appena mostrato (ma all'ascolto può servire a "tradurre" il box: valutare).
 
 ## Cap. 6 — Il bluff
-1. **[media]** riga 50 — «…pescando le ricette dal web. [Uno di quegli aggeggi che sembrano una piccola finestra sul futuro.] La cliente, una donna sulla quarantina…»
+1. **[media]** riga 50 — «…pescando le ricette dal web. [Uno di quegli aggeggi che sembrano una piccola finestra sul futuro.] La cliente, una donna sulla quarantina…» — **tolta**
    Motivo: commento generalizzante del narratore, non aggiunge nulla.
-2. **[media]** riga 32 — «…come se Tom potesse rispondere proprio mentre lei la rassettava. [Non c'era molto da rassettare.] La risposta non arrivò.»
+2. **[media]** riga 32 — «…come se Tom potesse rispondere proprio mentre lei la rassettava. [Non c'era molto da rassettare.] La risposta non arrivò.» — **tenuta**
    Motivo: battuta di chiusura che ripete il vuoto della casella già detto.
-3. **[media]** riga 38 — «…con una relazione stabile e monogama in corso. [Il sistema che aveva messo in piedi a volte faceva paura anche a lei, da quanto sapeva dire di chi scriveva su un forum.] La ragazza che aveva posto la domanda…»
+3. **[media]** riga 38 — «…con una relazione stabile e monogama in corso. [Il sistema che aveva messo in piedi a volte faceva paura anche a lei, da quanto sapeva dire di chi scriveva su un forum.] La ragazza che aveva posto la domanda…» — **tolta**
    Motivo: commento che spiega quanto la precisione del profilo ha già mostrato (è anche caratterizzazione di Emma).
-4. **[media]** riga 42 — «Si disse che Tom avrebbe avuto le sue buone ragioni per aspettare[, ma la frase le suonò più come una scusa preparata in anticipo che come un ragionamento onesto].»
+4. **[media]** riga 42 — «Si disse che Tom avrebbe avuto le sue buone ragioni per aspettare[, ma la frase le suonò più come una scusa preparata in anticipo che come un ragionamento onesto].» — **tolta**
    Motivo: spiega al lettore l'ansia di Emma, già evidente dai controlli ripetuti della casella.
 
 ## Cap. 7 — La correlazione
