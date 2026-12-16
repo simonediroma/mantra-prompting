@@ -4,6 +4,7 @@ version: 1.2
 revised: 2026-12-16
 merged_from: "06-il-ricondizionamento (v4.7) + 07-la-ragazza-con-sei-dita (v5.6)"
 claim: "Tom ha la conferma che l'avvertimento era fondato: la signora Voss è morta come il televisore aveva previsto, quasi con una diagnosi clinica. Seguendo la frase che lei diceva al televisore trova il video di yoga e, rallentandolo, un piede con sei dita: la prima prova tecnica che quel video non è stato girato ma generato."
+summary: "G20 (lunedì). Il televisore della signora Voss arriva a Tom nel lotto del ricondizionamento, a quasi tre settimane dal reset invece dei centoventi giorni: nel registro interventi il rifiuto del ritiro («non lo voglio più in casa»), il rimborso, poi la causale «decesso cliente». Lo ricondiziona nei tempi. La sera il post del fratello conferma il cuore, durante lo yoga; nella foto, al polso, un eWatch, che Tom annota. Con *Tango* dei Matia Bazar sul giradischi («Calibra l'audio, sono qui») cerca su YouTube la frase che la signora diceva al televisore, filtra i risultati e li fa ordinare a un'IA sul profilo della cliente: *Yoga fit: diventa bella come me in 15 minuti al giorno*, «guardami a velocità doppia». A un quarto di velocità il piede della ragazza ha sei dita per due fotogrammi: il video è generato. Il canale si chiama eTv."
 status: complete
 ---
 

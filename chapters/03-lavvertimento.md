@@ -4,6 +4,7 @@ version: 1.1
 revised: 2026-12-16
 merged_from: "04-la-chiamata-alla-signora (v3.7) + 05-lavvertimento (v3.8)"
 claim: "Tom porta il proprio metodo (sondare, non affermare) dalle macchine alle persone e scopre che la signora Voss ha visto lo stesso comportamento, abbastanza da filmarlo. Il video gli dà la prova che il fenomeno non è ostile ma protettivo, ma la conferma arriva troppo tardi: la signora Voss non risponde più."
+summary: "G1 (mercoledì) → G2 mattina. Dalla cucina, con il quarto d'ora di anticipo, Tom chiama la cliente del quinto televisore, la signora Voss, fingendosi il controllo qualità e applicando il suo metodo: sondare, non chiedere. Lei racconta lo yoga ripetuto anche dieci volte al giorno, un televisore che non «non riusciva» ma «non voleva» accendersi, e un video girato col telefono, che gli manda su WhatsApp. Tom arriva in ritardo di due minuti e passa il turno col dubbio che consapevole non voglia dire benevolo. La sera, fotogramma per fotogramma, ricompone il Morse del LED: STAI / ESAGERANDO / CON / LO / YOGA / IL / TUO / CUORE / NON / REGGE / PIU / FERMATI / O / RISCHI / LA / VITA. Non è un rifiuto, è un avvertimento; il LED è il canale che costa meno energia. Sul quaderno: *consapevole. Benevolo, non ostile.* Come facesse a sapere del cuore lo mette da parte. Il mattino dopo la signora non risponde, due volte."
 status: complete
 ---
 

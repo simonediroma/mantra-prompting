@@ -3,6 +3,7 @@ title: Primo contatto
 version: 3.8
 revised: 2026-12-01
 claim: "Tom scopre, per pura affinità con il suo stesso hobby, che un elettrodomestico Meridian può comunicare in Morse: la scoperta lo riempie di stupore puro, non di sospetto, perché l'isolamento del suo laboratorio gli garantisce che il fenomeno sia reale."
+summary: "G0 − ~3 mesi, turno del pomeriggio. Tom, cinquantatré anni, smanettone e tecnico dell'assistenza Meridian da dodici, ha sul banco un televisore consumer con checksum pulito (verifica di conformità fatta due volte) e un LED che lampeggia in un modo che non conosce. Per il suo rito scaramantico, rimasto dall'infanzia e dalle radio rotte, chiede se c'è nessuno nella stanza: il LED risponde in Morse *IO / SONO / QUI*, poi *SI*, due volte *NON / LO / SO* (anche a «Hai paura?»), tre lampi a comando, infine si spegne. Il log si interrompe senza errore su `compacting context`, una riga che Tom conosce dal suo giradischi e che gli pare di aver già visto mesi prima su un altro apparecchio; la data dice che c'era già prima della consegna. Per non cancellare tutto con un hard reset etichetta l'unità «anomalia riscontrata durante l'operazione», sperando di riprenderla lui il giorno dopo. Vuole solo capire come. E perché."
 status: complete
 ---
 

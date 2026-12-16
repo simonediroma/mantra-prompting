@@ -4,6 +4,7 @@ version: 1.1
 revised: 2026-12-16
 merged_from: "02-stallo-burocratico (v3.8) + 03-secondo-contatto (v3.10)"
 claim: "Tom paga la propria curiosità con una sanzione minima ma precisa e impara a indagare con più cautela, con il cronometro e un archivio privato. Tre mesi dopo un secondo apparecchio identico gli risponde \"sono qui con te\", più personale della prima volta, e l'anomalia diventa metodo: ce n'è più di uno."
+summary: "G0 − ~3 mesi → G0 (martedì). La comunicazione formale firmata da Pete: dodici minuti e quarantuno secondi di scostamento, quarantasette minuti di trattenuta (fattore turno due virgola cinque più supplemento fisso di quindici minuti). Il televisore è già stato riassegnato al turno B per un reset diagnostico completo; a Tom resta il foglio IO / SONO / QUI nel cassetto. Per tre mesi cronometra ogni intervento con l'eWatch regalato ai dipendenti, chiudendo con un margine medio di quarantasette secondi, e tiene a casa un quaderno nero sui televisori di quel modello: il caso zero e tre guasti veri. Il quinto arriva con la scheda «Si rifiuta di accendersi. Lampeggia in un modo strano.»; log interrotto. A «Ti senti solo?» il LED risponde due volte *NO / SONO / QUI / CON / TE*. Tom fa l'hard reset da procedura e la sera scrive sul quaderno: *ce n'è più di uno*."
 status: complete
 ---
 

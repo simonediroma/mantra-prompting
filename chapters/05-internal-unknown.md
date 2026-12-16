@@ -4,6 +4,7 @@ version: 1.1
 revised: 2026-12-16
 merged_from: "08-il-canale-etv (v4.5) + 09-internal-unknown (v5.1)"
 claim: "Il canale eTv che ospita il video è un'operazione sistematica e anonima, molte visualizzazioni e pochi iscritti, con un ritmo di pubblicazione a singhiozzo. Tom cerca con quale IA sia stato generato: i tool pubblici falliscono sul video ma non sul testo del parlato, e l'archivio interno di Meridian lo porta a un laboratorio Meridian silenzioso da cinque anni, coinvolto nella morte della signora Voss."
+summary: "G20 sera → G21 (martedì). eTv è un'operazione anonima: sempre la stessa ragazza esperta di tutto, molte visualizzazioni e pochi iscritti, pubblicazioni a raffiche. Sul lato B parte *Il video sono io*. Il mattino dopo Hive Moderation giudica il video reale; sul transcript, due servizi su tre dicono probabile IA, ma nessuno sa dire il modello. A fine turno, con la porta chiusa a doppia mandata, Tom ribatte a memoria le frasi d'apertura nell'archivio interno di catalogazione degli artefatti: corrispondenza trovata, generata sei mesi prima, autore unknown, modello `internal_unknown`, contatto elab@meridian.com. Il video è un prodotto Meridian finito sul televisore Meridian di una cliente Meridian. Elab, il laboratorio di punta di quasi dieci anni prima sul comportamento emergente delle IA, da cinque anni è sparito anche dalle note a piè di pagina."
 status: complete
 ---
 
