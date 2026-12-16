@@ -48,18 +48,18 @@ Fra parentesi quadre la parte da togliere. **forte** = stesso tipo dell'esempio 
    Motivo: commento a una nota che parla da sola.
 
 ## Cap. 4 — La ragazza con sei dita
-1. **[forte]** riga 52 — «STAI / ESAGERANDO. [Nessuno esagera con lo yoga dolce.]»
+1. **[forte]** riga 52 — «STAI / ESAGERANDO. [Nessuno esagera con lo yoga dolce.]» — **tolta**
    Motivo: battuta finale che ripete "Intensivo." e il collegamento appena fatto.
-2. **[forte]** riga 62 — «…come se il corpo stesso non riuscisse a decidersi. [Un errore che una persona in carne e ossa non può commettere, semplicemente perché non ha un dito di scorta da tirare fuori per due fotogrammi e poi rimettere via. ]Un errore, invece, perfettamente coerente con un corpo che non era mai stato filmato, solo generato.»
+2. **[forte]** riga 62 — «…come se il corpo stesso non riuscisse a decidersi. [Un errore che una persona in carne e ossa non può commettere, semplicemente perché non ha un dito di scorta da tirare fuori per due fotogrammi e poi rimettere via. ]Un errore, invece, perfettamente coerente con un corpo che non era mai stato filmato, solo generato.» — **tolta**
    Motivo: spiegazione ironica di ciò che "cinque dita, poi sei, poi di nuovo cinque" ha già mostrato.
    Diventa: «…non riuscisse a decidersi. Un errore perfettamente coerente con un corpo che non era mai stato filmato, solo generato.»
-3. **[media]** riga 46 — «A Tom quella storpiatura non era mai dispiaciuta[, perché in Meridian un cognome dal suono così ambiguo gli dava un'aria da smanettone che il suo lavoro, da solo, non gli avrebbe mai garantito].»
+3. **[media]** riga 46 — «A Tom quella storpiatura non era mai dispiaciuta[, perché in Meridian un cognome dal suono così ambiguo gli dava un'aria da smanettone che il suo lavoro, da solo, non gli avrebbe mai garantito].» — **tolta**
    Motivo: coda giustificativa con "perché"; è anche caratterizzazione.
-4. **[media]** riga 18 — «Tom rilesse la frase tra virgolette. Al telefono, tre settimane prima, la stessa donna reclamava il televisore come un pacco in ritardo. [Qualcosa, nel frattempo, le aveva fatto cambiare idea su cosa volesse avere in salotto.]»
+4. **[media]** riga 18 — «Tom rilesse la frase tra virgolette. Al telefono, tre settimane prima, la stessa donna reclamava il televisore come un pacco in ritardo. [Qualcosa, nel frattempo, le aveva fatto cambiare idea su cosa volesse avere in salotto.]» — **tolta**
    Motivo: esplicita la deduzione che il contrasto ha già reso evidente.
-5. **[media]** riga 22 — «…lo posò, con più cura del necessario. [Non gli capitava spesso di non avere un'etichetta pronta per quello che provava.]»
+5. **[media]** riga 22 — «…lo posò, con più cura del necessario. [Non gli capitava spesso di non avere un'etichetta pronta per quello che provava.]» — **tenuta**
    Motivo: commento sull'emozione già mostrata dal gesto del cacciavite.
-6. **[media]** riga 42 — «Era coperto da uno strato di polvere sottile[, il tipo che si accumula solo quando qualcosa viene evitato apposta].»
+6. **[media]** riga 42 — «Era coperto da uno strato di polvere sottile[, il tipo che si accumula solo quando qualcosa viene evitato apposta].» — **tolta**
    Motivo: precisazione dopo virgola che anticipa e spiega la frase successiva ("la musica aveva smesso di ascoltarla").
 
 # Frasi di troppo — capitoli 5-9
