@@ -128,7 +128,7 @@ Fra parentesi quadre la parte da togliere. **forte** = stesso tipo dell'esempio 
    Motivo: battuta di chiusura che spiega un'abitudine già nota.
 4. **[forte]** riga 27 — «Non era una prova. [Tom se lo disse con le parole precise, perché era una di quelle cose che una persona ha voglia di credere.]» — **tolta**
    Motivo: coda "perché" + sentenza generalizzante.
-5. **[media]** riga 11 — «…quindi sapeva che una mail partita al primo secondo utile è una mail già scritta. [Qualcuno, dall'altra parte, aveva aspettato le otto con il dito sopra un tasto.]» — **tolta**
+5. **[media]** riga 11 — «…quindi sapeva che una mail partita al primo secondo utile è una mail già scritta. [Qualcuno, dall'altra parte, aveva aspettato le otto con il dito sopra un tasto.]» — **tenuta**
    Motivo: ripete in immagine la deduzione appena fatta.
 6. **[media]** riga 23 — «Completo nero, camicia bianca, una schiena larga quanto un armadio a due ante[ e più o meno della stessa forma].» — **tolta**
    Motivo: battuta in coda alla similitudine.
