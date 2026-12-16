@@ -89,7 +89,7 @@ Prese il telefono personale, quello che non stava in nessun registro, poi chiam�
 
 «Credevo che l'avessi seppellito tu.»
 
-«Anch'io. Ha una dipendente che non esiste e da qualche settimana scrive a un tecnico dell'assistenza, che stasera è sceso nel mio ristorante ed è risalito dalla lavanderia con i vestiti cambiati. Me l'ha segnalato il suo supervisore, a mezzanotte passata. Fuori orario.»
+«Anch'io. Ha una dipendente che non esiste e da un paio di settimane scrive a un tecnico dell'assistenza, che stasera è sceso nel mio ristorante ed è risalito dalla lavanderia con i vestiti cambiati. Me l'ha segnalato il suo supervisore, a mezzanotte passata. Fuori orario.»
 
 Maurice rise. «Le tue regole.»
 
