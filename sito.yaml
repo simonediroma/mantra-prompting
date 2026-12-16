@@ -36,6 +36,8 @@ personaggi:
 podcast:
   titolo: "Il podcast"
   testo: "Un capitolo per puntata, letto ad alta voce."
+  playlist: "https://open.spotify.com/playlist/0XrBo5af0eADaaleetcAZW"
+  playlist_testo: "Le canzoni citate nel libro sono nella playlist Spotify"
 
 grafo:
   titolo: "Il grafo del libro"

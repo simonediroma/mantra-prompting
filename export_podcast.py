@@ -934,6 +934,15 @@ def jingle(project_dir, style=None, seconds=7.0, seed=None, drums="synth", bars=
 
 # ─── RSS feed ─────────────────────────────────────────────────────────────────
 
+def episode_notes(settings, stem, description):
+    """Episode description plus, when the episode cites songs, the Spotify playlist link."""
+    tracks = (settings.get("playlist_tracks") or {}).get(stem)
+    url = settings.get("playlist_url")
+    if not (tracks and url):
+        return description
+    return f"{description}\n\nBrani citati: {'; '.join(tracks)}. Ascoltali nella playlist Spotify «Mantra Prompting»: {url}"
+
+
 def feed(project_dir):
     project_dir = Path(project_dir)
     config = load_config(project_dir)
@@ -987,7 +996,7 @@ def feed(project_dir):
         items.append(f"""    <item>
       <title>{escape(meta.get('title', script.stem))}</title>
       <itunes:title>{escape(meta.get('title', script.stem))}</itunes:title>
-      <description>{escape(meta.get('description', ''))}</description>
+      <description>{escape(episode_notes(settings, script.stem, meta.get('description', '')))}</description>
       <enclosure url="{escape(url)}" length="{entry['length']}" type="audio/mpeg"/>
       <guid isPermaLink="false">{escape((settings.get('guid_prefix') or '') + script.stem)}</guid>
       <pubDate>{format_datetime(date)}</pubDate>

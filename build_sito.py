@@ -30,6 +30,7 @@ PLUR = {"personaggio": "Personaggi", "organizzazione": "Organizzazioni", "oggett
 
 def puntate():
     durate = json.loads((ROOT / "podcast" / "episodes.json").read_text(encoding="utf-8"))
+    brani = json.loads((ROOT / "book.config.json").read_text(encoding="utf-8")).get("podcast", {}).get("playlist_tracks", {})
     out = []
     for f in sorted((ROOT / "podcast" / "scripts").glob("episode-*.md")):
         if f.stem not in durate:
@@ -38,7 +39,8 @@ def puntate():
         meta = yaml.safe_load(testa)
         sec = durate.get(f.stem, {}).get("seconds", 0)
         out.append({"file": f"episodes/{f.stem}.mp3?v={durate[f.stem].get('rev') or 1}", "titolo": meta.get("title", f.stem),
-                    "testo": meta.get("description", ""), "minuti": round(sec / 60)})
+                    "testo": meta.get("description", ""), "minuti": round(sec / 60),
+                    "brani": brani.get(f.stem, [])})
     return out
 
 
@@ -137,8 +139,12 @@ def main():
         for p in cfg["personaggi"])
 
     eps = puntate()
+    pc = cfg["podcast"]
+    playlist = (f'<p><a class="bottone" href="{e(pc["playlist"])}" target="_blank" rel="noopener">'
+                f'{e(pc.get("playlist_testo", "Playlist Spotify"))} →</a></p>') if pc.get("playlist") else ""
     podcast = "".join(
         f'<li><h3>{e(p["titolo"])}</h3><p>{e(p["testo"])}</p>'
+        + (f'<p class="meta">Brani citati: {e("; ".join(p["brani"]))}</p>' if p["brani"] else "") +
         f'<div class="audio"><audio controls preload="none" src="{e(p["file"])}"></audio>'
         f'<span class="meta">{p["minuti"]} min</span></div></li>' for p in eps)
 
@@ -179,7 +185,7 @@ def main():
         "LIBRO_TITOLO": e(lib["titolo"]), "LIBRO": "".join(f"<p>{e(p)}</p>" for p in lib["paragrafi"]), "SCARICA": scarica,
         "PERSONAGGI": personaggi,
         "PODCAST_TITOLO": e(cfg["podcast"]["titolo"]), "PODCAST_TESTO": e(cfg["podcast"]["testo"]),
-        "N_PUNTATE": str(len(eps)), "PODCAST": podcast,
+        "N_PUNTATE": str(len(eps)), "PODCAST": podcast, "PLAYLIST": playlist,
         "GRAFO_TITOLO": e(gr["titolo"]), "GRAFO_TESTO": e(gr["testo"]), "SPOILER": e(gr["spoiler"]),
         "GRAFO_APERTI": e(gr["aperti"] if tot_aperti else "Nessuna incongruenza aperta: quelle trovate nel testo sono state sistemate. Se ne emergono di nuove, i nodi interessati avranno il bordo arancione."), "N_SCHEDE": str(len(nodi)), "N_EVENTI": str(len(eventi)),
         "N_APERTI": str(tot_aperti),

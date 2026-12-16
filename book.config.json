@@ -131,7 +131,15 @@
     "subcategory": "Science Fiction",
     "explicit": false,
     "type": "serial",
-    "guid_prefix": "ed2-"
+    "guid_prefix": "ed2-",
+    "playlist_url": "https://open.spotify.com/playlist/0XrBo5af0eADaaleetcAZW",
+    "playlist_tracks": {
+      "episode-04": ["Matia Bazar, Vacanze romane"],
+      "episode-05": ["Matia Bazar, Il video sono io"],
+      "episode-15": ["Matia Bazar, Tango (album)"],
+      "episode-16": ["Matia Bazar, Il video sono io", "Raffaella Carrà, Rumore"],
+      "episode-17": ["Raffaella Carrà, Rumore", "Luis Bacalov, Nago"]
+    }
   },
   "style_guide": "style-guide.md"
 }
