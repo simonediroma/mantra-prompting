@@ -7,7 +7,7 @@ Un mondo scavato nella roccia: una piazza con un laboratorio di elettronica e un
 ## Caratteristiche
 
 - Scala scavata nella roccia, gradini consumati al centro, lampadine appese a un cavo; odore di chiuso, umido e stagno fuso *(cap. 15 r. 30-32)*
-- In fondo una stanza circolare con la volta a botte; a Tom ricorda il Forte Prenestino *(cap. 15 r. 32-34)*
+- In fondo una stanza circolare con il soffitto a cupola; a Tom ricorda il Forte Prenestino *(cap. 15 r. 32-34)*
 - A destra un uomo con gli occhiali da saldatura; schede madri, alimentatori, vecchi case, chip, alcuni con il vecchio logo di Meridian *(cap. 15 r. 36)*
 - A sinistra armadi rack; fasci di cavi di rete al soffitto lungo il corridoio; un cartello: «Per la Mela, di qua.» *(cap. 15 r. 36)*
 - Celle di circa quindici metri quadri. Nella prima, «What if…?», quattro sedie da dentista con visori e una simulazione: «Cosa sarebbe successo se Chernobyl non fosse mai esplosa?» *(cap. 15 r. 38)*

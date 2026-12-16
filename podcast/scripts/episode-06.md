@@ -62,7 +62,7 @@ Andò poi ad analizzare il traffico che eBlog aveva ricevuto. Vide che, nei gior
 
 L'archivio di Emma cominciava a essere corposo. Il primo caso risaliva a circa un anno prima e da allora le righe non avevano mai smesso di aumentare. Accanto alle richieste di assistenza aggiunse una colonna per separare i dispositivi con chip da quelli senza, poi riordinò tutto per mese. Nella colonna dei dispositivi senza chip i numeri restavano più o meno quelli di sempre. Nell'altra crescevano, mese dopo mese, con una regolarità che non aveva nulla di casuale.
 
-Poco prima della fine del turno controllò la casella di Elab un'ultima volta. Rimase con l'inbox aperta fino all'ultimo minuto utile. Alle diciassette in punto la chiuse, vuota com'era. Il corridoio era già silenzioso da dieci minuti.
+Poco prima della fine del turno controllò la casella di Elab un'ultima volta. Rimase con l'inbox aperta fino all'ultimo minuto utile. Alle diciassette in punto la chiuse, vuota com'era. Il corridoio era già silenzioso.
 
 [pause 1.5]
 
