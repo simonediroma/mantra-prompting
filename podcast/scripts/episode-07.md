@@ -6,6 +6,7 @@ source: chapters/07-la-correlazione.md
 status: "script"
 recap: "Emma ha aspettato tutto il giorno una risposta di Tom. Non è arrivata."
 teaser: "la mail di Emma arriva a Tom nel mezzo di un intervento cronometrato."
+audio: "alta"
 ---
 Mantra Prompting. Incontrando Emma. Episodio sette.
 
