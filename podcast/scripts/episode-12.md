@@ -6,6 +6,7 @@ source: chapters/12-la-richiesta-di-meeting.md
 status: "approved"
 recap: "nel cuore della notte una mail di Emma ha svegliato Tom, che ha deciso di non aprirla prima delle otto, mentre Pete, sul divano, aspettava che lo facesse."
 teaser: "alle tre, un meeting in presenza, un pennarello e una telecamera che può scattare solo sette foto."
+audio: "alta"
 ---
 Mantra Prompting. Incontrando Emma. Episodio dodici.
 
