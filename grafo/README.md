@@ -18,4 +18,4 @@ Eventi: `capitolo`, `ordine`, `quando`, `dove`, `in_scena`, `coinvolti`, `dopo` 
 
 ## Avanzamento
 
-Capitoli 1-16 analizzati per intero (1-13: fonti e fatti riverificati sul testo il 2026-12-15; 14-16 analizzati il 2026-12-16, il 16 è ancora `status: draft`). Per un capitolo nuovo o modificato: leggere il testo, aggiornare le schede esistenti (`aggiorna.py`), crearne di nuove, aggiungere gli eventi, rigenerare. Lo stato è in `capitoli.yaml`.
+Capitoli 1-16 analizzati per intero (1-13: fonti e fatti riverificati sul testo il 2026-12-15; 14-16 analizzati il 2026-12-16). Per un capitolo nuovo o modificato: leggere il testo, aggiornare le schede esistenti (`aggiorna.py`), crearne di nuove, aggiungere gli eventi, rigenerare. Lo stato è in `capitoli.yaml`.

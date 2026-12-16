@@ -3,7 +3,7 @@ title: Fa male
 version: 1.8
 revised: 2026-12-16
 claim: "Il finale a punti di vista alternati. Pete consegna senza saperlo Tom a Pankow, che scambia Emma per un esperimento di Bob e chiama Maurice; Tom legge il messaggio di Emma, capisce che non è fatto per la carta e si siede sulla sedia MATTIA; all'uscita dalla lavanderia lo fermano con un ledger in tasca. In cella la sua schiena porta il prompt madre in Morse, l'unico supporto che non si copia, e la prima telecamera che lo legge si incrina insieme a tutte le altre."
-status: draft
+status: complete
 summary: "G34-G35. In apertura, dal vecchio cap. 15: Pete prende l'indirizzo dall'anagrafica, aspetta sotto casa di Tom (portone con la crepa), lo segue a piedi al Ganesh Bazar. Poi: Pete al Ganesh Bazar (l'omone sul water, la vellutata di zucca), il piantonamento sotto casa di Tom, la mail agli ispettori alle 00:41 fuori orario. Tom passa la notte al giradischi e appunta la spilla Apple sull'Harrington. Pankow legge la mail, scambia Emma per una mossa di Bob e chiede a Maurice di prendere Tom all'uscita della lavanderia. Martedì Tom non va al lavoro, senza giustificazione, e inganna Pete; al bazar la chiavetta, di sotto il foglio, la sedia MATTIA. Pete trova il water rotto, manda il sollecito, compra gli onion rings; Pankow lo archivia e Maurice manda due agenti. In lavanderia Tom si rimette i suoi jeans con dentro un ledger: fermo per riciclaggio, la mail di autistici.org come prova di terrorismo. In cella la schiena tatuata, la telecamera che zooma, «Fa male come un parto gemellare», l'interferenza su tutti i monitor. Fine del libro."
 merged_from:
   - 17-la-vellutata-di-zucca.md (v0.3)
