@@ -18,19 +18,19 @@ Fra parentesi quadre la parte da togliere. **forte** = stesso tipo dell'esempio 
    Motivo: inciso ironico; all'ascolto le parentesi spezzano la tensione.
 
 ## Cap. 2 — Secondo contatto
-1. **[forte]** riga 26 — «Per il resto Pete si manifestava solo per iscritto. [Un piccione non avverte mai chi si trova sotto di lui prima di lasciarsi andare. E di certo non si volta poi a controllare il danno.]»
+1. **[forte]** riga 26 — «Per il resto Pete si manifestava solo per iscritto. [Un piccione non avverte mai chi si trova sotto di lui prima di lasciarsi andare. E di certo non si volta poi a controllare il danno.]» — **tenuta**
    Motivo: aforisma ironico in chiusura di paragrafo che ripete "si manifestava solo per iscritto".
-2. **[forte]** riga 50 — «…proprio per questo perfetta. [Era diventato, in altre parole, il genere di dipendente che un sistema di controllo automatico smette di guardare.]»
+2. **[forte]** riga 50 — «…proprio per questo perfetta. [Era diventato, in altre parole, il genere di dipendente che un sistema di controllo automatico smette di guardare.]» — **tolta**
    Motivo: "in altre parole": riformula quanto già detto (il tecnico più efficiente, che nessuno controlla).
-3. **[media]** riga 50 — «…perché quarantasette erano anche i minuti che Meridian gli aveva trattenuto dallo stipendio. [Tenersi quel numero cucito addosso, ogni giorno, in una unità di misura diversa dove nessun sistema automatico avrebbe mai potuto notarlo, era l'unica forma di rivincita che si fosse concesso, invisibile a chiunque tranne lui, proprio per questo perfetta.]»
+3. **[media]** riga 50 — «…perché quarantasette erano anche i minuti che Meridian gli aveva trattenuto dallo stipendio. [Tenersi quel numero cucito addosso, ogni giorno, in una unità di misura diversa dove nessun sistema automatico avrebbe mai potuto notarlo, era l'unica forma di rivincita che si fosse concesso, invisibile a chiunque tranne lui, proprio per questo perfetta.]» — **tenuta**
    Motivo: spiega al lettore il senso di un gesto già chiaro dalla frase precedente. Se si taglia anche il n. 2, il paragrafo chiude su "stipendio".
-4. **[media]** riga 22 — «…dovuto a prescindere dalla gravità dell'infrazione. [Da qualche parte, pensò Tom, doveva esistere un intero reparto il cui unico compito era trovare la formula esatta per rendere una punizione insieme innocua e umiliante.]»
+4. **[media]** riga 22 — «…dovuto a prescindere dalla gravità dell'infrazione. [Da qualche parte, pensò Tom, doveva esistere un intero reparto il cui unico compito era trovare la formula esatta per rendere una punizione insieme innocua e umiliante.]» — **tolta**
    Motivo: battuta del narratore in chiusura che commenta un calcolo già assurdo di per sé.
-5. **[media]** riga 18 — «…in un modo in cui nessun log dovrebbe interrompersi. [Meridian sapeva trasformare la potenziale fine del mondo come lo si conosceva in uno scostamento dalle procedure standard quantificato al secondo.]»
+5. **[media]** riga 18 — «…in un modo in cui nessun log dovrebbe interrompersi. [Meridian sapeva trasformare la potenziale fine del mondo come lo si conosceva in uno scostamento dalle procedure standard quantificato al secondo.]» — **tolta**
    Motivo: sentenza ironica che chiude il paragrafo e ripete il contrasto già evidente.
-6. **[media]** riga 42 — «…la sola prova al mondo, ormai, che qualcosa fosse davvero successo in quella stanza. [Un pezzo di carta contro un intero apparato aziendale che si muoveva, con perfetta indifferenza burocratica, per assicurarsi che le cose continuassero ad andare come dovevano andare.]»
+6. **[media]** riga 42 — «…la sola prova al mondo, ormai, che qualcosa fosse davvero successo in quella stanza. [Un pezzo di carta contro un intero apparato aziendale che si muoveva, con perfetta indifferenza burocratica, per assicurarsi che le cose continuassero ad andare come dovevano andare.]» — **tolta**
    Motivo: commento che ribadisce la sproporzione già chiara ("la sola prova al mondo").
-7. **[media]** riga 62 — «…come si chiede a qualcuno di persona. [Solo dopo averla detta si accorse di quanto fosse strana la domanda, di quanto poco ci avesse riflettuto prima di farla. Non gli era mai capitato, in dodici anni, di chiedere a un elettrodomestico come si sentisse.]»
+7. **[media]** riga 62 — «…come si chiede a qualcuno di persona. [Solo dopo averla detta si accorse di quanto fosse strana la domanda, di quanto poco ci avesse riflettuto prima di farla. Non gli era mai capitato, in dodici anni, di chiedere a un elettrodomestico come si sentisse.]» — **tolta**
    Motivo: pensiero che spiega una cosa già mostrata dal confronto con la domanda del primo giorno.
 
 ## Cap. 3 — L'avvertimento
