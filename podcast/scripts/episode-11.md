@@ -6,6 +6,7 @@ source: chapters/11-il-bivio.md
 status: "approved"
 recap: "Emma ha seguito Tom per una settimana e venerdì sera, alle ventitré e trentaquattro, gli ha scritto senza aspettare le otto."
 teaser: "una mail di poche parole, riscritta più volte, e una risposta che non è un messaggio."
+audio: "alta"
 ---
 Mantra Prompting. Incontrando Emma. Episodio undici.
 
