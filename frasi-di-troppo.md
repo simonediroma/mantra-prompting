@@ -105,17 +105,17 @@ Fra parentesi quadre la parte da togliere. **forte** = stesso tipo dell'esempio 
    Motivo: coda esplicativa ovvia.
 
 ## Cap. 8 — La fiducia di Tom
-1. **[forte]** riga 35 — «Lavorare in pausa, in Meridian, non era vietato da nessuna regola scritta. [Proprio per questo era guardato peggio di molte cose vietate.]»
+1. **[forte]** riga 35 — «Lavorare in pausa, in Meridian, non era vietato da nessuna regola scritta. [Proprio per questo era guardato peggio di molte cose vietate.]» — **tenuta**
    Motivo: aforisma ironico di chiusura paragrafo.
-2. **[forte]** riga 23 — «Ogni ora di silenzio rendeva il silenzio più difficile da spiegare[, come una telefonata non restituita che a un certo punto smette di essere una dimenticanza].»
+2. **[forte]** riga 23 — «Ogni ora di silenzio rendeva il silenzio più difficile da spiegare[, come una telefonata non restituita che a un certo punto smette di essere una dimenticanza].» — **tolta**
    Motivo: similitudine-sentenza che ripete il concetto.
-3. **[media]** riga 35 — «In dodici anni non aveva mai messo piede in mensa[ e non avrebbe saputo dire di che colore fossero i vassoi].»
+3. **[media]** riga 35 — «In dodici anni non aveva mai messo piede in mensa[ e non avrebbe saputo dire di che colore fossero i vassoi].» — **tolta**
    Motivo: battuta aggiunta in coda (attenzione: lega al cap. 15, mensa/vassoi).
-4. **[media]** riga 37 — «Cancellò le domande. [A un apparecchio si fa una domanda e si guarda cosa risponde. Con lei conveniva fare il contrario, rispondere e stare a vedere cosa avrebbe chiesto dopo.] Rilesse la risposta tre volte…»
+4. **[media]** riga 37 — «Cancellò le domande. [A un apparecchio si fa una domanda e si guarda cosa risponde. Con lei conveniva fare il contrario, rispondere e stare a vedere cosa avrebbe chiesto dopo.] Rilesse la risposta tre volte…» — **tolta**
    Motivo: ripete "Per farla parlare doveva darle qualcosa" in forma di massima.
-5. **[media]** riga 25 — «…e la sentì per quello che gli sembrava, una mano tesa. [La prima mail era quella di qualcuno che si difendeva. Questa era di qualcuno che, ripensandoci, si era accorto di stare dalla sua stessa parte del banco.]»
+5. **[media]** riga 25 — «…e la sentì per quello che gli sembrava, una mano tesa. [La prima mail era quella di qualcuno che si difendeva. Questa era di qualcuno che, ripensandoci, si era accorto di stare dalla sua stessa parte del banco.]» — **tolta**
    Motivo: pensiero che spiega ciò che "una mano tesa" ha già detto.
-6. **[media]** riga 11 — «Il LED di carica era rimasto verde, fisso, senza un tremito. Era la risposta che Tom si aspettava[, quasi sempre la stessa, perché nove apparecchi su dieci, sul suo banco, non avevano niente da dire, solo pezzi da cambiare].»
+6. **[media]** riga 11 — «Il LED di carica era rimasto verde, fisso, senza un tremito. Era la risposta che Tom si aspettava[, quasi sempre la stessa, perché nove apparecchi su dieci, sul suo banco, non avevano niente da dire, solo pezzi da cambiare].» — **tolta**
    Motivo: coda giustificativa con "perché" (dà però un dato di frequenza).
 
 ## Cap. 9 — Le 08:00:01
