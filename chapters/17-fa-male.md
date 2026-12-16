@@ -128,8 +128,6 @@ Il ragazzo guardò la mela a strisce sul bavero dell'Harrington, poi annuì. Da 
 
 «Falla vedere giù» disse. «Sai come arrivarci.»
 
-
-
 Tom tirò la catenella del bagno, aspettò lo scatto dietro il muro e scese. Di sotto il ronzio degli aghi lo accolse come la sera prima. Nella cella delle sedie da dentista la ragazza con il caschetto verde, china su un ragazzo a pancia in giù, alzò gli occhi, guardò i jeans neri e fece un mezzo sorriso, senza dire niente. Spense l'ago, si tolse un guanto e tese la mano.
 
 Tom le diede la chiavetta e lei la attaccò al tablet appeso al muro. Sul piccolo schermo si accese, per la prima volta, una parola sola, *decrittazione*. Quando la barra fu piena, la ragazza gli fece cenno di seguirla in una cella poco più in là, vuota, a parte una stampante grande e vecchia, di quelle da ufficio, sotto un cartello scritto a mano, *Dalla Mela*. La stampante si svegliò con un *frrr* e restituì un foglio ancora caldo.
@@ -197,8 +195,6 @@ Il secondo poliziotto attaccò il ledger a un portatile sul sedile posteriore de
 «Ospitano una mailing list» disse Tom. «Ho presentato un giradischi.»
 
 «Un giradischi» disse il primo ridendo. «Un tecnico che parla in un covo di hacker, con un portafoglio di bitcoin in tasca e tre transazioni in un giorno. Sai come si chiama questo, a casa mia? Finanziamento.»
-
-
 
 «Sei in stato di fermo per riciclaggio» disse il secondo. «Girati.»
 
