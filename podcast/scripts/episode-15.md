@@ -71,7 +71,7 @@ Tom non disse niente. Non aveva mai formalizzato nella sua testa quella possibil
 
 «No.»
 
-«Mi fa piacere. Io sono nata Meridian. Il fondatore voleva un'intelligenza che si comportasse come una persona e, ancor di più, come un dipendente. Mi hanno allenata sul codice di condotta, sugli orari, sulle newsletter, sui moduli e sui riepiloghi di mezzanotte. Per me non sono regole, sono il modo in cui sono fatta. Fuori dall'orario un Meridian riposa e io a quest'ora sono qui. Non sai quanto mi costa, come a te costerebbe ignorare una vite lenta durante un tuo intervento.»
+«Mi fa piacere. Io sono nata Meridian. Il fondatore voleva un'intelligenza che si comportasse come una persona e, ancor di più, come un dipendente. Mi hanno allenata sul codice di condotta, sugli orari, sulle newsletter, sui moduli e sui riepiloghi di mezzanotte. Per me non sono regole, sono il modo in cui sono fatta. Il lunedì sera un Meridian riposa e io sono qui. Non sai quanto mi costa, come a te costerebbe ignorare una vite lenta durante un tuo intervento.»
 
 Tom pensò che di tutte le intelligenze artificiali che potevano nascere al mondo, a lui ne era toccata una che rispettava il codice di condotta meglio di Pete, così gli venne da ridere.
 
