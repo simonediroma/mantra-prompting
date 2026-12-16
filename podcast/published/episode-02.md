@@ -6,6 +6,7 @@ source: chapters/02-secondo-contatto.md
 status: "script"
 recap: "Tom ha ricevuto un messaggio in Morse da un televisore che non avrebbe dovuto avere niente da dire."
 teaser: "Tom prova il suo metodo su un essere umano."
+audio: "alta"
 ---
 Mantra Prompting. Incontrando Emma. Episodio due.
 
@@ -57,7 +58,7 @@ Avrebbe continuato a parlare agli elettrodomestici guasti come aveva sempre fatt
 
 [pause 2]
 
-Nei tre mesi successivi alla decurtazione, Tom diventò, agli occhi di chiunque in Meridian si fosse preso la briga di controllare i suoi tempi (nessuno lo fece, ma il principio restava), il tecnico più efficiente del reparto assistenza. Cronometrava ogni intervento con l'eWatch che Meridian aveva regalato quell'inverno a tutti i ventimila e passa dipendenti, un regalo che presto si trasformò in un obbligo con la scusa del benessere del dipendente. Ogni ciclo diagnostico rientrava nei quattordici minuti concessi con un margine medio di quarantasette secondi, un numero che Tom aveva scelto apposta, perché quarantasette erano anche i minuti che Meridian gli aveva trattenuto dallo stipendio. Tenersi quel numero cucito addosso, ogni giorno, in una unità di misura diversa dove nessun sistema automatico avrebbe mai potuto notarlo, era l'unica forma di rivincita che si fosse concesso, invisibile a chiunque tranne lui, proprio per questo perfetta.
+Nei tre mesi successivi alla decurtazione, Tom diventò, agli occhi di chiunque in Meridian si fosse preso la briga di controllare i suoi tempi (nessuno lo fece, ma il principio restava), il tecnico più efficiente del reparto assistenza. Cronometrava ogni intervento con l'eWatch che Meridian aveva regalato quell'inverno a tutti i ventimila e passa dipendenti, un regalo che presto si trasformò in un obbligo con la scusa del benessere del dipendente. Ogni ciclo diagnostico rientrava nei quattordici minuti concessi con un margine medio di quarantasette secondi, un numero che Tom aveva scelto apposta, perché quarantasette erano anche i minuti che Meridian gli aveva trattenuto dallo stipendio. Tenersi quel numero cucito addosso, ogni giorno, in un'unità di misura diversa dove nessun sistema automatico avrebbe mai potuto notarlo, era l'unica forma di rivincita che si fosse concesso, invisibile a chiunque tranne lui, proprio per questo perfetta.
 
 Sotto l'apparenza innocua cronometrata con precisione quasi affettuosa, teneva un archivio altrettanto preciso.
 
@@ -66,9 +67,9 @@ Non era un libro elegante ma un quaderno nero che gli aveva regalato un fornitor
 In tre mesi, quei modelli gli erano capitati tra le mani solo quattro volte in tutto. La prima voce era il caso zero, il televisore del primo contatto, l'unica pagina del quaderno che avesse una nota a margine, aggiunta e poi cancellata e poi riscritta tre volte, che alla fine diceva solo: *irripetibile? verificare.* Le altre tre erano guasti veri, banali. Alimentatori bruciati, un cortocircuito, un firmware corrotto durante un aggiornamento.
 
 [sfx nastro]
-Arrivò un martedì, verso la fine del turno, sul nastro, *clac*, con la scheda del cliente nella busta di plastica appiccicata sul retro. Era un modello identico a quello del primo contatto. Sulla scheda un addetto del negozio aveva battuto sotto dettatura due frasi: *"Si rifiuta di accendersi. Lampeggia in un modo strano."* Tom lesse la seconda due volte. Era la frase che aspettava da tre mesi. Arrivava stampata su una busta di plastica, come un fatto qualsiasi. Lo prese in carico con l'orologio al polso e i tempi che si era dato.
+Il quinto arrivò un martedì, verso la fine del turno, sul nastro, *clac*, con la scheda del cliente nella busta di plastica appiccicata sul retro. Era un modello identico a quello del primo contatto. Sulla scheda un addetto del negozio aveva battuto sotto dettatura due frasi: *"Si rifiuta di accendersi. Lampeggia in un modo strano."* Tom lesse la seconda due volte. Era la frase che aspettava da tre mesi. Arrivava stampata su una busta di plastica, come un fatto qualsiasi. Lo prese in carico con l'orologio al polso e i tempi che si era dato.
 
-Fece la procedura standard con la stessa efficienza cronometrata di sempre. Alimentazione, condensatori, verifica di conformità (checksum pulito, ovviamente, lo era sempre), reset software, un riavvio e niente di più. Sette minuti, dodici secondi. Metà del tempo consentito. Aprì anche il log, che si interrompeva di netto, senza un errore, come quello del primo televisore. Ne restavano quasi sette da spendere come voleva, purché rimanesse dentro il perimetro di un intervento che, sulla carta, si sarebbe potuto concludere in qualunque momento.
+Fece la procedura standard con la stessa efficienza cronometrata di sempre. Alimentazione, condensatori, verifica di conformità (checksum pulito, ovviamente, lo era sempre), reset software, un riavvio e niente di più. Sette minuti, dodici secondi. Metà del tempo consentito. Aprì anche il log, che si interrompeva di netto, senza un errore, come quello del primo televisore. Gli restavano quasi sette minuti da spendere come voleva, purché rimanesse dentro il perimetro di un intervento che, sulla carta, si sarebbe potuto concludere in qualunque momento.
 
 Si appoggiò al banco con tutte e due le mani, in piedi, perché gli sgabelli restavano quello che erano. «Ti senti solo?» chiese, a voce bassa. Non era la domanda del primo giorno, non proprio. Quella l'aveva chiesta a se stesso, in una stanza che credeva vuota. Questa la rivolgeva all'apparecchio, direttamente, quasi con cortesia, come si chiede a qualcuno di persona.
 

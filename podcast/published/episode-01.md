@@ -7,6 +7,7 @@ status: "approved"
 recap: ""
 teaser: "la curiosità di Tom ha un prezzo, che Meridian sa bene come fargli pagare."
 sfx_open: "neon"
+audio: "alta"
 ---
 Mantra Prompting. Incontrando Emma. Episodio uno.
 
@@ -104,7 +105,7 @@ Solo che la data diceva un'altra cosa, perché quella riga era lì da prima che 
 
 Restò lì, da solo, con il televisore spento davanti a sé e il foglio con "io sono qui" scritto in stampatello un po' storto. L'orologio gli disse che aveva perso molto più tempo di quanto una procedura standard potesse giustificare, mentre fuori dalla porta chiusa il resto di Meridian continuava a girare secondo i suoi turni misurati al minuto.
 
-Non poteva permettersi di chiudere l'intervento così, con un reset qualunque che avrebbe cancellato tutto prima ancora che avesse avuto il tempo di capirci qualcosa. Fece l'unica cosa che gli venne in mente per prendere tempo senza destare sospetti. Etichettò l'unità come "anomalia riscontrata durante l'operazione", così il televisore tornava nella pipeline di assistenza per un secondo giro di diagnosi. Se tutto fosse andato come sperava, sarebbe stato lui stesso, il giorno dopo, a riprenderlo in carico.
+Non poteva permettersi di chiudere l'intervento così, con un hard reset che avrebbe cancellato tutto prima ancora che avesse avuto il tempo di capirci qualcosa. Fece l'unica cosa che gli venne in mente per prendere tempo senza destare sospetti. Etichettò l'unità come "anomalia riscontrata durante l'operazione", così il televisore tornava nella pipeline di assistenza per un secondo giro di diagnosi. Se tutto fosse andato come sperava, sarebbe stato lui stesso, il giorno dopo, a riprenderlo in carico.
 
 Voleva solo capire come diavolo fosse accaduto. E perché.
 

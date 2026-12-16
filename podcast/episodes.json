@@ -1,24 +1,24 @@
 {
   "episode-01": {
-    "length": 9201130,
-    "md5": "eae5ceecb3b5",
+    "length": 12288594,
+    "md5": "d590184698df",
     "pub": 1795901606,
-    "rev": 6,
-    "seconds": 766
+    "rev": 7,
+    "seconds": 768
   },
   "episode-02": {
-    "length": 8808355,
-    "md5": "092d38b84ce1",
+    "length": 11646192,
+    "md5": "af30a7e2dc5e",
     "pub": 1795901666,
-    "rev": 5,
-    "seconds": 733
+    "rev": 6,
+    "seconds": 727
   },
   "episode-03": {
-    "length": 8990792,
-    "md5": "f9a5f4062fd6",
+    "length": 11968019,
+    "md5": "0e2e4b584cc9",
     "pub": 1795901726,
-    "rev": 5,
-    "seconds": 749
+    "rev": 6,
+    "seconds": 747
   },
   "episode-04": {
     "length": 9345335,
