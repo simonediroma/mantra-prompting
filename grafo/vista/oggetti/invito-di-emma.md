@@ -8,7 +8,6 @@ L'invito in calendario con cui Emma risponde alla richiesta di Tom: una call all
 
 - «Invito · Emma · oggi, 15:00 · Sentiamoci oggi pomeriggio, alle tre. Non riesco a fare meeting in presenza oggi.» *(cap. 12 r. 54-55)*
 - Mandato alle dieci; un invito si accetta senza scrivere *(cap. 12 r. 40)*
-- «Oggi» è la prima bugia di Emma a Tom *(cap. 12 r. 36)*
 - Tom accetta senza una parola; nel suo calendario, visibile a Pete, alle 10:02 compare un blocco verde alle 15 *(cap. 12 r. 61-63)*
 - Per Tom: aveva chiesto una stanza e gli arriva uno schermo, cioè la sua stanza, il suo banco e la telecamera, «con Pete dietro a tutti e tre» *(cap. 12 r. 57)*
 

@@ -6,7 +6,7 @@ Dove i colleghi vanno in pausa pranzo. Tom non ci è mai entrato.
 
 ## Caratteristiche
 
-- In dodici anni Tom non ci ha mai messo piede: non saprebbe dire di che colore siano i vassoi *(cap. 8 r. 35)*
+- In dodici anni Tom non ci ha mai messo piede *(cap. 8 r. 35)*
 - Tom la propone a Emma per «il resto»: un caffè in mensa. Lei dice «Mi va» *(cap. 13 r. 75-79)*
 
 ## Relazioni

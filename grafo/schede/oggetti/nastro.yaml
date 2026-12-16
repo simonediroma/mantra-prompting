@@ -8,7 +8,7 @@ caratteristiche:
   - {testo: "Porta il prossimo apparecchio appena il tecnico preme il pulsante di chiusura dell'intervento; porta via quello finito verso l'uscita", fonte: "c8:15, c8:29"}
   - {testo: "Fermo durante la pausa pranzo; riparte con un «clac» metallico", fonte: "c8:35, c8:39"}
   - {testo: "Da quando c'è, ogni tecnico è chiuso in una stanza singola", fonte: "c8:27"}
-  - {testo: "Parte alle otto; ha «le sue code e le sue priorità»: un banco può restare vuoto qualche minuto a inizio turno", fonte: "c9:11"}
+  - {testo: "Parte alle otto; un banco può restare vuoto qualche minuto a inizio turno", fonte: "c9:11"}
   - {testo: "Per un appuntamento in calendario sospende le consegne: si ferma «con un sospiro di gomma»", fonte: "c13:10"}
 relazioni:
   - {verso: sede-assistenza, tipo: "si trova in"}

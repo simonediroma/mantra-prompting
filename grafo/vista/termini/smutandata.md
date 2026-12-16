@@ -10,7 +10,7 @@ Il dispetto da liceo di Pete, diventato la sua unità di misura delle sanzioni: 
 - Origine: il liceo, da cui Pete «non era mai uscito davvero»; lì era Biff di Ritorno al futuro. Sopra la smutandata: la testa nel cestino della carta (casi gravi) e la testa nel water (occasioni speciali) *(cap. 11 r. 28)*
 - In Meridian niente di questo è permesso: Pete traduce le infrazioni nei dispetti a cui è più affezionato *(cap. 11 r. 28)*
 - Scala: semplice 15 min · doppia 30 · tripla 45 · con testa nel cestino 60 (tetto del supervisore) *(cap. 11 r. 32-35)*
-- Pete usa la stessa parola per fare apprezzamenti sulle concorrenti di Ciao Darwin («Questa è da smutandata»): cambia solo il tono *(cap. 11 r. 38)*
+- Pete usa la stessa parola per le concorrenti di Ciao Darwin («Questa è da smutandata») *(cap. 11 r. 38)*
 - Esempi: scrivere il cognome di un cliente in una nota vale «meno di una smutandata»; aprire una mail fuori orario è una semplice; rispondere a quell'ora la fa doppia; col precedente dei 47 minuti, tripla *(cap. 11 r. 42, cap. 11 r. 58)*
 - Mail aperta alle otto in punto, in orario: «niente smutandata» *(cap. 12 r. 44)*
 - Meeting inutile: doppia smutandata, trenta minuti (ma per sanzionarlo deve prima esserci) *(cap. 12 r. 50)*

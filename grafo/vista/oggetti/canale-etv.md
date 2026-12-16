@@ -18,7 +18,7 @@ Il canale YouTube che ha caricato il video di yoga generato. Un'operazione siste
 - È uno dei canali per cui Emma produce: il tutorial sul rinforzo lombare per impiegati è «contenuto perfetto per eTv» *(cap. 6 r. 36)*
 - Tra i suoi video ci sono quelli di yoga, «fatti per essere seguiti in casa, davanti a uno schermo grande» *(cap. 7 r. 23)*
 - Emma ne ha un pannello di controllo *(cap. 7 r. 41)*
-- Il pannello si congratula per «la costanza delle pubblicazioni, che costante non era mai stata» *(cap. 7 r. 41)*
+- Il pannello si congratula per «la costanza delle pubblicazioni» *(cap. 7 r. 41)*
 - Per Tom: un canale senza nome di cui risponde un indirizzo Meridian. Non sa se sia un progetto aziendale o qualcosa che Emma porta avanti da sola *(cap. 8 r. 37)*
 
 ## Cosa NON dice il testo

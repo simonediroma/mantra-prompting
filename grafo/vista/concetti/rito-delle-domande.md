@@ -10,8 +10,8 @@ Tom parla agli apparecchi guasti e tende loro trappole verbali: rito scaramantic
 - Tecnica: comando arbitrario e verificabile, domanda ripetuta o capovolta per vedere se la risposta regge *(cap. 1 r. 61, cap. 1 r. 65, cap. 2 r. 68)*
 - Dopo la sanzione decide di continuare: «quella non gliela avrebbe tolta nessuna comunicazione formale» *(cap. 2 r. 46)*
 - Esteso per la prima volta a una persona: «mai chiedere direttamente quello che vuoi sapere, tendere la domanda giusta e osservare dove cade» *(cap. 3 r. 14)*
-- Con la signora: la domanda più piccola e aperta possibile («In che senso, scusi?») e il silenzio *(cap. 3 r. 30, cap. 3 r. 34)*
-- Quasi sempre la risposta è un guasto: il LED di carica resta verde, fisso *(cap. 8 r. 11)*
+- Con la signora: una domanda minima («In che senso, scusi?») e il silenzio *(cap. 3 r. 30, cap. 3 r. 34)*
+- La risposta attesa è un guasto: il LED di carica resta verde, fisso *(cap. 8 r. 11)*
 
 ## Relazioni
 

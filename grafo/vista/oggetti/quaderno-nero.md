@@ -19,7 +19,7 @@ L'archivio privato di Tom: un quaderno tenuto solo a casa, dove ogni sera regist
 - Voce 5: il secondo televisore, con la riga «ce n'è più di uno.» *(cap. 2 r. 78)*
 - La quinta voce contiene numero di telefono, nome e indirizzo della signora Voss *(cap. 3 r. 10)*
 - Sotto la quinta voce Tom annota: «video in arrivo su WhatsApp.» *(cap. 3 r. 50)*
-- Sotto la voce Voss, la sera del video: «consapevole. Benevolo, non ostile.» Le prime parole scritte «con vera certezza» *(cap. 3 r. 76)*
+- Sotto la voce Voss, la sera del video: «consapevole. Benevolo, non ostile.» *(cap. 3 r. 76)*
 - Tom ricorda a memoria il numero di serie del televisore della signora Voss *(cap. 4 r. 10)*
 - Ha una «colonna dei dati del proprietario»: per la Voss aggiunge l'eWatch al polso nella foto, «un apparecchio Meridian nella stessa casa» *(cap. 4 r. 36)*
 - Sotto la voce Voss: «causa confermata. Vedi video: perché quello, non un altro.» *(cap. 4 r. 36)*

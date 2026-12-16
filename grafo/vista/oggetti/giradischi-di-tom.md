@@ -10,7 +10,7 @@ L'hobby di Tom: un giradischi di ottant'anni fa a cui ha insegnato, con un model
 - Corregge l'equalizzazione in base al peso del disco e alla posizione di chi ascolta rispetto agli speaker *(cap. 1 r. 15)*
 - Ha un «modellino IA» che ogni tanto si ferma a riassumere i dati: nel suo log compare «compacting context», visto da Tom decine di volte *(cap. 1 r. 87)*
 - Spiegato a una festa svuota la stanza in novanta secondi *(cap. 1 r. 15)*
-- Sta nella stanza unica di casa; coperto da uno strato di polvere «che si accumula solo quando qualcosa viene evitato apposta» *(cap. 4 r. 42)*
+- Sta nella stanza unica di casa; coperto da uno strato di polvere sottile *(cap. 4 r. 42)*
 - Comando vocale: «Calibra l'audio, sono qui.» *(cap. 4 r. 42)*
 - Costruito con l'aiuto di un assistente IA *(cap. 4 r. 50)*
 - Spento da Tom prima di andare a dormire *(cap. 5 r. 14)*

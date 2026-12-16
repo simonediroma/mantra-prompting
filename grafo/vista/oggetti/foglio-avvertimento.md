@@ -9,7 +9,7 @@ Il foglio su cui Tom ricompone, a casa, il messaggio del video della signora Vos
 - Tom resta chino sul foglio fino a indolenzirsi il collo *(cap. 3 r. 70)*
 - Testo: STAI / ESAGERANDO / CON / LO / YOGA / IL / TUO / CUORE / NON / REGGE / PIU / FERMATI / O / RISCHI / LA / VITA *(cap. 3 r. 68)*
 - Tom lo ripiega *(cap. 3 r. 72)*
-- Le prime due parole, STAI / ESAGERANDO, tornano in mente a Tom davanti ai titoli «yoga fit»: «nessuno esagera con lo yoga dolce» *(cap. 4 r. 52)*
+- Le prime due parole, STAI / ESAGERANDO, tornano in mente a Tom davanti ai titoli «yoga fit» *(cap. 4 r. 52)*
 - Il messaggio è «l'unica volta in cui Tom l'aveva visto parlarle»; è ciò che smentisce la parola «minacciata» *(cap. 12 r. 16)*
 
 ## Cosa NON dice il testo

@@ -23,7 +23,6 @@ Tecnico dell'assistenza Meridian, 53 anni, smanettone. Protagonista: agli appare
 - Ha incrociato Pete di persona sì e no tre volte in dodici anni; ne riconosce il passo e cambia strada *(cap. 2 r. 26)*
 - Va al lavoro in autobus *(cap. 3 r. 54)*
 - Lavora in piedi, appoggiato al banco con due mani *(cap. 2 r. 62)*
-- In dodici anni non aveva mai chiesto a un elettrodomestico come si sentisse *(cap. 2 r. 62)*
 - Si presenta al telefono col suo vero nome: «sono Tom» *(cap. 3 r. 20)*
 - Esce sempre abbastanza presto da arrivare con un quarto d'ora di margine prima del turno *(cap. 3 r. 12)*
 - Non è solito mentire agli esseri umani, solo agli elettrodomestici; recita male e se ne stizzisce *(cap. 3 r. 10, cap. 3 r. 14)*
@@ -40,7 +39,7 @@ Tecnico dell'assistenza Meridian, 53 anni, smanettone. Protagonista: agli appare
 - Non gli interessa la morte in sé né fare giustizia: vuole sapere cosa è successo, il meccanismo *(cap. 4 r. 26)*
 - Davanti alla notizia della morte posa il cacciavite «con più cura del necessario»: non ha un'etichetta pronta per quello che prova *(cap. 4 r. 22)*
 - Non ha mai incontrato di persona la signora Voss *(cap. 4 r. 26)*
-- Cognome: Vardju. Suona slavo; in Meridian gli dà «un'aria da smanettone» *(cap. 4 r. 46)*
+- Cognome: Vardju. Suona slavo, quasi minaccioso *(cap. 4 r. 46)*
 - Origini sarde: i trisavoli lasciarono la Sardegna più di un secolo prima; gliene parlavano il padre e la nonna *(cap. 4 r. 44)*
 - Non parla italiano, non l'ha mai imparato davvero, ma ci entra in sintonia *(cap. 4 r. 44)*
 - Musica per concentrarsi davanti a uno schermo: Tango dei Matia Bazar, che non metteva da anni *(cap. 4 r. 44)*
@@ -48,7 +47,7 @@ Tecnico dell'assistenza Meridian, 53 anni, smanettone. Protagonista: agli appare
 - Pulisce gli occhiali da lettura sul bordo della felpa *(cap. 4 r. 48)*
 - Affronta una ricerca come un guasto multiplo: elimina prima le variabili più ovvie, non le più interessanti *(cap. 4 r. 48)*
 - Usa un assistente IA: non gli chiede di indovinare, gli chiede di ordinare per un profilo *(cap. 4 r. 50)*
-- I quindici minuti di anticipo sono intoccabili: quando gli serve tempo lo prende dal sonno, alzandosi un'ora prima *(cap. 5 r. 18)*
+- Per lavorare al video si alza un'ora prima del solito *(cap. 5 r. 18)*
 - Chiude la porta del laboratorio a doppia mandata, «clac clac», come sempre *(cap. 5 r. 34)*
 - Dentro Meridian non lascia tracce: «ogni clic aveva un proprietario» *(cap. 5 r. 36)*
 - Circa dieci anni prima era «agli inizi della propria carriera in Meridian» *(cap. 5 r. 48)*
@@ -67,7 +66,6 @@ Tecnico dell'assistenza Meridian, 53 anni, smanettone. Protagonista: agli appare
 - A ogni apparecchio fa una domanda, per abitudine: all'aspirapolvere se è stanco, al microonde se lo fa apposta, al tostapane se ha qualcosa da dirgli *(cap. 8 r. 11, cap. 8 r. 29, cap. 8 r. 41)*
 - Legge la prima risposta di Emma in piedi, col cappuccio della felpa già tirato su, e resta così finché il corridoio non si svuota *(cap. 8 r. 19)*
 - Scrive le mail come schede: toglie un aggettivo a ogni rilettura finché restano solo i fatti *(cap. 8 r. 37)*
-- Con Emma inverte il suo metodo: non domandare e osservare, ma rispondere e vedere cosa lei chiede dopo *(cap. 8 r. 37)*
 - La telefonata alla signora Voss è «l'unico momento in cui l'aveva sentita viva»: è ciò che gli costa di più tacere *(cap. 8 r. 33)*
 - Sente di «doverla conoscere», «come si sa una cosa già vista da qualche parte senza ricordare dove» *(cap. 8 r. 43)*
 - Arriva alle otto meno un quarto, cappuccio abbassato, chiave già in mano; accende il neon, posa la chiave sul banco *(cap. 9 r. 9)*
@@ -75,7 +73,7 @@ Tecnico dell'assistenza Meridian, 53 anni, smanettone. Protagonista: agli appare
 - Parla alla stanza «con il tono che usava per i televisori»: «E tu come fai a saperlo?» *(cap. 9 r. 21)*
 - Riconosce il passo di Pete dopo «anni di incroci evitati» *(cap. 9 r. 23)*
 - Monta lame «da prima di avere gli occhiali da lettura»: dimenticare la rondella è il primo lavoro che gli va male *(cap. 9 r. 29)*
-- Distingue ciò che ha voglia di credere da ciò che è provato: «Non era una prova», se lo dice con le parole precise *(cap. 9 r. 27)*
+- Distingue ciò che spera da ciò che è provato: «Non era una prova» *(cap. 9 r. 27)*
 - Scrive «come scrivono i tecnici di Meridian, cioè come se ogni aggettivo costasse una decurtazione» *(cap. 10 r. 9)*
 - Di notte tiene l'eWatch sul comodino, accanto a un bicchiere *(cap. 11 r. 10)*
 - La posta aziendale gli arriva anche sul computer di casa *(cap. 11 r. 10-14)*

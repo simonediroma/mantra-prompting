@@ -6,7 +6,6 @@ La formula con cui i rilevatori pubblici rispondono sul modello che ha generato 
 
 ## Caratteristiche
 
-- «Una formula asettica, come quella con cui certi referti evitano di scrivere la parola che tutti aspettano» *(cap. 5 r. 28)*
 - Tom se la porta in testa per tutto il turno «come un sassolino nella scarpa» *(cap. 5 r. 30)*
 
 ## Relazioni

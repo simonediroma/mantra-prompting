@@ -8,7 +8,7 @@
 
 - Testo: «Emma, possiamo fissare un meeting in presenza? Tom» *(cap. 12 r. 32)*
 - Scritta dopo due versioni cancellate, rilette con gli occhi di Pete; inviata alle 8:26 a banco vuoto *(cap. 12 r. 28)*
-- Niente «ciao», niente sulla domanda, sulla signora, sul registro: «una frase a cui un supervisore non avrebbe potuto togliere niente» *(cap. 12 r. 34)*
+- Niente «ciao», niente sulla domanda, sulla signora, sul registro *(cap. 12 r. 34)*
 - Tom intende una stanza e due sedie *(cap. 12 r. 34)*
 - Con questa mail a Pete si apre l'intero thread *(cap. 12 r. 44)*
 

@@ -9,7 +9,7 @@ La telecamera sopra la porta del laboratorio di Tom. I supervisori ne vedono un'
 - Avvitata al muro nell'angolo sopra lo stipite della porta *(cap. 12 r. 61)*
 - Al buio toglie da sola il filtro davanti all'obiettivo, con un «clic», e passa al bianco e nero con la massima sensibilità *(cap. 12 r. 61)*
 - Pannello: «Laboratorio · Divisione Assistenza Tecnica · Tom · Accesso supervisore: anteprima in diretta, fino a 7 scatti a comando · Video completo: riservato agli ispettori interni» *(cap. 12 r. 67-69)*
-- Per Pete sette scatti bastano: dove c'è una trascrizione servono solo a «mettere una faccia accanto alle parole» *(cap. 12 r. 71)*
+- Per Pete sette scatti bastano *(cap. 12 r. 71)*
 - Anteprima per il supervisore: grande come un francobollo, a quadratini, senza audio. Scatti: nitidi, a grandezza piena, sette *(cap. 13 r. 17)*
 - Il limite dei sette scatti viene dall'ufficio legale: sette foto nitide sono il massimo che un dipendente possa sopportare senza fare causa, otto no *(cap. 13 r. 17)*
 - È orientabile dal pannello con due frecce: il motore fa «zzz». In quella stanza Tom non l'aveva mai sentito *(cap. 13 r. 43-45)*

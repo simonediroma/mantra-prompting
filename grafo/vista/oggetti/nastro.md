@@ -11,7 +11,7 @@ Il nastro che porta gli apparecchi alle stanze dei tecnici. Fruscio in corridoio
 - Porta il prossimo apparecchio appena il tecnico preme il pulsante di chiusura dell'intervento; porta via quello finito verso l'uscita *(cap. 8 r. 15, cap. 8 r. 29)*
 - Fermo durante la pausa pranzo; riparte con un «clac» metallico *(cap. 8 r. 35, cap. 8 r. 39)*
 - Da quando c'è, ogni tecnico è chiuso in una stanza singola *(cap. 8 r. 27)*
-- Parte alle otto; ha «le sue code e le sue priorità»: un banco può restare vuoto qualche minuto a inizio turno *(cap. 9 r. 11)*
+- Parte alle otto; un banco può restare vuoto qualche minuto a inizio turno *(cap. 9 r. 11)*
 - Per un appuntamento in calendario sospende le consegne: si ferma «con un sospiro di gomma» *(cap. 13 r. 10)*
 
 ## Relazioni

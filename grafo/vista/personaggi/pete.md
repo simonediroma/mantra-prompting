@@ -12,7 +12,7 @@ Supervisore della Divisione Assistenza Tecnica. Nei cap. 1-2 esiste solo come fi
 - Non nominato nel cap. 3, ma è «il supervisore» a cui un ritardo di pochi minuti darebbe «un nuovo pretesto» *(cap. 3 r. 54)*
 - Non nominato nel cap. 3: sotto i cinque minuti il ritardo non gli viene comunicato *(cap. 3 r. 56)*
 - Per Tom è il supervisore che sa «trasformare in un provvedimento» una chiamata fuori procedura *(cap. 8 r. 33)*
-- Prima apparizione in scena, senza parole. Completo nero, camicia bianca, «una schiena larga quanto un armadio a due ante e più o meno della stessa forma» *(cap. 9 r. 23)*
+- Prima apparizione in scena, senza parole. Completo nero, camicia bianca, «una schiena larga quanto un armadio a due ante» *(cap. 9 r. 23)*
 - Passo pesante, un po' strascicato sul tallone *(cap. 9 r. 23)*
 - Davanti alla porta accostata di Tom rallenta, gira la testa di qualche grado verso l'interno, non si ferma, non dice nulla; prosegue verso le scale *(cap. 9 r. 23)*
 - È il supervisore a cui arriva l'avviso per la mail fuori orario ricevuta da Tom *(cap. 10 r. 45)*
@@ -32,12 +32,12 @@ Supervisore della Divisione Assistenza Tecnica. Nei cap. 1-2 esiste solo come fi
 - Colazione: onion rings gusto pizza dalla macchinetta del corridoio; dita unte sul mouse *(cap. 12 r. 42, cap. 12 r. 46)*
 - Lavora in open space come tutti i supervisori; sogna un ufficio con una porta, come gli ispettori, e lo snack portato dal carrello *(cap. 12 r. 42)*
 - Guarda le date prima delle parole *(cap. 12 r. 48)*
-- Ciò che non è sotto di lui non gli interessa: Elab, Emma, «cose da nerd», gente che parla «dei sentimenti dei televisori» *(cap. 12 r. 46)*
+- Ciò che non è sotto di lui non gli interessa: Elab, Emma, «cose da nerd» *(cap. 12 r. 46)*
 - Chiama la signora Voss «la vecchia»; dà per scontato che sia morta di cause naturali: «i televisori non ammazzavano nessuno» *(cap. 12 r. 46)*
 - Può vedere il calendario di ogni sottoposto, attivare la trascrizione automatica obbligatoria, aprire il pannello della sorveglianza (anteprima e sette scatti) *(cap. 12 r. 63-69)*
-- «Faceva sempre quello che gli diceva il telefono»: spreca il primo scatto al promemoria, su un uomo che aspetta *(cap. 13 r. 17)*
-- Con gli apparecchi: li muove e si rompono, «l'ordine normale degli eventi»; premere quattro volte come un telecomando che non risponde *(cap. 13 r. 51)*
-- Al liceo diceva davvero «Quel pennarello te lo faccio mangiare»; chi nasconde con il corpo finiva nel suo armadietto *(cap. 13 r. 89-91)*
+- Spreca il primo scatto su un uomo che aspetta *(cap. 13 r. 17)*
+- Con gli apparecchi: preme la freccia più volte, «con il risultato che si ottiene di solito premendo i tasti di una cosa rotta» *(cap. 13 r. 51)*
+- Al liceo diceva davvero «Quel pennarello te lo faccio mangiare» *(cap. 13 r. 89-91)*
 - Si sente limitato dalle stesse regole che fa rispettare; vuole essere ispettore, con accesso illimitato alla sorveglianza *(cap. 13 r. 93)*
 - Camicia pulita; secondo sacchetto di onion rings della giornata *(cap. 13 r. 12, cap. 13 r. 85)*
 - Guarda le date prima delle parole: vede che la morte era nel registro «da giorni, da prima del ricondizionamento» e quindi da prima che Tom rispondesse a Emma. È così che fiuta l'osso *(cap. 12 r. 48)*

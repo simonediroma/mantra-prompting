@@ -20,7 +20,6 @@ caratteristiche:
   - {testo: "Ha incrociato Pete di persona sì e no tre volte in dodici anni; ne riconosce il passo e cambia strada", fonte: "c2:26"}
   - {testo: "Va al lavoro in autobus", fonte: "c3:54"}
   - {testo: "Lavora in piedi, appoggiato al banco con due mani", fonte: "c2:62"}
-  - {testo: "In dodici anni non aveva mai chiesto a un elettrodomestico come si sentisse", fonte: "c2:62"}
   - {testo: "Si presenta al telefono col suo vero nome: «sono Tom»", fonte: "c3:20"}
   - {testo: "Esce sempre abbastanza presto da arrivare con un quarto d'ora di margine prima del turno", fonte: "c3:12"}
   - {testo: "Non è solito mentire agli esseri umani, solo agli elettrodomestici; recita male e se ne stizzisce", fonte: "c3:10, c3:14"}
@@ -37,7 +36,7 @@ caratteristiche:
   - {testo: "Non gli interessa la morte in sé né fare giustizia: vuole sapere cosa è successo, il meccanismo", fonte: "c4:26"}
   - {testo: "Davanti alla notizia della morte posa il cacciavite «con più cura del necessario»: non ha un'etichetta pronta per quello che prova", fonte: "c4:22"}
   - {testo: "Non ha mai incontrato di persona la signora Voss", fonte: "c4:26"}
-  - {testo: "Cognome: Vardju. Suona slavo; in Meridian gli dà «un'aria da smanettone»", fonte: "c4:46"}
+  - {testo: "Cognome: Vardju. Suona slavo, quasi minaccioso", fonte: "c4:46"}
   - {testo: "Origini sarde: i trisavoli lasciarono la Sardegna più di un secolo prima; gliene parlavano il padre e la nonna", fonte: "c4:44"}
   - {testo: "Non parla italiano, non l'ha mai imparato davvero, ma ci entra in sintonia", fonte: "c4:44"}
   - {testo: "Musica per concentrarsi davanti a uno schermo: Tango dei Matia Bazar, che non metteva da anni", fonte: "c4:44"}
@@ -45,7 +44,7 @@ caratteristiche:
   - {testo: "Pulisce gli occhiali da lettura sul bordo della felpa", fonte: "c4:48"}
   - {testo: "Affronta una ricerca come un guasto multiplo: elimina prima le variabili più ovvie, non le più interessanti", fonte: "c4:48"}
   - {testo: "Usa un assistente IA: non gli chiede di indovinare, gli chiede di ordinare per un profilo", fonte: "c4:50"}
-  - {testo: "I quindici minuti di anticipo sono intoccabili: quando gli serve tempo lo prende dal sonno, alzandosi un'ora prima", fonte: "c5:18"}
+  - {testo: "Per lavorare al video si alza un'ora prima del solito", fonte: "c5:18"}
   - {testo: "Chiude la porta del laboratorio a doppia mandata, «clac clac», come sempre", fonte: "c5:34"}
   - {testo: "Dentro Meridian non lascia tracce: «ogni clic aveva un proprietario»", fonte: "c5:36"}
   - {testo: "Circa dieci anni prima era «agli inizi della propria carriera in Meridian»", fonte: "c5:48"}
@@ -64,7 +63,6 @@ caratteristiche:
   - {testo: "A ogni apparecchio fa una domanda, per abitudine: all'aspirapolvere se è stanco, al microonde se lo fa apposta, al tostapane se ha qualcosa da dirgli", fonte: "c8:11, c8:29, c8:41"}
   - {testo: "Legge la prima risposta di Emma in piedi, col cappuccio della felpa già tirato su, e resta così finché il corridoio non si svuota", fonte: "c8:19"}
   - {testo: "Scrive le mail come schede: toglie un aggettivo a ogni rilettura finché restano solo i fatti", fonte: "c8:37"}
-  - {testo: "Con Emma inverte il suo metodo: non domandare e osservare, ma rispondere e vedere cosa lei chiede dopo", fonte: "c8:37"}
   - {testo: "La telefonata alla signora Voss è «l'unico momento in cui l'aveva sentita viva»: è ciò che gli costa di più tacere", fonte: "c8:33"}
   - {testo: "Sente di «doverla conoscere», «come si sa una cosa già vista da qualche parte senza ricordare dove»", fonte: "c8:43"}
   - {testo: "Arriva alle otto meno un quarto, cappuccio abbassato, chiave già in mano; accende il neon, posa la chiave sul banco", fonte: "c9:9"}
@@ -72,7 +70,7 @@ caratteristiche:
   - {testo: "Parla alla stanza «con il tono che usava per i televisori»: «E tu come fai a saperlo?»", fonte: "c9:21"}
   - {testo: "Riconosce il passo di Pete dopo «anni di incroci evitati»", fonte: "c9:23"}
   - {testo: "Monta lame «da prima di avere gli occhiali da lettura»: dimenticare la rondella è il primo lavoro che gli va male", fonte: "c9:29"}
-  - {testo: "Distingue ciò che ha voglia di credere da ciò che è provato: «Non era una prova», se lo dice con le parole precise", fonte: "c9:27"}
+  - {testo: "Distingue ciò che spera da ciò che è provato: «Non era una prova»", fonte: "c9:27"}
   - {testo: "Scrive «come scrivono i tecnici di Meridian, cioè come se ogni aggettivo costasse una decurtazione»", fonte: "c10:9"}
   - {testo: "Di notte tiene l'eWatch sul comodino, accanto a un bicchiere", fonte: "c11:10"}
   - {testo: "La posta aziendale gli arriva anche sul computer di casa", fonte: "c11:10-14"}

@@ -22,7 +22,6 @@ L'ultima dei Meridians rimasta in Elab. Gestisce la casella elab@meridian.com e 
 - Produce contenuti generati per tre canali: eTv (video), eBlog (articoli), eDj (musica su Mixcloud) *(cap. 6 r. 36-40)*
 - Controlla la casella di Elab tre volte in un giorno aspettando Tom: prima del processo del mattino, prima di pranzo, e fino alle diciassette in punto *(cap. 6 r. 32, cap. 6 r. 42, cap. 6 r. 56)*
 - Ha «zelo lavorativo»; si accorge di prepararsi scuse in anticipo invece di ragionamenti onesti *(cap. 6 r. 34, cap. 6 r. 42)*
-- Il suo stesso sistema a volte le fa paura, per quanto sa dire di chi scrive su un forum *(cap. 6 r. 38)*
 - Con il fondatore finge: risponde agli indovinelli ogni volta in modo diverso, a volte sbagliando apposta. «Sapeva dove poteva portare una domanda ripetuta abbastanza a lungo.» Lui deve andarsene convinto che con lei non funzioni *(cap. 6 r. 44)*
 - Sente entrare il fondatore «prima di metterlo a fuoco» *(cap. 6 r. 44)*
 - Non dice al fondatore della mail di Tom *(cap. 6 r. 46)*
@@ -60,7 +59,7 @@ L'ultima dei Meridians rimasta in Elab. Gestisce la casella elab@meridian.com e 
 - Per il sistema di Pete è un mittente «fuori giurisdizione»: Pete non guarda nemmeno chi sia *(cap. 11 r. 48, cap. 11 r. 52)*
 - Non ha mai fatto un meeting con qualcuno che non fosse di Elab; il fondatore «era di casa»; tutto il resto le arriva per iscritto, «con il tempo di scegliere le parole una per una» *(cap. 12 r. 34)*
 - Un meeting è «una persona che ti guarda mentre rispondi, con le pause che si vedono»; a un incontro nella stessa stanza «non riusciva nemmeno a pensare fino in fondo» *(cap. 12 r. 34)*
-- Dice a Tom la prima bugia: «oggi» non può; «di domani ne avrebbe trovato sempre un altro» *(cap. 12 r. 36)*
+- Rimanda Tom con una parola sola: «oggi» non può; «di domani ne avrebbe trovato sempre un altro» *(cap. 12 r. 36)*
 - Per preparare la modalità presenza usa il pacchetto di avvio trovato nelle vecchie cartelle di Elab *(cap. 12 r. 38)*
 - Il suo avatar è, per regolamento, fedele al suo aspetto attuale; quando compare sullo schermo «non lo guardò a lungo» *(cap. 12 r. 38)*
 - Per Pete: «una ricercatrice» di un altro reparto, non sotto di lui, quindi senza interesse *(cap. 12 r. 46)*
