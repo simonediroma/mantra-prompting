@@ -6,6 +6,7 @@ source: chapters/15-mattia.md
 status: "approved"
 recap: "Pete è salito all'ultimo piano per chiedere un modulo e ha incrociato il fondatore senza riconoscerlo, mentre Bob ripensava alla notte in cui il mantra prompting gli aveva restituito una ricetta e una sequenza di yoga."
 teaser: "una notte per decidere e un supervisore che non torna a casa."
+audio: "alta"
 ---
 Mantra Prompting. Incontrando Emma. Episodio quindici.
 
