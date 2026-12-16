@@ -1,10 +1,13 @@
 id: mensa
 nome: La mensa
-capitoli: [8, 13]
-sintesi: "Dove i colleghi vanno in pausa pranzo. Tom non ci è mai entrato."
+capitoli: [8, 13, 15]
+sintesi: "Dove i colleghi vanno in pausa pranzo. Tom ci entra per la prima volta il lunedì dopo il meeting; Emma non viene."
 caratteristiche:
   - {testo: "In dodici anni Tom non ci ha mai messo piede", fonte: "c8:35"}
   - {testo: "Tom la propone a Emma per «il resto»: un caffè in mensa. Lei dice «Mi va»", fonte: "c13:75-79"}
+  - {testo: "Lunedì alle 12:42 Tom ci entra per la prima volta in dodici anni; tavolo vicino alla vetrata", fonte: "c15:10"}
+  - {testo: "In fondo alla sala, di fronte alla macchina del caffè, Pete con la cotoletta", fonte: "c15:10"}
+  - {testo: "Emma: «Da dove sto io, in mensa non si scende»", fonte: "c15:54"}
 relazioni:
   - {verso: sede-assistenza, tipo: "si trova in", fonte: "c8:35"}
 

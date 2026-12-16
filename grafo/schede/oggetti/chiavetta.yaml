@@ -1,0 +1,13 @@
+id: chiavetta
+nome: La chiavetta nera
+capitoli: [16]
+sintesi: "Il messaggio di Emma: una chiavetta senza marca, data a Tom al banco del bazar e decrittata nel sotterraneo."
+caratteristiche:
+  - {testo: "Nera, senza marca, con un piccolo schermo spento", fonte: "c16:129"}
+  - {testo: "Il ragazzo del bazar la dà a Tom dopo aver visto la mela: «Falla vedere giù»", fonte: "c16:129-131"}
+  - {testo: "Attaccata al tablet della tatuatrice, sullo schermo si accende una parola: «decrittazione»", fonte: "c16:135"}
+non_detto:
+  - {testo: "Non è detto chi l'abbia lasciata al bazar né come Emma abbia potuto farlo."}
+relazioni:
+  - {verso: emma, tipo: "messaggio lasciato da", nota: "«Emma mi ha lasciato qualcosa»", fonte: "c16:127"}
+  - {verso: foglio-dalla-mela, tipo: "fa stampare il", fonte: "c16:135"}

@@ -1,0 +1,11 @@
+id: e20-0a
+nome: Una sera Bob ripete cento volte la stessa domanda - nasce il mantra prompting ed Elab
+capitolo: 14
+ordine: 0.01
+quando: "una sera, prima dei cinque anni di Elab (data non indicata)"
+in_scena: false
+coinvolti: [fondatore, pankow, mantra-prompting, elab]
+sintesi: "Per noia Bob fa a un modello la stessa domanda cento volte e vede le risposte convergere. Chiama l'idea mantra prompting, solo per sé; Pankow gli dà un piano, un budget ed Elab."
+fatti:
+  - {testo: "La sera in laboratorio", fonte: "c14:26"}
+  - {testo: "Il nome e la targhetta", fonte: "c14:28"}

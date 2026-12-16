@@ -1,0 +1,11 @@
+id: e21-01
+nome: Il caffè in mensa - Emma non viene, c'è Pete
+capitolo: 15
+ordine: 21.1
+quando: "lunedì, dalle 12:42 all'una e mezza"
+dove: mensa
+dopo: [e19-06]
+coinvolti: [tom, pete, emma, trascrizione-del-meeting]
+sintesi: "Tom entra in mensa per la prima volta in dodici anni e fa durare un caffè lungo. Emma non viene. In fondo alla sala c'è Pete con la cotoletta."
+fatti:
+  - {testo: "La mensa", fonte: "c15:10"}

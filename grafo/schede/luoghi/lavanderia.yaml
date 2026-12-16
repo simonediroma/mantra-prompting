@@ -1,0 +1,13 @@
+id: lavanderia
+nome: La lavanderia
+capitoli: [15, 16]
+sintesi: "L'uscita del sotterraneo, a due isolati dal bazar. Ci si cambia; i vestiti lasciati si ritirano con un bigliettino. È qui che fermano Tom."
+caratteristiche:
+  - {testo: "Si entra da una porta di ferro dal sotterraneo; sul bancone un cartello per chi ha bisogno di un cambio", fonte: "c15:128"}
+  - {testo: "Pila di vestiti puliti; ci si cambia dietro una tenda; i vestiti lasciati vanno in un sacco, in cambio un bigliettino con un numero", fonte: "c15:128-130"}
+  - {testo: "Dà su una strada a due isolati dal bazar", fonte: "c15:132"}
+  - {testo: "Per Pankow è l'unica uscita da sotto", fonte: "c16:81"}
+  - {testo: "Martedì, a metà mattina, una macchina grigia con due agenti parcheggia dall'altra parte della strada", fonte: "c16:167"}
+relazioni:
+  - {verso: sotterraneo, tipo: "uscita del", fonte: "c15:128"}
+  - {verso: inserviente-della-lavanderia, tipo: "gestita da", fonte: "c15:128"}

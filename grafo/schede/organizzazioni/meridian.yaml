@@ -1,6 +1,6 @@
 id: meridian
 nome: Meridian
-capitoli: [1, 2, 3, 5, 6, 10, 11, 13]
+capitoli: [1, 2, 3, 5, 6, 10, 11, 13, 14, 15, 16]
 sintesi: "L'azienda. Nata negli anni Novanta scrivendo sistemi operativi, oggi controlla l'intera filiera dal silicio al robot da cucina."
 caratteristiche:
   - {testo: "Nata negli anni Novanta per scrivere sistemi operativi per computer di casa; oggi produce i chip degli elettrodomestici", fonte: "c1:19"}
@@ -22,8 +22,15 @@ caratteristiche:
   - {testo: "Ha un apparato di controllo: supervisori, riepilogo di mezzanotte, sorveglianza video, ispettori interni", fonte: "c11:26, c11:40, c11:58"}
   - {testo: "Ha cambiato logo un anno prima: quello vecchio, «con le righe», è vietato dal codice di condotta (trenta minuti)", fonte: "c13:87"}
   - {testo: "Secondo il suo ufficio legale sette fotografie nitide sono il massimo che un dipendente possa sopportare senza fare causa", fonte: "c13:17"}
+  - {testo: "Fondata da quattro amici d'università: Bob, Pankow, Maurice e un quarto senza nome, quando un sistema operativo era «un cursore che lampeggiava su uno schermo nero»", fonte: "c14:22"}
+  - {testo: "La visione che l'ha salvata dalla bolla dell'IA era di Bob", fonte: "c14:22"}
+  - {testo: "Ventimila dipendenti che il caffè se lo prendono alle macchinette; i capi lo ricevono dal carrello", fonte: "c14:10"}
+  - {testo: "Le telecamere di questure e camere di sicurezza girano su chip Meridian; Meridian vende il sistema che riconosce chi darà problemi in cella", fonte: "c16:83, c16:99-101"}
+  - {testo: "Il vecchio logo è ancora sui chip negli scaffali del sotterraneo", fonte: "c15:36"}
 relazioni:
   - {verso: ewatch, tipo: "ha distribuito", nota: "a tutti i dipendenti, quell'inverno", fonte: "c2:50"}
   - {verso: procedura-standard, tipo: "impone", fonte: "c1:23"}
 
   - {verso: archivio-artefatti, tipo: "gestisce", fonte: "c5:34"}
+  - {verso: pankow, tipo: "fondata anche da", fonte: "c14:22"}
+  - {verso: maurice, tipo: "fondata anche da", fonte: "c14:22"}

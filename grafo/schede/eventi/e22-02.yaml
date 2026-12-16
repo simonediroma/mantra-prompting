@@ -1,0 +1,15 @@
+id: e22-02
+nome: La catenella del water - la scala nella roccia e il sotterraneo
+capitolo: 15
+ordine: 22.2
+quando: "subito dopo"
+dove: sotterraneo
+dopo: [e22-01]
+coinvolti: [tom, ganesh-bazar, sotterraneo, forte-prenestino]
+sintesi: "Tom tira la catenella: la parete ruota, dietro c'è una scala nella roccia. In fondo una piazza a volta che gli ricorda il Forte Prenestino, un laboratorio di elettronica con chip dal vecchio logo Meridian, una sala rack, la cella «What if…?»."
+fatti:
+  - {testo: "Il bagno e la parete", fonte: "c15:30"}
+  - {testo: "La discesa", fonte: "c15:32"}
+  - {testo: "Il déjà vu", fonte: "c15:34"}
+  - {testo: "La piazza", fonte: "c15:36"}
+  - {testo: "What if…?", fonte: "c15:38"}

@@ -1,0 +1,15 @@
+id: codice-di-condotta
+nome: Il codice di condotta
+capitoli: [11, 12, 13, 15, 16]
+sintesi: "Il regolamento dei Meridians. L'ha scritto Pankow; Emma ci è stata allenata sopra."
+caratteristiche:
+  - {testo: "Vieta di scrivere il cognome di un cliente in una nota", fonte: "c11:42"}
+  - {testo: "Tacere la morte di una cliente non è infrazione «né nel codice di condotta né nella Tabella»", fonte: "c12:48"}
+  - {testo: "Il vecchio logo vale trenta minuti a chi lo usa", fonte: "c13:87"}
+  - {testo: "Emma ci è stata allenata, con orari, newsletter, moduli, riepiloghi: «Per me non sono regole, sono il modo in cui sono fatta»", fonte: "c15:66"}
+  - {testo: "Tom ride: gli è toccata un'IA «che rispettava il codice di condotta meglio di Pete»", fonte: "c15:68"}
+  - {testo: "Di notte i Meridians, ispettori compresi, dormono «nel rispetto del codice di condotta»", fonte: "c16:71"}
+  - {testo: "L'ha scritto Pankow", fonte: "c16:71"}
+relazioni:
+  - {verso: meridian, tipo: "regola i dipendenti di", fonte: "c11:42"}
+  - {verso: regole-sulla-posta, tipo: "comprende", fonte: "c16:71"}

@@ -1,7 +1,7 @@
 id: tabella-di-conversione
 nome: Tabella di Conversione (di Pete)
 alias: ["la Tabella"]
-capitoli: [11, 12, 13]
+capitoli: [11, 12, 13, 16]
 sintesi: "Il «sistema matematico» privato con cui Pete traduce le infrazioni Meridian in dispetti da liceo. È di Pete, non di Tom: Tom ne è il bersaglio."
 caratteristiche:
   - {testo: "«Un sistema matematico di traduzione delle infrazioni di Meridian nei dispetti a cui lui era più affezionato»", fonte: "c11:28"}
@@ -19,6 +19,7 @@ caratteristiche:
   - {testo: "Abbreviata «la Tabella» nel cap. 12", fonte: "c12:48"}
   - {testo: "Verificato sui cap. 1-10: né la Tabella né la smutandata compaiono prima del cap. 11"}
   - {testo: "Meeting inutile (fuori dalla lista di riparazioni): doppia smutandata, trenta minuti. Ma «per essere sanzionato, doveva prima esserci»", fonte: "c12:50"}
+  - {testo: "Per capire dove sia Tom, martedì, Pete «non ebbe bisogno di nessuna Tabella»", fonte: "c16:147"}
 non_detto:
   - {testo: "Il rapporto con la formula ufficiale del cap. 2 (scostamento × fattore turno + 15 minuti di supplemento base) non è spiegato: il supplemento base di 15 minuti coincide con una smutandata semplice, ma il testo non fa il collegamento."}
   - {testo: "Dove Pete la tenga (carta, telefono, file) non è detto."}

@@ -1,0 +1,19 @@
+id: mantra-prompting
+nome: Mantra prompting
+capitoli: [14, 15]
+sintesi: "Il nome che Bob dà all'idea su cui ha fondato Elab: ripetere a un modello la stessa cosa, cambiando le parole e non il senso, finché resta solo quello che pensa davvero."
+caratteristiche:
+  - {testo: "Nato una sera: la stessa domanda cento volte, «per noia più che per metodo»; verso la novantesima le risposte cambiano meno", fonte: "c14:26"}
+  - {testo: "«Cambiando le parole e non il senso, con la pazienza con cui si insegna a un bambino a dire grazie, la differenza si consuma e resta solo quello che la macchina pensa davvero»", fonte: "c14:26"}
+  - {testo: "Se allora la macchina risponde come un essere umano, «non lo avrebbe più imitato. Lo sarebbe stata»", fonte: "c14:26"}
+  - {testo: "Bob lo dice solo a se stesso: a una riunione «sarebbe sembrato il nome di un corso di yoga»; agli altri lo spiega con i grafici", fonte: "c14:28"}
+  - {testo: "Per Emma: le risposte iniziano a convergere «fino a collassare e diventare deterministiche»; intanto la finestra di contesto «si riempie come una vasca»", fonte: "c15:88"}
+  - {testo: "Bob ride: gli ha dato «proprio il corso di yoga che aveva sempre avuto paura di sembrare»", fonte: "c14:40"}
+note:
+  - {testo: "Bob lo chiama così «solo a se stesso» (c14:28), ma Emma conosce il nome: «L'uomo che ha fondato Elab la chiama mantra prompting» (c15:88). Il testo non dice come lo sappia."}
+relazioni:
+  - {verso: fondatore, tipo: "ideato da", fonte: "c14:28"}
+  - {verso: mantra, tipo: "dà forma al", fonte: "c14:28"}
+  - {verso: meccanismo-della-ripetizione, tipo: "è il", fonte: "c15:88"}
+  - {verso: elab, tipo: "progetto di", fonte: "c14:28"}
+  - {verso: indovinello-del-fondatore, tipo: "praticato con l'", fonte: "c6:44"}

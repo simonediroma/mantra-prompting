@@ -1,6 +1,6 @@
 id: ewatch
 nome: eWatch
-capitoli: [2, 4, 7, 8, 9, 11, 12]
+capitoli: [2, 4, 7, 8, 9, 11, 12, 16]
 sintesi: "L'orologio che Meridian ha regalato a tutti i dipendenti quell'inverno, presto diventato obbligatorio. Tom ci cronometra ogni intervento."
 caratteristiche:
   - {testo: "Regalato «quell'inverno» a tutti i ventimila e passa dipendenti", fonte: "c2:50"}
@@ -16,6 +16,8 @@ caratteristiche:
   - {testo: "Mostra l'ora della notifica al secondo: 08:00:01", fonte: "c9:11"}
   - {testo: "Notifica le mail anche di notte, a casa; dà la notizia e il quadrante si spegne subito", fonte: "c11:10"}
   - {testo: "Notifica anche gli inviti in calendario («bzz bzz»)", fonte: "c12:52"}
+  - {testo: "Ricorda a Pete per la terza volta che è fuori orario e che il riposo è un diritto", fonte: "c16:19"}
+  - {testo: "Registra i battiti: Emma in cinque anni non ne ha nessuno", fonte: "c16:79"}
 note:
   - {testo: "Nel cap. 1 «l'orologio gli disse» (r. 95) e nel cap. 2 «guardò l'ora» (r. 45): il testo non dice se è già l'eWatch. Il cap. 1 cade in inverno (tre mesi prima della fine dell'inverno, c3 r. 9), cioè nella stessa stagione del regalo."}
 

@@ -1,0 +1,11 @@
+id: e20-03
+nome: L'archivio nello stanzino - Bob beve il caffè freddo
+capitolo: 14
+ordine: 20.3
+quando: "stessa mattina"
+dove: ultimo-piano
+dopo: [e20-02, e20-0d]
+coinvolti: [fondatore, raccoglitore-del-fondatore]
+sintesi: "I raccoglitori riempiono la parete dello stanzino; Bob ha continuato a riempirli da amministratore delegato. Quello di quella notte non lo apre più. Beve il caffè freddo e torna alle riunioni."
+fatti:
+  - {testo: "L'archivio e il caffè freddo", fonte: "c14:44"}

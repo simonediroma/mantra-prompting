@@ -1,0 +1,13 @@
+id: e20-02
+nome: Bob alla scrivania - i quattro fondatori
+capitolo: 14
+ordine: 20.2
+quando: "subito dopo"
+dove: ultimo-piano
+dopo: [e20-01]
+coinvolti: [fondatore, pankow, maurice, quarto-fondatore, foto-della-fondazione, meridian]
+sintesi: "Bob torna con il caffè e ricorda i quattro che hanno fondato Meridian: lui con le idee, Pankow al personale, Maurice in polizia, il quarto di cui non parla nessuno."
+fatti:
+  - {testo: "I quattro e i loro destini", fonte: "c14:22"}
+  - {testo: "La foto della hall con tre nomi su quattro", fonte: "c14:22"}
+  - {testo: "Il caffè si raffredda", fonte: "c14:24"}

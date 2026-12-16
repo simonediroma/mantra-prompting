@@ -1,0 +1,12 @@
+id: e20-0b
+nome: Cinque anni di notti in Elab - i raccoglitori si allungano, i risultati no
+capitolo: 14
+ordine: 0.02
+quando: "i cinque anni di Elab"
+in_scena: false
+dopo: [e20-0a]
+coinvolti: [fondatore, raccoglitore-del-fondatore, previdenza-degli-oggetti, pankow, elab]
+sintesi: "Bob ripete prompt e stampa tutto, convinto che la carta fatta prima delle macchine sarà l'unica vera. Le macchine ci arrivano quasi, poi ricominciano a improvvisare. Pankow passa dai grafici alle date."
+fatti:
+  - {testo: "La mania del capo, la previdenza", fonte: "c14:30"}
+  - {testo: "I raccoglitori e le date", fonte: "c14:32"}

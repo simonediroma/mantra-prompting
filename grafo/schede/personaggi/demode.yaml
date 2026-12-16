@@ -1,0 +1,13 @@
+id: demode
+nome: I Demodè
+capitoli: [15]
+sintesi: "Tre ragazzi con il cappello da pescatore che suonano punk. Alla Mela Morsicata sono sul televisore; nel sotterraneo suonano dietro una vetrata, senza suono, per una telecamera."
+caratteristiche:
+  - {testo: "Tre ragazzi con cappelli da pescatore che suonano «con una gran foga»; il nome del gruppo scritto a pennello sulla grancassa", fonte: "c15:44"}
+  - {testo: "Il batterista si toglie il cappello per asciugarsi la fronte", fonte: "c15:104"}
+  - {testo: "In una cella chiusa da una vetrata spessa suonano senza che si senta niente, per una telecamera con la lucina rossa: sono quelli del televisore della Mela", fonte: "c15:126"}
+non_detto:
+  - {testo: "Nomi dei tre non detti."}
+relazioni:
+  - {verso: la-mela-morsicata, tipo: "sul televisore della", fonte: "c15:44"}
+  - {verso: sotterraneo, tipo: "suonano nel", fonte: "c15:126"}

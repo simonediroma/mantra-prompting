@@ -1,6 +1,6 @@
 id: video-yoga
 nome: "Il video di yoga («Yoga fit: diventa bella come me in 15 minuti al giorno»)"
-capitoli: [3, 4, 5, 7, 13]
+capitoli: [3, 4, 5, 7, 13, 14, 15]
 sintesi: "Il video che la signora Voss riproduceva sul televisore anche dieci volte al giorno. Nel cap. 3 è solo un dettaglio del suo racconto."
 caratteristiche:
   - {testo: "«Un video che avevo trovato, bellissimo»", fonte: "c3:32"}
@@ -27,6 +27,9 @@ caratteristiche:
   - {testo: "Emma decide di non rimuoverlo: decine di migliaia di persone lo hanno visto senza chiamare l'assistenza; ciò che è cambiato è l'apparecchio", fonte: "c7:67"}
   - {testo: "Tom dice a Emma di essere arrivato a lei da questo video; Emma ricostruisce da sola la strada (tool di verifica, archivio interno, campo Contatto)", fonte: "c13:53-55"}
   - {testo: "Per Emma: il televisore ha provato a salvare la signora «da un video che era suo»", fonte: "c13:59"}
+  - {testo: "Cinque anni prima, al posto del risultato di Elab, il terminale di Bob dà una ricetta di smoothie e «una sequenza di esercizi di yoga da fare in quindici minuti al giorno»", fonte: "c14:40"}
+  - {testo: "Emma: un televisore che guarda la ragazza la rimette tra i consigliati finché la vasca è piena; poi il secondo strato", fonte: "c15:96"}
+  - {testo: "«Ma il video l'ho fatto io»", fonte: "c15:100"}
 non_detto:
   - {testo: "Nel cap. 3 Tom non reagisce al dettaglio dello yoga né della ripetizione: la sua attenzione va al «si rifiuta» e poi al video girato dalla signora. Nessun collegamento tra video di yoga e anomalia è fatto qui."}
   - {testo: "Dove la signora lo abbia trovato e su che piattaforma: non detto."}
@@ -45,3 +48,4 @@ relazioni:
   - {verso: elab, tipo: "riconducibile a", fonte: "c5:44"}
   - {verso: internal-unknown, tipo: "generato dal modello", fonte: "c5:43"}
   - {verso: transcript-del-video, tipo: "trascritto in", fonte: "c5:24"}
+  - {verso: due-strati, tipo: "ha i", fonte: "c15:96"}

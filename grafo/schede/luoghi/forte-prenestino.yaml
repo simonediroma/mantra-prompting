@@ -1,0 +1,12 @@
+id: forte-prenestino
+nome: Il Forte Prenestino
+capitoli: [15, 16]
+sintesi: "Il forte occupato di Roma dove Tom ha portato il giradischi a un hackmeeting, anni prima. Il sotterraneo glielo ricorda."
+caratteristiche:
+  - {testo: "Tom ci ha vissuto tre giorni per un hackmeeting, «in mezzo ad altre persone che come lui le cose le capivano aprendole»", fonte: "c15:34"}
+  - {testo: "L'invito era arrivato da una mailing list hacktivista dove un follower aveva segnalato il progetto", fonte: "c15:34"}
+  - {testo: "Per l'agente: «un forte occupato, a Roma», «un covo di hacker»; cinque anni prima", fonte: "c16:195, c16:199"}
+non_detto:
+  - {testo: "Il cap. 16 non lo nomina: dice «un forte occupato, a Roma»."}
+relazioni:
+  - {verso: invito-all-hackmeeting, tipo: "luogo dell'evento dell'", fonte: "c15:34"}

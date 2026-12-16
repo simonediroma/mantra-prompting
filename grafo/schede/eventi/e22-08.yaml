@@ -1,0 +1,13 @@
+id: e22-08
+nome: I jeans bagnati e il concerto muto
+capitolo: 15
+ordine: 22.8
+quando: "subito dopo"
+dove: sotterraneo
+dopo: [e22-07]
+coinvolti: [tom, ragazza-dal-caschetto-verde, demode, sedia-mattia]
+sintesi: "Tolto il visore, Tom si accorge di essersi pisciato addosso: «Capita spesso, la prima volta». Nel corridoio sa di aver già scelto, da bambino. Dietro una vetrata i Demodè suonano senza suono per una telecamera."
+fatti:
+  - {testo: "La chiazza", fonte: "c15:118-122"}
+  - {testo: "Il prescelto", fonte: "c15:124"}
+  - {testo: "Il concerto muto", fonte: "c15:126"}

@@ -1,13 +1,16 @@
 id: mantra
 nome: Mantra
-capitoli: [4, 6]
+capitoli: [4, 6, 14, 15]
 sintesi: "Parola ricorrente: il video della Voss «rivisto in loop come un mantra» (cap. 4) e l'indovinello del fondatore «ripetuto come un mantra» (cap. 6)."
 caratteristiche:
   - {testo: "«Il video rivisto in loop come un mantra dalla signora Voss»", fonte: "c4:32"}
   - {testo: "L'indovinello del fondatore: «uno per volta, ripetuto come un mantra, cambiando le parole e mai la domanda»", fonte: "c6:44"}
+  - {testo: "Bob chiama la sua idea «mantra prompting»", fonte: "c14:28"}
+  - {testo: "Emma: il secondo strato è «Il mio mantra, solo che lo ripetono loro»", fonte: "c15:96"}
 non_detto:
   - {testo: "Nel cap. 4 è solo una similitudine del narratore/di Tom, non un termine tecnico."}
 relazioni:
   - {verso: video-yoga, tipo: "detto del", fonte: "c4:32"}
 
   - {verso: indovinello-del-fondatore, tipo: "detto del", fonte: "c6:44"}
+  - {verso: mantra-prompting, tipo: "parola chiave del", fonte: "c14:28"}

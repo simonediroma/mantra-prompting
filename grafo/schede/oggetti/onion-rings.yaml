@@ -1,0 +1,12 @@
+id: onion-rings
+nome: Gli onion rings gusto pizza
+capitoli: [16]
+sintesi: "Lo snack di Pete dalla macchinetta del corridoio. Nel cap. 16 lo accompagna dall'inizio alla fine dell'appostamento."
+caratteristiche:
+  - {testo: "Una busta per le emergenze nel cassetto del cruscotto", fonte: "c16:17"}
+  - {testo: "Al Ganesh Bazar, dietro i sottaceti, della stessa marca della macchinetta: Pete ne prende due buste per gusto e un'altra di pizza", fonte: "c16:161"}
+  - {testo: "L'ultima busta, gusto pizza, tenuta «per la fine», Pete la apre sul gradino mentre Tom viene fermato", fonte: "c16:207"}
+note:
+  - {testo: "Già nel cap. 12 sono la colazione di Pete dalla macchinetta del corridoio (c12:42)."}
+relazioni:
+  - {verso: pete, tipo: "mangiati da", fonte: "c16:17"}

@@ -1,0 +1,14 @@
+id: lettera-di-pankow
+nome: La lettera di Pankow
+capitoli: [14, 16]
+sintesi: "La lettera arrivata tre settimane dopo la notte del compacting context: Bob amministratore delegato o fuori. Per Pankow è la lettera di chiusura di Elab."
+caratteristiche:
+  - {testo: "Arriva tre settimane dopo l'ultima notte di Bob in laboratorio, firmata da Pankow", fonte: "c14:42"}
+  - {testo: "Mette Bob davanti a una scelta: diventare amministratore delegato o prendere la porta", fonte: "c14:42"}
+  - {testo: "In azienda la storia di un visionario; per Bob quella di un uomo che ha scelto la poltrona per non restare dove tutti sapevano che il progetto era fallito", fonte: "c14:42"}
+  - {testo: "Per Pankow: «la lettera di chiusura», firmata cinque anni prima", fonte: "c16:77"}
+  - {testo: "Per Emma: «Tre settimane dopo hanno chiuso il laboratorio e io sono rimasta»", fonte: "c15:92"}
+relazioni:
+  - {verso: pankow, tipo: "firmata da", fonte: "c14:42"}
+  - {verso: fondatore, tipo: "indirizzata a", fonte: "c14:42"}
+  - {verso: elab, tipo: "chiude", fonte: "c16:77"}

@@ -1,0 +1,13 @@
+id: polizia
+nome: La polizia
+alias: ["la polizia telematica"]
+capitoli: [14, 16]
+sintesi: "Dove ha fatto carriera Maurice. Le sue telecamere girano su chip Meridian; due suoi agenti fermano Tom."
+caratteristiche:
+  - {testo: "Maurice vi ha fatto carriera, nella polizia telematica", fonte: "c14:22"}
+  - {testo: "Ogni telecamera di ogni questura e di ogni camera di sicurezza gira su un chip Meridian, per opera di Maurice", fonte: "c16:83"}
+  - {testo: "Nelle camere di sicurezza c'è un sistema montato da Meridian che riconosce chi darà problemi in cella: «Novanta per cento»", fonte: "c16:99"}
+  - {testo: "«Il trattamento che riserviamo a chi va reso innocuo»: così Pankow chiede di fermare Tom", fonte: "c16:93"}
+relazioni:
+  - {verso: camere-di-sicurezza, tipo: "gestisce", fonte: "c16:211"}
+  - {verso: meridian, tipo: "usa i chip di", fonte: "c16:83"}

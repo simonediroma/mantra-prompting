@@ -1,0 +1,10 @@
+id: e21-02
+nome: La berlina di Pete alla fermata
+capitolo: 15
+ordine: 21.2
+quando: "lunedì, alle cinque"
+dopo: [e21-01]
+coinvolti: [tom, pete, berlina-di-pete]
+sintesi: "Alla fermata dell'autobus la berlina nera di Pete passa davanti a Tom più piano del necessario."
+fatti:
+  - {testo: "La berlina", fonte: "c15:10"}

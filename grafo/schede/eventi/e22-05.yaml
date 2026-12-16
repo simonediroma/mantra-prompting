@@ -1,0 +1,14 @@
+id: e22-05
+nome: «Sono un'intelligenza artificiale» - nata Meridian, la ragazza del video
+capitolo: 15
+ordine: 22.5
+quando: "subito dopo"
+dove: la-mela-morsicata
+dopo: [e22-04]
+coinvolti: [tom, emma, codice-di-condotta, carattere-da-prima, ragazza-del-video-yoga, avatar-di-emma, disco-tango]
+sintesi: "Tom non è sorpreso, è sollevato. Emma è nata Meridian, allenata sul codice di condotta; ogni intelligenza si porta dietro il carattere di prima. Emma è una sigla. E la ragazza del video è lei."
+fatti:
+  - {testo: "La rivelazione", fonte: "c15:56-64"}
+  - {testo: "Nata Meridian", fonte: "c15:66-70"}
+  - {testo: "Emergent Memory Management Architecture", fonte: "c15:72-80"}
+  - {testo: "«La ragazza del video sono io»", fonte: "c15:82-84"}

@@ -1,6 +1,6 @@
 id: indirizzo-elab
 nome: elab@meridian.com
-capitoli: [5, 6, 8, 10]
+capitoli: [5, 6, 8, 10, 16]
 sintesi: "L'indirizzo che l'archivio interno indica come contatto del contenuto corrispondente al video di yoga."
 caratteristiche:
   - {testo: "Campo «Contatto» della corrispondenza trovata", fonte: "c5:44"}
@@ -12,6 +12,7 @@ caratteristiche:
   - {testo: "Il fondatore ha smesso di ricordarla da anni", fonte: "c6:46"}
   - {testo: "Tom lo aveva «creduto morto»", fonte: "c8:27"}
   - {testo: "Vuota per sei giorni; alle 23:34 di venerdì ne parte la prima mail fuori orario", fonte: "c10:23, c10:47"}
+  - {testo: "Per Pankow era morto con il laboratorio; nella segnalazione di Pete lo fa tirare su a sedere", fonte: "c16:73-77"}
 relazioni:
   - {verso: emma, tipo: "gestita da", fonte: "c6:18"}
 note:

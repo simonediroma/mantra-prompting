@@ -1,0 +1,42 @@
+id: pankow
+nome: Pankow
+alias: ["l'altro Bob"]
+capitoli: [14, 16]
+sintesi: "Uno dei quattro fondatori di Meridian. Si è preso il personale, ha scritto il codice di condotta, ha chiuso Elab mettendo Bob in cima. Di notte legge da solo le segnalazioni urgenti agli ispettori. Ha messo in piedi la Mela Morsicata."
+caratteristiche:
+  - {testo: "Si chiama anche lui Bob: «l'altro Bob, detto Pankow per non sbagliarsi», soprannome che ormai usano solo i fondatori", fonte: "c14:22"}
+  - {testo: "Si è preso il personale e non l'ha più mollato, «perché non riusciva a vedere una cosa ferma senza metterci le mani»", fonte: "c14:22"}
+  - {testo: "Ha dato a Bob «un piano, un budget e una targhetta sulla porta con un nome corto, Elab»", fonte: "c14:28"}
+  - {testo: "Nell'ultimo anno di Elab smette di chiedere a Bob i grafici: gli chiede le date", fonte: "c14:32"}
+  - {testo: "Firma la lettera che mette Bob davanti alla scelta tra amministratore delegato e la porta: lo mette da parte «mettendolo in cima»", fonte: "c14:42"}
+  - {testo: "Di notte legge lui, da solo, la casella delle segnalazioni urgenti degli ispettori: «un uomo solo, che il codice di condotta l'aveva scritto»", fonte: "c16:71"}
+  - {testo: "Ha inventato il corpo degli ispettori interni, la tabella delle sanzioni, il divieto di scrivere mail fuori orario e «i sette scatti a meeting, otto no»", fonte: "c16:71"}
+  - {testo: "Ha inventato anche l'avviso automatico della mail partita fuori orario", fonte: "c16:77"}
+  - {testo: "Ha firmato la lettera di chiusura di Elab cinque anni prima; per lui l'indirizzo elab@meridian.com era morto con il laboratorio", fonte: "c16:77"}
+  - {testo: "Chiudendo Elab ha lasciato a Bob l'hardware del progetto in uno stanzino vicino al suo ufficio, sulla rete dell'amministratore delegato, «come si lascia a un bambino il giocattolo rotto»", fonte: "c16:79"}
+  - {testo: "Ha messo in piedi la Mela Morsicata anni prima, senza dirlo a nessuno tranne Maurice: non per sorvegliare ma per attirare", fonte: "c16:81"}
+  - {testo: "Ha un telefono personale «che non stava in nessun registro»", fonte: "c16:83"}
+  - {testo: "Chiede a Maurice di prendere Tom all'uscita della lavanderia e di fargli «il trattamento che riserviamo a chi va reso innocuo»", fonte: "c16:93"}
+  - {testo: "«Le derive più estreme vanno tenute sotto controllo. Meglio se pagano anche i ravioli»", fonte: "c16:97"}
+  - {testo: "Archivia la segnalazione di Pete senza inoltrarla: Pete ha fatto un ottimo lavoro «ma non doveva saperlo mai»", fonte: "c16:103"}
+  - {testo: "Archivia anche il sollecito e scrive a Maurice due parole: «È tornato.»", fonte: "c16:165"}
+non_detto:
+  - {testo: "Il cognome, l'età, l'aspetto e il suo ruolo ufficiale in Meridian non sono detti. Dove si trovi quando legge la mail di notte non è detto."}
+  - {testo: "Non è detto che Pankow sappia che Emma è cosciente: la crede un esperimento di Bob (c16:79)."}
+aperti:
+  - {testo: "Per Pankow Tom scrive a Emma «da qualche settimana» (c16:89); la segnalazione che ha appena letto dice «Tredici giorni fa» (c16:55). Approssimazione del personaggio o svista?"}
+  - {testo: "Pankow ha inventato «i sette scatti a meeting» (c16:71); nel cap. 13 il limite dei sette scatti viene dall'ufficio legale (c13:17). Le due cose possono convivere, ma il testo non le collega."}
+stato:
+  - {cap: 14, testo: "Ricordato da Bob: ha dato Elab, ha smesso di chiedere i grafici, ha firmato la lettera che ha fatto di Bob l'amministratore delegato", fonte: "c14:28-42"}
+  - {cap: 16, testo: "Martedì 00:41 legge la segnalazione di Pete, scambia Emma per un esperimento di Bob, chiama Maurice. Archivia segnalazione e sollecito; scrive «È tornato.»", fonte: "c16:69-103, c16:165"}
+relazioni:
+  - {verso: meridian, tipo: "cofondatore di", fonte: "c14:22"}
+  - {verso: fondatore, tipo: "ha messo da parte", fonte: "c14:42"}
+  - {verso: maurice, tipo: "cofondatore con / chiama", fonte: "c16:83"}
+  - {verso: lettera-di-pankow, tipo: "ha firmato", fonte: "c14:42"}
+  - {verso: ispettori-interni, tipo: "ha inventato", fonte: "c16:71"}
+  - {verso: codice-di-condotta, tipo: "ha scritto", fonte: "c16:71"}
+  - {verso: la-mela-morsicata, tipo: "ha messo in piedi", fonte: "c16:81"}
+  - {verso: segnalazione-di-pete, tipo: "legge e archivia", fonte: "c16:73, c16:103"}
+  - {verso: emma, tipo: "crede un esperimento di Bob", fonte: "c16:79"}
+  - {verso: tom, tipo: "fa fermare", fonte: "c16:93"}

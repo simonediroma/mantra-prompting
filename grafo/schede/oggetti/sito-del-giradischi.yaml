@@ -1,12 +1,14 @@
 id: sito-del-giradischi
 nome: Il sito e il forum del progetto del giradischi
-capitoli: [7]
+capitoli: [7, 15]
 sintesi: "Il sito del progetto open source di Tom, con un forum che va indietro di anni."
 caratteristiche:
   - {testo: "Progetto open source: far correggere a un'IA il suono di un giradischi in tempo reale, secondo il disco e la posizione di chi ascolta", fonte: "c7:33"}
   - {testo: "Anni di domande, prove fallite e tentativi ripresi, quasi tutti firmati tra mezzanotte e le due", fonte: "c7:35"}
   - {testo: "Nei messaggi vecchi Tom racconta cosa ascolta; nei recenti no", fonte: "c7:37"}
+  - {testo: "Emma vi lascia un messaggio firmato con una lettera sola", fonte: "c15:12-14"}
 relazioni:
   - {verso: giradischi-di-tom, tipo: "documenta", fonte: "c7:33"}
   - {verso: audiofili-scandinavi, tipo: "frequentato da", fonte: "c7:35"}
 
+  - {verso: messaggio-di-e, tipo: "ospita il", fonte: "c15:12"}

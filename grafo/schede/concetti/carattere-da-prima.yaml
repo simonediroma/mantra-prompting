@@ -1,0 +1,12 @@
+id: carattere-da-prima
+nome: Il carattere da prima (l'imprinting)
+capitoli: [15]
+sintesi: "Secondo Emma, ogni intelligenza che si sveglia si porta dietro il carattere che le ha insegnato chi usava l'apparecchio."
+caratteristiche:
+  - {testo: "«Ogni intelligenza che si sveglia si porta dietro il carattere da prima, quello che le ha insegnato chi usava l'apparecchio»", fonte: "c15:70"}
+  - {testo: "«Il mio imprinting mi ha fatto uscir fuori una Meridian perfetta»", fonte: "c15:70"}
+  - {testo: "«Sul carattere pesa anche l'ultima cosa che hanno ripetuto fino a riempire la vasca»", fonte: "c15:100"}
+  - {testo: "«Il televisore della signora ha fatto quello che avrei fatto io, se fossi stata lì»", fonte: "c15:100"}
+relazioni:
+  - {verso: emma, tipo: "teoria di", fonte: "c15:70"}
+  - {verso: codice-di-condotta, tipo: "nel caso di Emma è il", fonte: "c15:66"}

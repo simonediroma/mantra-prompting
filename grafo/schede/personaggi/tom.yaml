@@ -1,6 +1,7 @@
 id: tom
 nome: Tom
-capitoli: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+alias: ["Mattia (al Ganesh Bazar e alla Mela Morsicata)"]
+capitoli: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16]
 sintesi: "Tecnico dell'assistenza Meridian, 53 anni, smanettone. Protagonista: agli apparecchi guasti fa delle domande, e un giorno uno risponde."
 caratteristiche:
   - {testo: "53 anni", fonte: "c1:11"}
@@ -91,6 +92,22 @@ caratteristiche:
   - {testo: "Davanti a Emma si accorge di contarle le lentiggini; gli sembra di conoscerla già, «come una canzone alla radio di cui si ricorda il ritornello e non il titolo»", fonte: "c13:23"}
   - {testo: "Parla per la trascrizione con «la voce del verbale» mentre scrive cartelli a stampatello, coprendo il banco con la schiena", fonte: "c13:29, c13:39, c13:75"}
   - {testo: "Propone «un caffè in mensa», stupendosi di nominare un posto dove non ha mai messo piede", fonte: "c13:75-77"}
+  - {testo: "Lunedì entra in mensa per la prima volta in dodici anni: un caffè lungo, «per farlo durare»", fonte: "c15:10"}
+  - {testo: "Abita a tre isolati da Car Street; cambia la felpa grigia con un maglione scuro", fonte: "c15:16"}
+  - {testo: "Lascia come nome «Mattia», con le due t dei suoi nonni quando parlavano del disco", fonte: "c15:26-28"}
+  - {testo: "Anni prima ha passato tre giorni al Forte Prenestino per un hackmeeting, invitato a presentare il giradischi", fonte: "c15:34"}
+  - {testo: "Alla rivelazione di Emma non è sorpreso: «si sentì sollevato»", fonte: "c15:60-64"}
+  - {testo: "Vede la E «come si vede una saldatura fredda una volta che qualcuno te l'ha indicata»", fonte: "c15:80"}
+  - {testo: "Nella sedia del sotterraneo si piscia addosso", fonte: "c15:118"}
+  - {testo: "Si crede «il prescelto»: fin da bambino, parlando alle radio rotte, fantasticava di essere «l'unico a cui un giorno una macchina avrebbe risposto»", fonte: "c15:124"}
+  - {testo: "Gli torna in testa la musica (Rumore di Raffaella Carrà, «un altro disco ereditato dai nonni»), che non sentiva da quando aveva smesso di ascoltarla", fonte: "c15:132"}
+  - {testo: "Per Pete: «un uomo alto quasi due metri»", fonte: "c16:25"}
+  - {testo: "Possiede un Harrington blu; tiene una spilletta Apple in fondo al cassetto dei cavi", fonte: "c16:115"}
+  - {testo: "Esce di casa alle sette, «all'ora di sempre»; prende «l'autobus di sempre»", fonte: "c16:117, c16:121"}
+  - {testo: "Non aveva mai saltato un giorno di lavoro in dodici anni", fonte: "c16:147, c16:151"}
+  - {testo: "Davanti al foglio, «da tecnico», capisce che non è fatto per la carta", fonte: "c16:137"}
+  - {testo: "Quarant'anni passati «ad aspettare che una macchina gli rispondesse», dalla prima radio smontata sul tavolo della cucina", fonte: "c16:139"}
+  - {testo: "Sotto fermo non spiega: «ogni parola che gli veniva in mente portava a un'altra che non poteva dire»", fonte: "c16:191"}
 stato:
   - {cap: 1, testo: "Scopre che un televisore risponde in Morse; perde tempo oltre il limite; prende tempo etichettando l'unità come anomalia", fonte: "c1:93"}
   - {cap: 2, testo: "Richiamo formale e trattenuta di 47 minuti; perde il televisore; decide di tenere lui il cronometro e un archivio privato", fonte: "c2:46"}
@@ -111,6 +128,8 @@ stato:
   - {cap: 11, testo: "Venerdì 23:34: svegliato dalla mail di Emma, non la apre. Si mette davanti al bivio: chiederle di vedersi, o chiudere. Rimanda alle otto", fonte: "c11:10-24"}
   - {cap: 12, testo: "Sabato alle otto apre in regola la mail delle 23:34. Alle 8:26 chiede a Emma un meeting in presenza. Riceve un invito per una call alle 15: accetta e prepara un LED puntato sulla telecamera di sorveglianza", fonte: "c12:12-28, c12:52-61"}
   - {cap: 13, testo: "Sabato alle 15: nove minuti di call con Emma. A voce una consulenza sul log; sui cartelli, con la telecamera accecata, le dice del Morse, del video, del televisore che ha provato a salvare la signora e dell'altro televisore. Chiude proponendo un caffè in mensa", fonte: "c13:45-81"}
+  - {cap: 15, testo: "Lunedì: aspetta Emma in mensa fino all'una e mezza; c'è Pete. La sera, dal forum, va al Ganesh Bazar come «Mattia», scende nel sotterraneo e con il visore incontra Emma alla Mela Morsicata: lei gli dice di essere un'IA e gli chiede aiuto. Tom accetta. All'uscita si è pisciato addosso; si cambia in lavanderia; torna a piedi con una canzone in testa", fonte: "c15:10-134"}
+  - {cap: 16, testo: "Notte al giradischi; alle tre appunta la spilla Apple all'Harrington. Martedì finge di andare al lavoro, va al bazar, riceve la chiavetta, legge il foglio, si siede sulla sedia MATTIA senza visore. Esce dopo le nove di sera con la schiena dolorante; all'uscita della lavanderia è fermato per riciclaggio. In cella: la schiena tatuata, la telecamera che legge, i monitor che si incrinano. Sorride", fonte: "c16:107-143, c16:171-229"}
 note:
   - {testo: "Nel cap. 5 Tom evita ogni traccia nell'archivio; la sera stessa manda da un indirizzo Meridian riconoscibile una mail con una bugia tecnica verificabile (c10 r. 17-21). Il testo non mostra come sia arrivato a questa scelta: il cap. 6 è dal punto di vista di Emma."}
   - {testo: "Dove finiscano i cinque cartelli dopo il meeting non è detto: l'ultimo resta a faccia in giù sul banco (c19 r. 71)."}
@@ -152,3 +171,10 @@ relazioni:
   - {verso: richiesta-di-meeting, tipo: "ha scritto", fonte: "c12:32"}
   - {verso: led-del-faretto, tipo: "prepara", fonte: "c12:61"}
   - {verso: cartelli-di-tom, tipo: "ha scritto", fonte: "c13:39"}
+  - {verso: mattia, tipo: "si fa chiamare", fonte: "c15:26"}
+  - {verso: ganesh-bazar, tipo: "entra nel", fonte: "c15:16"}
+  - {verso: forte-prenestino, tipo: "è stato al", fonte: "c15:34"}
+  - {verso: atto-di-fede, tipo: "accetta l'", fonte: "c15:112"}
+  - {verso: spilla-apple, tipo: "indossa", fonte: "c16:115"}
+  - {verso: tatuaggio-sulla-schiena, tipo: "porta il", fonte: "c16:217"}
+  - {verso: agenti-in-borghese, tipo: "fermato dagli", fonte: "c16:201"}

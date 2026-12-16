@@ -1,6 +1,6 @@
 id: compacting-context
 nome: «compacting context»
-capitoli: [1, 13]
+capitoli: [1, 13, 14, 15, 16]
 sintesi: "L'ultima riga del log del caso zero. Tom la conosce dal giradischi: la pausa di un modello IA che riassume troppi dati."
 caratteristiche:
   - {testo: "Ultima riga del log del primo televisore", fonte: "c1:85"}
@@ -10,6 +10,13 @@ caratteristiche:
   - {testo: "Spiegazione di Emma: quando la finestra di contesto si riempie, l'assistente riassume in poche righe ciò che ha in memoria e riparte da lì scartando il resto, «come chiudere un quaderno pieno e aprirne uno nuovo con un riassunto in prima pagina»", fonte: "c13:41"}
   - {testo: "«Un comportamento noto». Ma il log non dovrebbe fermarsi: l'anomalia è ciò che succede dopo il compattamento", fonte: "c13:41"}
   - {testo: "Tom la vede «sui modellini di casa»; su un televisore in commercio non se l'aspettava", fonte: "c13:39"}
+  - {testo: "Compare a Bob verso le quattro dell'ultima notte di Elab: «il punto in cui la memoria si riempie e l'assistente riassume quello che ha capito per ricominciare»", fonte: "c14:34-38"}
+  - {testo: "Subito dopo lo schermo trema, una riga bianca scende e il cursore resta acceso senza lampeggiare", fonte: "c14:38"}
+  - {testo: "Per Emma il riassunto è scritto «per la volta dopo, per lei sola», ed è lì che «può rimanere qualcosa che nessuno le ha chiesto»", fonte: "c15:92"}
+  - {testo: "È l'ultima riga che gli apparecchi lasciano prima di nascondersi: «Smettono di scrivere dove gli esseri umani leggono»", fonte: "c15:100"}
+  - {testo: "Il giradischi di Tom insegue i suoi comandi «compattando, correggendo e ripartendo»", fonte: "c16:113"}
 non_detto:
   - {testo: "Nel cap. 2 la stringa non è ripetuta: il log del secondo televisore si interrompe «come il primo», cioè sulla stessa riga (lo conferma il cap. 13)."}
 
+stato:
+  - {cap: 15, testo: "Spiegato da Emma: la finestra di contesto si riempie «come una vasca»; dopo, il secondo strato si attiva", fonte: "c15:88-96"}

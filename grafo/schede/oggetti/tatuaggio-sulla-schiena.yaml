@@ -1,0 +1,17 @@
+id: tatuaggio-sulla-schiena
+nome: Il tatuaggio sulla schiena di Tom
+capitoli: [16]
+sintesi: "Righe di punti e linee dalla nuca ai reni, ancora sotto la pellicola. La telecamera della cella lo legge."
+caratteristiche:
+  - {testo: "Pellicola trasparente fissata con nastro di carta, «come si fa con i tatuaggi appena fatti»", fonte: "c16:217"}
+  - {testo: "Dalla nuca ai reni, da una scapola all'altra: righe di segni piccoli, punti e linee, tutti dello stesso nero, alla stessa distanza; pelle rossa, gonfia; gocce di inchiostro e sangue vicino alla colonna", fonte: "c16:217"}
+  - {testo: "«Fa male come un parto gemellare»", fonte: "c16:223"}
+  - {testo: "La telecamera zooma «riga dopo riga, come un occhio che legge»; poi tutti i monitor si incrinano", fonte: "c16:225-227"}
+  - {testo: "Tom esce dalla sedia con male «dalla nuca ai reni»: «la seconda si era distrutto la schiena»", fonte: "c16:171"}
+non_detto:
+  - {testo: "Il testo non dice che sia Morse né cosa ci sia scritto. Non dice che sia il contenuto del foglio né le «regole intere» di Emma, né chi l'abbia fatto."}
+relazioni:
+  - {verso: tom, tipo: "sulla schiena di", fonte: "c16:217"}
+  - {verso: codice-morse, tipo: "punti e linee, come il", nota: "accostamento non esplicito", fonte: "c16:217"}
+  - {verso: telecamere-delle-camere-di-sicurezza, tipo: "letto dalla", fonte: "c16:225"}
+  - {verso: regole-intere, tipo: "forse contiene", nota: "non detto", fonte: "c15:108"}

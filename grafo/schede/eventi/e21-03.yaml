@@ -1,0 +1,11 @@
+id: e21-03
+nome: Il messaggio di E. sul forum del giradischi
+capitolo: 15
+ordine: 21.3
+quando: "lunedì, rientrato a casa"
+dove: casa-di-tom
+dopo: [e21-01]
+coinvolti: [tom, emma, messaggio-di-e, sito-del-giradischi, disco-tango, ganesh-bazar, la-mela-morsicata]
+sintesi: "Sul forum un iscritto con una lettera sola ha ereditato un giradischi, ascolta Tango e stasera è alla Mela Morsicata: si passa da un bazar in Car Street 13. «Scusate se oggi a pranzo non sono passata. E.»"
+fatti:
+  - {testo: "Il messaggio", fonte: "c15:12-14"}

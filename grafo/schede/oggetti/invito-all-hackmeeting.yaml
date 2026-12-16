@@ -1,0 +1,13 @@
+id: invito-all-hackmeeting
+nome: L'invito all'hackmeeting (la mail di autistici.org)
+capitoli: [15, 16]
+sintesi: "La mail con cui, cinque anni prima, Tom fu invitato a presentare il giradischi in un forte occupato a Roma. Al fermo diventa una prova."
+caratteristiche:
+  - {testo: "Un follower segnala il progetto in una mailing list hacktivista, da cui arriva l'invito a uno degli hackmeeting; Tom sceglie quello di Roma", fonte: "c15:34"}
+  - {testo: "Per l'agente: «Cinque anni fa. Una mail da un indirizzo autistici.org, un invito a parlare in un forte occupato, a Roma»", fonte: "c16:195"}
+  - {testo: "«Sai chi sono quelli di Autistici? Stanno nella lista nera degli americani, quella dei terroristi»", fonte: "c16:195"}
+  - {testo: "Tom: «Ospitano una mailing list. Ho presentato un giradischi.»", fonte: "c16:197"}
+relazioni:
+  - {verso: forte-prenestino, tipo: "invita al", fonte: "c15:34"}
+  - {verso: giradischi-di-tom, tipo: "per presentare il", fonte: "c16:197"}
+  - {verso: agenti-in-borghese, tipo: "trovata dagli", fonte: "c16:195"}

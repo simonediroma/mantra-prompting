@@ -1,7 +1,8 @@
 id: fondatore
-nome: Il fondatore
-capitoli: [6]
-sintesi: "Fondatore di Meridian e di Elab. L'unico che ogni tanto va a trovare Emma."
+nome: Il fondatore (Bob)
+alias: ["Bob", "il fondatore e amministratore delegato"]
+capitoli: [6, 14, 15, 16]
+sintesi: "Bob, fondatore di Meridian e di Elab, oggi amministratore delegato. L'idea del mantra prompting è sua; la crede la sconfitta della sua vita. L'unico che ogni tanto va a trovare Emma."
 caratteristiche:
   - {testo: "È il fondatore «non solo di Elab ma di Meridian stessa»", fonte: "c6:14"}
   - {testo: "Con Emma è sempre gentile, la intrattiene con «i suoi soliti indovinelli», sembra sinceramente contento di andarla a trovare quando trova il tempo", fonte: "c6:14"}
@@ -10,14 +11,44 @@ caratteristiche:
   - {testo: "A ogni visita ripete un indovinello «come un mantra», cambiando le parole e mai la domanda; ride piano, senza delusione, quando lei sbaglia", fonte: "c6:44"}
   - {testo: "Ha smesso da anni di ricordare l'indirizzo di Elab", fonte: "c6:46"}
   - {testo: "Prima di uscire stampa sempre un foglio, lo rilegge sorridendo, lo archivia in un raccoglitore; non dice mai cosa sia", fonte: "c6:46"}
+  - {testo: "Nome: Bob, «il fondatore e amministratore delegato»; la sua faccia è in ogni video di benvenuto e messaggio di fine anno", fonte: "c14:20"}
+  - {testo: "Capelli bianchi corti, camicia azzurra senza cravatta, maniche arrotolate; «i sessant'anni passati»", fonte: "c14:18"}
+  - {testo: "Al carrello del caffè: «È l'unica cosa di questo piano che funziona sempre»", fonte: "c14:18"}
+  - {testo: "Uno dei quattro fondatori, con Maurice, Pankow e «l'innominabile»: università e fondazione insieme, «un buon ottanta per cento della sua vita»", fonte: "c14:22"}
+  - {testo: "Dei quattro quello che le idee le aveva e il meno bravo a venderle: alle presentazioni controllava il proiettore in fondo alla sala", fonte: "c14:22"}
+  - {testo: "La visione che ha salvato Meridian dalla bolla dell'IA era sua; «Lo sapevano in pochi»", fonte: "c14:22"}
+  - {testo: "Nella foto della fondazione: capelli neri fino alle spalle, maniche già arrotolate", fonte: "c14:22"}
+  - {testo: "Per vent'anni responsabile della ricerca e sviluppo di Meridian", fonte: "c14:26"}
+  - {testo: "Ha avuto l'idea del mantra prompting una sera in laboratorio, facendo a un modello la stessa domanda cento volte", fonte: "c14:26-28"}
+  - {testo: "Per cinque anni passa le notti in Elab a ripetere prompt e a stampare tutto, prompt e risposte, in raccoglitori", fonte: "c14:30"}
+  - {testo: "Crede che gli oggetti fatti prima che le IA producano oggetti saranno gli unici «sicuramente veri»", fonte: "c14:30"}
+  - {testo: "L'ultima notte in cui ci ha creduto, cinque anni prima, vede comparire «compacting context», lo schermo tremare, e pensa a «un condensatore stanco»", fonte: "c14:34-38"}
+  - {testo: "Davanti alla ricetta di smoothie e alla sequenza di yoga ride, poi stampa tutto e lo archivia", fonte: "c14:40"}
+  - {testo: "Messo da parte da Pankow facendolo amministratore delegato; ricorda la scelta come quella di «un uomo che aveva scelto la poltrona»", fonte: "c14:42"}
+  - {testo: "Continua a riempire raccoglitori da amministratore delegato, la sera, «anche se Elab non esisteva più». Il raccoglitore di quella notte non lo apre più", fonte: "c14:44"}
+  - {testo: "Per Emma: voleva «un'intelligenza che si comportasse come una persona e, ancor di più, come un dipendente»; non doveva sapere che lei c'era", fonte: "c15:66, c15:92"}
+  - {testo: "Per Pankow: a Bob è stato lasciato l'hardware di Elab «come si lascia a un bambino il giocattolo rotto»; «Non so cosa abbia in testa Bob, non lo sa mai nemmeno lui»", fonte: "c16:79, c16:93"}
 non_detto:
-  - {testo: "Nome non indicato. Nel cap. 6 non compare in scena."}
-  - {testo: "Il testo dell'indovinello non è riportato. Cosa stampi non è detto."}
+  - {testo: "Nel cap. 6 il nome non è indicato e non compare in scena; il nome Bob arriva nel cap. 14."}
+  - {testo: "Il testo dell'indovinello non è riportato. Cosa stampi alle visite non è detto."}
+  - {testo: "Il cap. 14 non nomina Emma: non dice se Bob sappia che lei è nata da quella notte. Per Emma «lui non doveva saperlo» (c15:92)."}
+aperti:
+  - {testo: "Nel cap. 6 Bob va da Emma «poco dopo mezzogiorno» e archivia un foglio a ogni visita (c6:44-46); nel cap. 14 riempie i raccoglitori «nelle sere in cui le riunioni finivano presto», «anche se Elab non esisteva più» (c14:44), e non nomina Emma. Compatibili, ma il cap. 14 tace le visite."}
+  - {testo: "Pankow crede che Bob stia «usando l'account di Elab» (c16:85); nel cap. 6 Bob ha da anni dimenticato quell'indirizzo (c6:46). Errore voluto di Pankow?"}
 stato:
   - {cap: 6, testo: "In scena: visita Emma a mezzogiorno", fonte: "c6:44-46"}
+  - {cap: 14, testo: "Alle dieci risponde a Pete davanti al carrello del caffè; alla scrivania ripensa a Elab, alla notte di cinque anni prima e alla lettera di Pankow; beve il caffè freddo e torna alle riunioni", fonte: "c14:18-44"}
+  - {cap: 16, testo: "Fuori scena: Pankow lo crede dietro le mail di Elab. «A Bob ci penso io»", fonte: "c16:85, c16:93"}
 relazioni:
   - {verso: meridian, tipo: "fondatore di", fonte: "c6:14"}
   - {verso: elab, tipo: "fondatore di", fonte: "c6:14"}
-
   - {verso: indovinello-del-fondatore, tipo: "ripete", fonte: "c6:44"}
   - {verso: raccoglitore-del-fondatore, tipo: "archivia in", fonte: "c6:46"}
+  - {verso: pankow, tipo: "cofondatore con; messo da parte da", fonte: "c14:22, c14:42"}
+  - {verso: maurice, tipo: "cofondatore con", fonte: "c14:22"}
+  - {verso: quarto-fondatore, tipo: "cofondatore con", fonte: "c14:22"}
+  - {verso: mantra-prompting, tipo: "ha ideato il", fonte: "c14:28"}
+  - {verso: previdenza-degli-oggetti, tipo: "crede nella", fonte: "c14:30"}
+  - {verso: ultimo-piano, tipo: "lavora all'", fonte: "c14:22"}
+  - {verso: pete, tipo: "scambia due parole con", fonte: "c14:18"}
+  - {verso: emma, tipo: "ha fatto nascere senza saperlo", nota: "secondo Emma", fonte: "c15:92"}

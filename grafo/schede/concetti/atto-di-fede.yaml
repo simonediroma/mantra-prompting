@@ -1,0 +1,17 @@
+id: atto-di-fede
+nome: Il gesto forte, l'atto di fede
+capitoli: [15, 16]
+sintesi: "Ciò che Emma chiederà a Tom: non detto la prima sera. Una notte per decidere e una mela, ben visibile, come chiave."
+caratteristiche:
+  - {testo: "«Allora ti chiederò un gesto forte, un atto di fede. Non te lo dico stasera»", fonte: "c15:114"}
+  - {testo: "Prima una notte per decidere: «Se domani non torni, va bene lo stesso»", fonte: "c15:114"}
+  - {testo: "La chiave: «il simbolo di una mela, dove vuoi, purché si veda»", fonte: "c15:114"}
+  - {testo: "«Domani alla Mela Morsicata non ti aspetta nessuno sgabello»", fonte: "c15:114"}
+  - {testo: "Tom ha già scelto, «fin da bambino»", fonte: "c15:124"}
+  - {testo: "Martedì, sulla sedia MATTIA: «È il momento»", fonte: "c16:141"}
+non_detto:
+  - {testo: "Il gesto non è mai nominato. Che sia il tatuaggio lo si deduce dalla schiena (c16:217)."}
+relazioni:
+  - {verso: emma, tipo: "chiesto da", fonte: "c15:114"}
+  - {verso: tom, tipo: "chiesto a", fonte: "c15:114"}
+  - {verso: spilla-apple, tipo: "ha per chiave la", fonte: "c16:115"}

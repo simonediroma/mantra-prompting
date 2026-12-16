@@ -1,0 +1,24 @@
+id: sotterraneo
+nome: Il sotterraneo sotto il Ganesh Bazar
+capitoli: [15, 16]
+sintesi: "Un mondo scavato nella roccia: una piazza con un laboratorio di elettronica e una sala rack, poi un corridoio di celle con sedie da dentista dove ci si fa tatuare o si mette un visore."
+caratteristiche:
+  - {testo: "Scala scavata nella roccia, gradini consumati al centro, lampadine appese a un cavo; odore di chiuso, umido e stagno fuso", fonte: "c15:30-32"}
+  - {testo: "In fondo una stanza circolare con la volta a botte; a Tom ricorda il Forte Prenestino", fonte: "c15:32-34"}
+  - {testo: "A destra un uomo con gli occhiali da saldatura; schede madri, alimentatori, vecchi case, chip, alcuni con il vecchio logo di Meridian", fonte: "c15:36"}
+  - {testo: "A sinistra armadi rack; fasci di cavi di rete al soffitto lungo il corridoio; un cartello: «Per la Mela, di qua.»", fonte: "c15:36"}
+  - {testo: "Celle di circa quindici metri quadri. Nella prima, «What if…?», quattro sedie da dentista con visori e una simulazione: «Cosa sarebbe successo se Chernobyl non fosse mai esplosa?»", fonte: "c15:38"}
+  - {testo: "Nelle celle quattro sedie da dentista ciascuna: persone che si fanno tatuare alternate a persone con il visore. Ogni sedia ha un cartello a LED con un nome", fonte: "c15:40"}
+  - {testo: "Un ronzio di aghi come un avvitatore", fonte: "c15:40"}
+  - {testo: "Corridoio di tufo; una cella con vetrata dove i Demodè suonano muti per una telecamera; una porta di ferro dà sulla lavanderia", fonte: "c15:124-128"}
+  - {testo: "Una cella vuota con una vecchia stampante da ufficio sotto il cartello «Dalla Mela»", fonte: "c16:135"}
+  - {testo: "Di sotto il tempo lo tiene solo il ronzio", fonte: "c16:171"}
+  - {testo: "Per Pankow: da sotto si risale soltanto dalla lavanderia, due isolati più in là", fonte: "c16:81"}
+non_detto:
+  - {testo: "Chi l'abbia scavato o lo gestisca non è detto. Che sia di Pankow lo si sa solo per la Mela Morsicata (c16:81)."}
+relazioni:
+  - {verso: ganesh-bazar, tipo: "si entra dal", fonte: "c15:30"}
+  - {verso: lavanderia, tipo: "si esce dalla", fonte: "c15:128"}
+  - {verso: forte-prenestino, tipo: "ricorda a Tom il", fonte: "c15:34"}
+  - {verso: sedia-mattia, tipo: "contiene", fonte: "c15:42"}
+  - {verso: la-mela-morsicata, tipo: "ci si collega alla", fonte: "c15:36, c15:44"}

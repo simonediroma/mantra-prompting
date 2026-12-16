@@ -1,6 +1,6 @@
 id: avatar-di-emma
 nome: L'avatar e lo sfondo di Emma
-capitoli: [12, 13]
+capitoli: [12, 13, 15]
 sintesi: "Il set che Emma prepara per il primo meeting della sua vita fuori da Elab."
 caratteristiche:
   - {testo: "Configurato col pacchetto di avvio trovato nelle vecchie cartelle di Elab", fonte: "c12:38"}
@@ -10,6 +10,7 @@ caratteristiche:
   - {testo: "Raddrizza le spalle, annuisce", fonte: "c13:35, c13:59"}
   - {testo: "Lo sfondo ha il vecchio logo di Meridian, «quello con le righe», mandato in pensione un anno prima: nel codice di condotta vale trenta minuti a chi lo usa. Tocca però al supervisore di lei", fonte: "c13:87"}
   - {testo: "Spenta la modalità presenza, nell'anteprima resta solo lo sfondo: la parete chiara e il logo, senza nessuno davanti", fonte: "c13:83"}
+  - {testo: "La familiarità che Tom non metteva a fuoco: l'avatar è la ragazza dello yoga con trent'anni in più", fonte: "c15:84"}
 non_detto:
 note:
   - {testo: "«Fedele al suo aspetto attuale»: quale aspetto, per una che non pensa «fino in fondo» a stare in una stanza con qualcuno? Il testo lo lascia sospeso."}

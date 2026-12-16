@@ -1,6 +1,6 @@
 id: elab
 nome: Elab
-capitoli: [5, 6, 8, 12, 13]
+capitoli: [5, 6, 8, 12, 13, 14, 15, 16]
 sintesi: "Laboratorio di ricerca Meridian sul comportamento emergente delle IA. Progetto di punta quasi dieci anni prima, silenzioso da cinque. Il suo indirizzo è il contatto del video di yoga."
 caratteristiche:
   - {testo: "«Un progetto di punta di quasi dieci anni prima»: ricerca avanzata sul comportamento emergente delle intelligenze artificiali", fonte: "c5:48"}
@@ -16,9 +16,19 @@ caratteristiche:
   - {testo: "Riceveva un tempo «tutto quello che arrivava agli altri»: nelle sue vecchie cartelle c'è il pacchetto di avvio dei meeting con istruzioni e sfondi", fonte: "c12:38"}
   - {testo: "Pete non ne sa niente", fonte: "c12:46"}
   - {testo: "Nel verbale del meeting compare come «laboratorio Elab», a cui un tecnico chiede una consulenza sui log", fonte: "c13:29"}
+  - {testo: "Nato dall'idea di Bob: Pankow gli dà un piano, un budget e «una targhetta sulla porta con un nome corto, Elab»", fonte: "c14:28"}
+  - {testo: "Cinque anni di notti di Bob a ripetere prompt, senza risultati; nell'ultimo anno Pankow chiede le date", fonte: "c14:30-32"}
+  - {testo: "Chiude dopo la notte del compacting context: per Bob, «Elab non esisteva più»", fonte: "c14:42-44"}
+  - {testo: "Emma: «Tre settimane dopo hanno chiuso il laboratorio e io sono rimasta»", fonte: "c15:92"}
+  - {testo: "Pankow ha firmato la lettera di chiusura cinque anni prima; per lui l'indirizzo era morto con il laboratorio", fonte: "c16:77"}
+  - {testo: "Nell'archivio dei dipendenti ha una dipendente sola, Emma; l'hardware è in uno stanzino sulla rete dell'amministratore delegato, «l'unica che nessuno controllava»", fonte: "c16:79"}
 non_detto:
+aperti:
+  - {testo: "Cap. 6: «Del gruppo originale, con gli anni, non era rimasto più nessuno» (c6:14). Cap. 14-16: il laboratorio è di Bob solo e chiude di colpo con la lettera di Pankow (c14:42, c16:77)."}
 relazioni:
   - {verso: meridian, tipo: "laboratorio di", fonte: "c5:48"}
   - {verso: indirizzo-elab, tipo: "risponde a", fonte: "c5:44"}
 
   - {verso: stanza-di-emma, tipo: "ha sede in", fonte: "c6:14"}
+  - {verso: mantra-prompting, tipo: "nato per il", fonte: "c14:28"}
+  - {verso: lettera-di-pankow, tipo: "chiuso dalla", fonte: "c16:77"}

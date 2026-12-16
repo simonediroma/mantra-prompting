@@ -1,6 +1,6 @@
 id: telecamera-di-sorveglianza
 nome: La telecamera di sorveglianza e il suo pannello
-capitoli: [12, 13]
+capitoli: [12, 13, 16]
 sintesi: "La telecamera sopra la porta del laboratorio di Tom. I supervisori ne vedono un'anteprima e possono fare sette scatti; il video completo è degli ispettori."
 caratteristiche:
   - {testo: "Avvitata al muro nell'angolo sopra lo stipite della porta", fonte: "c12:61"}
@@ -11,6 +11,7 @@ caratteristiche:
   - {testo: "Il limite dei sette scatti viene dall'ufficio legale: sette foto nitide sono il massimo che un dipendente possa sopportare senza fare causa", fonte: "c13:17"}
   - {testo: "È orientabile dal pannello con due frecce: il motore fa «zzz». In quella stanza Tom non l'aveva mai sentito", fonte: "c13:43-45"}
   - {testo: "Abbagliata dal LED diventa bianca; poi rimette da sola il filtro («clic») e torna a vedere a colori", fonte: "c13:51, c13:71-73"}
+  - {testo: "I sette scatti a meeting, «otto no», li ha inventati Pankow", fonte: "c16:71"}
 non_detto:
 note:
   - {testo: "Se c'era già ai tempi dei cap. 1 e 2, ha ripreso Tom che parla ai televisori e il LED che lampeggia in Morse: quei video sarebbero accessibili agli ispettori interni."}

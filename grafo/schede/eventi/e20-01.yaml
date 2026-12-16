@@ -1,0 +1,15 @@
+id: e20-01
+nome: Il carrello del caffè all'ultimo piano - «Anch'io un giorno avrò un carrello»
+capitolo: 14
+ordine: 20.1
+quando: "alle dieci in punto (il giorno non è detto nel testo)"
+dove: ultimo-piano
+dopo: [e19-08]
+coinvolti: [pete, fondatore, carrello-del-caffe, ispettori-interni, newsletter-benessere]
+sintesi: "Pete sale a chiedere il modulo per l'intervento ispettivo: è sulla intranet. Guarda passare il carrello e dice a voce alta che un giorno ne avrà uno. Gli risponde Bob; Pete lo riconosce solo in ascensore."
+fatti:
+  - {testo: "Il carrello del caffè nell'ala dei capi", fonte: "c14:10"}
+  - {testo: "Il modulo «nella sezione Moduli, sotto la voce Moduli»", fonte: "c14:12"}
+  - {testo: "«Anch'io un giorno avrò un carrello che mi porta il caffè»", fonte: "c14:14-16"}
+  - {testo: "«Glielo auguro»: Bob", fonte: "c14:18"}
+  - {testo: "In ascensore Pete capisce chi era", fonte: "c14:20"}

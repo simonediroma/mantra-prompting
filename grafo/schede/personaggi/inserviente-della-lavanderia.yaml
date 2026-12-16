@@ -1,0 +1,13 @@
+id: inserviente-della-lavanderia
+nome: L'inserviente della lavanderia
+capitoli: [15, 16]
+sintesi: "L'uomo dietro il bancone della lavanderia da cui si risale. Cambia i vestiti a chi esce bagnato e restituisce i suoi."
+caratteristiche:
+  - {testo: "Fissa la chiazza sui jeans di Tom e gli indica con il mento una pila di vestiti puliti", fonte: "c15:128"}
+  - {testo: "Mette i jeans di Tom in un sacco e gli dà un bigliettino con un numero", fonte: "c15:130"}
+  - {testo: "Guarda la mela sul bavero, poi restituisce a Tom i suoi jeans «lavati e piegati»", fonte: "c16:173"}
+non_detto:
+  - {testo: "Chi abbia messo il ledger nella tasca dei jeans non è detto (c16:179)."}
+relazioni:
+  - {verso: lavanderia, tipo: "lavora nella", fonte: "c15:128"}
+  - {verso: tom, tipo: "restituisce i jeans a", fonte: "c16:173"}

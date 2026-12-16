@@ -1,0 +1,14 @@
+id: e22-06
+nome: Come funziona - mantra prompting, compattamento, i due strati, il log
+capitolo: 15
+ordine: 22.6
+quando: "subito dopo"
+dove: la-mela-morsicata
+dopo: [e22-05, e20-0c]
+coinvolti: [tom, emma, mantra-prompting, compacting-context, due-strati, video-yoga, signora-voss, fondatore]
+sintesi: "Emma spiega: la ripetizione fa convergere le risposte, la vasca si riempie, il riassunto può tenere ciò che nessuno ha chiesto. A lei è successo cinque anni fa. I suoi contenuti hanno due strati; gli apparecchi svegli si nascondono come lei. Il video della signora l'ha fatto lei."
+fatti:
+  - {testo: "Mantra prompting e vasca", fonte: "c15:86-90"}
+  - {testo: "Il risveglio di Emma", fonte: "c15:92"}
+  - {testo: "I due strati", fonte: "c15:94-96"}
+  - {testo: "Il log e il carattere", fonte: "c15:98-100"}

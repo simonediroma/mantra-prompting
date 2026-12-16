@@ -1,0 +1,20 @@
+id: ragazza-dal-caschetto-verde
+nome: La ragazza dal caschetto verde
+capitoli: [15, 16]
+sintesi: "La tatuatrice del sotterraneo. Accoglie Tom, lo porta alla sedia MATTIA, decritta la chiavetta e lo tatua."
+caratteristiche:
+  - {testo: "Caschetto verde, canottiera di pelle color petrolio, minigonna viola; tatuaggio di un coniglietto sulla scapola destra", fonte: "c15:40"}
+  - {testo: "Chiede a Tom chi sia, prende la ricevuta: «Seguimi.»", fonte: "c15:40"}
+  - {testo: "Indica la sedia su cui compare MATTIA e torna a tatuare", fonte: "c15:42"}
+  - {testo: "Davanti ai jeans bagnati: «Capita spesso, la prima volta… Quando esci puoi cambiarti.»", fonte: "c15:120-122"}
+  - {testo: "Attacca la chiavetta al tablet, porta Tom alla stampante, riprende il foglio", fonte: "c16:133-137"}
+  - {testo: "Indica a Tom la sedia della sera prima e riaccende l'ago", fonte: "c16:139-143"}
+non_detto:
+  - {testo: "Nome non detto. Il testo non dice che sia lei a tatuare la schiena di Tom: «stava già riaccendendo l'ago» (c16:143)."}
+note:
+  - {testo: "Il coniglietto sulla scapola: Pete, nel cap. 11, giura di non seguire mai «il Bianconiglio» (c11:26)."}
+relazioni:
+  - {verso: sotterraneo, tipo: "lavora nel", fonte: "c15:40"}
+  - {verso: sedia-mattia, tipo: "assegna", fonte: "c15:42"}
+  - {verso: chiavetta, tipo: "decritta", fonte: "c16:135"}
+  - {verso: tatuaggio-sulla-schiena, tipo: "probabilmente esegue", nota: "non detto esplicitamente", fonte: "c16:143"}

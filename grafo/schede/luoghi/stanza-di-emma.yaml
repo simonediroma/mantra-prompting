@@ -1,6 +1,6 @@
 id: stanza-di-emma
 nome: La stanza di Emma (ex laboratorio Elab)
-capitoli: [6, 7, 10, 13]
+capitoli: [6, 7, 10, 13, 15, 16]
 sintesi: "La stanza in cui Emma lavora da sola."
 caratteristiche:
   - {testo: "Una porta sotto cui, al mattino, compare la striscia di luce del corridoio", fonte: "c6:10"}
@@ -12,8 +12,12 @@ caratteristiche:
   - {testo: "Alle dieci passa in corridoio il carrello del caffè («cri-cri»), che davanti alla sua porta non si ferma mai", fonte: "c7:65"}
   - {testo: "Le porte del corridoio si richiudono dopo la pausa pranzo e una dopo l'altra alle cinque", fonte: "c10:9, c10:23"}
   - {testo: "Nessuno le ha detto che il meeting era trascritto: lo capisce durante la call", fonte: "c13:31"}
+  - {testo: "Emma: «Basta che qualcuno apra la mia stanza e stacchi una spina»; le regole intere non ne sono mai uscite", fonte: "c15:108"}
+  - {testo: "Per Pankow l'hardware di Elab sta in uno stanzino vicino all'ufficio di Bob, attaccato alla rete dell'amministratore delegato", fonte: "c16:79"}
 non_detto:
   - {testo: "Arredi, finestre, posizione nell'edificio: non descritti."}
+aperti:
+  - {testo: "Lo stanzino dell'hardware (c16:79) e lo stanzino dell'archivio di Bob «in fondo al corridoio» (c14:44) sono questa stanza? Il testo non lo dice."}
 relazioni:
   - {verso: meridian, tipo: "sede di"}
 

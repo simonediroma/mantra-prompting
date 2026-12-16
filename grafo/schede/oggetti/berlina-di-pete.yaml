@@ -1,0 +1,10 @@
+id: berlina-di-pete
+nome: La berlina nera di Pete
+capitoli: [15, 16]
+sintesi: "La macchina di Pete. Tom la conosce."
+caratteristiche:
+  - {testo: "Lunedì alle cinque passa davanti a Tom alla fermata «più piano di quanto servisse»", fonte: "c15:10"}
+  - {testo: "Nel cassetto del cruscotto una busta di onion rings per le emergenze e il cappellino della camminata aziendale di primavera", fonte: "c16:17, c16:41"}
+  - {testo: "Tom conosce la macchina di Pete: Pete la lascia in una traversa", fonte: "c16:41"}
+relazioni:
+  - {verso: pete, tipo: "di", fonte: "c15:10"}

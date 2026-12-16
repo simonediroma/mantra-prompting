@@ -1,13 +1,17 @@
 id: carrello-del-caffe
 nome: Il carrello del caffè delle dieci
-capitoli: [7, 12]
+capitoli: [7, 12, 14, 16]
 sintesi: "Passa in corridoio alle dieci e davanti alla porta di Emma non si ferma mai."
 caratteristiche:
   - {testo: "«Cri-cri»; non si ferma mai davanti alla sua porta", fonte: "c7:65"}
   - {testo: "Passa di nuovo alle dieci («cri-cri») mentre Emma manda l'invito", fonte: "c12:40"}
   - {testo: "Alle «persone più importanti dell'azienda» lo snack arriva con il carrello: è ciò che Pete sogna", fonte: "c12:42"}
+  - {testo: "All'ultimo piano alle dieci in punto: un ragazzo in gilet grigio, ruote «cri-cri» sul linoleum; si ferma davanti a quasi ogni porta chiusa", fonte: "c14:10"}
+  - {testo: "Pete: «Anch'io un giorno avrò un carrello che mi porta il caffè»", fonte: "c14:16"}
+  - {testo: "Pete lo sogna ancora nel cap. 16", fonte: "c16:159"}
 note:
   - {testo: "Fa lo stesso suono («cri-cri») del carrello del ricondizionamento che entra da Tom (c6 r. 9)."}
 relazioni:
   - {verso: stanza-di-emma, tipo: "passa davanti a", fonte: "c7:65"}
 
+  - {verso: ultimo-piano, tipo: "passa all'", fonte: "c14:10"}

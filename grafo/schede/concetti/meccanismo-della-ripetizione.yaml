@@ -1,6 +1,6 @@
 id: meccanismo-della-ripetizione
 nome: Il meccanismo - la stessa cosa ripetuta finché non c'è più spazio
-capitoli: [7, 13]
+capitoli: [7, 13, 14, 15]
 sintesi: "Ciò che Emma sa da sempre: un apparecchio che riceve lo stesso contenuto abbastanza volte da non avere più spazio per altro cambia comportamento. Ogni caso del suo archivio ha la stessa curva."
 caratteristiche:
   - {testo: "«Cosa succedesse a un apparecchio che riceveva la stessa cosa tante volte da non avere più spazio per nient'altro, Emma lo sapeva da prima dell'archivio, da prima di eTv»", fonte: "c7:57"}
@@ -9,6 +9,9 @@ caratteristiche:
   - {testo: "Per Emma un picco è il segno che un contenuto «aveva fatto quello che doveva»", fonte: "c7:57"}
   - {testo: "È la stessa cosa che Emma evita con il fondatore: sa «dove poteva portare una domanda ripetuta abbastanza a lungo»", fonte: "c6:44"}
   - {testo: "Il cap. 13 dà il pezzo tecnico: la finestra di contesto che si riempie e il compattamento. Il legame con la ripetizione resta implicito", fonte: "c13:41"}
+  - {testo: "Bob l'ha scoperto per primo: la stessa domanda cento volte, verso la novantesima le risposte cambiano meno", fonte: "c14:26"}
+  - {testo: "Il nome arriva nel cap. 14: «mantra prompting»", fonte: "c14:28"}
+  - {testo: "Emma lo collega esplicitamente al compattamento: «Quando è piena arriva la riga che conosci»", fonte: "c15:88"}
 non_detto:
   - {testo: "Il testo non collega esplicitamente questo meccanismo alla riga «compacting context» dei log (cap. 1): il legame è lasciato al lettore."}
   - {testo: "Il meccanismo non ha ancora un nome nel testo."}
@@ -20,3 +23,4 @@ relazioni:
   - {verso: compacting-context, tipo: "probabilmente legato a", nota: "legame non esplicitato dal testo"}
   - {verso: indovinello-del-fondatore, tipo: "stesso principio di", fonte: "c6:44"}
 
+  - {verso: mantra-prompting, tipo: "si chiama", fonte: "c14:28"}

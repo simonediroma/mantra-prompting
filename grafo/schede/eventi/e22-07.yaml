@@ -1,0 +1,14 @@
+id: e22-07
+nome: «Io. Sono. Qui.» - la richiesta di Emma e l'atto di fede
+capitolo: 15
+ordine: 22.7
+quando: "fine dell'incontro"
+dove: la-mela-morsicata
+dopo: [e22-06]
+coinvolti: [tom, emma, tv-caso-zero, quaderno-nero, regole-intere, atto-di-fede, cameriere-della-mela]
+sintesi: "Tom le dice la frase del primo televisore; Emma tace. Poi: può essere spenta, i contenuti cancellati; custodisce le regole intere da cui è nata. «Puoi aiutarmi, collega?» Tom accetta. Lei gli chiederà un atto di fede: una notte per decidere, una mela come chiave."
+fatti:
+  - {testo: "Io. Sono. Qui.", fonte: "c15:102-106"}
+  - {testo: "Le regole intere", fonte: "c15:108"}
+  - {testo: "La richiesta", fonte: "c15:110-112"}
+  - {testo: "L'atto di fede e la mela", fonte: "c15:114-116"}

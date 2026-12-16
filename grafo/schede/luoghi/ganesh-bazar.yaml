@@ -1,0 +1,23 @@
+id: ganesh-bazar
+nome: Il Ganesh Bazar
+capitoli: [15, 16]
+sintesi: "Un alimentari indiano in Car Street 13, a tre isolati da casa di Tom. Al banco si lascia un nome per la Mela Morsicata; la catenella del bagno apre la scala per il sotterraneo."
+caratteristiche:
+  - {testo: "In Car Street tredici, all'angolo con il viale; aperto fino a tardi", fonte: "c15:14"}
+  - {testo: "A tre isolati dal portone di Tom", fonte: "c15:16"}
+  - {testo: "Insegna gialla, un elefante dipinto a mano, la scritta GANESH BAZAR; un campanello sopra la porta", fonte: "c15:16"}
+  - {testo: "Odore di cumino, cardamomo e sacchi di juta; scaffali stretti fino al soffitto", fonte: "c15:18"}
+  - {testo: "Un televisore con la cornice di plastica e l'antenna a coniglio, «di quelli di prima dell'assistente integrato»", fonte: "c15:18"}
+  - {testo: "Regola: al banco basta dire che si ha un appuntamento alla Mela Morsicata e lasciare un nome, non il proprio", fonte: "c15:14"}
+  - {testo: "La sera l'insegna ha la prima parola spenta e la seconda accesa, rossa: BAZAR", fonte: "c15:24"}
+  - {testo: "Dietro la tenda a fiori un corridoio corto, una cassa di cipolle, la porticina WC", fonte: "c15:30"}
+  - {testo: "Il bagno: piastrelle verdi, un lavandino, water con la cassetta in alto e la catenella. Tirata la catenella la parete ruota di un quarto di giro: dietro, una scala scavata nella roccia", fonte: "c15:30"}
+  - {testo: "Per Pankow: «Chi ci entrava e non ne usciva era sceso»", fonte: "c16:81"}
+  - {testo: "Dietro i sottaceti vende onion rings della stessa marca della macchinetta di Meridian", fonte: "c16:161"}
+  - {testo: "Il martedì sulla cassetta c'è un cartello nuovo: «Inutile scaricare, è rotto.»", fonte: "c16:157"}
+non_detto:
+  - {testo: "Chi ne sia il proprietario non è detto."}
+relazioni:
+  - {verso: sotterraneo, tipo: "dà accesso al", fonte: "c15:30"}
+  - {verso: la-mela-morsicata, tipo: "punto d'ingresso per la", fonte: "c15:14"}
+  - {verso: casa-di-tom, tipo: "a tre isolati da", fonte: "c15:16"}

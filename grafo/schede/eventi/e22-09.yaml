@@ -1,0 +1,12 @@
+id: e22-09
+nome: La lavanderia e «Rumore»
+capitolo: 15
+ordine: 22.9
+quando: "lunedì notte"
+dove: lavanderia
+dopo: [e22-08]
+coinvolti: [tom, inserviente-della-lavanderia, lavanderia, giradischi-di-tom]
+sintesi: "Una porta di ferro dà su una lavanderia: Tom prende mutande bianche e jeans neri, lascia i suoi per un bigliettino. Esce a due isolati dal bazar con Rumore di Raffaella Carrà in testa e torna a piedi."
+fatti:
+  - {testo: "Il cambio", fonte: "c15:128-130"}
+  - {testo: "La canzone", fonte: "c15:132-134"}

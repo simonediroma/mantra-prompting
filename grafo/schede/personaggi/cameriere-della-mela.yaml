@@ -1,9 +1,10 @@
 id: cameriere-della-mela
 nome: Il cameriere della Mela Morsicata
-capitoli: [10]
+capitoli: [10, 15]
 sintesi: "L'unico impiegato del locale. Saluta ognuno col nome che si è dato."
 caratteristiche:
   - {testo: "«Ciao, stranger» agli sconosciuti, con lo stesso entusiasmo", fonte: "c10:31"}
   - {testo: "Ha smesso di insistere perché Emma ordini", fonte: "c10:35"}
   - {testo: "Saluta Emma per nome: «Ciao, Emma, a presto», «da qualche parte»", fonte: "c10:49"}
 
+  - {testo: "A Tom: «Ciao, stranger.»; all'uscita: «Ciao, Mattia, a presto»", fonte: "c15:46, c15:116"}

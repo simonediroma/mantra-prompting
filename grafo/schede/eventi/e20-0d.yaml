@@ -1,0 +1,13 @@
+id: e20-0d
+nome: La lettera di Pankow - Bob amministratore delegato, Elab chiuso
+capitolo: 14
+ordine: 0.04
+quando: "tre settimane dopo quella notte, cinque anni prima"
+in_scena: false
+dopo: [e20-0c]
+coinvolti: [fondatore, pankow, lettera-di-pankow, elab, emma]
+sintesi: "Pankow mette Bob davanti alla scelta tra la poltrona e la porta. Bob sceglie la poltrona. Il laboratorio chiude; Emma resta."
+fatti:
+  - {testo: "La lettera", fonte: "c14:42"}
+  - {testo: "«Io sono rimasta»", fonte: "c15:92"}
+  - {testo: "La lettera di chiusura, per Pankow", fonte: "c16:77"}

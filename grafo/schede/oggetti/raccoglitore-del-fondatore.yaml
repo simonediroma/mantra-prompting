@@ -1,12 +1,19 @@
 id: raccoglitore-del-fondatore
 nome: Il raccoglitore del fondatore
-capitoli: [6]
+capitoli: [6, 14]
 sintesi: "Dove il fondatore archivia il foglio che stampa alla fine di ogni visita a Emma."
 caratteristiche:
   - {testo: "A ogni visita: stampa un foglio, lo rilegge sorridendo, lo infila nel raccoglitore e lo rimette al suo posto", fonte: "c6:46"}
   - {testo: "Non dice mai a Emma cosa sia", fonte: "c6:46"}
+  - {testo: "Per cinque anni Bob stampa prompt e risposte e infila ogni foglio in un raccoglitore: «la mania del capo»", fonte: "c14:30"}
+  - {testo: "«I raccoglitori si allungavano sulla parete, i risultati no»", fonte: "c14:32"}
+  - {testo: "Nel raccoglitore della notte di cinque anni prima ci sono la ricetta di smoothie e la sequenza di yoga", fonte: "c14:40"}
+  - {testo: "L'archivio occupa tutta la parete dello stanzino in fondo al corridoio; dopo quella notte ne sono venuti molti altri. Quello di quella notte Bob non l'ha più aperto", fonte: "c14:44"}
 non_detto:
   - {testo: "Contenuto dei fogli: non detto."}
+aperti:
+  - {testo: "Nel cap. 6 il raccoglitore sta nella stanza di Emma, vicino alla stampante (c6:46); nel cap. 14 l'archivio è nello «stanzino in fondo al corridoio» (c14:44). Stessa stanza? Non detto."}
 relazioni:
   - {verso: stanza-di-emma, tipo: "si trova in", fonte: "c6:46"}
 
+  - {verso: previdenza-degli-oggetti, tipo: "nasce dalla", fonte: "c14:30"}

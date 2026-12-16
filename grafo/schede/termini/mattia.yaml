@@ -1,0 +1,14 @@
+id: mattia
+nome: Mattia
+capitoli: [15, 16]
+sintesi: "Il nome che Tom lascia al Ganesh Bazar: eco dei Matia Bazar e dell'insegna accesa a metà."
+caratteristiche:
+  - {testo: "Fuori l'insegna ha la prima parola spenta e la seconda accesa: BAZAR. «Mattia» disse", fonte: "c15:24-26"}
+  - {testo: "Con «tutte e due le t ben piantate», come lo pronunciavano i suoi nonni parlando del disco", fonte: "c15:28"}
+  - {testo: "Emma lo sapeva: «Ciao, Mattia. Con due t.» Era sicura che Tom avrebbe detto Mattia, per Tango", fonte: "c15:50-54"}
+  - {testo: "Il cameriere lo saluta «Ciao, Mattia, a presto»", fonte: "c15:116"}
+  - {testo: "Il nome si riaccende sulla sedia il martedì", fonte: "c16:139"}
+relazioni:
+  - {verso: tom, tipo: "nome di", fonte: "c15:26"}
+  - {verso: disco-tango, tipo: "viene dai Matia Bazar del", fonte: "c15:28"}
+  - {verso: sedia-mattia, tipo: "scritto sulla", fonte: "c15:42"}

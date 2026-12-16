@@ -1,0 +1,11 @@
+id: camere-di-sicurezza
+nome: Le camere di sicurezza
+capitoli: [16]
+sintesi: "Dove portano Tom la notte del fermo. Nella stanza della perquisizione una telecamera con il LED rosso legge la sua schiena."
+caratteristiche:
+  - {testo: "Tom ci arriva «quella notte stessa, senza passare da nessuna scrivania»", fonte: "c16:211"}
+  - {testo: "Stanza della perquisizione: piastrelle bianche fino a metà muro, panca di metallo avvitata, telecamera con LED rosso nell'angolo sopra la porta; una tuta arancione piegata", fonte: "c16:211"}
+  - {testo: "Quando la telecamera zooma sulla schiena di Tom, tutti i monitor del circuito chiuso si incrinano insieme", fonte: "c16:225-227"}
+relazioni:
+  - {verso: telecamere-delle-camere-di-sicurezza, tipo: "sorvegliate da", fonte: "c16:211"}
+  - {verso: polizia, tipo: "della", fonte: "c16:211"}

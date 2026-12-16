@@ -1,0 +1,14 @@
+id: ledger
+nome: Il ledger
+capitoli: [16]
+sintesi: "Il portafoglio hardware per criptovalute che Tom trova nella tasca dei suoi jeans all'uscita della lavanderia. La prova del fermo per riciclaggio."
+caratteristiche:
+  - {testo: "Piccolo, liscio e freddo, nella tasca destra; «un portafoglio hardware per criptovalute, di quelli che sembrano chiavette»", fonte: "c16:179"}
+  - {testo: "Non c'era quando Tom ha lasciato i jeans", fonte: "c16:187"}
+  - {testo: "Transazioni alle 11:40, alle 2:10 e alle 6:52 dello stesso giorno, «importi rilevanti»", fonte: "c16:195"}
+non_detto:
+  - {testo: "Chi l'abbia messo nella tasca non è detto."}
+relazioni:
+  - {verso: lavanderia, tipo: "trovato all'uscita della", fonte: "c16:173-179"}
+  - {verso: agenti-in-borghese, tipo: "letto dagli", fonte: "c16:193"}
+  - {verso: tom, tipo: "attribuito a", fonte: "c16:185"}

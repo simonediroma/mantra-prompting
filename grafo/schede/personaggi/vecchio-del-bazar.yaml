@@ -1,0 +1,14 @@
+id: vecchio-del-bazar
+nome: Il vecchio del Ganesh Bazar
+capitoli: [15, 16]
+sintesi: "Sta dietro il banco del Ganesh Bazar a guardare il cricket. A chi ha un appuntamento alla Mela Morsicata chiede un nome e indica il bagno."
+caratteristiche:
+  - {testo: "Guarda il cricket su un vecchio televisore e non stacca gli occhi", fonte: "c15:18-20"}
+  - {testo: "Scrive il nome su un blocchetto di ricevute con una penna legata a uno spago; dà la ricevuta e indica la tenda a fiori: «Il bagno è dietro. Tira l'acqua.»", fonte: "c15:20-28"}
+  - {testo: "Barba bianca", fonte: "c16:17"}
+  - {testo: "A Pete: «Buonasera… Cosa le serve?», senza staccare gli occhi dal cricket", fonte: "c16:23"}
+non_detto:
+  - {testo: "Nome ed età non sono detti. Se sappia cosa c'è sotto il bagno non è detto, ma manda giù chi ha un appuntamento."}
+relazioni:
+  - {verso: ganesh-bazar, tipo: "sta al banco di", fonte: "c15:18"}
+  - {verso: tom, tipo: "registra come «Mattia»", fonte: "c15:28"}

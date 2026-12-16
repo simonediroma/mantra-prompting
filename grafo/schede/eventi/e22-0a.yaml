@@ -1,0 +1,13 @@
+id: e22-0a
+nome: Tom all'hackmeeting del Forte Prenestino
+capitolo: 15
+ordine: 0.05
+quando: "cinque anni prima (per l'agente, c16:195); «qualche anno» per Tom"
+in_scena: false
+dove: forte-prenestino
+coinvolti: [tom, invito-all-hackmeeting, giradischi-di-tom, audiofili-scandinavi, spilla-apple]
+sintesi: "Invitato da una mailing list hacktivista, Tom presenta il giradischi a un hackmeeting a Roma e vive tre giorni nel forte. Un audiofilo gli regala una spilletta Apple."
+fatti:
+  - {testo: "L'invito e i tre giorni", fonte: "c15:34"}
+  - {testo: "La spilletta", fonte: "c16:115"}
+  - {testo: "La mail di autistici.org", fonte: "c16:195"}

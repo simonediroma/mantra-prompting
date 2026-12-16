@@ -1,0 +1,16 @@
+id: spilla-apple
+nome: La spilletta della Apple
+capitoli: [16]
+sintesi: "La vecchia spilla con la mela a strisce colorate che Tom appunta all'Harrington blu: la chiave che Emma gli ha chiesto."
+caratteristiche:
+  - {testo: "In fondo al cassetto dei cavi; «quella con la mela a strisce colorate», regalo di un audiofilo all'hackmeeting", fonte: "c16:115"}
+  - {testo: "Tom la appunta al bavero dell'Harrington blu alle tre di notte e se lo mette subito", fonte: "c16:115"}
+  - {testo: "Il ragazzo del bazar guarda la mela e consegna la chiavetta", fonte: "c16:129"}
+  - {testo: "La guardano anche l'inserviente della lavanderia e l'agente che ferma Tom", fonte: "c16:173, c16:175"}
+  - {testo: "Ancora sul bavero quando Tom si spoglia in cella", fonte: "c16:215"}
+non_detto:
+  - {testo: "Emma ha chiesto «il simbolo di una mela, dove vuoi, purché si veda» (c15:114): non quale."}
+relazioni:
+  - {verso: atto-di-fede, tipo: "è la chiave dell'", fonte: "c15:114"}
+  - {verso: tom, tipo: "indossata da", fonte: "c16:115"}
+  - {verso: agenti-in-borghese, tipo: "vista dagli", fonte: "c16:175"}

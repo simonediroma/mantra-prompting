@@ -1,0 +1,26 @@
+id: maurice
+nome: Maurice
+capitoli: [14, 16]
+sintesi: "Uno dei quattro fondatori di Meridian. Se n'è andato per primo, ha fatto carriera nella polizia telematica. È l'unico a sapere che la Mela Morsicata è di Pankow."
+caratteristiche:
+  - {testo: "Ha condiviso con Bob, Pankow e il quarto l'università e la fondazione di Meridian", fonte: "c14:22"}
+  - {testo: "Se n'è andato per primo: i computer gli piacevano «di più da sbirro che da programmatore»", fonte: "c14:22"}
+  - {testo: "Ha fatto carriera nella polizia telematica", fonte: "c14:22"}
+  - {testo: "Chiama Bob una volta l'anno, a Natale, con due righe che finiscono sempre con «tieniti e tienimi fuori dai guai»", fonte: "c14:22"}
+  - {testo: "Ha fatto in modo che ogni telecamera di ogni questura e di ogni camera di sicurezza giri su un chip Meridian", fonte: "c16:83"}
+  - {testo: "Ride delle regole di Pankow: «Le tue regole.»", fonte: "c16:91"}
+  - {testo: "Trova la Mela Morsicata «un'idea geniale»: «Tutti quelli che vogliono sparire vanno a sparire nello stesso posto, il tuo, e ci vanno contenti»", fonte: "c16:95"}
+  - {testo: "Il sistema montato nelle camere di sicurezza riconosce chi darà problemi in cella «dalla faccia, da come cammina, da come si spoglia». «Novanta per cento»", fonte: "c16:99"}
+  - {testo: "Manda due agenti in borghese davanti alla lavanderia", fonte: "c16:165-167"}
+non_detto:
+  - {testo: "Cognome, età, grado e città non sono detti."}
+stato:
+  - {cap: 14, testo: "Solo ricordato da Bob", fonte: "c14:22"}
+  - {cap: 16, testo: "Al telefono con Pankow di notte: accetta di prendere Tom all'uscita della lavanderia. La mattina dopo manda due agenti", fonte: "c16:83-101, c16:165-167"}
+relazioni:
+  - {verso: meridian, tipo: "cofondatore di", fonte: "c14:22"}
+  - {verso: polizia, tipo: "ha fatto carriera nella", fonte: "c14:22"}
+  - {verso: fondatore, tipo: "chiama a Natale", fonte: "c14:22"}
+  - {verso: pankow, tipo: "riceve la telefonata di", fonte: "c16:83"}
+  - {verso: telecamere-delle-camere-di-sicurezza, tipo: "ha fatto montare su chip Meridian", fonte: "c16:83"}
+  - {verso: agenti-in-borghese, tipo: "manda", fonte: "c16:165-167"}

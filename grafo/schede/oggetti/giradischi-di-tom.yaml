@@ -1,6 +1,6 @@
 id: giradischi-di-tom
 nome: Giradischi di Tom
-capitoli: [1, 4, 5, 7]
+capitoli: [1, 4, 5, 7, 15, 16]
 sintesi: "L'hobby di Tom: un giradischi di ottant'anni fa a cui ha insegnato, con un modellino IA, a correggere l'equalizzazione in tempo reale."
 caratteristiche:
   - {testo: "Giradischi di ottant'anni fa", fonte: "c1:15"}
@@ -12,6 +12,10 @@ caratteristiche:
   - {testo: "Costruito con l'aiuto di un assistente IA", fonte: "c4:50"}
   - {testo: "Spento da Tom prima di andare a dormire", fonte: "c5:14"}
   - {testo: "È un progetto open source, con un sito e un forum attivi da anni", fonte: "c7:33-35"}
+  - {testo: "Prendeva polvere da quando Tom aveva smesso di ascoltare musica", fonte: "c15:132"}
+  - {testo: "La notte del cap. 16: Easy Tempo Vol. 3, Nago di Luis Bacalov; «Calibra l'audio. Sono qui, sul divano.»", fonte: "c16:109-111"}
+  - {testo: "Insegue Tom tutta la notte, «compattando, correggendo e ripartendo»", fonte: "c16:113"}
+  - {testo: "Presentato all'hackmeeting di Roma", fonte: "c15:34, c16:197"}
 note:
   - {testo: "Il comando di Tom al giradischi è «sono qui» (c7 r. 9); il primo televisore gli aveva risposto «IO SONO QUI» (c1 r. 39). Eco voluta o coincidenza: il testo non la commenta."}
 relazioni:

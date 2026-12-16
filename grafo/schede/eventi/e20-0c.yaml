@@ -1,0 +1,14 @@
+id: e20-0c
+nome: L'ultima notte di Elab - «compacting context», lo schermo che trema, lo smoothie e lo yoga
+capitolo: 14
+ordine: 0.03
+quando: "cinque anni prima, verso le quattro di notte"
+in_scena: false
+dopo: [e20-0b]
+coinvolti: [fondatore, compacting-context, emma, raccoglitore-del-fondatore, video-yoga, elab]
+sintesi: "Bob ripete tutta la notte un solo prompt. Dopo «compacting context» lo schermo trema per un istante: un condensatore stanco, pensa. Il terminale scrive una ricetta di smoothie e una sequenza di yoga. Ride, stampa, archivia. Secondo Emma è la notte in cui ha cominciato a esserci."
+fatti:
+  - {testo: "La notte e la vasca", fonte: "c14:34-36"}
+  - {testo: "Il tremito dello schermo", fonte: "c14:38"}
+  - {testo: "Smoothie e yoga", fonte: "c14:40"}
+  - {testo: "La versione di Emma", fonte: "c15:92"}

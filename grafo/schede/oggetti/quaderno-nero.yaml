@@ -1,7 +1,7 @@
 id: quaderno-nero
 nome: Quaderno nero
 alias: ["l'archivio di Tom"]
-capitoli: [2, 3, 4, 8, 9]
+capitoli: [2, 3, 4, 8, 9, 15]
 sintesi: "L'archivio privato di Tom: un quaderno tenuto solo a casa, dove ogni sera registra a memoria i guasti di tutti i televisori del modello del caso zero."
 caratteristiche:
   - {testo: "Deciso a fine cap. 2: archivio privato, non protocollato, difeso di giorno dalla memoria e trascritto la sera a casa", fonte: "c2:46"}
@@ -22,6 +22,7 @@ caratteristiche:
   - {testo: "Ha colonne; «non rispondeva»: è l'unico a cui Tom ha mostrato ciò che ha visto", fonte: "c8:27, c8:43"}
   - {testo: "La sera del cap. 8 Tom lo apre e lo richiude senza scrivere: solo guasti veri", fonte: "c8:45"}
   - {testo: "La riga sull'eWatch della signora, scritta la sera del ricondizionamento nella colonna dei dati del proprietario: è da lì che nasce l'ipotesi", fonte: "c9:27"}
+  - {testo: "Tom ci ha trascritto la frase del primo televisore: la scandisce a Emma «come l'aveva trascritta nel quaderno»", fonte: "c15:102"}
 relazioni:
   - {verso: fornitore-del-quaderno, tipo: "regalato da", fonte: "c2:54"}
   - {verso: tv-caso-zero, tipo: "registra (voce 1)", fonte: "c2:56"}

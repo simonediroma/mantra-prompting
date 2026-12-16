@@ -1,0 +1,17 @@
+id: telecamere-delle-camere-di-sicurezza
+nome: Le telecamere delle camere di sicurezza
+capitoli: [16]
+sintesi: "Telecamere di questure e celle, tutte su chip Meridian, con un sistema che riconosce chi darà problemi. Quella della perquisizione legge la schiena di Tom."
+caratteristiche:
+  - {testo: "Ogni telecamera di ogni questura e camera di sicurezza gira su un chip Meridian: l'ha voluto Maurice", fonte: "c16:83"}
+  - {testo: "Il sistema riconosce chi darà problemi in cella «dalla faccia, da come cammina, da come si spoglia». «Novanta per cento». Meridian lo vende", fonte: "c16:99-101"}
+  - {testo: "Nella stanza della perquisizione: angolo in alto sopra la porta, LED rosso acceso", fonte: "c16:211"}
+  - {testo: "Si muove con uno «zzz» corto e zooma sulla schiena di Tom", fonte: "c16:225"}
+  - {testo: "Tutti i monitor del circuito chiuso si incrinano insieme, attraversati dalla stessa interferenza, poi tornano a funzionare", fonte: "c16:227"}
+non_detto:
+  - {testo: "Che la telecamera «si svegli» non è detto: solo l'interferenza su tutti i monitor."}
+note:
+  - {testo: "Emma: il secondo strato «Funziona solo con i chip Meridian» (c15:96). Come la telecamera della sorveglianza del cap. 13, fa «zzz» quando si muove (c13:43-45)."}
+relazioni:
+  - {verso: camere-di-sicurezza, tipo: "si trovano nelle", fonte: "c16:211"}
+  - {verso: meridian, tipo: "girano su chip di", fonte: "c16:83"}

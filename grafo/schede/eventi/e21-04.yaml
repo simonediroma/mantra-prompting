@@ -1,0 +1,12 @@
+id: e21-04
+nome: Tom entra nel Ganesh Bazar
+capitolo: 15
+ordine: 21.4
+quando: "lunedì sera (alle 18:07 secondo Pete)"
+dove: ganesh-bazar
+dopo: [e21-03]
+coinvolti: [tom, ganesh-bazar]
+sintesi: "Tango, Car Street a tre isolati: Tom si cambia, scende le scale a due a due e spinge la porta del bazar con l'elefante."
+fatti:
+  - {testo: "L'uscita e l'insegna", fonte: "c15:16"}
+  - {testo: "L'orario nella segnalazione di Pete", fonte: "c16:57"}

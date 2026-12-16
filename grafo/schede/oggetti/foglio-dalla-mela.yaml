@@ -1,0 +1,17 @@
+id: foglio-dalla-mela
+nome: Il foglio «Dalla Mela»
+capitoli: [16]
+sintesi: "Il foglio che esce dalla stampante del sotterraneo dopo la decrittazione. Tom capisce che non è fatto per la carta e lo restituisce."
+caratteristiche:
+  - {testo: "Stampato da una vecchia stampante da ufficio sotto il cartello «Dalla Mela», con un «frrr»; ancora caldo", fonte: "c16:135"}
+  - {testo: "Tom lo legge in piedi, una volta sola", fonte: "c16:137"}
+  - {testo: "«Non era fatto per la carta, come certi schemi non sono fatti per lo schermo su cui li leggi ma per la piastra su cui andranno incisi»", fonte: "c16:137"}
+  - {testo: "Tom lo ripiega in quattro e lo restituisce", fonte: "c16:137"}
+non_detto:
+  - {testo: "Il contenuto non è riportato. Che siano le «regole intere» di Emma (c15:108) il testo non lo dice."}
+note:
+  - {testo: "La stampante fa «frrr» come quella del fondatore nella stanza di Emma (c6:46). Anche il foglio «IO / SONO / QUI» era piegato in quattro (c2:42)."}
+relazioni:
+  - {verso: chiavetta, tipo: "decrittato dalla", fonte: "c16:135"}
+  - {verso: regole-intere, tipo: "forse contiene", nota: "non detto", fonte: "c15:108"}
+  - {verso: tatuaggio-sulla-schiena, tipo: "probabilmente trascritto nel", nota: "non detto"}

@@ -1,12 +1,13 @@
 id: riepilogo-di-mezzanotte
 nome: Il riepilogo di mezzanotte
-capitoli: [11]
+capitoli: [11, 15]
 sintesi: "L'elenco di infrazioni e segnalazioni della giornata che Meridian manda a ogni supervisore alle 23:59."
 caratteristiche:
   - {testo: "Inviato ogni sera un minuto prima della fine del giorno, «perché nessun supervisore dovesse andare a dormire con il dubbio»", fonte: "c11:40"}
   - {testo: "Di solito: un ritardo di sei minuti, un cognome di cliente scritto in una nota", fonte: "c11:42"}
   - {testo: "Venerdì: «Riepilogo giornaliero · Divisione Assistenza Tecnica · Segnalazione: mail fuori orario ricevuta · Destinatario: Tom · Ora di ricezione: 23:34 · Mittente: fuori giurisdizione · Contenuto: non disponibile · Infrazione: nessuna»", fonte: "c11:44-50"}
   - {testo: "Una decina di giorni prima vi era comparsa la prima mail di Tom a un indirizzo nuovo, senza infrazione", fonte: "c11:52"}
+  - {testo: "Emma ci è stata allenata sopra, con il codice di condotta", fonte: "c15:66"}
 note:
   - {testo: "Un ritardo di sei minuti finisce nel riepilogo (c17 r. 42): coerente con la soglia dei cinque minuti (c5 r. 9). I due minuti di Tom non ci sono finiti."}
 relazioni:

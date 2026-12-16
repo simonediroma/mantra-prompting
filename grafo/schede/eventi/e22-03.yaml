@@ -1,0 +1,12 @@
+id: e22-03
+nome: La ragazza dal caschetto verde e la sedia MATTIA
+capitolo: 15
+ordine: 22.3
+quando: "subito dopo"
+dove: sotterraneo
+dopo: [e22-02]
+coinvolti: [tom, ragazza-dal-caschetto-verde, sedia-mattia, mattia]
+sintesi: "La tatuatrice prende la ricevuta e lo guida tra celle di tatuaggi e visori. Su una sedia libera compare MATTIA. Tom indossa visore e cuffie senza chiedere."
+fatti:
+  - {testo: "La ragazza", fonte: "c15:40"}
+  - {testo: "La sedia", fonte: "c15:42"}

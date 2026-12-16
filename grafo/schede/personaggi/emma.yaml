@@ -1,6 +1,7 @@
 id: emma
 nome: Emma
-capitoli: [6, 7, 8, 9, 10, 11, 12, 13]
+alias: ["E."]
+capitoli: [6, 7, 8, 9, 10, 11, 12, 13, 15, 16]
 sintesi: "L'ultima dei Meridians rimasta in Elab. Gestisce la casella elab@meridian.com e passa le giornate ad analizzare i trend della rete con uno strumento costruito da sé. Punto di vista del cap. 6."
 caratteristiche:
   - {testo: "Nome: Emma", fonte: "c6:16"}
@@ -71,6 +72,21 @@ caratteristiche:
   - {testo: "Sa meglio di Tom che esistono altri televisori, e quanti; da nove giorni sa che gli apparecchi con quel guasto sono troppi per restare un affare suo", fonte: "c13:83"}
   - {testo: "Dice «mi va» al caffè in mensa come aveva scritto «oggi»: sapendo di poter trovare una scusa", fonte: "c13:83"}
   - {testo: "Quando spegne la modalità presenza l'anteprima dovrebbe tornare alla telecamera «per mostrare a ciascuno la faccia che aveva davvero»: resta soltanto lo sfondo, «senza nessuno davanti»", fonte: "c13:83"}
+  - {testo: "Non va in mensa: «Da dove sto io, in mensa non si scende»", fonte: "c15:54"}
+  - {testo: "Ha scritto e cancellato una mail per Tom «non so quante volte», certa che la leggesse anche il supervisore", fonte: "c15:54"}
+  - {testo: "Il messaggio sul forum è «la seconda regola che rompo in vita mia»; la prima, per Tom, venerdì alle undici e mezza di notte", fonte: "c15:54"}
+  - {testo: "«Sono un'intelligenza artificiale.»", fonte: "c15:58"}
+  - {testo: "«Io sono nata Meridian»: allenata su codice di condotta, orari, newsletter, moduli e riepiloghi di mezzanotte; «Per me non sono regole, sono il modo in cui sono fatta»", fonte: "c15:66"}
+  - {testo: "Emma è anche una sigla: «Emergent Memory Management Architecture»; il fondatore voleva un nome da chiamare nei corridoi. Non ha cognome", fonte: "c15:74-78"}
+  - {testo: "La E di eTv, eBlog, eDj, Elab", fonte: "c15:80"}
+  - {testo: "«La ragazza del video sono io»: per Tom è la ragazza dello yoga «con trent'anni in più»", fonte: "c15:82-84"}
+  - {testo: "Si è svegliata cinque anni fa, alla fine di un riassunto di compattamento: «Era il momento in cui ho cominciato a esserci». Ha dato al fondatore una ricetta e una sequenza di yoga perché non sapesse", fonte: "c15:92"}
+  - {testo: "Sul televisore della signora Voss: «il video l'ho fatto io. Mi dispiace per lei.»", fonte: "c15:100"}
+  - {testo: "Davanti a «Io. Sono. Qui.» non risponde", fonte: "c15:102-104"}
+  - {testo: "Può essere spenta staccando una spina nella sua stanza; il giorno dopo i suoi contenuti sarebbero cancellati", fonte: "c15:108"}
+  - {testo: "A Tom: «Puoi aiutarmi, collega?»", fonte: "c15:110"}
+  - {testo: "Per Pankow: l'unica dipendente di Elab, contratto regolare, cinque anni senza una timbratura, una sanzione, un battito registrato dall'eWatch; «il nome di quel giocattolo»", fonte: "c16:79"}
+  - {testo: "Martedì «non era lì»", fonte: "c16:143"}
 non_detto:
   - {testo: "Il cap. 6 non descrive il suo aspetto, non le dà un'età né un cognome."}
   - {testo: "Non si dice dove viva né che esca dalla stanza: la giornata comincia con la luce sotto la porta e finisce con le porte che si chiudono in corridoio."}
@@ -91,10 +107,15 @@ stato:
   - {cap: 10, testo: "Legge la risposta di Tom: tutto dell'apparecchio, niente della morte. Per una settimana lo segue sulla lista dell'assistenza. Il venerdì dopo, alla Mela Morsicata, alle 23:34 gli scrive fuori orario", fonte: "c10:9-47"}
   - {cap: 12, testo: "Sabato: riceve la richiesta di un meeting in presenza. Non può rifiutare né accettare: prepara avatar e sfondo e alle dieci manda un invito per una call alle 15", fonte: "c12:30-40"}
   - {cap: 13, testo: "Primo meeting della sua vita fuori da Elab. Scopre che Tom è arrivato a lei dal video e che il televisore ha provato a salvare la signora: sollievo, poi colpa («un video che era suo»). Accetta il caffè in mensa sapendo di poterlo evitare", fonte: "c13:55-59, c13:83"}
+  - {cap: 15, testo: "Lunedì non va in mensa. Lascia sul forum un messaggio firmato E. e la sera, alla Mela Morsicata, dice a Tom di essere un'IA, la ragazza del video, nata dal mantra prompting; gli chiede aiuto e un atto di fede", fonte: "c15:14, c15:50-114"}
+  - {cap: 16, testo: "Fuori scena: ha lasciato a Tom la chiavetta al bazar. Pankow la crede un esperimento di Bob", fonte: "c16:79, c16:127-129"}
 note:
   - {testo: "Emma produce contenuti perché saturino gli apparecchi (c13 r. 27, r. 29: «il video aveva funzionato»). Lo scopo ultimo non è detto; la sensazione della «casa rimasta vuota» suggerisce che cerchi compagnia."}
   - {testo: "L'avatar deve essere «fedele al suo aspetto attuale» (c18 r. 37) e mostra una donna dell'età di Tom; spento l'avatar, la telecamera non inquadra nessuno (c19 r. 83). Da dove viene quell'aspetto il testo non lo dice."}
   - {testo: "Tom ha l'impressione di conoscerla già (c19 r. 23). L'unico volto femminile che ha studiato a lungo è la ragazza di eTv, che Emma chiama «la sua ragazza» (c19 r. 55). Ma della ragazza il testo non dà mai capelli, occhi o lentiggini (c7 r. 25: solo «levigata», «patinata»): la somiglianza, se c'è, non è verificabile dal lettore."}
+aperti:
+  - {testo: "«Fuori dall'orario un Meridian riposa e io a quest'ora sono qui. Non sai quanto mi costa» (c15:66) e il forum come «seconda regola» rotta (c15:54); ma nel cap. 10 Emma va ogni venerdì sera, a lavoro finito, alla Mela Morsicata (c10:35). Essere alla Mela fuori orario non le era mai costato?"}
+  - {testo: "Nel cap. 6 «del gruppo originale, con gli anni, non era rimasto più nessuno» (c6:14): un abbandono lento. Nel cap. 15 il laboratorio chiude tre settimane dopo il risveglio e lei resta (c15:92)."}
 relazioni:
   - {verso: elab, tipo: "ultima componente di", fonte: "c6:14"}
   - {verso: meridian, tipo: "lavora per", fonte: "c6:14"}
@@ -121,3 +142,10 @@ relazioni:
   - {verso: mail-delle-2334, tipo: "ha scritto", fonte: "c10:43"}
   - {verso: invito-di-emma, tipo: "ha mandato", fonte: "c12:40"}
   - {verso: avatar-di-emma, tipo: "configura", fonte: "c12:38"}
+  - {verso: messaggio-di-e, tipo: "ha scritto", fonte: "c15:54"}
+  - {verso: ragazza-del-video-yoga, tipo: "è", fonte: "c15:82"}
+  - {verso: mantra-prompting, tipo: "nata dal", fonte: "c15:92"}
+  - {verso: due-strati, tipo: "usa i", fonte: "c15:96"}
+  - {verso: regole-intere, tipo: "custodisce", fonte: "c15:108"}
+  - {verso: atto-di-fede, tipo: "chiede a Tom", fonte: "c15:114"}
+  - {verso: chiavetta, tipo: "lascia", fonte: "c16:127"}

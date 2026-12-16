@@ -1,6 +1,6 @@
 id: casa-di-tom
 nome: Casa di Tom
-capitoli: [1, 2, 3, 4, 5, 11]
+capitoli: [1, 2, 3, 4, 5, 11, 15, 16]
 sintesi: "Dove Tom lavora al giradischi di notte e, dal cap. 2 in poi, trascrive ogni sera il quaderno nero."
 caratteristiche:
   - {testo: "Scrivania con lampada da tavolo (la sola luce che accende per scrivere)", fonte: "c2:54"}
@@ -15,6 +15,10 @@ caratteristiche:
   - {testo: "Libreria di dischi ben fornita: uno dei pochi oggetti che occupa più spazio dei manuali di elettronica", fonte: "c4:42"}
   - {testo: "Dopo le undici di sera la stanza si è raffreddata", fonte: "c5:12"}
   - {testo: "Camera con comodino; cucina con pavimento freddo, frigorifero che ronza, lavello, tavolo col computer", fonte: "c11:10-12, c11:24"}
+  - {testo: "A tre isolati da Car Street; Tom riscende le scale a due a due", fonte: "c15:16"}
+  - {testo: "Palazzo di quattro piani, persiane verdi, portone di vetro con una crepa nell'angolo", fonte: "c16:15"}
+  - {testo: "Una sola finestra accesa al terzo piano, con un'ombra lunga dietro le tende", fonte: "c16:47"}
+  - {testo: "Divano davanti al giradischi; un cassetto dei cavi", fonte: "c16:111, c16:115"}
 relazioni:
   - {verso: quaderno-nero, tipo: "custodisce", fonte: "c2:54"}
   - {verso: giradischi-di-tom, tipo: "custodisce"}

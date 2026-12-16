@@ -1,0 +1,14 @@
+id: omone-della-vellutata
+nome: L'omone della vellutata di zucca
+capitoli: [16]
+sintesi: "L'uomo in tuta che Pete trova seduto sul water del Ganesh Bazar al posto di Tom."
+caratteristiche:
+  - {testo: "Uomo grosso in tuta da ginnastica, entrato nel bazar mentre Pete aspetta", fonte: "c16:19"}
+  - {testo: "Barba lunga, canottiera bianca, pantaloni della tuta alle caviglie, telefono in mano", fonte: "c16:29"}
+  - {testo: "«Sto cacando. Ho mangiato un litro di vellutata di zucca… Chiudi la porta, gira i tacchi e vattene.»", fonte: "c16:31"}
+  - {testo: "Il giorno dopo il water è ancora pieno di ciò che il litro di vellutata «aveva deciso di lasciare lì»", fonte: "c16:157"}
+non_detto:
+  - {testo: "Se sia lì per caso o per coprire il passaggio non è detto."}
+relazioni:
+  - {verso: ganesh-bazar, tipo: "nel bagno del", fonte: "c16:29"}
+  - {verso: pete, tipo: "caccia", fonte: "c16:31"}

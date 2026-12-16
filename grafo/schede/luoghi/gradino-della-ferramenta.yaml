@@ -1,0 +1,11 @@
+id: gradino-della-ferramenta
+nome: Il gradino della ferramenta
+capitoli: [16]
+sintesi: "Il gradino di una ferramenta chiusa, trenta metri prima del palazzo di Tom, da cui Pete sorveglia il portone con la crepa."
+caratteristiche:
+  - {testo: "Trenta metri prima del palazzo di Tom; ingresso sotto un piccolo portico, un furgone davanti; dal gradino si vede il portone", fonte: "c16:41"}
+  - {testo: "Pete ci passa la notte «dormendo a scatti, come dormono i cani da guardia»", fonte: "c16:121"}
+  - {testo: "Pete ci torna martedì, in vista del portone con la crepa", fonte: "c16:161"}
+  - {testo: "«Davanti a un portone dove nessuno sarebbe tornato»", fonte: "c16:207"}
+relazioni:
+  - {verso: casa-di-tom, tipo: "guarda il portone di", fonte: "c16:41"}

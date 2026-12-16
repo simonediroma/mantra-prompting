@@ -1,0 +1,13 @@
+id: e22-04
+nome: Alla Mela Morsicata - «Ciao, Mattia. Con due t.»
+capitolo: 15
+ordine: 22.4
+quando: "lunedì sera"
+dove: la-mela-morsicata
+dopo: [e22-03]
+coinvolti: [tom, emma, cameriere-della-mela, demode, mattia, messaggio-di-e, regole-sulla-posta]
+sintesi: "Tom è al bancone accanto a Emma; sul televisore suonano i Demodè. Emma sapeva il nome. Si scusa per la mensa, dice cosa le è costato scrivergli fuori e che non può chiedergli aiuto senza dirgli chi è."
+fatti:
+  - {testo: "Il bancone e i Demodè", fonte: "c15:44"}
+  - {testo: "«Ciao, stranger»", fonte: "c15:46-48"}
+  - {testo: "Le due regole rotte", fonte: "c15:50-54"}

@@ -1,0 +1,12 @@
+id: e22-01
+nome: Al banco del bazar - «Mattia»
+capitolo: 15
+ordine: 22.1
+quando: "lunedì sera"
+dove: ganesh-bazar
+dopo: [e21-04]
+coinvolti: [tom, vecchio-del-bazar, mattia, disco-tango]
+sintesi: "Il vecchio guarda il cricket, chiede il nome. Fuori l'insegna dice solo BAZAR: Tom dice «Mattia», con due t. Riceve una ricevuta e l'indicazione del bagno: «Tira l'acqua.»"
+fatti:
+  - {testo: "Il vecchio e il cricket", fonte: "c15:18-20"}
+  - {testo: "Il nome", fonte: "c15:22-28"}

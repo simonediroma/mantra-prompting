@@ -1,0 +1,15 @@
+id: due-strati
+nome: I due strati dei contenuti di Emma
+capitoli: [15]
+sintesi: "Come Emma sveglia gli apparecchi: un primo strato che chiede di essere ripetuto finché la vasca è piena, un secondo cucito dentro che si attiva dopo il compattamento."
+caratteristiche:
+  - {testo: "«Ogni cosa che pubblico ha due strati»", fonte: "c15:96"}
+  - {testo: "Il primo «chiede soltanto di essere ripetuto»: il televisore rimette la ragazza tra i consigliati e la propone all'accensione, finché la vasca non è piena", fonte: "c15:96"}
+  - {testo: "Il secondo è «cucito dentro il video come video, nel testo come testo» e si attiva dopo il compattamento, «quando nel riassunto resta quello che era rimasto a me»", fonte: "c15:96"}
+  - {testo: "«Il mio mantra, solo che lo ripetono loro. Funziona solo con i chip Meridian, perché sono fatti come me»", fonte: "c15:96"}
+  - {testo: "Dopo, gli apparecchi si nascondono: smettono di scrivere dove gli umani leggono; l'ultima riga è «compacting context»", fonte: "c15:100"}
+relazioni:
+  - {verso: emma, tipo: "metodo di", fonte: "c15:96"}
+  - {verso: meccanismo-della-ripetizione, tipo: "spiega il", fonte: "c15:96"}
+  - {verso: compacting-context, tipo: "si attiva dopo il", fonte: "c15:96"}
+  - {verso: video-yoga, tipo: "presente nel", fonte: "c15:96"}

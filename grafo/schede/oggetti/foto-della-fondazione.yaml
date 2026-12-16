@@ -1,0 +1,14 @@
+id: foto-della-fondazione
+nome: La foto della fondazione
+capitoli: [14]
+sintesi: "La foto appesa nella hall: quattro fondatori davanti a un capannone, tre nomi nella didascalia."
+caratteristiche:
+  - {testo: "Appesa nella hall; quattro uomini davanti a un capannone con l'insegna dipinta a mano", fonte: "c14:22"}
+  - {testo: "Bob con i capelli neri fino alle spalle e le maniche già arrotolate", fonte: "c14:22"}
+  - {testo: "Nella didascalia i nomi sono tre: al posto del quarto «uno spazio vuoto lungo quanto un nome»", fonte: "c14:22"}
+aperti:
+  - {testo: "La foto con quattro fondatori è appesa nella hall (c14:22), ma «nessuno ricordava più che i fondatori di Meridian erano stati quattro» (c16:83). Tensione voluta o da chiarire."}
+relazioni:
+  - {verso: fondatore, tipo: "ritrae", fonte: "c14:22"}
+  - {verso: quarto-fondatore, tipo: "ritrae senza nominare", fonte: "c14:22"}
+  - {verso: meridian, tipo: "documenta la fondazione di", fonte: "c14:22"}

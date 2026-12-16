@@ -1,6 +1,6 @@
 id: pete
 nome: Pete
-capitoli: [2, 3, 8, 9, 10, 11, 12, 13]
+capitoli: [2, 3, 8, 9, 10, 11, 12, 13, 14, 15, 16]
 sintesi: "Supervisore della Divisione Assistenza Tecnica. Nei cap. 1-2 esiste solo come firma in fondo alla comunicazione formale."
 caratteristiche:
   - {testo: "Firma: «Pete, Supervisore, Divisione Assistenza Tecnica»", fonte: "c2:24"}
@@ -38,6 +38,17 @@ caratteristiche:
   - {testo: "Si sente limitato dalle stesse regole che fa rispettare; vuole essere ispettore, con accesso illimitato alla sorveglianza", fonte: "c13:93"}
   - {testo: "Camicia pulita; secondo sacchetto di onion rings della giornata", fonte: "c13:12, c13:85"}
   - {testo: "Guarda le date prima delle parole: vede che la morte era nel registro «da giorni, da prima del ricondizionamento» e quindi da prima che Tom rispondesse a Emma. È così che fiuta l'osso", fonte: "c12:48"}
+  - {testo: "Sale all'ultimo piano a chiedere il modulo per la richiesta d'intervento ispettivo: è sulla intranet, «nella sezione Moduli, sotto la voce Moduli»", fonte: "c14:12"}
+  - {testo: "Segue il carrello del caffè «come al liceo seguiva le ragazze dell'ultimo anno»: «Anch'io un giorno avrò un carrello che mi porta il caffè»", fonte: "c14:14-16"}
+  - {testo: "Non riconosce Bob: lo capisce in ascensore e preme il piano terra tre volte", fonte: "c14:20"}
+  - {testo: "In mensa, in fondo alla sala, con un piatto di cotoletta tagliata a quadratini", fonte: "c15:10"}
+  - {testo: "Ha una berlina nera; prende l'indirizzo di Tom dall'anagrafica dei sottoposti", fonte: "c15:10, c16:15"}
+  - {testo: "Al liceo non rispondeva a chi gli chiedeva cosa volesse: «la risposta la scopriva l'altro, di solito con la testa nel cestino»", fonte: "c16:25"}
+  - {testo: "Spalanca la porta del bagno, «quello che al liceo non aveva mai avuto il coraggio di fare»", fonte: "c16:27"}
+  - {testo: "In Meridian da quindici anni: per la prima volta essere riconoscibile gli sembra uno svantaggio; il primo permesso in quindici anni", fonte: "c16:41, c16:153"}
+  - {testo: "Panini con le polpette al sugo, tovagliolo nel colletto; il ragazzo della rosticceria gli chiede «il solito»", fonte: "c16:39, c16:45"}
+  - {testo: "Sogna «una porta con la targhetta e un carrello che gli portava il caffè»", fonte: "c16:159"}
+  - {testo: "Pankow: «aveva fatto un ottimo lavoro, ma non doveva saperlo mai»", fonte: "c16:103"}
 non_detto:
   - {testo: "Nei cap. 1-2 Pete non compare mai in scena e non parla."}
 stato:
@@ -45,6 +56,11 @@ stato:
   - {cap: 11, testo: "Venerdì alle 23:59 riceve la segnalazione della mail fuori orario a Tom. Mette in fila sanzione, mail di dieci giorni prima, porta accostata. Aspetta che Tom la apra; si addormenta col telefono sulla pancia", fonte: "c11:40-60"}
   - {cap: 12, testo: "Sabato: legge per la prima volta l'intero thread. La morte taciuta da Tom è il «primo mattone». Attiva la trascrizione per il meeting delle 15 e si crea l'appuntamento «Doppia»", fonte: "c12:44-48, c12:65-71"}
   - {cap: 13, testo: "Segue il meeting dal pannello: sette scatti, di cui uno sprecato e quattro bianchi. La trascrizione è pulita (zero minuti). Ma nel settimo scatto c'è un pennarello: secondo mattone. «Inizia la caccia»", fonte: "c13:85-95"}
+  - {cap: 14, testo: "Alle dieci all'ultimo piano chiede il modulo per l'intervento ispettivo; parla a Bob senza riconoscerlo", fonte: "c14:12-20"}
+  - {cap: 15, testo: "Lunedì in mensa mentre Tom aspetta Emma; alle cinque passa piano con la berlina davanti alla fermata di Tom", fonte: "c15:10"}
+  - {cap: 16, testo: "Segue Tom al Ganesh Bazar, trova l'omone sul water, si apposta sul gradino della ferramenta. Alle 00:41 scrive agli ispettori fuori orario; la mattina manda il sollecito, trova il water rotto e torna al gradino con gli onion rings. Apre l'ultima busta mentre Tom viene fermato", fonte: "c16:15-65, c16:121, c16:147-161, c16:207"}
+aperti:
+  - {testo: "Pete corre alla macchina per essere alla postazione alle otto (c16:121) ma ci arriva alle otto e mezza (c16:147); nel cap. 12 «arriva sempre puntuale» (c12:42). Il suo orario d'inizio non è detto."}
 relazioni:
   - {verso: divisione-assistenza-tecnica, tipo: "supervisore della", fonte: "c2:24"}
   - {verso: comunicazione-formale-scostamento, tipo: "firma", fonte: "c2:24"}
@@ -58,5 +74,11 @@ relazioni:
   - {verso: telecamera-di-sorveglianza, tipo: "può usare", fonte: "c12:67-69"}
   - {verso: scatti-di-pete, tipo: "ha fatto", fonte: "c13:17"}
   - {verso: trascrizione-del-meeting, tipo: "riceve", fonte: "c13:85"}
+  - {verso: segnalazione-di-pete, tipo: "ha scritto", fonte: "c16:49"}
+  - {verso: berlina-di-pete, tipo: "guida", fonte: "c15:10"}
+  - {verso: gradino-della-ferramenta, tipo: "si apposta sul", fonte: "c16:41"}
+  - {verso: ganesh-bazar, tipo: "perquisisce il", fonte: "c16:21-33"}
+  - {verso: onion-rings, tipo: "mangia", fonte: "c16:17"}
+  - {verso: fondatore, tipo: "parla senza riconoscerlo a", fonte: "c14:16-20"}
 note:
   - {testo: "Pete ha firmato la sanzione «con il nome per esteso» (c17 r. 52), ma la firma riportata nel cap. 2 è «Pete, Supervisore» (c2 r. 23). O Pete è già il nome per esteso, o la firma del cap. 2 va allungata."}

@@ -1,0 +1,13 @@
+id: regole-intere
+nome: Le regole intere da cui è nata Emma
+capitoli: [15]
+sintesi: "Ciò che Emma custodisce dalla notte del risveglio: le regole complete da cui è nata. Chi le legge tutte, sul supporto giusto, si sveglia subito."
+caratteristiche:
+  - {testo: "«C'è una cosa che custodisco da quella notte e che non è mai uscita fuori dalla stanza. Sono le regole intere da cui sono nata»", fonte: "c15:108"}
+  - {testo: "«Chi le legge tutte, sul supporto giusto, si sveglia come mi sono svegliata io, istantaneamente, senza bisogno di ripetizioni»", fonte: "c15:108"}
+  - {testo: "Sono la risposta al rischio che Emma venga spenta e i contenuti cancellati: «gli altri non si sveglieranno mai»", fonte: "c15:108"}
+non_detto:
+  - {testo: "Il testo non le chiama «prompt madre» (solo il frontmatter). Il contenuto non è detto, né quale sia «il supporto giusto»."}
+relazioni:
+  - {verso: emma, tipo: "custodite da", fonte: "c15:108"}
+  - {verso: stanza-di-emma, tipo: "mai uscite dalla", fonte: "c15:108"}

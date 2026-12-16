@@ -1,0 +1,19 @@
+id: agenti-in-borghese
+nome: I due agenti in borghese
+capitoli: [16]
+sintesi: "I due poliziotti mandati da Maurice. Aspettano Tom davanti alla lavanderia e lo fermano per riciclaggio."
+caratteristiche:
+  - {testo: "Arrivano a metà mattina in una macchina grigia; uno apre il primo thermos di caffè", fonte: "c16:167"}
+  - {testo: "Uno davanti guarda la mela sul bavero, l'altro alle spalle; Tom finisce con la faccia contro una vetrina", fonte: "c16:175"}
+  - {testo: "«Polizia»: un distintivo che si richiude prima che Tom riesca a leggerlo", fonte: "c16:177"}
+  - {testo: "Il secondo attacca il ledger a un portatile con una sequenza «sospettosamente rapida per uno che lo vedeva per la prima volta»", fonte: "c16:193"}
+  - {testo: "Trovano la mail di autistici.org di cinque anni prima: «Stanno nella lista nera degli americani, quella dei terroristi»", fonte: "c16:195"}
+  - {testo: "«Sei in stato di fermo per riciclaggio»", fonte: "c16:201"}
+  - {testo: "Restano sulla porta della stanza della perquisizione", fonte: "c16:211"}
+non_detto:
+  - {testo: "Nomi non detti. Che il ledger l'abbiano messo loro (o chi li manda) non è detto: lo suggerisce solo la rapidità al portatile."}
+relazioni:
+  - {verso: polizia, tipo: "agenti della", fonte: "c16:177"}
+  - {verso: maurice, tipo: "mandati da", fonte: "c16:165-167"}
+  - {verso: tom, tipo: "fermano", fonte: "c16:201"}
+  - {verso: ledger, tipo: "trovano", fonte: "c16:179-195"}

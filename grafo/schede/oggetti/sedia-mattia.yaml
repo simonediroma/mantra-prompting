@@ -1,0 +1,14 @@
+id: sedia-mattia
+nome: La sedia MATTIA
+capitoli: [15, 16]
+sintesi: "La sedia da dentista del sotterraneo su cui compare il nome MATTIA. Col visore porta Tom alla Mela Morsicata; la seconda volta Tom ci si siede senza visore."
+caratteristiche:
+  - {testo: "Ogni sedia ha un cartello a LED con un nome; su quella libera compare MATTIA", fonte: "c15:40-42"}
+  - {testo: "Visore e cuffie appesi a uno dei ganci; le cuffie a cancellazione del rumore si accendono «con un soffio»", fonte: "c15:42"}
+  - {testo: "Con visore e cuffie Tom si ritrova al bancone della Mela Morsicata, accanto a Emma", fonte: "c15:44"}
+  - {testo: "Il martedì si riaccende il nome MATTIA; «Questa volta il visore non lo prese»", fonte: "c16:139"}
+  - {testo: "Tom ci resta seduto fin dopo le nove di sera", fonte: "c16:171"}
+relazioni:
+  - {verso: sotterraneo, tipo: "si trova nel", fonte: "c15:42"}
+  - {verso: mattia, tipo: "porta il nome", fonte: "c15:42"}
+  - {verso: la-mela-morsicata, tipo: "collega alla", fonte: "c15:44"}
