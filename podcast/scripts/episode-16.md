@@ -65,7 +65,7 @@ La rilesse due volte, con il cuore che gli batteva come davanti all'armadietto d
 
 Inviata, A: Segnalazioni urgenti, Ispettori interni, martedì, zero e quarantuno.
 
-Solo guardando l'orario si ricordò della regola. Una mail fuori orario faceva partire un avviso automatico al supervisore di chi la mandava. Pete restò a guardare lo schermo finché non si spense da solo.
+Solo guardando l'orario si ricordò della regola. Una mail fuori orario faceva partire un avviso al supervisore di chi la riceveva, ma anche a quello di chi la mandava. Pete restò a guardare lo schermo finché non si spense da solo.
 
 [pause 2]
 
