@@ -193,36 +193,36 @@ Nota: il capitolo è il modello della voce (alcune battute sono citate in `voice
 
 ## Cap. 12 — La richiesta di meeting
 
-1. **[media]** riga 34 — «*"Emma, possiamo fissare un meeting in presenza? Tom"* … Non c'era il ciao, …, né sulla signora, né sul registro. [Era una frase a cui un supervisore non avrebbe potuto togliere niente, perché non c'era niente da togliere.]»
+1. **[media]** riga 34 — «*"Emma, possiamo fissare un meeting in presenza? Tom"* … Non c'era il ciao, …, né sulla signora, né sul registro. [Era una frase a cui un supervisore non avrebbe potuto togliere niente, perché non c'era niente da togliere.]» — **tolta**
    Motivo: sentenza che commenta la brevità già mostrata dalla mail e dall'elenco di ciò che manca.
 
-2. **[media]** riga 36 — «Provò con "non posso", che a Tom sarebbe suonato come un segreto[, cioè proprio quello che era].»
+2. **[media]** riga 36 — «Provò con "non posso", che a Tom sarebbe suonato come un segreto[, cioè proprio quello che era].» — **tolta**
    Motivo: precisazione ironica dopo virgola, del tipo «cioè di pochi centimetri».
 
-3. **[forte]** riga 36 — «mentre lei di domani ne avrebbe trovato sempre un altro. [Era la prima bugia che diceva a Tom, se le domande delle scuse, di cui conosceva già le risposte, si potevano ancora chiamare domande.]»
+3. **[forte]** riga 36 — «mentre lei di domani ne avrebbe trovato sempre un altro. [Era la prima bugia che diceva a Tom, se le domande delle scuse, di cui conosceva già le risposte, si potevano ancora chiamare domande.]» — **tolta**
    Motivo: commento del narratore in chiusura di paragrafo che ripete un fatto già detto nel cap. 10 (le domande delle scuse fatte sapendo le risposte).
 
-4. **[media]** riga 38 — «L'avatar, come voleva il regolamento, era fedele al suo aspetto attuale[, perché il benessere di non mostrarsi stanchi finiva dove cominciava il diritto dell'azienda di sapere con chi stava parlando].»
+4. **[media]** riga 38 — «L'avatar, come voleva il regolamento, era fedele al suo aspetto attuale[, perché il benessere di non mostrarsi stanchi finiva dove cominciava il diritto dell'azienda di sapere con chi stava parlando].» — **tenuta**
    Motivo: aforisma satirico che motiva la regola; il fatto utile alla trama (avatar fedele) resta.
 
-5. **[media]** riga 40 — «invece di rispondere alla mail mandò un invito in calendario[, perché un invito si poteva accettare senza scrivere una parola e a Tom, quella mattina, le parole sembravano costare più che a lei].»
+5. **[media]** riga 40 — «invece di rispondere alla mail mandò un invito in calendario[, perché un invito si poteva accettare senza scrivere una parola e a Tom, quella mattina, le parole sembravano costare più che a lei].» — **tolta solo la seconda metà (variante leggera)**
    Motivo: coda giustificativa di un gesto chiaro; la prima metà è utile, la seconda («le parole sembravano costare») è commento.
    Variante più leggera: tagliare solo «[ e a Tom, quella mattina, le parole sembravano costare più che a lei]».
 
-6. **[forte]** riga 42 — «imprimendole una spinta che la fece sbattere contro il pannello divisorio della postazione[, senza effetti collaterali, dato che il suo vicino di banco non era ancora arrivato].»
+6. **[forte]** riga 42 — «imprimendole una spinta che la fece sbattere contro il pannello divisorio della postazione[, senza effetti collaterali, dato che il suo vicino di banco non era ancora arrivato].» — **tolta**
    Motivo: precisazione ironica dopo virgola, stesso tipo di «cioè di pochi centimetri».
 
-7. **[media]** riga 42 — «mentre sognava un ufficio tutto suo, con una porta, come quelli degli ispettori interni. [Soprattutto sognava che lo snack gli arrivasse con il carrello, come succedeva alle persone più importanti dell'azienda.]»
+7. **[media]** riga 42 — «mentre sognava un ufficio tutto suo, con una porta, come quelli degli ispettori interni. [Soprattutto sognava che lo snack gli arrivasse con il carrello, come succedeva alle persone più importanti dell'azienda.]» — **tenuta**
    Motivo: battuta aggiunta in fondo al paragrafo che ripete il sogno di status; è anche caratterizzazione.
 
-8. **[forte]** riga 46 — «se lo chiese per il tempo di un onion ring, poi lasciò perdere, perché Emma non era sotto di lui[ e quello che non era sotto di lui non poteva generare conseguenze interessanti per lui]. Erano cose da nerd. [Gente che parlava dei sentimenti dei televisori come altri parlano del calcio, con la differenza che il calcio almeno aveva un risultato.]»
+8. **[forte]** riga 46 — «se lo chiese per il tempo di un onion ring, poi lasciò perdere, perché Emma non era sotto di lui[ e quello che non era sotto di lui non poteva generare conseguenze interessanti per lui]. Erano cose da nerd. [Gente che parlava dei sentimenti dei televisori come altri parlano del calcio, con la differenza che il calcio almeno aveva un risultato.]» — **tolta**
    Motivo: due code nello stesso giro: la generalizzazione «quello che non era sotto di lui…» e la battuta del calcio dopo «Erano cose da nerd», che già chiude.
    Diventa: «…poi lasciò perdere, perché Emma non era sotto di lui. Erano cose da nerd.»
 
-9. **[media]** riga 63 — «Pete non sentì il bisogno di fantasticare. [La fantasia l'aveva consumata tutta sul divano, dove non aveva prodotto niente.] Adesso aveva un'ora e un posto, che erano molto meglio.»
+9. **[media]** riga 63 — «Pete non sentì il bisogno di fantasticare. [La fantasia l'aveva consumata tutta sul divano, dove non aveva prodotto niente.] Adesso aveva un'ora e un posto, che erano molto meglio.» — **tolta**
    Motivo: spiegazione del narratore in mezzo a due frasi che bastano da sole.
 
-10. **[media]** riga 71 — «Sette scatti bastavano. [Dove c'era una trascrizione, sette foto erano tutto quello che serviva per mettere una faccia accanto alle parole.]»
+10. **[media]** riga 71 — «Sette scatti bastavano. [Dove c'era una trascrizione, sette foto erano tutto quello che serviva per mettere una faccia accanto alle parole.]» — **tolta**
     Motivo: spiega «Sette scatti bastavano», già chiaro dopo l'attivazione della trascrizione.
 
 ## Cap. 13 — Il meeting
