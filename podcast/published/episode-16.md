@@ -65,13 +65,13 @@ La rilesse due volte, con il cuore che gli batteva come davanti all'armadietto d
 
 Inviata, A: Segnalazioni urgenti, Ispettori interni, martedì, zero e quarantuno.
 
-Solo guardando l'orario si ricordò della regola. Una mail fuori orario faceva partire un avviso automatico al supervisore di chi la mandava. Pete restò a guardare lo schermo finché non si spense da solo.
+Solo guardando l'orario si ricordò della regola. Una mail fuori orario faceva partire un avviso al supervisore di chi la riceveva, ma anche a quello di chi la mandava. Pete restò a guardare lo schermo finché non si spense da solo.
 
 [pause 2]
 
 La mail arrivò a mezzanotte e quarantuno. Un minuto dopo era già stata letta.
 
-La casella delle segnalazioni urgenti degli ispettori interni, di notte, non la leggeva un ispettore di turno, perché gli ispettori, come tutti i Meridians, di notte dormivano, nel rispetto del codice di condotta. La leggeva un uomo solo, che il codice di condotta l'aveva scritto. Era Pankow. Era stato lui a inventare il corpo degli ispettori interni, la tabella delle sanzioni, il divieto di scrivere mail fuori orario e i sette scatti a meeting, otto no.
+La casella delle segnalazioni urgenti degli ispettori interni, di notte, non la leggeva un ispettore di turno, perché gli ispettori, come tutti i Meridians, di notte dormivano, nel rispetto del codice di condotta. La leggeva un uomo solo, che il codice di condotta l'aveva scritto. Era Pankow. Era stato lui a inventare il corpo degli ispettori interni, la tabella delle sanzioni, il divieto di scrivere mail fuori orario e i sette scatti a meeting.
 
 Lesse l'oggetto come leggeva ogni notte decine di segnalazioni di supervisori che avevano scambiato una stampante inceppata per un complotto. Poi lesse la seconda riga e si tirò su a sedere.
 
@@ -89,7 +89,7 @@ Prese il telefono personale, quello che non stava in nessun registro, poi chiam�
 
 «Credevo che l'avessi seppellito tu.»
 
-«Anch'io. Ha una dipendente che non esiste e da qualche settimana scrive a un tecnico dell'assistenza, che stasera è sceso nel mio ristorante ed è risalito dalla lavanderia con i vestiti cambiati. Me l'ha segnalato il suo supervisore, a mezzanotte passata. Fuori orario.»
+«Anch'io. Ha una dipendente che non esiste e da un paio di settimane scrive a un tecnico dell'assistenza, che stasera è sceso nel mio ristorante ed è risalito dalla lavanderia con i vestiti cambiati. Me l'ha segnalato il suo supervisore, a mezzanotte passata. Fuori orario.»
 
 Maurice rise. «Le tue regole.»
 
