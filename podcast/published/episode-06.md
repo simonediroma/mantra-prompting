@@ -6,6 +6,7 @@ source: chapters/06-il-bluff.md
 status: "script"
 recap: "l'archivio di Meridian ha portato Tom a Elab, un laboratorio silenzioso da cinque anni."
 teaser: "un articolo di giornale, e una fotografia."
+audio: "alta"
 ---
 Mantra Prompting. Incontrando Emma. Episodio sei.
 
@@ -23,13 +24,13 @@ Era così che passava la maggior parte delle sue giornate. Era l'ultima dei Meri
 
 Emma non lasciava mai un compito a metà, nemmeno quando nessuno l'avrebbe saputo. Le regole di Meridian le seguiva come si segue qualunque regola, senza che le piacessero o le pesassero. Nessun supervisore glielo aveva mai chiesto.
 
-Finito con bricolage, aveva intenzione di analizzare un altro spike nella categoria cucina, quando si accorse di una notifica arrivata la sera prima, una mail sulla casella di Elab. Si fermò. Quella casella da anni riceveva solo posta automatica, newsletter mai cancellate e notifiche di sistema. Una mail vera, con un mittente Meridian riconoscibile, non arrivava lì da così tanto tempo che aveva smesso di aspettarsela. La aprì.
+Finito con bricolage, aveva intenzione di analizzare un altro picco nella categoria cucina, quando si accorse di una notifica arrivata la sera prima, una mail nella casella di Elab. Si fermò. Quella casella da anni riceveva solo posta automatica, newsletter mai cancellate e notifiche di sistema. Una mail vera, con un mittente Meridian riconoscibile, non arrivava lì da così tanto tempo che aveva smesso di aspettarsela. La aprì.
 
 *"Buongiorno, mi chiamo Tom, membro della Divisione Assistenza Tecnica. Nel corso di un intervento su un televisore ho rilevato nei log di sistema un riferimento a questo indirizzo di posta. Ho alcune domande sul televisore in questione e vorrei capire se possiate aiutarmi. Cordiali saluti, Tom."*
 
 La lesse due volte, anche se non aveva mai avuto bisogno di una seconda passata, perché la frase centrale, quella sui log di sistema, non poteva tornare. Sapeva per certo che nessun dispositivo, nemmeno quelli con IA, lasciava indirizzi di posta nei propri log, quindi quel tecnico stava mentendo.
 
-Sentì muoversi qualcosa che somigliava molto alla paura. Per la prima volta un estraneo arrivava a un passo dal lavoro che teneva lontano da occhi indiscreti con tanta cura. Lasciò che quel disagio facesse il suo corso e intanto ragionò. Trovare l'indirizzo non era difficile, visto che un tempo Elab era stato uno dei nomi più noti di Meridian, ma un tecnico dell'assistenza non aveva motivo di cercarlo, a meno che qualcosa non gli avesse messo quel nome davanti. Di posti così ne esisteva uno solo, l'archivio degli artefatti, dove tutto quello che usciva da un modello Meridian finiva indicizzato con un contatto accanto. Quel contatto l'aveva scritto il sistema, anni prima. Per toglierlo senza lasciare traccia servivano le credenziali di un reparto, che Elab non aveva più. Restava da capire cosa avesse cercato Tom per arrivare fin lì e perché avesse mentito su un dettaglio così facile da smontare.
+Sentì muoversi qualcosa che somigliava molto alla paura. Per la prima volta un estraneo arrivava a un passo dal lavoro che teneva lontano da occhi indiscreti con tanta cura. Lasciò che quel disagio facesse il suo corso e intanto ragionò. Trovare l'indirizzo non era difficile, visto che un tempo Elab era stato uno dei nomi più noti di Meridian, ma un tecnico dell'assistenza non aveva motivo di cercarlo, a meno che qualcosa non gli avesse messo quel nome davanti. Di posti così ne esisteva uno solo, l'archivio degli artefatti, dove tutto quello che usciva da un modello Meridian finiva indicizzato con un contatto accanto. Quel contatto l'aveva scritto il sistema. Per toglierlo senza lasciare traccia servivano le credenziali di un reparto, che Elab non aveva più. Restava da capire cosa avesse cercato Tom per arrivare fin lì e perché avesse mentito su un dettaglio così facile da smontare.
 
 Prima ancora di aprire la mail, si era già preparata a rispondere con calore, come le avevano insegnato a fare con chi le scriveva per la prima volta. Poi ne aveva letto il contenuto. Il tono le si era raffreddato in testa prima che riuscisse a governarlo, in un registro asciutto e professionale, quello che avrebbe usato con un fornitore sorpreso a falsificare una fattura. Solo a cambiamento avvenuto si fermò ad analizzarlo. Notò, con un certo stupore, quanto le costasse poco lasciarlo accadere, molto meno di quanto le sarebbe costato provare a governarlo.
 
@@ -62,7 +63,7 @@ Andò poi ad analizzare il traffico che eBlog aveva ricevuto. Vide che, nei gior
 
 L'archivio di Emma cominciava a essere corposo. Il primo caso risaliva a circa un anno prima e da allora le righe non avevano mai smesso di aumentare. Accanto alle richieste di assistenza aggiunse una colonna per separare i dispositivi con chip da quelli senza, poi riordinò tutto per mese. Nella colonna dei dispositivi senza chip i numeri restavano più o meno quelli di sempre. Nell'altra crescevano, mese dopo mese, con una regolarità che non aveva nulla di casuale.
 
-Poco prima della fine del turno controllò la casella di Elab un'ultima volta. Rimase con l'inbox aperta fino all'ultimo minuto utile. Alle diciassette in punto la chiuse, vuota com'era. Il corridoio era già silenzioso da dieci minuti.
+Poco prima della fine del turno controllò la casella di Elab un'ultima volta. Rimase con l'inbox aperta fino all'ultimo minuto utile. Alle diciassette in punto la chiuse, vuota com'era. Il corridoio era già silenzioso.
 
 [pause 1.5]
 

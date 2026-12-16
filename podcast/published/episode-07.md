@@ -6,6 +6,7 @@ source: chapters/07-la-correlazione.md
 status: "script"
 recap: "Emma ha aspettato tutto il giorno una risposta di Tom. Non è arrivata."
 teaser: "la mail di Emma arriva a Tom nel mezzo di un intervento cronometrato."
+audio: "alta"
 ---
 Mantra Prompting. Incontrando Emma. Episodio sette.
 
@@ -27,7 +28,7 @@ L'archivio le restituì data, modello e la descrizione del comportamento anomalo
 
 Andò a cercarlo sulla lista originale dell'assistenza tecnica. Trovò il numero di matricola del televisore, poi il nome del tecnico che se n'era occupato. Si chiamava Tom. Riaprì la sua mail e la rilesse dall'inizio.
 
-La mail era sempre la stessa, quattro righe e una firma, ma adesso Emma sapeva a quale televisore si riferisse. Tom aveva avuto in mano quell'apparecchio e qualche settimana dopo aveva scritto alla casella di Elab per chiedere di un televisore, senza dire quale. Le tornò in mente il tappetino da yoga arrotolato nell'angolo della foto. Tra i video di eTv c'erano anche quelli di yoga, fatti per essere seguiti in casa, davanti a uno schermo grande. Le venne da chiedersi se la signora ne avesse guardato qualcuno. Se fosse per questo che Tom le avesse scritto.
+La mail era sempre la stessa, quattro righe e una firma, ma adesso Emma sapeva a quale televisore si riferisse. Tom aveva avuto in mano quell'apparecchio e qualche settimana dopo aveva scritto alla casella di Elab per chiedere di un televisore, senza dire quale. Le tornò in mente il tappetino da yoga arrotolato nell'angolo della foto. Tra i video di eTv c'erano anche quelli di yoga, fatti per essere seguiti in casa, davanti a uno schermo grande. Le venne da chiedersi se la signora ne avesse guardato qualcuno. Se fosse per questo che Tom le aveva scritto.
 
 Quando l'aveva ricevuta, quella mail le era sembrata la bugia di un tecnico che non sapeva come fare una domanda. Riletta adesso le sembrava troppo goffa per essere sincera. Un tecnico che lavorava ogni giorno sui dispositivi Meridian doveva sapere quali storie reggessero e quali no. Una bugia così fragile poteva servire solo a vedere chi avrebbe risposto e come. Lei aveva risposto in poche ore, smontandola riga per riga. Da allora Tom non aveva più scritto.
 
@@ -78,7 +79,7 @@ Restava la domanda vera. Cosa aveva fatto quel televisore negli ultimi giorni de
 
 Le restava un nome. Di quelli che avevano avuto davanti quel televisore dopo che aveva smesso di obbedire, Tom era l'unico ancora vivo. "Forse ha capito qualcosa" pensò. "Forse non mi sta dando la caccia. Forse sta cercando anche lui di sapere cosa sia successo." Se era così, Tom aveva visto quello che a lei mancava. Prima di scrivergli doveva sapere cosa.
 
-Tornò sulla lista e cercò la matricola invece del nome. Quella mattina si era fermata alla prima riga. Le righe erano due, entrambe firmate da Tom. Nella prima il televisore entrava in laboratorio con la frase della signora e si chiudeva con l'hard reset, *in attesa di ritiro*. La seconda, *ricondizionato, in magazzino, in attesa di vendita*, arrivava poco più di tre settimane dopo, contro i centoventi giorni del protocollo. Dalla matricola risalì alla pratica nel registro interventi. Ricontattata, la signora aveva rifiutato il ritiro e chiesto il rimborso. Pochi giorni dopo la causale era cambiata in decesso cliente. Tom doveva aver letto quella pratica il giorno in cui aveva ricondizionato il televisore. Il giorno dopo le aveva scritto, sapendo già della morte. Riaprì la sua mail. Lei gli aveva chiuso la porta in poche ore, con il tono di un ufficio reclami, quindi toccava a lei riaprirla.
+Tornò sulla lista e cercò la matricola invece del nome. Poco prima si era fermata alla prima riga. Le righe erano due, entrambe firmate da Tom. Nella prima il televisore entrava in laboratorio con la frase della signora e si chiudeva con l'hard reset, *in attesa di ritiro*. La seconda, *ricondizionato, in magazzino, in attesa di vendita*, arrivava quasi tre settimane dopo, contro i centoventi giorni del protocollo. Dalla matricola risalì alla pratica nel registro interventi. Ricontattata, la signora aveva rifiutato il ritiro e chiesto il rimborso. Pochi giorni dopo la causale era cambiata in decesso cliente. Tom doveva aver letto quella pratica il giorno in cui aveva ricondizionato il televisore. Il giorno dopo le aveva scritto, sapendo già della morte. Riaprì la sua mail. Lei gli aveva chiuso la porta in poche ore, con il tono di un ufficio reclami, quindi toccava a lei riaprirla.
 
 Avrebbe cominciato scusandosi per quel tono, non perché ne fosse pentita ma perché delle scuse erano l'appiglio più semplice. Poi gli avrebbe chiesto che apparecchio fosse, che guasto avesse, se fosse mai tornato alla cliente, come se non ne sapesse niente. Se Tom le avesse detto la verità, avrebbe saputo con chi stava parlando. Se avesse mentito, l'avrebbe saputo lo stesso. Per una volta le regole di Meridian sulla posta le tornavano utili, perché coprivano quello che c'era dietro quelle domande. Erano le dieci e mezza, nel pieno del turno del mattino.
 

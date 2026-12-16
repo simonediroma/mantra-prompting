@@ -6,6 +6,7 @@ source: chapters/11-il-bivio.md
 status: "approved"
 recap: "Emma ha seguito Tom per una settimana e venerdì sera, alle ventitré e trentaquattro, gli ha scritto senza aspettare le otto."
 teaser: "una mail di poche parole, riscritta più volte, e una risposta che non è un messaggio."
+audio: "alta"
 ---
 Mantra Prompting. Incontrando Emma. Episodio undici.
 
@@ -57,7 +58,7 @@ Mittente: fuori giurisdizione.
 Contenuto: non disponibile.
 Infrazione: nessuna.
 
-Pete si tirò su, tra le proteste del divano. Il mittente non lo guardò nemmeno. Era un indirizzo di qualche reparto che non era sotto il suo controllo. Gli importava il destinatario. Tom gli aveva dato una sola soddisfazione, i quarantasette minuti di qualche mese prima, una comunicazione che Pete aveva firmato con il nome per esteso e riletto due volte per il piacere di farlo. Per il resto era il tecnico più pulito della divisione, uno che arrivava con un quarto d'ora di anticipo, chiudeva la porta a doppia mandata e consegnava gli interventi con un margine che nessuno gli chiedeva. Poi, una decina di giorni prima, accanto al suo nome era comparsa nel riepilogo una riga senza infrazione, una mail in orario verso un indirizzo a cui Tom non aveva mai scritto. Pete non aveva aperto il thread, perché una riga senza infrazione era una riga come tante, ma quattro giorni dopo era passato apposta davanti alla stanza di Tom, per fargli sentire la sua presenza. La porta, per la prima volta, l'aveva trovata accostata. In pochi mesi, da uno che non aveva mai fatto niente, una sanzione, una mail, una porta accostata e adesso questa. Pete non sapeva ancora cosa fosse, ma lo sentiva come un cane che ha fiutato un osso sotto il prato del vicino e non sa ancora dove sia, anche se ha già deciso che è suo.
+Pete si tirò su, tra le proteste del divano. Il mittente non lo guardò nemmeno. Era un indirizzo di qualche reparto che non era sotto il suo controllo. Gli importava il destinatario. Tom gli aveva dato una sola soddisfazione, i quarantasette minuti di qualche mese prima, una comunicazione che Pete aveva firmato con nome e qualifica per intero e riletto due volte per il piacere di farlo. Per il resto era il tecnico più pulito della divisione, uno che arrivava con un quarto d'ora di anticipo, chiudeva la porta a doppia mandata e consegnava gli interventi con un margine che nessuno gli chiedeva. Poi, una decina di giorni prima, accanto al suo nome era comparsa nel riepilogo una riga senza infrazione, una mail in orario verso un indirizzo a cui Tom non aveva mai scritto. Pete non aveva aperto il thread, perché una riga senza infrazione era una riga come tante, ma quattro giorni dopo era passato apposta davanti alla stanza di Tom, per fargli sentire la sua presenza. La porta, per la prima volta, l'aveva trovata accostata. In pochi mesi, da uno che non aveva mai fatto niente, una sanzione, una mail, una porta accostata e adesso questa. Pete non sapeva ancora cosa fosse, ma lo sentiva come un cane che ha fiutato un osso sotto il prato del vicino e non sa ancora dove sia, anche se ha già deciso che è suo.
 
 La segnalazione, da sola, non valeva niente. Appena Tom l'avesse aperta, la mail sarebbe stata nella casella di un suo sottoposto e Pete avrebbe potuto leggerla dalla prima riga all'ultima. Se l'avesse aperta adesso, fuori orario, oltre alla mail Pete avrebbe avuto anche l'infrazione.
 

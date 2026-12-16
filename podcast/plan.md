@@ -67,6 +67,8 @@ Gli annunci di chiusura non citano più il titolo del capitolo successivo (due s
 
 ## Stato audio (2026-12-16)
 
+**Alta qualità (2026-12-16, sera)**: tutti i 16 episodi rigenerati da zero con Dimitri e le stesse impostazioni, ma a 44,1 kHz (ElevenLabs `mp3_44100_192`) e MP3 finale a 128 kbps, attivati dal campo `audio: "alta"` nel frontmatter del copione. Senza il campo un episodio si rimonta a 22,05 kHz come prima. Circa 190.000 caratteri di testo; il saldo ElevenLabs è sceso di circa 60.000 crediti.
+
 **Rinumerazione**: tagliato il cap. 15 «Un caffè in mensa», l'essenziale è in apertura di «Mattia» (ora cap. 15) e «Fa male» (ora cap. 16). Il libro ha 16 capitoli, i copioni in `podcast/scripts/` sono 16: `episode-15.md` è Mattia, `episode-16.md` è Fa male. **Audio rigenerato (2026-12-16)**: tutti i 16 episodi, circa 50.000 caratteri ElevenLabs. Tolto `episode-17` da `episodes.json` e `podcast/published/`; il 15 (Mattia) e il 16 (Fa male) hanno GUID nuovi (`ed3-episode-15`, `ed3-episode-16`, campo `guid` in `episodes.json`) e date nuove, così chi è iscritto li riceve come episodi nuovi; il 16 è a `rev` 2 per non riusare l'URL del vecchio Mattia.
 
 Grafie fonetiche nuove (vedi Pronunciation: case di computer, file, stranger, onion rings…): copioni degli episodi 3, 5, 6, 10-17 riallineati in `podcast/scripts/`, audio NON ancora rigenerato. Prima di rigenerare restano altre correzioni da fare; poi `build`, ascolto, `feed`.

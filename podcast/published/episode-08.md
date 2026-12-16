@@ -6,6 +6,7 @@ source: chapters/08-la-fiducia-di-tom.md
 status: "approved"
 recap: "Emma ha capito cosa ha fatto il suo video e ha deciso di riscrivere a Tom, scusandosi."
 teaser: "alle otto e un secondo, una mail aspetta già Tom in casella."
+audio: "alta"
 ---
 Mantra Prompting. Incontrando Emma. Episodio otto.
 
@@ -20,7 +21,7 @@ L'aspirapolvere era arrivato sul banco con la dignità di un mulo a fine carrier
 [sfx ewatch-mail]
 Lo slot per quel tipo di intervento era di ventuno minuti, sette in più del ciclo diagnostico, per i ricambi. L'eWatch li contava al polso con la puntualità di un esattore. Tom ne aveva usati poco più di dieci quando l'orologio vibrò in un modo diverso, *bzz bzz*, due impulsi corti invece del ronzio lungo del timer. Abbassò lo sguardo. Nuova mail, mittente elab@meridian.com.
 
-Non si fermò. Il cacciavite fece mezzo giro in più del necessario sulla vite del coperchio, poi tornò al ritmo giusto. Montò le spazzole nuove, sostituì il cuscinetto, rimise la spazzola centrale ripulita del suo bozzolo e richiuse il corpo motore con una velocità che non aveva mai avuto bisogno di usare. Il collaudo durò il tempo di un respiro. L'aspirapolvere si raccolse da un angolo del banco un pugno di trucioli di guaina con un sibilo pieno, quasi soddisfatto. Sull'eWatch restavano quasi cinque minuti. Tom non premette il pulsante di chiusura dell'intervento, perché appena l'avesse fatto il nastro gli avrebbe portato il prossimo apparecchio, che non avrebbe aspettato. Lasciò correre il timer. Posò gli attrezzi sul panno, uno accanto all'altro, poi girò lo sgabello verso il computer. Aprì la mail e la lesse tutta d'un fiato.
+Non si fermò. Il cacciavite fece mezzo giro in più del necessario sulla vite del coperchio, poi tornò al ritmo giusto. Montò le spazzole nuove, sostituì il cuscinetto, rimise la spazzola centrale ripulita del suo bozzolo e richiuse il corpo motore con una velocità che non aveva mai avuto bisogno di usare. Il collaudo durò il tempo di un respiro. L'aspirapolvere raccolse da un angolo del banco un pugno di trucioli di guaina con un sibilo pieno, quasi soddisfatto. Sull'eWatch restavano quasi cinque minuti. Tom non premette il pulsante di chiusura dell'intervento, perché appena l'avesse fatto il nastro gli avrebbe portato il prossimo apparecchio, che non avrebbe aspettato. Lasciò correre il timer. Posò gli attrezzi sul panno, uno accanto all'altro, poi girò lo sgabello verso il computer. Aprì la mail e la lesse tutta d'un fiato.
 
 *"Ciao Tom, ti scrivo per scusarmi. La mia risposta dell'altro giorno era più brusca del necessario. A questo indirizzo non scrive nessuno da anni e mi hai colta alla sprovvista. Ho riletto la tua mail con più calma e credo di aver frainteso il motivo per cui mi hai scritto. Se posso aiutarti, lo faccio volentieri, e qualsiasi cosa potrò dirti te la dirò. Però ho bisogno di qualche indizio in più per capire di cosa stiamo parlando. Di che apparecchio si trattava? Che guasto aveva? E sai se poi è tornato al cliente? Grazie, e scusami ancora. Emma"*
 

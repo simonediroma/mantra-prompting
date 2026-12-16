@@ -6,6 +6,7 @@ source: chapters/16-fa-male.md
 status: "approved"
 recap: "sotto il bazar, con un visore in testa, Tom ha incontrato Emma alla Mela Morsicata. Lei gli ha detto chi è e gli ha chiesto aiuto, lui ha risposto che era venuto per questo. Adesso ha una notte per decidere."
 teaser: ""
+audio: "alta"
 ---
 Mantra Prompting. Incontrando Emma. Episodio sedici.
 
@@ -15,7 +16,7 @@ Nell'episodio precedente, sotto il bazar, con un visore in testa, Tom ha incontr
 
 # Capitolo sedici. Fa male
 
-Pete aveva preso l'indirizzo di Tom dall'anagrafica dei sottoposti e alle cinque e trentacinque era già parcheggiato sotto il suo palazzo: quattro piani, persiane verdi, un portone di vetro con una crepa nell'angolo. Dieci minuti dopo essere rientrato, il nerd era uscito di nuovo, con un maglione scuro e a passo veloce, e Pete l'aveva seguito a piedi fino al Ganesh Bazar. Da dietro un furgone, sul marciapiede di fronte, aveva visto la porta chiudersi.
+Pete aveva preso l'indirizzo di Tom dall'anagrafica dei sottoposti e alle cinque e trentacinque era già parcheggiato sotto il suo palazzo, quattro piani con le persiane verdi e un portone di vetro con una crepa nell'angolo. Dieci minuti dopo essere rientrato, il nerd era uscito di nuovo, con un maglione scuro e a passo veloce. Pete l'aveva seguito a piedi fino al Ganesh Bazar. Da dietro un furgone, sul marciapiede di fronte, aveva visto la porta chiudersi.
 
 Alle otto e mezza Pete andò a riprendere la macchina, perché nel cassetto del cruscotto teneva una busta di ànion rings per le emergenze. La parcheggiò davanti al Ganesh Bazar, in doppia fila, poi aprì la busta. Da lì vedeva la vetrina, i sacchi di riso e, dietro il banco, il vecchio con la barba bianca che guardava il cricket. Della tenda a fiori in fondo al negozio si vedeva solo un angolo, che non si muoveva.
 
@@ -25,7 +26,7 @@ Alle nove Pete scese dalla macchina, si mise gli occhiali da sole, anche se era 
 
 «Buonasera» disse il vecchio, senza staccare gli occhi dal cricket. «Cosa le serve?»
 
-Pete non rispose. Al liceo non rispondeva mai a chi gli chiedeva cosa volesse, perché la risposta la scopriva l'altro, di solito con la testa nel cestino. Girò per il negozio con le mani dietro la schiena, come il lunedì mattina tra le postazioni dei suoi sottoposti. Dietro gli scaffali non c'era nessuno, mentre un uomo alto quasi due metri, lì dentro, non si poteva nascondere, a meno che non si nascondesse dove nessuno guarda.
+Pete non rispose. Al liceo non rispondeva mai a chi gli chiedeva cosa volesse, perché la risposta la scopriva l'altro, di solito con la testa nel cestino. Girò per il negozio con le mani dietro la schiena, come il lunedì mattina lungo il corridoio delle stanze dei suoi sottoposti. Dietro gli scaffali non c'era nessuno, mentre un uomo alto quasi due metri, lì dentro, non si poteva nascondere, a meno che non si nascondesse dove nessuno guarda.
 
 In fondo c'era la tenda a fiori. Dietro, in fondo al corridoio corto, la porticina con il cartello *WC* era chiusa. Pete sentì la stessa cosa che sentiva al liceo davanti al bagno dei professori, l'unica porta della scuola che non gli era permesso aprire, così fece quello che al liceo non aveva mai avuto il coraggio di fare. Spalancò la porta.
 
@@ -39,9 +40,9 @@ Pete chiuse la porta, non perché gliel'avesse detto l'omone, si disse, ma perch
 
 In macchina Pete rimase un momento con le mani sul volante. Il nerd da quel negozio non era uscito, ma prima o poi doveva tornare a casa. Decise di aspettarlo sotto casa sua.
 
-Prima però si fermò a una rosticceria all'angolo del viale. Prese un panino con le polpette al sugo, che mangiò in macchina con il tovagliolo di carta infilato nel colletto. Decise che il vero crimine dell'addetto al magazzino, tre anni prima, non era stato tirare le polpette a un supervisore, ma sprecarle.
+Prima però si fermò a una rosticceria all'angolo del viale. Prese un panino con le polpette al sugo, che mangiò in macchina con il tovagliolo di carta infilato nel colletto.
 
-Tom conosceva la sua macchina e conosceva la sua stazza, che in tutta Meridian non aveva uguali, così per la prima volta in quindici anni a Pete essere riconoscibile sembrò uno svantaggio. Lasciò la berlina in una traversa, si tolse gli occhiali da sole e si abbottonò la giacca nera fino in cima. Nello stesso cassetto, sotto la busta vuota, trovò il cappellino della camminata aziendale di primavera e lo indossò al contrario, perché in quel quartiere il logo dell'azienda avrebbe dato nell'occhio più di lui. Trenta metri prima del palazzo di Tom c'era una ferramenta chiusa, con l'ingresso sotto un piccolo portico e un furgone parcheggiato davanti. Pete si sedette sul gradino, tra la saracinesca e il furgone, da dove il portone con la crepa nell'angolo si vedeva bene. Con le ginocchia quasi in bocca e il cappellino al contrario non somigliava per niente all'agente Smith.
+Tom conosceva la macchina di Pete e conosceva la sua stazza, che in tutta Meridian non aveva uguali, così per la prima volta in quindici anni a Pete essere riconoscibile sembrò uno svantaggio. Lasciò la berlina in una traversa, si tolse gli occhiali da sole e si abbottonò la giacca nera fino in cima. Nello stesso cassetto, sotto la busta vuota, trovò il cappellino della camminata aziendale di primavera e lo indossò al contrario, perché in quel quartiere il logo dell'azienda avrebbe dato nell'occhio più di lui. Trenta metri prima del palazzo di Tom c'era una ferramenta chiusa, con l'ingresso sotto un piccolo portico e un furgone parcheggiato davanti. Pete si sedette sul gradino, tra la saracinesca e il furgone, da dove il portone con la crepa nell'angolo si vedeva bene. Con le ginocchia quasi in bocca e il cappellino al contrario non somigliava per niente all'agente Smith.
 
 Tom arrivò un'ora dopo, a passo svelto, con un paio di jeans che gli sembrarono più scuri di quelli del pomeriggio, aprì il portone e sparì dentro.
 
@@ -55,9 +56,9 @@ Da: Pete, Supervisore, Divisione Assistenza Tecnica.
 A: Segnalazioni urgenti. Ispettori interni.
 Oggetto: URGENTE. Possibile esfiltrazione di dati sensibili. Tom, Divisione Assistenza Tecnica.
 .
-Tredici giorni fa il dipendente ha scritto per la prima volta all'indirizzo elab@meridian.com, laboratorio Elab, con cui non aveva mai avuto contatti. Da allora intrattiene uno scambio continuativo con una dipendente di Elab mai vista in azienda, culminato in un meeting di nove minuti durante il quale ha armeggiato con supporti cartacei e un pennarello, coprendoli con il corpo alla vista della sorveglianza.
+Due settimane fa il dipendente ha scritto per la prima volta all'indirizzo elab@meridian.com, laboratorio Elab, con cui non aveva mai avuto contatti. Da allora intrattiene uno scambio continuativo con una dipendente di Elab mai vista in azienda, culminato in un meeting di nove minuti durante il quale ha armeggiato con supporti cartacei e un pennarello, coprendoli con il corpo alla vista della sorveglianza.
 .
-In data odierna, fuori dall'orario di lavoro, il dipendente è entrato nell'esercizio commerciale Ganesh Bazar, al numero tredici di Car Street, alle ore diciotto e sette, senza uscirne dall'ingresso principale. È rientrato al proprio domicilio alle ventidue e quarantasette con un abbigliamento diverso. Si ritiene necessario un intervento ispettivo.
+Nella serata di ieri, fuori dall'orario di lavoro, il dipendente è entrato nell'esercizio commerciale Ganesh Bazar, al numero tredici di Car Street, alle ore diciotto e sette, senza uscirne dall'ingresso principale. È rientrato al proprio domicilio alle ventidue e quarantasette con un abbigliamento diverso. Si ritiene necessario un intervento ispettivo.
 .
 Pete, Supervisore, Divisione Assistenza Tecnica.
 
@@ -83,7 +84,7 @@ Elab aveva una dipendente sola, Emma, con un contratto regolare e cinque anni se
 
 Poi rilesse *Ganesh Bazar*. Quel bazar lo conosceva meglio di chi l'aveva segnalato. Chi ci entrava e non ne usciva era sceso. Da sotto si risaliva soltanto dalla lavanderia due isolati più in là. La Mela Morsicata l'aveva messa in piedi lui, anni prima, senza dirlo a nessuno tranne Maurice. Niente regole, niente registri, nemmeno per chi l'aveva costruita. Pankow non voleva sorvegliare nessuno, voleva attirare, sicuro che prima o poi in un posto così sarebbe successo qualcosa di rilevanza storica e che qualcuno, da fuori, gliel'avrebbe segnalato. Quella notte era stato un supervisore con una mail fuori orario.
 
-Prese il telefono personale, quello che non stava in nessun registro, poi chiamò Maurice. Maurice aveva fatto in modo che ogni telecamera di ogni questura e di ogni camera di sicurezza girasse su un chip Meridian. Nessuno l'aveva trovato strano, perché nessuno ricordava più che i fondatori di Meridian erano stati quattro.
+Prese il telefono personale, quello che non stava in nessun registro, poi chiamò Maurice. Maurice aveva fatto in modo che ogni telecamera di ogni questura e di ogni camera di sicurezza girasse su un chip Meridian. Nessuno l'aveva trovato strano, perché nessuno ricordava più che Maurice era stato uno dei fondatori di Meridian.
 
 «Abbiamo un possibile problema» disse Pankow. «Bob sta usando l'account di Elab.»
 
@@ -174,7 +175,7 @@ Due agenti in borghese arrivarono davanti alla lavanderia a metà mattina, in un
 
 Tom si alzò dalla sedia che erano passate le nove di sera. Di sotto il tempo lo teneva solo il ronzio, così le gambe gli dissero un numero di ore che la testa non riuscì a convertire. Gli faceva male tutto, dalla nuca ai reni, come se si fosse portato addosso il banco del laboratorio. La prima volta che era sceso là sotto se l'era fatta addosso, la seconda si era distrutto la schiena. Pensò che alla terza ci avrebbe lasciato un rene. Gli venne da ridere, il che fece ancora più male.
 
-In lavanderia l'inserviente guardò la mela sul bavero, poi si girò verso gli scaffali. Tom posò sul bancone i jeans neri e il bigliettino con il numero. L'inserviente gli diede in cambio i suoi, lavati e piegati con una cura che Tom non aveva mai avuto per un paio di jeans in vita sua. Se li infilò appoggiato al muro, senza mettere le mani in tasca, perché le mani gli servivano per stare in piedi.
+In lavanderia l'inserviente guardò la mela sul bavero, poi si girò verso gli scaffali. Tom si sfilò i jeans neri e li posò sul bancone con il bigliettino del numero. L'inserviente gli diede in cambio i suoi, lavati e piegati con una cura che Tom non aveva mai avuto per un paio di jeans in vita sua. Se li infilò appoggiato al muro, senza mettere le mani in tasca, perché le mani gli servivano per stare in piedi.
 
 Fuori fece una decina di passi. Le portiere della macchina grigia si aprirono, uno dei due uomini gli si mise davanti, guardò la mela a strisce sul bavero, mentre l'altro gli arrivava alle spalle. Prima che Tom capisse cosa stesse succedendo si ritrovò con la faccia contro la vetrina di un negozio chiuso, una mano aperta tra le scapole che lo teneva lì.
 

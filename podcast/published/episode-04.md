@@ -6,6 +6,7 @@ source: chapters/04-la-ragazza-con-sei-dita.md
 status: "script"
 recap: "Tom ha decifrato il messaggio nel video della signora Voss. Poi la signora ha smesso di rispondere."
 teaser: "chi c'è dietro un canale che non vuole farsi riconoscere?"
+audio: "alta"
 ---
 Mantra Prompting. Incontrando Emma. Episodio quattro.
 
@@ -19,7 +20,7 @@ Il televisore arrivò al suo banco sul nastro, il primo di una decina di apparec
 
 Lo confrontò con quello stampato sul retro dell'apparecchio. Coincideva. Era il televisore della signora Voss.
 
-Il protocollo standard di Meridian prevedeva un periodo minimo di centoventi giorni di giacenza prima che un apparecchio non ritirato potesse essere dichiarato disponibile per il ricondizionamento. Erano passate poco più di tre settimane da quando l'aveva azzerato l'ultima volta. C'era anche una scorciatoia, per i casi in cui il cliente, ricontattato per il ritiro, rifiutava di riprendersi il bene e accettava subito il rimborso. Il che significava che la signora Voss, a differenza di quanto aveva fatto con lui, a qualcuno aveva risposto.
+Il protocollo standard di Meridian prevedeva un periodo minimo di centoventi giorni di giacenza prima che un apparecchio non ritirato potesse essere dichiarato disponibile per il ricondizionamento. Erano passate quasi tre settimane da quando l'aveva azzerato l'ultima volta. C'era anche una scorciatoia, per i casi in cui il cliente, ricontattato per il ritiro, rifiutava di riprendersi il bene e accettava subito il rimborso. Il che significava che la signora Voss, a differenza di quanto aveva fatto con lui, a qualcuno aveva risposto.
 
 Nelle settimane precedenti aveva provato a richiamare la signora Voss più volte, sempre con la stessa voce annoiata da servizio qualità, senza nessuna risposta.
 
@@ -47,11 +48,11 @@ Poi tirò fuori il telefono, rivide il video della signora Voss e trascrisse l'u
 
 Aprì l'app di YouTube, copiò la frase nella barra di ricerca e premette invio.
 
-Si alzò dalla scrivania e attraversò la stanza, che faceva insieme da studio, salotto e magazzino, fino al giradischi. Era coperto da uno strato di polvere sottile. Da quando il progetto aveva toccato il suo apice, Tom continuava a parlarne con gli audiofili scandinavi, ma la musica aveva smesso di ascoltarla. Lo aprì, scelse un disco dalla sua libreria ben fornita, uno dei pochi oggetti in casa sua che occupasse più spazio dei manuali di elettronica. Lo mise sul piatto. Si sedette alla scrivania e disse ad alta voce: «Calibra l'audio, sono qui.»
+Si alzò dalla scrivania e attraversò la stanza, che faceva insieme da studio, salotto e magazzino, fino al giradischi. Era coperto da uno strato di polvere sottile. Da quando il progetto aveva toccato il suo apice, Tom continuava a parlarne con gli audiofili scandinavi, ma la musica aveva smesso di ascoltarla. Lo aprì, scelse un disco dalla sua libreria ben fornita, uno dei pochi oggetti in casa sua che occupassero più spazio dei manuali di elettronica. Lo mise sul piatto. Si sedette alla scrivania e disse ad alta voce: «Calibra l'audio, sono qui.»
 
 Il disco era *Tango* dei Matia Bazar. Non lo metteva da anni. Era la sua musica per concentrarsi davanti a uno schermo, l'unica capace di dargli lucidità. Non parlava italiano, non l'aveva mai imparato per davvero, ma con quella lingua entrava comunque in sintonia in un modo che non sapeva spiegarsi del tutto. Forse i racconti di suo padre e di sua nonna, il ricordo vivido di una terra che i suoi trisavoli avevano lasciato più di un secolo prima, la Sardegna, gli erano rimasti addosso più di quanto avesse mai ammesso.
 
-Il suo cognome, in fondo, veniva proprio da lì. Vardju. Un nome che suonava slavo, quasi minaccioso, dietro il quale, a sentire i racconti di famiglia, si nascondeva solo un impiegato della dogana distratto e un trisavolo sardo, Mauro Vargiu. A Tom quella storpiatura non era mai dispiaciuta.
+Il suo cognome, in fondo, veniva proprio da lì. Vardju. Un nome che suonava slavo, quasi minaccioso, dietro il quale, a sentire i racconti di famiglia, si nascondevano solo un impiegato della dogana distratto e un trisavolo sardo, Mauro Vargiu. A Tom quella storpiatura non era mai dispiaciuta.
 
 [sfx vinile under]
 Mentre, dopo un *crr* di polvere, partiva *Vacanze romane*, la prima canzone dell'album, Tom si tolse gli occhiali da lettura, li pulì sul bordo della felpa, li rimise, lasciò il telefono appoggiato contro la solita pila di libri e riaprì la stessa ricerca sul computer. Affrontò i risultati di YouTube come un guasto multiplo, provando e scartando, eliminando prima le variabili più ovvie e non le più interessanti. Fuori i tutorial animati, i canali che mettevano in copertina un corpo e in video tutt'altra cosa. Fuori anche i pochi con un uomo a dimostrare gli esercizi. La frase della signora Voss era chiara, era una ragazza. Restarono una ventina di video, tutti con una bella ragazza come protagonista, in carne e ossa.
@@ -62,7 +63,7 @@ L'IA rispose con una shortlist di cinque titoli, ordinati per punteggio di compa
 
 Scorrendo i titoli, uno gli si fermò davanti agli occhi: *Yoga fit: diventa bella come me in quindici minuti al giorno.* Bella. La stessa parola che la signora Voss aveva usato con lui al telefono e con il televisore nel video. Non era una prova, ma bastò per fargli accelerare il battito.
 
-Avviò immediatamente il video. Comparve una ragazza sullo schermo che, ancora prima di iniziare gli esercizi, guardò dritto in camera e disse, con un sorriso professionale che sembrava aver ripetuto altre mille volte: «Se vuoi il massimo risultato, guardami a velocità doppia. Fidati, funziona meglio!» Tom mise subito in pausa. Rifletté sul fatto che quindici minuti per dieci volte al giorno erano due ore e mezza di allenamento complessivo, forse troppo tempo in assoluto nella vita di una cinquantenne, per quanto fissata con il fitness. A velocità doppia si riducevano a un'ora e quindici minuti, un tempo invece gestibile, magari anche spezzato in due sessioni diverse, una mattutina prima di andare al lavoro, una pomeridiana prima di cena. Non era una prova nemmeno questa, ma si incastrava con quello che sapeva già.
+Avviò immediatamente il video. Comparve una ragazza sullo schermo che, ancora prima di iniziare gli esercizi, guardò dritto in camera e disse, con un sorriso professionale che sembrava aver ripetuto altre mille volte: «Se vuoi il massimo risultato, guardami a velocità doppia. Fidati, funziona meglio!» Tom mise subito in pausa. Rifletté sul fatto che quindici minuti per dieci volte al giorno erano due ore e mezza di allenamento complessivo, forse troppo tempo in assoluto nella vita di una cinquantenne, per quanto fissata con il fitness. A velocità doppia si riducevano a un'ora e quindici minuti, un tempo invece gestibile, magari anche spezzato in due sessioni diverse, una mattutina prima di andare a fare la spesa, una pomeridiana prima di cena. Non era una prova nemmeno questa, ma si incastrava con quello che sapeva già.
 
 Lo rivide da capo. Poi ancora. A ritmo normale, poi a velocità doppia. Non sapeva bene cosa stesse cercando. L'unica cosa che riuscì a confermare, dopo il quarto o quinto passaggio, fu quanto la ragazza fosse bella. Una bellezza levigata, uniforme, quasi patinata. Restava una sola velocità che non aveva ancora provato. La abbassò a un quarto.
 

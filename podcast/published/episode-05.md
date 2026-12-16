@@ -6,6 +6,7 @@ source: chapters/05-internal-unknown.md
 status: "script"
 recap: "Tom ha trovato il video di yoga citato dalla signora Voss. Con un piede che cambia forma da un fotogramma all'altro."
 teaser: "una mail arriva in una casella dove nessuno scrive da anni."
+audio: "alta"
 ---
 Mantra Prompting. Incontrando Emma. Episodio cinque.
 
@@ -17,7 +18,7 @@ Nell'episodio precedente, Tom ha trovato il video di yoga citato dalla signora V
 
 Riaprì la pagina del canale con il mento appoggiato sulla mano e scorse l'elenco dei video, mentre il disco passava alla terza traccia. Un video su come sturare un lavandino senza chiamare un idraulico. Una ricetta di pasta al forno "che nessuno indovinerebbe essere senza glutine". Una cover acustica cantata con una voce impeccabile, priva di qualunque imperfezione che di solito rende una voce umana interessante da ascoltare. In ognuno c'era la stessa ragazza, sempre lei, esperta apparentemente di qualunque cosa a qualcuno fosse mai venuto in mente di cercare online. Le descrizioni erano vuote, senza un link, senza un nome, senza un logo. Ogni video aveva decine di migliaia di visualizzazioni, ma gli iscritti al canale erano pochi, come se a chi lo gestiva non interessasse che qualcuno si ricordasse della ragazza, solo che i video venissero visti. Eppure le date di pubblicazione non seguivano nessun calendario, con raffiche di tre video in un'ora e poi settimane di silenzio. Era un'operazione, sistematica quanto anonima, un supermercato aperto di notte con tutte le luci accese e nessuno alla cassa.
 
-Erano ormai le undici passate e la stanza si era raffreddata. Domani avrebbe provato a capire con quale intelligenza artificiale fosse stato generato quel video, perché lo strumento, chiunque fosse, aveva dei clienti e tra quelli, forse, c'era anche chi stava dietro eTv.
+Erano ormai le undici passate e la stanza si era raffreddata. Domani avrebbe provato a capire con quale intelligenza artificiale fosse stato generato quel video, perché lo strumento, qualunque fosse, aveva dei clienti e tra quelli, forse, c'era anche chi stava dietro eTv.
 
 [sfx vinile]
 Il lato A era finito da un pezzo, *crr crr* a vuoto, senza che se ne accorgesse. Girò il disco, lasciò partire *Il video sono io*, poi spense il giradischi e andò a dormire.
@@ -41,7 +42,7 @@ Uscì di casa con il solito quarto d'ora di anticipo. Per tutto il turno portò 
 Gli restava un'ultima carta, l'archivio interno di Meridian. Non aveva alcun motivo reale per pensare che l'archivio, nato per catalogare i contenuti prodotti dall'azienda stessa, potesse dirgli qualcosa su un video trovato su YouTube, ma tentare non gli costava nulla.
 
 [sfx porta]
-Aspettò gli ultimi momenti di servizio, quando il corridoio fuori dal suo laboratorio si svuotava e i colleghi iniziavano a pensare più al cambio turno che a bussare a una porta chiusa. La porta era già chiusa a doppia mandata, *clac clac*, come sempre. Il neon sopra il banco era rimasto l'unico acceso in quell'ala. Aprì il tool aziendale di catalogazione degli artefatti. L'accesso l'avevano ricevuto tutti i Meridians un paio d'anni prima, quando l'azienda, spaventata dai deepfake, aveva deciso di etichettare ogni contenuto prodotto dai propri modelli con il modello, la data, il reparto e un contatto, indicizzato parola per parola. I modelli più vecchi, mai aggiornati, lasciavano solo un sì senza nome. In azienda lo chiamavano trasparenza, ma serviva soprattutto a trovare in fretta un autore interno da dare in pasto ai leoni, se mai fosse scoppiato uno scandalo.
+Aspettò gli ultimi momenti di servizio, quando il corridoio fuori dal suo laboratorio si svuotava e i colleghi iniziavano a pensare più al cambio turno che a bussare a una porta chiusa. La porta era già chiusa a doppia mandata, *clac clac*, come sempre. Il neon sopra il banco era rimasto l'unico acceso in quell'ala. Aprì il tool aziendale di catalogazione degli artefatti. L'accesso l'avevano ricevuto tutti i Meridians un paio d'anni prima, quando l'azienda, spaventata dai deepfake, aveva deciso di etichettare ogni contenuto prodotto dai propri modelli con il modello, la data, l'autore e un contatto, indicizzato parola per parola. I modelli più vecchi, mai aggiornati, lasciavano solo un sì senza nome. In azienda lo chiamavano trasparenza, ma serviva soprattutto a trovare in fretta un autore interno da dare in pasto ai leoni, se mai fosse scoppiato uno scandalo.
 
 Non caricò nulla, perché qui dentro ogni clic aveva un proprietario. Ribatté a memoria le frasi d'apertura del transcript, quelle che aveva riletto più volte quella mattina, poi lanciò la ricerca nell'archivio.
 

@@ -6,6 +6,7 @@ source: chapters/14-il-fondatore.md
 status: "approved"
 recap: "Tom ed Emma si sono incontrati in un meeting: a voce una consulenza tecnica impeccabile, su un blocco di fogli tutto il resto, mentre Pete guardava con sette scatti a disposizione."
 teaser: "un caffè in mensa con la persona sbagliata e, sotto un alimentari indiano, un nome che non è il proprio."
+audio: "alta"
 ---
 Mantra Prompting. Incontrando Emma. Episodio quattordici.
 
@@ -16,9 +17,9 @@ Nell'episodio precedente, Tom ed Emma si sono incontrati in un meeting: a voce u
 # Capitolo quattordici. Il fondatore
 
 [sfx carrello]
-Alle dieci in punto, nell'ala dove lavoravano le persone che in Meridian non avevano bisogno di presentarsi, passò il carrello del caffè. Lo spingeva un ragazzo in gilet grigio, con le ruote che facevano *cri-cri* sul linoleum. Si fermava davanti a quasi ogni porta chiusa, bussava con discrezione e ripartiva. Gli altri ventimila dipendenti il caffè andavano a prenderselo alle macchinette, la più lontana possibile, come suggeriva la newsletter del benessere dei Meridian nel numero sulla sedentarietà.
+Alle dieci in punto, nell'ala dove lavoravano le persone che in Meridian non avevano bisogno di presentarsi, passò il carrello del caffè. Lo spingeva un ragazzo in gilet grigio, con le ruote che facevano *cri-cri* sul linoleum. Si fermava davanti a quasi ogni porta chiusa, bussava con discrezione e ripartiva. Gli altri ventimila dipendenti il caffè andavano a prenderselo alle macchinette, la più lontana possibile, come suggeriva la newsletter del benessere dei Meridians nel numero sulla sedentarietà.
 
-Pete era lì da dieci minuti. Era salito all'ultimo piano per chiedere all'ufficio degli ispettori interni il modulo per la richiesta d'intervento ispettivo, con la giacca abbottonata e gli occhiali da sole nel taschino. La segretaria gli aveva sorriso e gli aveva detto che il modulo era sulla intranet, nella sezione Moduli, sotto la voce Moduli.
+Pete era lì da dieci minuti. Era salito all'ultimo piano per chiedere all'ufficio degli ispettori interni il modulo per la richiesta d'intervento ispettivo, con la giacca abbottonata e gli occhiali da sole nel taschino. La segretaria gli aveva sorriso e gli aveva detto che il modulo era sull'intranet, nella sezione Moduli, sotto la voce Moduli.
 
 Il carrello gli passò davanti senza rallentare. Pete lo seguì con gli occhi come al liceo seguiva le ragazze dell'ultimo anno, sapendo che non era roba per lui.
 
@@ -28,7 +29,7 @@ Il carrello gli passò davanti senza rallentare. Pete lo seguì con gli occhi co
 
 Pete gli fece un cenno con il mento, da agente Smith a un impiegato qualunque, poi tornò verso l'ascensore. Davanti alle porte che si chiudevano si rese conto che quella faccia l'aveva vista in ogni video di benvenuto e in ogni messaggio di fine anno. Era Bob, il fondatore e amministratore delegato. Premette il pulsante del piano terra tre volte.
 
-Bob tornò alla scrivania con il caffè. Era stato uno dei quattro che avevano messo in piedi Meridian quando un sistema operativo era ancora un cursore che lampeggiava su uno schermo nero. Dei quattro era quello che le idee le aveva e il meno bravo a venderle, tanto che alle presentazioni restava in fondo alla sala a controllare il proiettore. Lo sapevano in pochi, ma la visione che aveva salvato Meridian dalla bolla dell'intelligenza artificiale era sua. Con Maurice, con l'innominabile e con l'altro Bob, detto Pankow per non sbagliarsi, un soprannome che ormai usavano solo loro, aveva condiviso l'università e la fondazione di Meridian, a conti fatti un buon ottanta per cento della sua vita. Pankow si era preso il personale e non l'aveva più mollato, perché non riusciva a vedere una cosa ferma senza metterci le mani. Maurice se n'era andato per primo, perché diceva che i computer gli piacevano di più da sbirro che da programmatore. Aveva fatto carriera nella polizia telematica. Chiamava Bob una volta l'anno, a Natale, con un messaggio di due righe che finiva sempre con *tieniti e tienimi fuori dai guai*. Del quarto non parlava nessuno.
+Bob tornò alla scrivania con il caffè. Era stato uno dei quattro che avevano messo in piedi Meridian quando un sistema operativo era ancora un cursore che lampeggiava su uno schermo nero. Dei quattro era quello che le idee le aveva e il meno bravo a venderle, tanto che alle presentazioni restava in fondo alla sala a controllare il proiettore. Lo sapevano in pochi, ma la visione che aveva salvato Meridian dalla bolla dell'intelligenza artificiale era sua. Con Maurice, con l'innominabile e con l'altro Bob, detto Pankow per non sbagliarsi, un soprannome che ormai usavano solo loro, aveva condiviso l'università e la fondazione di Meridian, a conti fatti più di due terzi della sua vita. Pankow si era preso il personale e non l'aveva più mollato, perché non riusciva a vedere una cosa ferma senza metterci le mani. Maurice se n'era andato per primo, perché diceva che i computer gli piacevano di più da sbirro che da programmatore. Aveva fatto carriera nella polizia telematica. Chiamava Bob una volta l'anno, a Natale, con un messaggio di due righe che finiva sempre con *tieniti e tienimi fuori dai guai*. Del quarto non parlava nessuno.
 
 Il caffè gli si raffreddò tra le mani, come ogni volta che si metteva a rivangare gli ultimi anni di Elab.
 
