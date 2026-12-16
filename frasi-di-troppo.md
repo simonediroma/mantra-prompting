@@ -34,17 +34,17 @@ Fra parentesi quadre la parte da togliere. **forte** = stesso tipo dell'esempio 
    Motivo: pensiero che spiega una cosa già mostrata dal confronto con la domanda del primo giorno.
 
 ## Cap. 3 — L'avvertimento
-1. **[forte]** riga 60 — «Aveva fame. [Prima di qualunque televisore consapevole, prima di qualunque avvertimento, veniva la cena.]»
+1. **[forte]** riga 60 — «Aveva fame. [Prima di qualunque televisore consapevole, prima di qualunque avvertimento, veniva la cena.]» — **tolta**
    Motivo: battuta-sentenza che ripete "Aveva fame".
-2. **[forte]** riga 46 — «…e magari a evitare che ricapiti ad altri clienti.»[ Non era nemmeno del tutto falso, pensò. Era solo vero per motivi molto diversi da quelli che lei avrebbe immaginato.]»
+2. **[forte]** riga 46 — «…e magari a evitare che ricapiti ad altri clienti.»[ Non era nemmeno del tutto falso, pensò. Era solo vero per motivi molto diversi da quelli che lei avrebbe immaginato.]» — **tolta**
    Motivo: coda del narratore dopo una battuta di dialogo; spiega al lettore ciò che ha già capito (e ripete "Era anche, per metà, vera" di riga 20).
-3. **[media]** riga 34 — ««In che senso, scusi?»[ Non "cosa intende per non a posto". Non "mi dica di più sul guasto". Solo la domanda più piccola e più aperta che gli venne in mente.]»
+3. **[media]** riga 34 — ««In che senso, scusi?»[ Non "cosa intende per non a posto". Non "mi dica di più sul guasto". Solo la domanda più piccola e più aperta che gli venne in mente.]» — **tolta**
    Motivo: spiega la tecnica già enunciata a riga 14 ("tendere la domanda giusta e osservare dove cade").
-4. **[media]** riga 52 — «…augurandole una buona giornata. [Restò a fissare il telefono muto come, tre mesi prima, era rimasto a fissare un televisore altrettanto muto.]»
+4. **[media]** riga 52 — «…augurandole una buona giornata. [Restò a fissare il telefono muto come, tre mesi prima, era rimasto a fissare un televisore altrettanto muto.]» — **tolta**
    Motivo: parallelo commentato dal narratore, chiude la scena ribadendo.
-5. **[media]** riga 54 — «…fece di corsa anche gli ultimi due isolati fino alla fermata[, lui che in dodici anni non aveva mai corso per un autobus].»
+5. **[media]** riga 54 — «…fece di corsa anche gli ultimi due isolati fino alla fermata[, lui che in dodici anni non aveva mai corso per un autobus].» — **tenuta**
    Motivo: precisazione ironica dopo virgola; la riga 56 ripete subito "Non gli era mai successo".
-6. **[media]** riga 76 — «*consapevole. Benevolo, non ostile.* [Poche parole, ma erano le prime che si sentisse di scrivere con vera certezza da quando aveva iniziato quell'archivio.]»
+6. **[media]** riga 76 — «*consapevole. Benevolo, non ostile.* [Poche parole, ma erano le prime che si sentisse di scrivere con vera certezza da quando aveva iniziato quell'archivio.]» — **tolta**
    Motivo: commento a una nota che parla da sola.
 
 ## Cap. 4 — La ragazza con sei dita

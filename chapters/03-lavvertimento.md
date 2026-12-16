@@ -31,7 +31,7 @@ Tom non disse altro, dopo. Lasciò che il silenzio facesse il suo lavoro.
 
 «Facevo yoga, la mattina, prima di andare a fare la spesa. Un video che avevo trovato, bellissimo, una ragazza che sembrava avere vent'anni ed era così brava a spiegare gli esercizi. Lo rifacevo anche dieci volte al giorno, lo ammetto, per tenermi giovane e bella, alla mia età bisogna darsi da fare» rise, un riso breve e un po' imbarazzato di chi si aspetta un giudizio e lo previene da sola. «E poi, un giorno, niente. Il televisore non si accendeva più. L'ho portato in negozio e mi hanno detto che per loro era tutto a posto, ma io lo so che non era tutto a posto. Adesso ce l'avete voi.»
 
-«In che senso, scusi?» Non "cosa intende per non a posto". Non "mi dica di più sul guasto". Solo la domanda più piccola e più aperta che gli venne in mente.
+«In che senso, scusi?»
 
 «Nel senso che si comportava come se ce l'avesse con me.» Lo disse ridendo di nuovo. «Lo so, sembra una follia. Ma io ero lì, e quella cosa non voleva accendersi, non "non riusciva" ad accendersi: proprio non voleva. C'è differenza, sa? Un elettrodomestico rotto è muto e basta. Questo mi dava proprio l'idea di uno che si rifiuta.»
 
@@ -43,13 +43,13 @@ Tom strinse il telefono un po' più forte.
 
 Tom restò in silenzio un secondo di troppo, il tempo che gli serviva per assicurarsi che la propria voce, quando fosse tornata a parlare, suonasse ancora come quella di un impiegato annoiato di un servizio qualità e non come quella di un uomo a cui erano appena state consegnate, gratis e senza nemmeno doverle chiedere, tre mesi di sospetti.
 
-«Le andrebbe di condividere quel video con noi?» chiese. «Ci aiuterebbe a capire meglio cosa sia successo, e magari a evitare che ricapiti ad altri clienti.» Non era nemmeno del tutto falso, pensò. Era solo vero per motivi molto diversi da quelli che lei avrebbe immaginato.
+«Le andrebbe di condividere quel video con noi?» chiese. «Ci aiuterebbe a capire meglio cosa sia successo, e magari a evitare che ricapiti ad altri clienti.»
 
 «Ma certo, volentieri. Nessuno me l'aveva mai chiesto, in effetti» disse la signora Voss, con la soddisfazione tranquilla di chi si sente finalmente presa sul serio. «Glielo mando su WhatsApp, così è più veloce: ho il suo numero, quello con cui mi ha appena chiamato.»
 
 Tom non aveva previsto quel dettaglio, ma non poteva certo tirarsi indietro senza sembrare sospetto. Confermò, ringraziò e sotto la quinta voce del quaderno annotò solo: *video in arrivo su WhatsApp.*
 
-Chiuse la chiamata con le formule di rito, ringraziandola per la disponibilità, augurandole una buona giornata. Restò a fissare il telefono muto come, tre mesi prima, era rimasto a fissare un televisore altrettanto muto.
+Chiuse la chiamata con le formule di rito, ringraziandola per la disponibilità, augurandole una buona giornata.
 
 Guardò l'ora. I quindici minuti di anticipo se n'erano andati tutti, bruciati dalla telefonata. Bastava un piccolo ritardo per dare al supervisore un nuovo pretesto. Si staccò dal tavolo, uscì di casa in fretta e fece di corsa anche gli ultimi due isolati fino alla fermata, lui che in dodici anni non aveva mai corso per un autobus.
 
@@ -57,7 +57,7 @@ Arrivò con due minuti di ritardo e passò il badge al varco con il fiato ancora
 
 Passò il turno con la testa altrove. Rimontava un motore di aspirapolvere e pensava a quella frase, quella che la signora Voss gli aveva detto ridendo: *si comportava come se ce l'avesse con me.* Ma più Tom ci pensava, meno gli sembrava una cosa da ridere. Se il dispositivo era davvero consapevole, come ormai credeva, restava aperta una domanda che fino a quel momento non si era mai posto con questa urgenza. Consapevole non voleva dire benevolo. Poteva voler dire il contrario.
 
-A casa aspettò ancora, fino a dopo cena. Si disse che era una precauzione, ma la ragione vera era molto più banale. Aveva fame. Prima di qualunque televisore consapevole, prima di qualunque avvertimento, veniva la cena.
+A casa aspettò ancora, fino a dopo cena. Si disse che era una precauzione, ma la ragione vera era molto più banale. Aveva fame.
 
 Dopo cena lavò il piatto, spense la luce della cucina e si sedette alla scrivania con la sola lampada accesa e il telefono appoggiato contro una pila di libri, per tenerlo fermo. Fece partire il file.
 
@@ -73,7 +73,7 @@ Solo più tardi, ripiegando il foglio, si chiese perché il Morse, con una donna
 
 Quello che sentì dopo, dentro di sé, lo chiamò con un'etichetta da scheda d'intervento: urgenza di verifica. Se l'apparecchio aveva davvero previsto un rischio reale, doveva esistere un modo per saperlo con certezza. Quel modo passava attraverso la stessa persona che glielo aveva appena mostrato senza rendersene conto.
 
-Prima di andare a dormire aprì il quaderno, aggiungendo una riga sotto la voce della signora Voss: *consapevole. Benevolo, non ostile.* Poche parole, ma erano le prime che si sentisse di scrivere con vera certezza da quando aveva iniziato quell'archivio.
+Prima di andare a dormire aprì il quaderno, aggiungendo una riga sotto la voce della signora Voss: *consapevole. Benevolo, non ostile.*
 
 Il mattino dopo, in piedi in cucina come la prima volta, con il consueto quarto d'ora di anticipo davanti a sé, compose il numero della signora Voss.
 
