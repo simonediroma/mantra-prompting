@@ -6,6 +6,7 @@ source: chapters/13-il-meeting.md
 status: "approved"
 recap: "Tom ha chiesto a Emma di vedersi di persona, lei ha mandato un invito per le tre e Pete si è segnato in calendario lo stesso appuntamento."
 teaser: ""
+audio: "alta"
 ---
 Mantra Prompting. Incontrando Emma. Episodio tredici.
 
