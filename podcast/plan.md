@@ -5,23 +5,22 @@ Fonte: `chapters/` (tutti `complete`). I copioni si rigenerano dai capitoli con 
 
 | Ep | Capitolo | Parole | Caratteri | Durata | Stato |
 |---|---|---|---|---|---|
-| 1 | Primo contatto | 1.909 | 11.746 | ~14 min | audio rigenerato e pubblicato nel feed (2026-12-15), da ascoltare |
-| 2 | Secondo contatto | 1.716 | 10.910 | ~13 min | audio rigenerato e pubblicato nel feed (2026-11-28), da ascoltare |
-| 3 | L'avvertimento | 1.850 | 11.061 | ~13 min | audio rigenerato e pubblicato nel feed (2026-11-28), da ascoltare |
-| 4 | La ragazza con sei dita | 1.881 | 11.475 | ~14 min | audio rigenerato e pubblicato nel feed (2026-12-15), da ascoltare |
-| 5 | internal_unknown | 948 | 5.940 | ~8 min | audio rigenerato e pubblicato nel feed (2026-11-28), da ascoltare |
-| 6 | Il bluff | 1.832 | 11.255 | ~13 min | audio rigenerato e pubblicato nel feed (2026-11-28), da ascoltare |
-| 7 | La correlazione | 2.343 | 14.126 | ~16 min | audio rigenerato e pubblicato nel feed (2026-11-28), da ascoltare |
-| 8 | La fiducia di Tom | 1.651 | 9.824 | ~11 min | audio rigenerato e pubblicato nel feed (2026-11-28), da ascoltare |
-| 9 | Le 08:00:01 | 1.505 | 8.880 | ~10 min | audio rigenerato e pubblicato nel feed (2026-11-28), da ascoltare |
-| 10 | Le 23:34 di venerdì | 1.721 | 10.208 | ~12 min | audio rigenerato e pubblicato nel feed (2026-11-28), da ascoltare |
-| 11 | Il bivio | 1.738 | 10.371 | ~12 min | audio rigenerato e pubblicato nel feed (2026-11-28), da ascoltare |
-| 12 | La richiesta di meeting | 2.475 | 14.672 | ~17 min | audio rigenerato e pubblicato nel feed (2026-11-28), da ascoltare |
-| 13 | Il meeting | 3.033 | 17.910 | ~20 min | audio rigenerato e pubblicato nel feed (2026-12-15), da ascoltare |
-| 14 | Il fondatore | 1.372 | 8.190 | ~10 min | audio rigenerato e pubblicato nel feed (2026-12-15), da ascoltare |
-| 15 | Un caffè in mensa | 2.147 | 12.271 | ~14 min | audio rigenerato e pubblicato nel feed (2026-12-15), da ascoltare |
-| 16 | Mattia | 2.650 | 15.252 | ~18 min | audio generato e pubblicato nel feed (2026-12-15), da ascoltare |
-| 17 | Fa male | 4.043 | 23.732 | ~27 min | audio generato e pubblicato nel feed (2026-12-15), ultimo episodio, da ascoltare |
+| 1 | Primo contatto | 1.909 | 11.746 | ~13 min | audio rigenerato e pubblicato nel feed (2026-12-16), da ascoltare |
+| 2 | Secondo contatto | 1.716 | 10.910 | ~12 min | audio rigenerato e pubblicato nel feed (2026-12-16), da ascoltare |
+| 3 | L'avvertimento | 1.850 | 11.061 | ~12 min | audio rigenerato e pubblicato nel feed (2026-12-16), da ascoltare |
+| 4 | La ragazza con sei dita | 1.881 | 11.475 | ~13 min | audio rigenerato e pubblicato nel feed (2026-12-16), da ascoltare |
+| 5 | internal_unknown | 948 | 5.940 | ~7 min | audio rigenerato e pubblicato nel feed (2026-12-16), da ascoltare |
+| 6 | Il bluff | 1.832 | 11.255 | ~13 min | audio rigenerato e pubblicato nel feed (2026-12-16), da ascoltare |
+| 7 | La correlazione | 2.343 | 14.126 | ~16 min | audio rigenerato e pubblicato nel feed (2026-12-16), da ascoltare |
+| 8 | La fiducia di Tom | 1.651 | 9.824 | ~11 min | audio rigenerato e pubblicato nel feed (2026-12-16), da ascoltare |
+| 9 | Le 08:00:01 | 1.505 | 8.880 | ~10 min | audio rigenerato e pubblicato nel feed (2026-12-16), da ascoltare |
+| 10 | Le 23:34 di venerdì | 1.721 | 10.208 | ~12 min | audio rigenerato e pubblicato nel feed (2026-12-16), da ascoltare |
+| 11 | Il bivio | 1.738 | 10.371 | ~12 min | audio rigenerato e pubblicato nel feed (2026-12-16), da ascoltare |
+| 12 | La richiesta di meeting | 2.475 | 14.672 | ~16 min | audio rigenerato e pubblicato nel feed (2026-12-16), da ascoltare |
+| 13 | Il meeting | 3.033 | 17.910 | ~19 min | audio rigenerato e pubblicato nel feed (2026-12-16), da ascoltare |
+| 14 | Il fondatore | 1.372 | 8.190 | ~9 min | audio rigenerato e pubblicato nel feed (2026-12-16), da ascoltare |
+| 15 | Mattia | — | — | ~19 min | audio rigenerato e pubblicato nel feed (2026-12-16), da ascoltare |
+| 16 | Fa male | — | — | ~27 min | audio rigenerato e pubblicato nel feed (2026-12-16), da ascoltare, ultimo episodio |
 
 ## Pronunciation
 
@@ -68,7 +67,7 @@ Gli annunci di chiusura non citano più il titolo del capitolo successivo (due s
 
 ## Stato audio (2026-12-16)
 
-**Rinumerazione**: tagliato il cap. 15 «Un caffè in mensa», l'essenziale è in apertura di «Mattia» (ora cap. 15) e «Fa male» (ora cap. 16). Il libro ha 16 capitoli, i copioni in `podcast/scripts/` sono 16: `episode-15.md` è Mattia, `episode-16.md` è Fa male. Il feed **non è ancora toccato**: `episodes.json` e `podcast/published/` hanno ancora gli episodi 15 (mensa), 16 (Mattia) e 17 (Fa male) del 2026-12-15, e il workflow Pages continua a pubblicarli. Alla rigenerazione: togliere `episode-17` da `episodes.json` e da `podcast/published/`, poi `build` e `feed` per 15 e 16 con GUID nuovi (contenuto diverso), così chi è iscritto riceve i nuovi episodi.
+**Rinumerazione**: tagliato il cap. 15 «Un caffè in mensa», l'essenziale è in apertura di «Mattia» (ora cap. 15) e «Fa male» (ora cap. 16). Il libro ha 16 capitoli, i copioni in `podcast/scripts/` sono 16: `episode-15.md` è Mattia, `episode-16.md` è Fa male. **Audio rigenerato (2026-12-16)**: tutti i 16 episodi, circa 50.000 caratteri ElevenLabs. Tolto `episode-17` da `episodes.json` e `podcast/published/`; il 15 (Mattia) e il 16 (Fa male) hanno GUID nuovi (`ed3-episode-15`, `ed3-episode-16`, campo `guid` in `episodes.json`) e date nuove, così chi è iscritto li riceve come episodi nuovi; il 16 è a `rev` 2 per non riusare l'URL del vecchio Mattia.
 
 Grafie fonetiche nuove (vedi Pronunciation: case di computer, file, stranger, onion rings…): copioni degli episodi 3, 5, 6, 10-17 riallineati in `podcast/scripts/`, audio NON ancora rigenerato. Prima di rigenerare restano altre correzioni da fare; poi `build`, ascolto, `feed`.
 

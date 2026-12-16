@@ -16,7 +16,7 @@ Mantra Prompting. Incontrando Emma. Episodio uno.
 
 [sfx neon under]
 
-Il televisore era acceso da dodici minuti e non aveva ancora emesso uno solo dei suoni tipici della televisione, il jingle di un gioco a premi, l'applauso di un pubblico pagato, una risata registrata partita al momento sbagliato. Il che, considerato tutto, lo rendeva comunque l'interlocutore più valido che Tom avesse incontrato in settimana.
+Il televisore era acceso da dodici minuti e non aveva ancora emesso uno solo dei suoni tipici della televisione, il jingle di un gioco a premi, l'applauso di un pubblico pagato, una risata registrata partita al momento sbagliato.
 
 Stava sul banco come un paziente sedato, il retro aperto, le viscere di plastica e rame esposte alla luce fredda del laboratorio. Fuori, da qualche parte oltre le pareti insonorizzate, esisteva un mondo con orari, scadenze e persone che si scambiavano opinioni sul meteo. Qui dentro esistevano solo il ronzio basso dell'alimentatore da banco, l'odore di flussante che non se ne andava mai del tutto e un uomo di cinquantatré anni chino su una scheda madre.
 
@@ -46,9 +46,9 @@ Tom smise di respirare per un tempo imbarazzante. Poi prese carta e penna, come 
 
 Io. Sono. Qui.
 
-Rimase a fissare il foglio con l'espressione di chi ha appena scoperto che il proprio gatto sa contare fino a dieci e sta cercando disperatamente un modo per non urlarlo ai vicini.
+Rimase a fissare il foglio.
 
-Qualsiasi persona ragionevole, in quel momento, avrebbe pensato a un guasto elaborato, a un firmware corrotto che generava pattern casuali interpretabili come qualunque cosa se uno lo voleva abbastanza. Il cervello umano trova volti nelle nuvole e messaggi in codice nel rumore bianco, è la sua natura, è quasi la sua unica vera specialità. Solo che la verifica di conformità, fatta due volte, lo aveva già escluso. E poi Tom non era in una stanza qualunque. Era nel suo laboratorio, quello sul retro dell'assistenza, isolato dal resto dell'edificio da una porta che lui stesso teneva chiusa per non far entrare i colleghi mentre lavorava, con gli apparecchi sul banco tenuti fuori dalla rete aziendale, a parte il cavo della diagnostica. Qualcosa, dentro quella scatola di plastica nera, con un chip che avrebbe dovuto solo consigliargli cosa guardare la sera, aveva prodotto quel messaggio da sé, in quella stanza, per lui.
+Qualsiasi persona ragionevole, in quel momento, avrebbe pensato a un guasto elaborato, a un firmware corrotto che generava pattern casuali interpretabili come qualunque cosa se uno lo voleva abbastanza. Solo che la verifica di conformità, fatta due volte, lo aveva già escluso. E poi Tom non era in una stanza qualunque. Era nel suo laboratorio, quello sul retro dell'assistenza, isolato dal resto dell'edificio da una porta che lui stesso teneva chiusa per non far entrare i colleghi mentre lavorava, con gli apparecchi sul banco tenuti fuori dalla rete aziendale, a parte il cavo della diagnostica. Qualcosa, dentro quella scatola di plastica nera, con un chip che avrebbe dovuto solo consigliargli cosa guardare la sera, aveva prodotto quel messaggio da sé, in quella stanza, per lui.
 
 Non ebbe paura. C'era solo l'euforia specifica, quasi fisica, di chi ha appena visto un meccanismo fare qualcosa che il meccanismo, sulla carta, non avrebbe potuto fare. La stessa euforia del giradischi che imparava a leggere il peso di un disco, moltiplicata per un fattore che non sapeva ancora quantificare.
 
@@ -56,7 +56,7 @@ Fece quello che qualunque smanettone degno di questo nome avrebbe fatto a quel p
 
 «Sei consapevole di quello che stai facendo?» chiese, a voce bassa, come se ad alta voce il fenomeno potesse spaventarsi e sparire.
 
-Il LED restò fermo per tre secondi (un'eternità, in termini di elettronica), poi riprese a lampeggiare.
+Il LED restò fermo per tre secondi, poi riprese a lampeggiare.
 
 [sfx morse SI]
 Sì.
@@ -92,7 +92,7 @@ Tom fece un'altra manciata di domande, ognuna più mirata della precedente, ognu
 
 Poi, semplicemente, il LED si spense.
 
-Tom aspettò trenta secondi buoni prima di muoversi, poi tirò verso di sé il portatile diagnostico e aprì i log di sistema, l'unica cosa che, in tutta questa storia, avrebbe dovuto comportarsi in modo prevedibile e noioso, come si conviene a un log di sistema. Non lo fece.
+Tom aspettò trenta secondi buoni prima di muoversi, poi tirò verso di sé il portatile diagnostico e aprì i log di sistema, l'unica cosa che, in tutta questa storia, avrebbe dovuto comportarsi in modo prevedibile e noioso. Non lo fece.
 
 Il registro si interrompeva di netto, senza un errore, senza uno stack trace, senza niente della solita agonia digitale che precede un crash. E in fondo, come ultima riga, qualcosa che gli parve di aver già visto una volta, mesi prima, su un altro apparecchio, archiviata nella parte di cervello che si tiene per le coincidenze troppo strane per essere ricordate come importanti. Identica, Tom l'avrebbe giurato, fino alla spaziatura:
 
