@@ -15,7 +15,7 @@ Il lato A era finito da un pezzo, *crr crr* a vuoto, senza che se ne accorgesse.
 
 ***
 
-Il mattino dopo si alzò un'ora prima del solito, perché quello che aveva in mente richiedeva tempo e l'unico posto da cui sapesse ancora prenderne era il sonno. In cucina, con il computer sul tavolo e il caffè che si raffreddava accanto senza che lo toccasse, caricò il video su Hive Moderation, l'unico tra i servizi di rilevamento IA più noti che accettasse un video intero. Sperava che gli dicesse con quale modello fosse stato generato, oltre a confermargli quello che ormai considerava un fatto acquisito.
+Il mattino dopo si alzò un'ora prima del solito. In cucina, con il computer sul tavolo e il caffè che si raffreddava accanto senza che lo toccasse, caricò il video su Hive Moderation, l'unico tra i servizi di rilevamento IA più noti che accettasse un video intero. Sperava che gli dicesse con quale modello fosse stato generato, oltre a confermargli quello che ormai considerava un fatto acquisito.
 
 Non lo confermò. Il verdetto arrivò in pochi secondi. Contenuto reale, nessuna evidenza di generazione artificiale.
 
@@ -25,7 +25,7 @@ Serviva isolare la variabile giusta. Aprì un documento vuoto e trascrisse, paro
 
 *"Ciao, sono qui per darti la routine che ha cambiato la mia vita e può cambiare anche la tua. Se vuoi il massimo risultato, guardami a velocità doppia. Fidati, funziona meglio! Bastano quindici minuti al giorno, sette e mezzo a velocità doppia. Il corpo non mente mai: vedrai i risultati già dalla prima settimana."*
 
-Incollò il testo per intero in tre servizi fatti per il testo, Undetectable AI, ZeroGPT e lo stesso Hive. Due su tre si sbilanciarono. Probabilità alta di generazione artificiale, diceva uno; molto probabile, diceva l'altro, con la cautela di chi non vuole finire in tribunale. Il terzo restava sul reale, ma di poco. A Tom bastava. Nessuno dei tre, però, seppe dirgli con quale modello fosse stato generato. Restituirono solo un generico "origine non determinabile", una formula asettica, come quella con cui certi referti evitano di scrivere la parola che tutti aspettano.
+Incollò il testo per intero in tre servizi fatti per il testo, Undetectable AI, ZeroGPT e lo stesso Hive. Due su tre si sbilanciarono. Probabilità alta di generazione artificiale, diceva uno; molto probabile. Il terzo restava sul reale, ma di poco. A Tom bastava. Nessuno dei tre, però, seppe dirgli con quale modello fosse stato generato. Restituirono solo un generico "origine non determinabile".
 
 Uscì di casa con il solito quarto d'ora di anticipo. Per tutto il turno portò quelle due parole, origine non determinabile, in testa come un sassolino nella scarpa, ripetendosele in mente ogni volta che un test diagnostico gli lasciava trenta secondi liberi.
 

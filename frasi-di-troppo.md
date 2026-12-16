@@ -65,17 +65,17 @@ Fra parentesi quadre la parte da togliere. **forte** = stesso tipo dell'esempio 
 # Frasi di troppo — capitoli 5-9
 
 ## Cap. 5 — internal_unknown
-1. **[forte]** riga 18 — «Il mattino dopo si alzò un'ora prima del solito[, perché quello che aveva in mente richiedeva tempo e l'unico posto da cui sapesse ancora prenderne era il sonno].»
+1. **[forte]** riga 18 — «Il mattino dopo si alzò un'ora prima del solito[, perché quello che aveva in mente richiedeva tempo e l'unico posto da cui sapesse ancora prenderne era il sonno].» — **tolta**
    Motivo: coda giustificativa con battuta; l'alzarsi un'ora prima dice già tutto.
-2. **[forte]** riga 28 — «Restituirono solo un generico "origine non determinabile"[, una formula asettica, come quella con cui certi referti evitano di scrivere la parola che tutti aspettano].»
+2. **[forte]** riga 28 — «Restituirono solo un generico "origine non determinabile"[, una formula asettica, come quella con cui certi referti evitano di scrivere la parola che tutti aspettano].» — **tolta**
    Motivo: commento-similitudine del narratore su una formula che si spiega da sola.
-3. **[media]** riga 28 — «molto probabile, diceva l'altro[, con la cautela di chi non vuole finire in tribunale].»
+3. **[media]** riga 28 — «molto probabile, diceva l'altro[, con la cautela di chi non vuole finire in tribunale].» — **tolta**
    Motivo: precisazione ironica dopo virgola, non aggiunge fatti.
-4. **[media]** riga 34 — «…con il modello, la data, il reparto e un contatto, indicizzato parola per parola. I modelli più vecchi, mai aggiornati, lasciavano solo un sì senza nome. [In azienda lo chiamavano trasparenza, ma serviva soprattutto a trovare in fretta un autore interno da dare in pasto ai leoni, se mai fosse scoppiato uno scandalo.]»
+4. **[media]** riga 34 — «…con il modello, la data, il reparto e un contatto, indicizzato parola per parola. I modelli più vecchi, mai aggiornati, lasciavano solo un sì senza nome. [In azienda lo chiamavano trasparenza, ma serviva soprattutto a trovare in fretta un autore interno da dare in pasto ai leoni, se mai fosse scoppiato uno scandalo.]» — **tenuta**
    Motivo: battuta del narratore in chiusura di paragrafo (è anche satira aziendale, quindi discutibile).
-5. **[media]** riga 10 — «Era un'operazione, sistematica quanto anonima[, un supermercato aperto di notte con tutte le luci accese e nessuno alla cassa].»
+5. **[media]** riga 10 — «Era un'operazione, sistematica quanto anonima[, un supermercato aperto di notte con tutte le luci accese e nessuno alla cassa].» — **tenuta**
    Motivo: immagine che ribadisce "sistematica quanto anonima", già mostrata dall'elenco.
-6. **[media]** riga 46 — «[Il video era un prodotto Meridian, pubblicato su un canale che di Meridian non portava il nome, finito sul televisore Meridian di una cliente Meridian.]»
+6. **[media]** riga 46 — «[Il video era un prodotto Meridian, pubblicato su un canale che di Meridian non portava il nome, finito sul televisore Meridian di una cliente Meridian.]» — **tenuta**
    Motivo: riassume ciò che il box ha appena mostrato (ma all'ascolto può servire a "tradurre" il box: valutare).
 
 ## Cap. 6 — Il bluff
