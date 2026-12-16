@@ -17,7 +17,7 @@ Nell'episodio precedente, Pete è salito all'ultimo piano per chiedere un modulo
 
 Il lunedì, alle dodici e quarantadue, Tom entrò in mensa per la prima volta in dodici anni. Nella trascrizione del meeting aveva detto «un caffè in mensa». Un caffè lungo lo prese davvero, per farlo durare, a un tavolo vicino alla vetrata. Emma non venne. In fondo alla sala, di fronte alla macchina del caffè, c'era invece Pete, con un piatto di cotoletta tagliata a quadratini. Tom aspettò fino all'una e mezza, poi buttò il bicchierino e uscì senza guardare verso il fondo. Alle cinque, alla fermata dell'autobus, la berlina nera di Pete gli passò davanti più piano di quanto servisse.
 
-A casa aprì il forum del progetto con la giacca ancora addosso. C'era un messaggio nuovo, di un iscritto con un nome di una lettera sola.
+A casa aprì il forum del progetto prima ancora di togliersi la giacca. C'era un messaggio nuovo, di un iscritto con un nome di una lettera sola.
 
 *Ciao a tutti. Ho ereditato il giradischi di mia nonna, insieme all'impianto hi-fi che mio nonno aveva comprato negli anni Novanta e montato nel loro salotto. Non l'ho ancora provato per bene: finora ci ho ascoltato solo Tango dei Matia Bazar, il disco preferito del nonno. Se qualcuno ha un consiglio da darmi, qui o di persona, stasera sono alla Mela Morsicata. C'è un bazar che resta aperto fino a tardi, in Car Strìt tredici, all'angolo con il viale. Al banco basta dire che si ha un appuntamento alla Mela Morsicata e lasciare un nome. Non il proprio, lì nessuno usa il proprio. Scusate se oggi a pranzo non sono passata. E.*
 
