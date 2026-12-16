@@ -6,6 +6,7 @@ source: chapters/05-internal-unknown.md
 status: "script"
 recap: "Tom ha trovato il video di yoga citato dalla signora Voss. Con un piede che cambia forma da un fotogramma all'altro."
 teaser: "una mail arriva in una casella dove nessuno scrive da anni."
+audio: "alta"
 ---
 Mantra Prompting. Incontrando Emma. Episodio cinque.
 
