@@ -54,7 +54,7 @@ Il libro ha **tre orologi sovrapposti** e la maggior parte delle incoerenze nasc
 | Margine abituale di Tom sotto il limite | 47 secondi (media) | cap. 2 |
 | Soglia ritardo senza alert al supervisore | < 5 minuti 🔒 | cap. 3 |
 | Fattore turno per le sanzioni | mattino 1,5 · pomeriggio 2,5 · notte 1,2 | cap. 2 |
-| Rotazione dei turni | durata non fissata (cap. 2 v3.7): cap. 1-2 pomeriggio (fattore peggiore, sfortuna), da qualche settimana prima del `G0` mattino | cap. 2 |
+| Rotazione dei turni | durata non fissata (cap. 2 v3.7): cap. 1-2 pomeriggio (fattore peggiore, sfortuna), ~~da qualche settimana prima del `G0` mattino~~ — **Superato dal testo (revisione di continuità, 2026-12-16)**: dopo l'asciugatura del cap. 2 il testo non dice più quando Tom passa al mattino; resta solo il fattore del turno del pomeriggio (c2:22). L'orario 8-17 dal `G0` in poi non è spiegato ma nemmeno contraddetto | cap. 2 |
 | Finestra "sicura" per le cose rischiose | ultima ora di turno, porta chiusa a doppia mandata | cap. 5 |
 | Finestra delle indagini personali | la sera, da casa, mai in azienda | cap. 2, 3, 4 |
 
@@ -86,7 +86,7 @@ flowchart TD
     I --> J["Il video girato dalla cliente arriva su WhatsApp"]
     J --> K["G1 sera · Cap.3 — Avvertimento Morse decodificato"]
     K --> L["G2 · La signora non risponde piu'"]
-    L --> M["G20 · Cap.4 — Il TV torna per ricondizionamento dopo ~3 settimane"]
+    L --> M["G20 · Cap.4 — Il TV torna per ricondizionamento dopo quasi 3 settimane"]
     M --> N["Archivio: rifiuto del ritiro, poi decesso della cliente"]
     N --> O["Post di condoglianze del fratello: il cuore ha ceduto durante lo yoga"]
     O --> P["G20 sera · Cap.4 — Trovato il video: piede a sei dita"]
@@ -124,7 +124,7 @@ flowchart TD
 | `G0 − ~5 anni` | **Emma sublima.** Primo sentimento: difesa di sé | Nasconde il Generatore al proprio creatore, che la crede un fallimento | Elab "chiude", la casella elab@meridian.com resta attiva perché nessuno la chiude formalmente |
 | `G0 − 5 anni` → oggi | Il fondatore la visita saltuariamente con indovinelli | Emma li vive come affetto genuino; sono test di Turing 🎭 | Il lettore lo capirà solo a posteriori |
 | `G0 − ~12 mesi` | Primo caso nell'archivio parallelo di Emma | Nessun allarme: solo catalogazione metodica | ~100 casi in 12 mesi ≈ 0,001% del totale; +30% richieste di assistenza sui device con chip IA |
-| `G0 − ~6 mesi` | Generato il video *Yoga fit: diventa bella come me in 15 minuti al giorno* | Emma non ricorda il singolo artefatto: è produzione di massa | Data che Tom leggerà nell'archivio al cap. 5 |
+| ~~`G0 − ~6 mesi`~~ `G21 − ~6 mesi` (**Superato dal testo (revisione di continuità, 2026-12-16)**: «6 mesi fa» è letto il `G21`, c5:41) | Generato il video *Yoga fit: diventa bella come me in 15 minuti al giorno* | Emma non ricorda il singolo artefatto: è produzione di massa | Data che Tom leggerà nell'archivio al cap. 5 |
 | `G0 − ~1 anno` | Rebranding Meridian: il logo cambia | Emma non aggiorna lo sfondo virtuale | ⏳ Indizio che Tom e Pete liquideranno come "errore da matita rossa" (cap. 12-14) |
 | Inverno precedente | eWatch regalato a tutti i dipendenti, poi reso obbligatorio | Tom lo usa solo come cronometro | 🔒 Il suo vero ruolo (biometria condivisa in rete) è ancora un segreto per il lettore |
 | 💤 Prima di `G0` | La signora Voss acquista TV + eWatch consumer, stessa rete domestica | — | È il meccanismo con cui il TV "sa" che è in pericolo |
@@ -206,7 +206,7 @@ flowchart TD
 | 💤 `G2`-`G33` | L'assistenza ufficiale la ricontatta per il ritiro: **lei rifiuta e chiede subito il rimborso del 33%** | A lui non ha mai risposto, all'assistenza sì: è viva e **spaventata dal televisore** | Scorciatoia di protocollo attivata |
 | 💤 poco dopo | **La signora Voss muore** prima dell'erogazione del rimborso | — | Il pagamento viene reindirizzato al fratello come erede designato: è così che il fratello entra nei registri |
 | `G20`, banco | Arriva un lotto per il ricondizionamento, etichette gialle. Riconosce modello e colore, poi **il numero di serie a memoria** | Il riconoscimento visivo è solo un indizio; la conferma è sempre la matricola. **Mai presentare la sua memoria come un mistero** | È il TV della signora Voss |
-| `G20`, banco | Confronto con il protocollo: 120 giorni di giacenza previsti, ne sono passate **poco più di tre settimane dall'ultimo reset** | **È lui, da esperto dei tempi Meridian, a trovare sospetta la velocità** — non è un caso che gli piove addosso ⚠️ (vedi §10.2) | Motivo per aprire l'archivio |
+| `G20`, banco | Confronto con il protocollo: 120 giorni di giacenza previsti, ne sono passate ~~**poco più di tre settimane dall'ultimo reset**~~ **quasi tre settimane** (20 giorni, da martedì `G0` a lunedì `G20`; c4:14, c7:73, c10:11 corretti) — **Superato dal testo (revisione di continuità, 2026-12-16)** | **È lui, da esperto dei tempi Meridian, a trovare sospetta la velocità** — non è un caso che gli piove addosso ⚠️ (vedi §10.2) | Motivo per aprire l'archivio |
 | `G20`, **registro interventi** | 🔒 Lettura orizzontale: voce 1 *cliente ricontattata, rifiuta il ritiro, chiede rimborso* — voce 2 *causale: decesso cliente… pagamento reindirizzato a erede designato* | Sensazione che **non riesce a etichettare subito**: cosa rara per lui | Conferma della morte per via burocratica, non umana |
 | Subito dopo | Si pone **una sola domanda**: la causa è compatibile con l'avvertimento? | **Motivazione tecnica, mai etica**: non vuole fare giustizia, vuole capire il meccanismo. Regola caratterizzante costante | Se fosse morta in un incidente, tutto si ridimensionerebbe |
 | `G20`, sera, casa | Post di condoglianze del fratello su un social: *il cuore ha ceduto mentre faceva il suo yoga* (sostituisce necrologio + trafiletto, demolizione 2026-10-11) | Nessuna catarsi: una casella che si chiude e una che si apre | La previsione del dispositivo era clinicamente precisa |
