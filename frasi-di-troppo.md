@@ -143,26 +143,26 @@ Fra parentesi quadre la parte da togliere. **forte** = stesso tipo dell'esempio 
 
 Nota: il capitolo è il modello della voce (alcune battute sono citate in `voice-reference.md` e sono testo dell'autore); le segnalo lo stesso, la scelta resta all'autore.
 
-1. **[forte]** riga 13 — «perfino quell'*in attesa di vendita* copiato parola per parola, visto che Tom aveva ricopiato le sue note[, il che per un tecnico era il massimo della sincerità con il minimo della fatica].»
+1. **[forte]** riga 13 — «perfino quell'*in attesa di vendita* copiato parola per parola, visto che Tom aveva ricopiato le sue note[, il che per un tecnico era il massimo della sincerità con il minimo della fatica].» — **tolta**
    Motivo: coda "il che" che commenta con una battuta una cosa già detta due volte (copiato parola per parola, ricopiato le note).
    Se si vuole tagliare di più: «perfino quell'*in attesa di vendita* copiato parola per parola[, visto che Tom aveva ricopiato le sue note, il che per un tecnico era il massimo della sincerità con il minimo della fatica].»
 
-2. **[media]** riga 13 — «Eppure Tom la conosceva. La causale cambiata in decesso stava nella pratica che lui aveva aperto il giorno del ricondizionamento, ventiquattro ore prima della sua bugia goffa. [Adesso le aveva detto tutto dell'apparecchio e niente della persona.]»
+2. **[media]** riga 13 — «Eppure Tom la conosceva. La causale cambiata in decesso stava nella pratica che lui aveva aperto il giorno del ricondizionamento, ventiquattro ore prima della sua bugia goffa. [Adesso le aveva detto tutto dell'apparecchio e niente della persona.]» — **tenuta**
    Motivo: chiusa riassuntiva che ripete «cercò la morte della cliente e non la trovò»; è però la frase-tesi del capitolo.
 
-3. **[media]** riga 29 — «Una volta ci si andava per i ravioli al vapore, che erano i più buoni del mondo e lo erano ancora, anche se ormai lo sapevano soltanto i ravioli, perché da tempo ci si andava per l'ambiente[, che erano quelli che lo frequentavano a creare].»
+3. **[media]** riga 29 — «Una volta ci si andava per i ravioli al vapore, che erano i più buoni del mondo e lo erano ancora, anche se ormai lo sapevano soltanto i ravioli, perché da tempo ci si andava per l'ambiente[, che erano quelli che lo frequentavano a creare].» — **tenuta**
    Motivo: precisazione che spiega l'ovvio (l'ambiente lo fanno i clienti) e appesantisce la battuta; il paragrafo dopo lo mostra.
 
-4. **[media]** riga 31 — «Senza nessuno che ti chiedesse mai le generalità, alla Mela Morsicata ognuno era quello che diceva di essere. [Quello che la gente diceva era tutto quello che c'era da vedere e da sentire.] Il resto, …»
+4. **[media]** riga 31 — «Senza nessuno che ti chiedesse mai le generalità, alla Mela Morsicata ognuno era quello che diceva di essere. [Quello che la gente diceva era tutto quello che c'era da vedere e da sentire.] Il resto, …» — **tenuta**
    Motivo: ripete in astratto la frase precedente (ognuno era quello che diceva di essere); è anche indizio voluto sul reveal, quindi discutibile.
 
-5. **[forte]** riga 35 — «Ascoltava ogni risposta cercando un segno che non era mai arrivato. [Era un posto pieno di gente in cui non aveva mai conosciuto nessuno, eppure ci tornava ogni venerdì.]»
+5. **[forte]** riga 35 — «Ascoltava ogni risposta cercando un segno che non era mai arrivato. [Era un posto pieno di gente in cui non aveva mai conosciuto nessuno, eppure ci tornava ogni venerdì.]» — **tolta**
    Motivo: chiusa del narratore che ripete quanto il paragrafo ha appena mostrato (ci va ogni venerdì, aspetta, il segno non arriva).
 
-6. **[media]** riga 37 — «salvo poi quittare alla seconda iterazione, perché non riusciva a togliersi Tom dalla testa. [Le aveva scritto tutto tranne che la cliente era morta e da sei giorni non le rispondeva.] Se sapeva qualcosa, non glielo diceva, oppure aveva paura di dirglielo.»
+6. **[media]** riga 37 — «salvo poi quittare alla seconda iterazione, perché non riusciva a togliersi Tom dalla testa. [Le aveva scritto tutto tranne che la cliente era morta e da sei giorni non le rispondeva.] Se sapeva qualcosa, non glielo diceva, oppure aveva paura di dirglielo.» — **tenuta**
    Motivo: riassunto di fatti già raccontati nel capitolo; utile solo come promemoria per chi ascolta.
 
-7. **[media]** riga 41 — «aspettando che a toglierle la sete fosse proprio ciò che la stava provocando. [Il sofisma di Tommy le aveva dato la chiave per leggere il suo momento di impasse.]»
+7. **[media]** riga 41 — «aspettando che a toglierle la sete fosse proprio ciò che la stava provocando. [Il sofisma di Tommy le aveva dato la chiave per leggere il suo momento di impasse.]» — **tenuta**
    Motivo: spiega la metafora che la frase prima ha già reso chiara (testo dell'autore, v3.2).
 
 ## Cap. 11 — Il bivio
