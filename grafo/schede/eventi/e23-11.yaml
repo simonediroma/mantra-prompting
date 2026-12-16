@@ -1,0 +1,12 @@
+id: e23-11
+nome: La casella vuota e il sollecito
+capitolo: 16
+ordine: 23.11
+quando: "martedì, 8:30"
+dove: postazione-di-pete
+dopo: [e23-08, e23-04]
+coinvolti: [pete, tom, segnalazione-di-pete, tabella-di-conversione]
+sintesi: "Accanto al nome di Tom nessuna timbratura. Pete capisce dov'è e manda il sollecito: assenza senza giustificazione, uscita alle sette «simulando di recarsi al lavoro»."
+fatti:
+  - {testo: "La casella vuota", fonte: "c16:147"}
+  - {testo: "Il sollecito", fonte: "c16:149-151"}

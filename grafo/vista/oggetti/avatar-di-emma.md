@@ -1,6 +1,6 @@
 # L'avatar e lo sfondo di Emma
 
-`avatar-di-emma` · oggetto · capitoli: 12, 13
+`avatar-di-emma` · oggetto · capitoli: 12, 13, 15
 
 Il set che Emma prepara per il primo meeting della sua vita fuori da Elab.
 
@@ -13,6 +13,7 @@ Il set che Emma prepara per il primo meeting della sua vita fuori da Elab.
 - Raddrizza le spalle, annuisce *(cap. 13 r. 35, cap. 13 r. 59)*
 - Lo sfondo ha il vecchio logo di Meridian, «quello con le righe», mandato in pensione un anno prima: nel codice di condotta vale trenta minuti a chi lo usa. Tocca però al supervisore di lei *(cap. 13 r. 87)*
 - Spenta la modalità presenza, nell'anteprima resta solo lo sfondo: la parete chiara e il logo, senza nessuno davanti *(cap. 13 r. 83)*
+- La familiarità che Tom non metteva a fuoco: l'avatar è la ragazza dello yoga con trent'anni in più *(cap. 15 r. 84)*
 
 ## Osservazioni di lettura (non errori)
 
@@ -31,4 +32,5 @@ Il set che Emma prepara per il primo meeting della sua vita fuori da Elab.
 1. `e19-02` (cap. 13, sabato, 15:00:01) — [Le 15:00:01 - Emma entra; i due si vedono](../eventi/e19-02.md)
 1. `e19-07` (cap. 13, subito dopo il meeting) — [Emma resta sola - lo sfondo senza nessuno davanti](../eventi/e19-07.md)
 1. `e19-08` (cap. 13, sabato, 16:00) — [Alle quattro Pete legge la trascrizione e ingrandisce il settimo scatto - «Inizia la caccia»](../eventi/e19-08.md)
+1. `e22-05` (cap. 15, subito dopo) — [«Sono un'intelligenza artificiale» - nata Meridian, la ragazza del video](../eventi/e22-05.md)
 

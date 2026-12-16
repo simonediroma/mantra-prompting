@@ -1,0 +1,12 @@
+id: e23-13
+nome: «È tornato» - due agenti davanti alla lavanderia
+capitolo: 16
+ordine: 23.13
+quando: "martedì, metà mattina"
+dove: lavanderia
+dopo: [e23-11, e23-06]
+coinvolti: [pankow, maurice, agenti-in-borghese, segnalazione-di-pete]
+sintesi: "Pankow archivia anche il sollecito e scrive a Maurice «È tornato.» Due agenti in borghese parcheggiano davanti alla lavanderia."
+fatti:
+  - {testo: "Il sollecito a Pankow", fonte: "c16:165"}
+  - {testo: "La macchina grigia", fonte: "c16:167"}

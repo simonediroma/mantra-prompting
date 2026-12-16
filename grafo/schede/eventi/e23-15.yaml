@@ -1,0 +1,14 @@
+id: e23-15
+nome: Il fermo - il ledger, autistici.org, «riciclaggio»
+capitolo: 16
+ordine: 23.15
+quando: "martedì sera"
+dove: lavanderia
+dopo: [e23-14, e23-13]
+coinvolti: [tom, agenti-in-borghese, ledger, invito-all-hackmeeting, spilla-apple, polizia]
+sintesi: "Dopo dieci passi Tom è contro una vetrina. In tasca un ledger che non c'era. Tre transazioni nel giorno, una mail di autistici.org di cinque anni prima: «Finanziamento». Fermo per riciclaggio; le manette sulle scapole lo fanno vedere bianco."
+fatti:
+  - {testo: "L'agguato", fonte: "c16:175-177"}
+  - {testo: "Il ledger", fonte: "c16:179-191"}
+  - {testo: "Le transazioni e la mail", fonte: "c16:193-199"}
+  - {testo: "Il fermo", fonte: "c16:201-203"}

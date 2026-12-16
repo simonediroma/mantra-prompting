@@ -27,7 +27,6 @@ caratteristiche:
   - {testo: "Emma decide di non rimuoverlo: decine di migliaia di persone lo hanno visto senza chiamare l'assistenza; ciò che è cambiato è l'apparecchio", fonte: "c7:67"}
   - {testo: "Tom dice a Emma di essere arrivato a lei da questo video; Emma ricostruisce da sola la strada (tool di verifica, archivio interno, campo Contatto)", fonte: "c13:53-55"}
   - {testo: "Per Emma: il televisore ha provato a salvare la signora «da un video che era suo»", fonte: "c13:59"}
-  - {testo: "Cinque anni prima, al posto del risultato di Elab, il terminale di Bob dà una ricetta di smoothie e «una sequenza di esercizi di yoga da fare in quindici minuti al giorno»", fonte: "c14:40"}
   - {testo: "Emma: un televisore che guarda la ragazza la rimette tra i consigliati finché la vasca è piena; poi il secondo strato", fonte: "c15:96"}
   - {testo: "«Ma il video l'ho fatto io»", fonte: "c15:100"}
 non_detto:
@@ -36,6 +35,7 @@ non_detto:
 
   - {testo: "Che questo sia davvero il video della signora Voss è una deduzione di Tom: «non era una prova» (c7 r. 21, r. 23). Il testo non lo conferma nel cap. 4."}
 note:
+  - {testo: "Cinque anni prima il terminale di Bob dà, dopo il compattamento, «una sequenza di esercizi di yoga da fare in quindici minuti al giorno» (c14:40): gli stessi quindici minuti del titolo del video. Il testo non collega le due cose; Emma dice solo di aver dato a Bob «una sequenza di yoga» (c15:92)."}
   - {testo: "Controesempio dichiarato dal testo: del primo televisore Tom «non sapeva nemmeno cosa guardasse il suo proprietario» (c6 r. 33)."}
   - {testo: "Anche il video comincia con «sono qui» (c9 r. 17): terza occorrenza dopo il televisore (c1) e il comando al giradischi (c7)."}
   - {testo: "Tom «caricò l'intero video» su Hive (c9 r. 9): come abbia ottenuto il file da YouTube non è detto."}

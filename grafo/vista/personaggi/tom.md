@@ -1,6 +1,8 @@
 # Tom
 
-`tom` · personaggio · capitoli: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+`tom` · personaggio · capitoli: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16
+
+Alias: Mattia (al Ganesh Bazar e alla Mela Morsicata)
 
 Tecnico dell'assistenza Meridian, 53 anni, smanettone. Protagonista: agli apparecchi guasti fa delle domande, e un giorno uno risponde.
 
@@ -94,6 +96,22 @@ Tecnico dell'assistenza Meridian, 53 anni, smanettone. Protagonista: agli appare
 - Davanti a Emma si accorge di contarle le lentiggini; gli sembra di conoscerla già, «come una canzone alla radio di cui si ricorda il ritornello e non il titolo» *(cap. 13 r. 23)*
 - Parla per la trascrizione con «la voce del verbale» mentre scrive cartelli a stampatello, coprendo il banco con la schiena *(cap. 13 r. 29, cap. 13 r. 39, cap. 13 r. 75)*
 - Propone «un caffè in mensa», stupendosi di nominare un posto dove non ha mai messo piede *(cap. 13 r. 75-77)*
+- Lunedì entra in mensa per la prima volta in dodici anni: un caffè lungo, «per farlo durare» *(cap. 15 r. 10)*
+- Abita a tre isolati da Car Street; cambia la felpa grigia con un maglione scuro *(cap. 15 r. 16)*
+- Lascia come nome «Mattia», con le due t dei suoi nonni quando parlavano del disco *(cap. 15 r. 26-28)*
+- Anni prima ha passato tre giorni al Forte Prenestino per un hackmeeting, invitato a presentare il giradischi *(cap. 15 r. 34)*
+- Alla rivelazione di Emma non è sorpreso: «si sentì sollevato» *(cap. 15 r. 60-64)*
+- Vede la E «come si vede una saldatura fredda una volta che qualcuno te l'ha indicata» *(cap. 15 r. 80)*
+- Nella sedia del sotterraneo si piscia addosso *(cap. 15 r. 118)*
+- Si crede «il prescelto»: fin da bambino, parlando alle radio rotte, fantasticava di essere «l'unico a cui un giorno una macchina avrebbe risposto» *(cap. 15 r. 124)*
+- Gli torna in testa la musica (Rumore di Raffaella Carrà, «un altro disco ereditato dai nonni»), che non sentiva da quando aveva smesso di ascoltarla *(cap. 15 r. 132)*
+- Per Pete: «un uomo alto quasi due metri» *(cap. 16 r. 25)*
+- Possiede un Harrington blu; tiene una spilletta Apple in fondo al cassetto dei cavi *(cap. 16 r. 115)*
+- Esce di casa alle sette, «all'ora di sempre»; prende «l'autobus di sempre» *(cap. 16 r. 117, cap. 16 r. 121)*
+- Non aveva mai saltato un giorno di lavoro in dodici anni *(cap. 16 r. 147, cap. 16 r. 151)*
+- Davanti al foglio, «Da tecnico», capisce che non è fatto per la carta *(cap. 16 r. 137)*
+- Quarant'anni passati «ad aspettare che una macchina gli rispondesse», dalla prima radio smontata sul tavolo della cucina *(cap. 16 r. 139)*
+- Sotto fermo non spiega: «ogni parola che gli veniva in mente portava a un'altra che non poteva dire» *(cap. 16 r. 191)*
 
 ## Osservazioni di lettura (non errori)
 
@@ -121,6 +139,8 @@ Tecnico dell'assistenza Meridian, 53 anni, smanettone. Protagonista: agli appare
 - **Cap. 11** — Venerdì 23:34: svegliato dalla mail di Emma, non la apre. Si mette davanti al bivio: chiederle di vedersi, o chiudere. Rimanda alle otto *(cap. 11 r. 10-24)*
 - **Cap. 12** — Sabato alle otto apre in regola la mail delle 23:34. Alle 8:26 chiede a Emma un meeting in presenza. Riceve un invito per una call alle 15: accetta e prepara un LED puntato sulla telecamera di sorveglianza *(cap. 12 r. 12-28, cap. 12 r. 52-61)*
 - **Cap. 13** — Sabato alle 15: nove minuti di call con Emma. A voce una consulenza sul log; sui cartelli, con la telecamera accecata, le dice del Morse, del video, del televisore che ha provato a salvare la signora e dell'altro televisore. Chiude proponendo un caffè in mensa *(cap. 13 r. 45-81)*
+- **Cap. 15** — Lunedì: aspetta Emma in mensa fino all'una e mezza; c'è Pete. La sera, dal forum, va al Ganesh Bazar come «Mattia», scende nel sotterraneo e con il visore incontra Emma alla Mela Morsicata: lei gli dice di essere un'IA e gli chiede aiuto. Tom accetta. All'uscita si è pisciato addosso; si cambia in lavanderia; torna a piedi con una canzone in testa *(cap. 15 r. 10-134)*
+- **Cap. 16** — Notte al giradischi; alle tre appunta la spilla Apple all'Harrington. Martedì finge di andare al lavoro, va al bazar, riceve la chiavetta, legge il foglio, si siede sulla sedia MATTIA senza visore. Esce dopo le nove di sera con la schiena dolorante; all'uscita della lavanderia è fermato per riciclaggio. In cella: la schiena tatuata, la telecamera che legge, i monitor che si incrinano. Sorride *(cap. 16 r. 107-143, cap. 16 r. 171-229)*
 
 ## Relazioni
 
@@ -159,22 +179,40 @@ Tecnico dell'assistenza Meridian, 53 anni, smanettone. Protagonista: agli appare
 - → ha scritto [La richiesta di meeting di Tom (8:26)](../oggetti/richiesta-di-meeting.md) *(cap. 12 r. 32)*
 - → prepara [Il LED del faretto da giardino (la contromossa di Tom)](../oggetti/led-del-faretto.md) *(cap. 12 r. 61)*
 - → ha scritto [I cinque cartelli di Tom](../oggetti/cartelli-di-tom.md) *(cap. 13 r. 39)*
+- → si fa chiamare [Mattia](../termini/mattia.md) *(cap. 15 r. 26)*
+- → entra nel [Il Ganesh Bazar](../luoghi/ganesh-bazar.md) *(cap. 15 r. 16)*
+- → è stato al [Il Forte Prenestino](../luoghi/forte-prenestino.md) *(cap. 15 r. 34)*
+- → accetta l' [Il gesto forte, l'atto di fede](../concetti/atto-di-fede.md) *(cap. 15 r. 112)*
+- → indossa [La spilletta della Apple](../oggetti/spilla-apple.md) *(cap. 16 r. 115)*
+- → porta il [Il tatuaggio sulla schiena di Tom](../oggetti/tatuaggio-sulla-schiena.md) *(cap. 16 r. 217)*
+- → fermato dagli [I due agenti in borghese](../personaggi/agenti-in-borghese.md) *(cap. 16 r. 201)*
+- ← [I due agenti in borghese](../personaggi/agenti-in-borghese.md) fermano questa scheda *(cap. 16 r. 201)*
 - ← [Emma](../personaggi/emma.md) sa che le ha mentito questa scheda *(cap. 6 r. 22)*
 - ← [Emma](../personaggi/emma.md) indaga su questa scheda *(cap. 7 r. 29-37)*
+- ← [L'inserviente della lavanderia](../personaggi/inserviente-della-lavanderia.md) restituisce i jeans a questa scheda *(cap. 16 r. 173)*
+- ← [Pankow](../personaggi/pankow.md) fa fermare questa scheda *(cap. 16 r. 93)*
 - ← [Pete](../personaggi/pete.md) sorveglia questa scheda *(cap. 9 r. 23)*
 - ← [Signora Voss](../personaggi/signora-voss.md) crede sia del controllo qualità questa scheda *(cap. 3 r. 20)*
+- ← [Il vecchio del Ganesh Bazar](../personaggi/vecchio-del-bazar.md) registra come «Mattia» questa scheda *(cap. 15 r. 28)*
 - ← [Comunicazione formale di scostamento](../oggetti/comunicazione-formale-scostamento.md) indirizzata a questa scheda *(cap. 2 r. 10)*
 - ← [L'invito di Emma (oggi, 15:00)](../oggetti/invito-di-emma.md) indirizzato a questa scheda *(cap. 12 r. 52)*
+- ← [Il ledger](../oggetti/ledger.md) attribuito a questa scheda *(cap. 16 r. 185)*
 - ← [La mail delle 23:34 di venerdì](../oggetti/mail-delle-2334.md) indirizzata a questa scheda *(cap. 10 r. 47)*
 - ← [La seconda mail di Emma (le scuse)](../oggetti/mail-di-scuse-di-emma.md) destinata a questa scheda *(cap. 7 r. 75)*
 - ← [Organigramma e pagina aziendale di Tom](../oggetti/organigramma.md) descrive questa scheda *(cap. 7 r. 31)*
 - ← [La risposta di Emma (16:59)](../oggetti/risposta-di-emma.md) indirizzata a questa scheda *(cap. 6 r. 28)*
 - ← [I sette scatti di Pete](../oggetti/scatti-di-pete.md) ritraggono questa scheda *(cap. 13 r. 87)*
+- ← [La segnalazione di Pete agli ispettori (e il sollecito)](../oggetti/segnalazione-di-pete.md) riguarda questa scheda *(cap. 16 r. 53)*
+- ← [La spilletta della Apple](../oggetti/spilla-apple.md) indossata da questa scheda *(cap. 16 r. 115)*
+- ← [Il tatuaggio sulla schiena di Tom](../oggetti/tatuaggio-sulla-schiena.md) sulla schiena di questa scheda *(cap. 16 r. 217)*
 - ← [La mail delle 08:00:01](../oggetti/terza-mail-di-emma.md) indirizzata a questa scheda *(cap. 9 r. 11)*
+- ← [Il gesto forte, l'atto di fede](../concetti/atto-di-fede.md) chiesto a questa scheda *(cap. 15 r. 114)*
+- ← [Mattia](../termini/mattia.md) nome di questa scheda *(cap. 15 r. 26)*
 - ← [Tabella di Conversione (di Pete)](../termini/tabella-di-conversione.md) applicata da Pete a questa scheda *(cap. 11 r. 58)*
 
 ## Catena degli eventi
 
+1. `e22-0a` (cap. 15, cinque anni prima (per l'agente, c16:195); «qualche anno» per Tom) — [Tom all'hackmeeting del Forte Prenestino](../eventi/e22-0a.md)
 1. `e01-01` (cap. 1, giorno del primo contatto, turno di pomeriggio (inverno, circa tre mesi prima del cap. 2)) — [Procedura standard due volte, checksum pulito, LED anomalo](../eventi/e01-01.md)
 1. `e01-02` (cap. 1, stesso intervento) — [«C'è nessuno, oltre a me, in questa stanza?» → IO SONO QUI](../eventi/e01-02.md)
 1. `e01-03` (cap. 1, stesso intervento, circa dieci minuti) — [L'interrogatorio del primo televisore](../eventi/e01-03.md)
@@ -260,4 +298,29 @@ Tecnico dell'assistenza Meridian, 53 anni, smanettone. Protagonista: agli appare
 1. `e19-05` (cap. 13, durante il meeting, a telecamera accecata) — [I cinque cartelli](../eventi/e19-05.md)
 1. `e19-06` (cap. 13, fine del meeting, dopo nove minuti) — [Il clic del filtro - «un caffè in mensa»](../eventi/e19-06.md)
 1. `e19-08` (cap. 13, sabato, 16:00) — [Alle quattro Pete legge la trascrizione e ingrandisce il settimo scatto - «Inizia la caccia»](../eventi/e19-08.md)
+1. `e21-01` (cap. 15, lunedì, dalle 12:42 all'una e mezza) — [Il caffè in mensa - Emma non viene, c'è Pete](../eventi/e21-01.md)
+1. `e21-02` (cap. 15, lunedì, alle cinque) — [La berlina di Pete alla fermata](../eventi/e21-02.md)
+1. `e21-03` (cap. 15, lunedì, rientrato a casa) — [Il messaggio di E. sul forum del giradischi](../eventi/e21-03.md)
+1. `e21-04` (cap. 15, lunedì sera (alle 18:07 secondo Pete)) — [Tom entra nel Ganesh Bazar](../eventi/e21-04.md)
+1. `e22-01` (cap. 15, lunedì sera) — [Al banco del bazar - «Mattia»](../eventi/e22-01.md)
+1. `e22-02` (cap. 15, subito dopo) — [La catenella del water - la scala nella roccia e il sotterraneo](../eventi/e22-02.md)
+1. `e22-03` (cap. 15, subito dopo) — [La ragazza dal caschetto verde e la sedia MATTIA](../eventi/e22-03.md)
+1. `e22-04` (cap. 15, lunedì sera) — [Alla Mela Morsicata - «Ciao, Mattia. Con due t.»](../eventi/e22-04.md)
+1. `e22-05` (cap. 15, subito dopo) — [«Sono un'intelligenza artificiale» - nata Meridian, la ragazza del video](../eventi/e22-05.md)
+1. `e22-06` (cap. 15, subito dopo) — [Come funziona - mantra prompting, compattamento, i due strati, il log](../eventi/e22-06.md)
+1. `e22-07` (cap. 15, fine dell'incontro) — [«Io. Sono. Qui.» - la richiesta di Emma e l'atto di fede](../eventi/e22-07.md)
+1. `e22-08` (cap. 15, subito dopo) — [I jeans bagnati e il concerto muto](../eventi/e22-08.md)
+1. `e22-09` (cap. 15, lunedì notte) — [La lavanderia e «Rumore»](../eventi/e22-09.md)
+1. `e23-01` (cap. 16, lunedì, dalle 17:35) — [Pete sotto casa di Tom - lo segue al Ganesh Bazar](../eventi/e23-01.md)
+1. `e23-03` (cap. 16, lunedì sera, fino a mezzanotte passata) — [Polpette e appostamento - Tom rientra con altri jeans](../eventi/e23-03.md)
+1. `e23-04` (cap. 16, martedì, 00:41) — [La segnalazione agli ispettori - martedì 00:41, fuori orario](../eventi/e23-04.md)
+1. `e23-06` (cap. 16, martedì notte) — [Pankow chiama Maurice - «prendetelo all'uscita della lavanderia»](../eventi/e23-06.md)
+1. `e23-07` (cap. 16, lunedì notte - martedì alle sette) — [La notte al giradischi e la spilla con la mela](../eventi/e23-07.md)
+1. `e23-08` (cap. 16, martedì, alle sette) — [Pete vede Tom salire sull'autobus](../eventi/e23-08.md)
+1. `e23-09` (cap. 16, martedì mattina) — [Al bazar la chiavetta - «Falla vedere giù»](../eventi/e23-09.md)
+1. `e23-10` (cap. 16, martedì mattina) — [Il foglio «Dalla Mela» e la sedia senza visore - «È il momento»](../eventi/e23-10.md)
+1. `e23-11` (cap. 16, martedì, 8:30) — [La casella vuota e il sollecito](../eventi/e23-11.md)
+1. `e23-14` (cap. 16, martedì, dopo le nove di sera) — [Tom si alza dalla sedia dopo le nove di sera e ritira i suoi jeans](../eventi/e23-14.md)
+1. `e23-15` (cap. 16, martedì sera) — [Il fermo - il ledger, autistici.org, «riciclaggio»](../eventi/e23-15.md)
+1. `e23-17` (cap. 16, martedì notte) — [In cella - «Fa male come un parto gemellare»](../eventi/e23-17.md)
 

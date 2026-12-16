@@ -1,6 +1,6 @@
 # eWatch
 
-`ewatch` · oggetto · capitoli: 2, 4, 7, 8, 9, 11, 12
+`ewatch` · oggetto · capitoli: 2, 4, 7, 8, 9, 11, 12, 16
 
 L'orologio che Meridian ha regalato a tutti i dipendenti quell'inverno, presto diventato obbligatorio. Tom ci cronometra ogni intervento.
 
@@ -19,6 +19,8 @@ L'orologio che Meridian ha regalato a tutti i dipendenti quell'inverno, presto d
 - Mostra l'ora della notifica al secondo: 08:00:01 *(cap. 9 r. 11)*
 - Notifica le mail anche di notte, a casa; dà la notizia e il quadrante si spegne subito *(cap. 11 r. 10)*
 - Notifica anche gli inviti in calendario («bzz bzz») *(cap. 12 r. 52)*
+- Ricorda a Pete per la terza volta che è fuori orario e che il riposo è un diritto *(cap. 16 r. 19)*
+- Registra i battiti: Emma in cinque anni non ne ha nessuno *(cap. 16 r. 79)*
 
 ## Osservazioni di lettura (non errori)
 
@@ -48,4 +50,5 @@ L'orologio che Meridian ha regalato a tutti i dipendenti quell'inverno, presto d
 1. `e15-05` (cap. 9, stesso intervento) — [Tom dimentica la rondella e riga la ciotola](../eventi/e15-05.md)
 1. `e17-01` (cap. 11, venerdì, 23:34) — [La mail delle 23:34 sveglia Tom - non la apre](../eventi/e17-01.md)
 1. `e18-05` (cap. 12, sabato, dalle 10:00) — [«Pete, prova a prendermi» - Tom accetta e prepara il LED](../eventi/e18-05.md)
+1. `e23-02` (cap. 16, lunedì, dalle 20:30 alle 21) — [Pete nel bazar - l'omone e la vellutata di zucca](../eventi/e23-02.md)
 

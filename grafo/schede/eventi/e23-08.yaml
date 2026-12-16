@@ -1,0 +1,11 @@
+id: e23-08
+nome: Pete vede Tom salire sull'autobus
+capitolo: 16
+ordine: 23.08
+quando: "martedì, alle sette"
+dove: gradino-della-ferramenta
+dopo: [e23-07, e23-04]
+coinvolti: [pete, tom]
+sintesi: "Dopo una notte sul gradino Pete vede il nerd prendere l'autobus di sempre: sollevato e deluso, corre alla macchina."
+fatti:
+  - {testo: "L'autobus", fonte: "c16:121"}

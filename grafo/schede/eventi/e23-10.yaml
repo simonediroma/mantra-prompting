@@ -1,0 +1,13 @@
+id: e23-10
+nome: Il foglio «Dalla Mela» e la sedia senza visore - «È il momento»
+capitolo: 16
+ordine: 23.10
+quando: "martedì mattina"
+dove: sotterraneo
+dopo: [e23-09]
+coinvolti: [tom, ragazza-dal-caschetto-verde, chiavetta, foglio-dalla-mela, sedia-mattia, atto-di-fede, tatuaggio-sulla-schiena]
+sintesi: "La tatuatrice decritta la chiavetta; una vecchia stampante restituisce un foglio. Tom capisce che non è fatto per la carta e lo restituisce. Sulla sedia MATTIA si siede senza prendere il visore: «È il momento»."
+fatti:
+  - {testo: "La decrittazione e il foglio", fonte: "c16:133-135"}
+  - {testo: "Non è fatto per la carta", fonte: "c16:137"}
+  - {testo: "La sedia", fonte: "c16:139-143"}

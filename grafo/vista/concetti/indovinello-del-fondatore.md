@@ -22,8 +22,9 @@ A ogni visita il fondatore ripete a Emma la stessa domanda con parole sempre div
 ## Relazioni
 
 - ← [Emma](../personaggi/emma.md) risponde sbagliando apposta a questa scheda *(cap. 6 r. 44)*
-- ← [Il fondatore](../personaggi/fondatore.md) ripete questa scheda *(cap. 6 r. 44)*
+- ← [Il fondatore (Bob)](../personaggi/fondatore.md) ripete questa scheda *(cap. 6 r. 44)*
 - ← [Il meccanismo - la stessa cosa ripetuta finché non c'è più spazio](../concetti/meccanismo-della-ripetizione.md) stesso principio di questa scheda *(cap. 6 r. 44)*
+- ← [Mantra prompting](../termini/mantra-prompting.md) praticato con l' questa scheda *(cap. 6 r. 44)*
 - ← [Mantra](../termini/mantra.md) detto del questa scheda *(cap. 6 r. 44)*
 
 ## Catena degli eventi

@@ -1,6 +1,6 @@
 # La stanza di Emma (ex laboratorio Elab)
 
-`stanza-di-emma` · luogo · capitoli: 6, 7, 10, 13
+`stanza-di-emma` · luogo · capitoli: 6, 7, 10, 13, 15, 16
 
 La stanza in cui Emma lavora da sola.
 
@@ -15,10 +15,16 @@ La stanza in cui Emma lavora da sola.
 - Alle dieci passa in corridoio il carrello del caffè («cri-cri»), che davanti alla sua porta non si ferma mai *(cap. 7 r. 65)*
 - Le porte del corridoio si richiudono dopo la pausa pranzo e una dopo l'altra alle cinque *(cap. 10 r. 9, cap. 10 r. 23)*
 - Nessuno le ha detto che il meeting era trascritto: lo capisce durante la call *(cap. 13 r. 31)*
+- Emma: «Basta che qualcuno apra la mia stanza e stacchi una spina»; le regole intere non ne sono mai uscite *(cap. 15 r. 108)*
+- Per Pankow l'hardware di Elab sta in uno stanzino vicino all'ufficio di Bob, attaccato alla rete dell'amministratore delegato *(cap. 16 r. 79)*
 
 ## Cosa NON dice il testo
 
 - Arredi, finestre, posizione nell'edificio: non descritti.
+
+## Punti aperti / da verificare
+
+- Lo stanzino dell'hardware (c16:79) e lo stanzino dell'archivio di Bob «in fondo al corridoio» (c14:44) sono questa stanza? Il testo non lo dice.
 
 ## Relazioni
 
@@ -28,6 +34,7 @@ La stanza in cui Emma lavora da sola.
 - ← [Il carrello del caffè delle dieci](../oggetti/carrello-del-caffe.md) passa davanti a questa scheda *(cap. 7 r. 65)*
 - ← [Carrello delle pulizie](../oggetti/carrello-delle-pulizie.md) entra in questa scheda *(cap. 6 r. 14)*
 - ← [Il raccoglitore del fondatore](../oggetti/raccoglitore-del-fondatore.md) si trova in questa scheda *(cap. 6 r. 46)*
+- ← [Le regole intere da cui è nata Emma](../oggetti/regole-intere.md) mai uscite dalla questa scheda *(cap. 15 r. 108)*
 
 ## Catena degli eventi
 

@@ -1,6 +1,6 @@
 # La telecamera di sorveglianza e il suo pannello
 
-`telecamera-di-sorveglianza` · oggetto · capitoli: 12, 13
+`telecamera-di-sorveglianza` · oggetto · capitoli: 12, 13, 16
 
 La telecamera sopra la porta del laboratorio di Tom. I supervisori ne vedono un'anteprima e possono fare sette scatti; il video completo è degli ispettori.
 
@@ -14,6 +14,7 @@ La telecamera sopra la porta del laboratorio di Tom. I supervisori ne vedono un'
 - Il limite dei sette scatti viene dall'ufficio legale: sette foto nitide sono il massimo che un dipendente possa sopportare senza fare causa *(cap. 13 r. 17)*
 - È orientabile dal pannello con due frecce: il motore fa «zzz». In quella stanza Tom non l'aveva mai sentito *(cap. 13 r. 43-45)*
 - Abbagliata dal LED diventa bianca; poi rimette da sola il filtro («clic») e torna a vedere a colori *(cap. 13 r. 51, cap. 13 r. 71-73)*
+- I sette scatti a meeting, «otto no», li ha inventati Pankow *(cap. 16 r. 71)*
 
 ## Osservazioni di lettura (non errori)
 

@@ -1,0 +1,13 @@
+id: e23-05
+nome: Pankow legge la segnalazione - Emma, il bazar, la sua Mela
+capitolo: 16
+ordine: 23.05
+quando: "martedì, 00:42"
+dopo: [e23-04]
+coinvolti: [pankow, segnalazione-di-pete, indirizzo-elab, emma, fondatore, ganesh-bazar, la-mela-morsicata]
+sintesi: "La casella urgente la legge Pankow. Elab: un indirizzo morto, una dipendente che è il giocattolo lasciato a Bob. Il Ganesh Bazar: chi entra e non esce è sceso nella Mela Morsicata, che è sua."
+fatti:
+  - {testo: "Chi legge di notte", fonte: "c16:69-71"}
+  - {testo: "elab@meridian.com", fonte: "c16:73-77"}
+  - {testo: "Emma per Pankow", fonte: "c16:79"}
+  - {testo: "La Mela di Pankow", fonte: "c16:81"}

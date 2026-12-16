@@ -60,7 +60,7 @@ stato:
   - {cap: 15, testo: "Lunedì in mensa mentre Tom aspetta Emma; alle cinque passa piano con la berlina davanti alla fermata di Tom", fonte: "c15:10"}
   - {cap: 16, testo: "Segue Tom al Ganesh Bazar, trova l'omone sul water, si apposta sul gradino della ferramenta. Alle 00:41 scrive agli ispettori fuori orario; la mattina manda il sollecito, trova il water rotto e torna al gradino con gli onion rings. Apre l'ultima busta mentre Tom viene fermato", fonte: "c16:15-65, c16:121, c16:147-161, c16:207"}
 aperti:
-  - {testo: "Pete corre alla macchina per essere alla postazione alle otto (c16:121) ma ci arriva alle otto e mezza (c16:147); nel cap. 12 «arriva sempre puntuale» (c12:42). Il suo orario d'inizio non è detto."}
+  - {testo: "Pete corre alla macchina per essere alla postazione alle otto (c16:121) ma ci arriva alle otto e mezza (c16:147); nel cap. 12 «arrivò puntuale come sempre» (c12:42). Il suo orario d'inizio non è detto."}
 relazioni:
   - {verso: divisione-assistenza-tecnica, tipo: "supervisore della", fonte: "c2:24"}
   - {verso: comunicazione-formale-scostamento, tipo: "firma", fonte: "c2:24"}

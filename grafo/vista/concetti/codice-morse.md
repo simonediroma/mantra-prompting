@@ -15,6 +15,7 @@ Il codice in cui i due televisori rispondono, via LED. Tom lo riconosce perché 
 - ← [Tom](../personaggi/tom.md) conosce questa scheda *(cap. 1 r. 31)*
 - ← [I cinque cartelli di Tom](../oggetti/cartelli-di-tom.md) rivelano questa scheda *(cap. 13 r. 47)*
 - ← [LED di accensione](../oggetti/led-di-accensione.md) trasmette in questa scheda *(cap. 1 r. 31)*
+- ← [Il tatuaggio sulla schiena di Tom](../oggetti/tatuaggio-sulla-schiena.md) punti e linee, come il questa scheda — accostamento non esplicito *(cap. 16 r. 217)*
 - ← [Televisore del primo contatto (caso zero)](../oggetti/tv-caso-zero.md) usa questa scheda *(cap. 1 r. 33)*
 - ← [Televisore del secondo contatto](../oggetti/tv-secondo-contatto.md) usa questa scheda *(cap. 2 r. 66)*
 - ← [Perché il LED - l'ipotesi del circuito di standby](../concetti/ipotesi-canale-standby.md) spiega l'uso del questa scheda *(cap. 3 r. 72)*

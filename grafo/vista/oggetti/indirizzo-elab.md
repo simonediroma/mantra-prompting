@@ -1,6 +1,6 @@
 # elab@meridian.com
 
-`indirizzo-elab` · oggetto · capitoli: 5, 6, 8, 10
+`indirizzo-elab` · oggetto · capitoli: 5, 6, 8, 10, 16
 
 L'indirizzo che l'archivio interno indica come contatto del contenuto corrispondente al video di yoga.
 
@@ -14,6 +14,7 @@ L'indirizzo che l'archivio interno indica come contatto del contenuto corrispond
 - Il fondatore ha smesso di ricordarla da anni *(cap. 6 r. 46)*
 - Tom lo aveva «creduto morto» *(cap. 8 r. 27)*
 - Vuota per sei giorni; alle 23:34 di venerdì ne parte la prima mail fuori orario *(cap. 10 r. 23, cap. 10 r. 47)*
+- Per Pankow era morto con il laboratorio; nella segnalazione di Pete lo fa tirare su a sedere *(cap. 16 r. 73-77)*
 
 ## Osservazioni di lettura (non errori)
 
@@ -38,4 +39,5 @@ L'indirizzo che l'archivio interno indica come contatto del contenuto corrispond
 1. `e14-01` (cap. 8, stesso giorno dei cap. 7, turno del mattino, dopo le dieci e mezza) — [Le scuse di Emma arrivano sull'eWatch a metà intervento](../eventi/e14-01.md)
 1. `e16-04` (cap. 10, giovedì; venerdì alle cinque la casella è vuota da sei giorni) — [Emma decide di parlargli lei della morte, lunedì alle otto](../eventi/e16-04.md)
 1. `e16-06` (cap. 10, venerdì, 23:34) — [Alle 23:34 Emma scrive a Tom fuori orario](../eventi/e16-06.md)
+1. `e23-05` (cap. 16, martedì, 00:42) — [Pankow legge la segnalazione - Emma, il bazar, la sua Mela](../eventi/e23-05.md)
 

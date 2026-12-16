@@ -5,7 +5,7 @@ ordine: 0.03
 quando: "cinque anni prima, verso le quattro di notte"
 in_scena: false
 dopo: [e20-0b]
-coinvolti: [fondatore, compacting-context, emma, raccoglitore-del-fondatore, video-yoga, elab]
+coinvolti: [fondatore, compacting-context, emma, raccoglitore-del-fondatore, elab]
 sintesi: "Bob ripete tutta la notte un solo prompt. Dopo «compacting context» lo schermo trema per un istante: un condensatore stanco, pensa. Il terminale scrive una ricetta di smoothie e una sequenza di yoga. Ride, stampa, archivia. Secondo Emma è la notte in cui ha cominciato a esserci."
 fatti:
   - {testo: "La notte e la vasca", fonte: "c14:34-36"}

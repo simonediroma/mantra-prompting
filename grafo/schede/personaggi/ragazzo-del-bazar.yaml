@@ -3,8 +3,8 @@ nome: Il ragazzo del Ganesh Bazar
 capitoli: [16]
 sintesi: "Il martedì mattina sta al banco al posto del vecchio. Riconosce la mela e consegna a Tom la chiavetta."
 caratteristiche:
-  - {testo: "«Un ragazzo con la stessa barba, ancora nera, che guardava lo stesso cricket»", fonte: "c16:125"}
-  - {testo: "Guarda la mela sul bavero, annuisce, dà a Tom la chiavetta «come si dà il resto»: «Falla vedere giù. Sai come arrivarci.»", fonte: "c16:129-131"}
+  - {testo: "«un ragazzo con la stessa barba, ancora nera, che guardava lo stesso cricket»", fonte: "c16:125"}
+  - {testo: "Guarda la mela sul bavero, annuisce, dà a Tom la chiavetta «come si dà il resto»: «Falla vedere giù» … «Sai come arrivarci.»", fonte: "c16:129-131"}
   - {testo: "Pete gli chiede il bagno", fonte: "c16:155"}
 non_detto:
   - {testo: "Che sia parente del vecchio non è detto: hanno «la stessa barba»."}

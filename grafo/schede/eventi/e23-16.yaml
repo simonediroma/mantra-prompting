@@ -1,0 +1,11 @@
+id: e23-16
+nome: Pete apre l'ultima busta di onion rings
+capitolo: 16
+ordine: 23.16
+quando: "martedì sera"
+dove: gradino-della-ferramenta
+dopo: [e23-12]
+coinvolti: [pete, onion-rings]
+sintesi: "Qualche isolato più in là, davanti a un portone dove nessuno tornerà, Pete apre l'ultima busta, gusto pizza."
+fatti:
+  - {testo: "L'ultima busta", fonte: "c16:207"}

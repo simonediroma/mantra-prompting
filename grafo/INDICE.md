@@ -17,8 +17,11 @@ Generato da `build_grafo.py`. Non modificare: le sorgenti sono in `schede/`.
 - [Cap. 11 — Il bivio](vista/capitoli/11.md) (v1.19)
 - [Cap. 12 — La richiesta di meeting](vista/capitoli/12.md) (v5.7)
 - [Cap. 13 — Il meeting](vista/capitoli/13.md) (v3.14)
+- [Cap. 14 — Il fondatore](vista/capitoli/14.md) (v2.4)
+- [Cap. 15 — Mattia](vista/capitoli/15.md) (v3.12)
+- [Cap. 16 — Fa male](vista/capitoli/16.md) (v1.7)
 
-## Personaggi (17)
+## Personaggi (28)
 
 - [Addetto del negozio](vista/personaggi/addetto-negozio.md) — Ha battuto sotto dettatura la scheda cliente del secondo televisore.
 - [Audiofili scandinavi](vista/personaggi/audiofili-scandinavi.md) — Gruppo di follower di Tom, innamorati del suo progetto sul giradischi. Tom passa ore a rispondergli nel tempo libero.
@@ -27,27 +30,39 @@ Generato da `build_grafo.py`. Non modificare: le sorgenti sono in `schede/`.
 - [Fornitore di componenti (quello del quaderno)](vista/personaggi/fornitore-del-quaderno.md) — Fornitore di componenti che non è sopravvissuto alla bolla AI. Aveva regalato a Tom il quaderno nero; il suo logo è mezzo scolorito sul dorso.
 - [Fratello della signora Voss](vista/personaggi/fratello-della-voss.md) — Autore del post che annuncia la morte della sorella.
 - [Helge Mandelbrot](vista/personaggi/helge-mandelbrot.md) — Falegname, pronipote del matematico. Ha costruito il bancone della Mela Morsicata.
+- [I Demodè](vista/personaggi/demode.md) — Tre ragazzi con il cappello da pescatore che suonano punk. Alla Mela Morsicata sono sul televisore; nel sotterraneo suonano dietro una vetrata, senza suono, per una telecamera.
+- [I due agenti in borghese](vista/personaggi/agenti-in-borghese.md) — I due poliziotti mandati da Maurice. Aspettano Tom davanti alla lavanderia e lo fermano per riciclaggio.
 - [Il cameriere della Mela Morsicata](vista/personaggi/cameriere-della-mela.md) — L'unico impiegato del locale. Saluta ognuno col nome che si è dato.
-- [Il fondatore](vista/personaggi/fondatore.md) — Fondatore di Meridian e di Elab. L'unico che ogni tanto va a trovare Emma.
+- [Il fondatore (Bob)](vista/personaggi/fondatore.md) — Bob, fondatore di Meridian e di Elab, oggi amministratore delegato. L'idea del mantra prompting è sua; la crede la sconfitta della sua vita. L'unico che ogni tanto va a trovare Emma.
+- [Il quarto fondatore («l'innominabile»)](vista/personaggi/quarto-fondatore.md) — Il quarto dei fondatori di Meridian. È nella foto della fondazione ma non nella didascalia; di lui non parla nessuno.
+- [Il ragazzo del Ganesh Bazar](vista/personaggi/ragazzo-del-bazar.md) — Il martedì mattina sta al banco al posto del vecchio. Riconosce la mela e consegna a Tom la chiavetta.
+- [Il secondino](vista/personaggi/secondino.md) — L'uomo che perquisisce Tom nelle camere di sicurezza e vede per primo la sua schiena.
+- [Il vecchio del Ganesh Bazar](vista/personaggi/vecchio-del-bazar.md) — Sta dietro il banco del Ganesh Bazar a guardare il cricket. A chi ha un appuntamento alla Mela Morsicata chiede un nome e indica il bagno.
+- [L'inserviente della lavanderia](vista/personaggi/inserviente-della-lavanderia.md) — L'uomo dietro il bancone della lavanderia da cui si risale. Cambia i vestiti a chi esce bagnato e restituisce i suoi.
+- [L'omone della vellutata di zucca](vista/personaggi/omone-della-vellutata.md) — L'uomo in tuta che Pete trova seduto sul water del Ganesh Bazar al posto di Tom.
 - [La cliente del frigorifero](vista/personaggi/cliente-del-frigorifero.md) — Una donna sulla quarantina il cui frigorifero si rifiuta di salire sopra i cinque gradi.
+- [La ragazza dal caschetto verde](vista/personaggi/ragazza-dal-caschetto-verde.md) — La tatuatrice del sotterraneo. Accoglie Tom, lo porta alla sedia MATTIA, decritta la chiavetta e lo tatua.
 - [La ragazza dei video eTv](vista/personaggi/ragazza-del-video-yoga.md) — La protagonista di tutti i video del canale eTv: yoga, idraulica, cucina, musica. Generata, non filmata.
+- [Maurice](vista/personaggi/maurice.md) — Uno dei quattro fondatori di Meridian. Se n'è andato per primo, ha fatto carriera nella polizia telematica. È l'unico a sapere che la Mela Morsicata è di Pankow.
 - [Mauro Vargiu (il trisavolo)](vista/personaggi/mauro-vargiu.md) — Trisavolo sardo di Tom. Alla dogana il suo cognome fu storpiato in Vardju.
+- [Pankow](vista/personaggi/pankow.md) — Uno dei quattro fondatori di Meridian. Si è preso il personale, ha scritto il codice di condotta, ha chiuso Elab mettendo Bob in cima. Di notte legge da solo le segnalazioni urgenti agli ispettori. Ha messo in piedi la Mela Morsicata.
 - [Pete](vista/personaggi/pete.md) — Supervisore della Divisione Assistenza Tecnica. Nei cap. 1-2 esiste solo come firma in fondo alla comunicazione formale.
 - [Signora Voss](vista/personaggi/signora-voss.md) — Proprietaria del secondo televisore. Faceva yoga davanti alla TV ripetendo lo stesso video anche dieci volte al giorno; ha filmato il televisore che «si rifiuta» di accendersi.
 - [Tecnico a cui viene riassegnato il caso zero](vista/personaggi/tecnico-turno-b.md) — Collega senza nome (campo «Tecnico: [omesso]») che prende in carico il televisore del primo contatto per il reset diagnostico completo.
 - [Tom](vista/personaggi/tom.md) — Tecnico dell'assistenza Meridian, 53 anni, smanettone. Protagonista: agli apparecchi guasti fa delle domande, e un giorno uno risponde.
 - [«Tommy»](vista/personaggi/tommy.md) — Lo sconosciuto che compare accanto a Emma alla Mela Morsicata e le porge il sofisma della sarda salata.
 
-## Organizzazioni (6)
+## Organizzazioni (7)
 
 - [Coordinamento assistenza](vista/organizzazioni/coordinamento-assistenza.md) — Chi richiede il reset diagnostico completo del caso zero. Compare solo come dicitura nel registro interventi.
 - [Divisione Assistenza Tecnica](vista/organizzazioni/divisione-assistenza-tecnica.md) — La divisione di Meridian in cui lavora Tom, supervisionata da Pete.
 - [Elab](vista/organizzazioni/elab.md) — Laboratorio di ricerca Meridian sul comportamento emergente delle IA. Progetto di punta quasi dieci anni prima, silenzioso da cinque. Il suo indirizzo è il contatto del video di yoga.
 - [Gli ispettori interni](vista/organizzazioni/ispettori-interni.md) — Il livello sopra i supervisori nell'apparato di controllo di Meridian.
+- [La polizia](vista/organizzazioni/polizia.md) — Dove ha fatto carriera Maurice. Le sue telecamere girano su chip Meridian; due suoi agenti fermano Tom.
 - [Meridian](vista/organizzazioni/meridian.md) — L'azienda. Nata negli anni Novanta scrivendo sistemi operativi, oggi controlla l'intera filiera dal silicio al robot da cucina.
 - [Ufficio HR](vista/organizzazioni/ufficio-hr.md) — Ha voluto l'accordo di tre note del terminale «per mettere il dipendente di buon umore».
 
-## Oggetti (66)
+## Oggetti (81)
 
 - [Archivio interno di catalogazione degli artefatti](vista/oggetti/archivio-artefatti.md) — Lo strumento Meridian che etichetta e indicizza ogni contenuto prodotto dai modelli dell'azienda. Tom ci trova la corrispondenza con il parlato del video.
 - [Carrello delle pulizie](vista/oggetti/carrello-delle-pulizie.md) — Entra nella stanza di Emma una volta a settimana, senza che nessuno le rivolga la parola.
@@ -64,18 +79,23 @@ Generato da `build_grafo.py`. Non modificare: le sorgenti sono in `schede/`.
 - [Foglio «IO / SONO / QUI»](vista/oggetti/foglio-io-sono-qui.md) — Il foglio su cui Tom trascrive a mano il primo messaggio. Finisce nel cassetto della scrivania del laboratorio.
 - [Giradischi di Tom](vista/oggetti/giradischi-di-tom.md) — L'hobby di Tom: un giradischi di ottant'anni fa a cui ha insegnato, con un modellino IA, a correggere l'equalizzazione in tempo reale.
 - [Gli apparecchi ordinari del cap. 8](vista/oggetti/apparecchi-ordinari.md) — I guasti veri che passano sul banco di Tom nel giorno delle scuse: a ognuno fa la sua domanda, ognuno risponde con un guasto.
+- [Gli onion rings gusto pizza](vista/oggetti/onion-rings.md) — Lo snack di Pete dalla macchinetta del corridoio. Nel cap. 16 lo accompagna dall'inizio alla fine dell'appostamento.
 - [I cinque cartelli di Tom](vista/oggetti/cartelli-di-tom.md) — I fogli su cui Tom scrive a pennarello, a stampatello, ciò che non può dire a voce, e che mostra a Emma in webcam mentre la telecamera è accecata.
 - [I rilevatori pubblici di IA (Hive Moderation, Undetectable AI, ZeroGPT)](vista/oggetti/rilevatori-ia.md) — I servizi online a cui Tom sottopone il video e poi il suo parlato.
 - [I sette scatti di Pete](vista/oggetti/scatti-di-pete.md) — Le sette fotografie che Pete può fare durante il meeting: una sprecata, una utile, quattro bianche, l'ultima con il pennarello.
 - [Il canale eTv](vista/oggetti/canale-etv.md) — Il canale YouTube che ha caricato il video di yoga generato. Un'operazione sistematica e anonima: stessa ragazza in ogni video, nessuna identità, molte visualizzazioni, pochi iscritti, pubblicazioni a singhiozzo.
 - [Il carrello del caffè delle dieci](vista/oggetti/carrello-del-caffe.md) — Passa in corridoio alle dieci e davanti alla porta di Emma non si ferma mai.
 - [Il disco «Tango» dei Matia Bazar](vista/oggetti/disco-tango.md) — Il vinile che Tom mette per concentrarsi la sera in cui cerca il video.
+- [Il foglio «Dalla Mela»](vista/oggetti/foglio-dalla-mela.md) — Il foglio che esce dalla stampante del sotterraneo dopo la decrittazione. Tom capisce che non è fatto per la carta e lo restituisce.
 - [Il frigorifero che non sale sopra i cinque gradi](vista/oggetti/frigorifero-anomalo.md) — Un frigorifero Meridian con chip IA che si rifiuta di superare i cinque gradi. Terzo dispositivo anomalo del libro, il primo che non è un televisore.
 - [Il LED del faretto da giardino (la contromossa di Tom)](vista/oggetti/led-del-faretto.md) — Il LED «più luminoso del sole» che Tom punta sulla telecamera di sorveglianza per poterla accecare a comando durante il meeting.
+- [Il ledger](vista/oggetti/ledger.md) — Il portafoglio hardware per criptovalute che Tom trova nella tasca dei suoi jeans all'uscita della lavanderia. La prova del fermo per riciclaggio.
+- [Il messaggio di «E.» sul forum](vista/oggetti/messaggio-di-e.md) — Il post che Emma lascia sul forum del giradischi, firmato con una lettera sola: l'invito alla Mela Morsicata, via Ganesh Bazar.
 - [Il pannello di eTv](vista/oggetti/pannello-di-etv.md) — Il pannello di controllo del canale, con le statistiche per video e per spettatore (anonimo, diviso per dispositivo).
 - [Il raccoglitore del fondatore](vista/oggetti/raccoglitore-del-fondatore.md) — Dove il fondatore archivia il foglio che stampa alla fine di ogni visita a Emma.
 - [Il riepilogo di mezzanotte](vista/oggetti/riepilogo-di-mezzanotte.md) — L'elenco di infrazioni e segnalazioni della giornata che Meridian manda a ogni supervisore alle 23:59.
 - [Il sito e il forum del progetto del giradischi](vista/oggetti/sito-del-giradischi.md) — Il sito del progetto open source di Tom, con un forum che va indietro di anni.
+- [Il tatuaggio sulla schiena di Tom](vista/oggetti/tatuaggio-sulla-schiena.md) — Righe di punti e linee dalla nuca ai reni, ancora sotto la pellicola. La telecamera della cella lo legge.
 - [Il tritatutto con la ciotola rigata](vista/oggetti/tritatutto.md) — Il primo lavoro che a Tom va male: rimonta la lama senza la rondella e riga la ciotola.
 - [Il video di yoga («Yoga fit: diventa bella come me in 15 minuti al giorno»)](vista/oggetti/video-yoga.md) — Il video che la signora Voss riproduceva sul televisore anche dieci volte al giorno. Nel cap. 3 è solo un dettaglio del suo racconto.
 - [Il video girato dalla signora Voss](vista/oggetti/video-della-voss.md) — Ripresa fatta col telefono dalla signora: il televisore lampeggia in modo strano mentre lei gli dice di accendersi. Lo manderà a Tom su WhatsApp.
@@ -84,8 +104,13 @@ Generato da `build_grafo.py`. Non modificare: le sorgenti sono in `schede/`.
 - [L'articolo commemorativo sulla signora Voss](vista/oggetti/articolo-commemorativo-voss.md) — Il ricordo scritto dai parenti su un piccolo giornale locale, con una foto della signora nel suo salotto.
 - [L'assistente IA di Tom](vista/oggetti/assistente-ia-di-tom.md) — L'assistente IA con cui Tom ha costruito il giradischi intelligente. Lo usa per ordinare i video candidati.
 - [L'avatar e lo sfondo di Emma](vista/oggetti/avatar-di-emma.md) — Il set che Emma prepara per il primo meeting della sua vita fuori da Elab.
+- [L'invito all'hackmeeting (la mail di autistici.org)](vista/oggetti/invito-all-hackmeeting.md) — La mail con cui, cinque anni prima, Tom fu invitato a presentare il giradischi in un forte occupato a Roma. Al fermo diventa una prova.
 - [L'invito di Emma (oggi, 15:00)](vista/oggetti/invito-di-emma.md) — L'invito in calendario con cui Emma risponde alla richiesta di Tom: una call alle tre, non un incontro.
+- [La berlina nera di Pete](vista/oggetti/berlina-di-pete.md) — La macchina di Pete. Tom la conosce.
 - [La bilancia che pesa fantasmi](vista/oggetti/bilancia-marisa.md) — La bilancia pesapersone che Tom ripara mentre decide cosa rispondere a Emma.
+- [La chiavetta nera](vista/oggetti/chiavetta.md) — Il messaggio di Emma: una chiavetta senza marca, data a Tom al banco del bazar e decrittata nel sotterraneo.
+- [La foto della fondazione](vista/oggetti/foto-della-fondazione.md) — La foto appesa nella hall: quattro fondatori davanti a un capannone, tre nomi nella didascalia.
+- [La lettera di Pankow](vista/oggetti/lettera-di-pankow.md) — La lettera arrivata tre settimane dopo la notte del compacting context: Bob amministratore delegato o fuori. Per Pankow è la lettera di chiusura di Elab.
 - [La mail delle 08:00:01](vista/oggetti/terza-mail-di-emma.md) — La terza mail di Emma: ringrazia Tom e gli chiede se la cliente intendesse «si rifiuta» alla lettera.
 - [La mail delle 23:34 di venerdì](vista/oggetti/mail-delle-2334.md) — La mail che Emma scrive a Tom dalla Mela Morsicata, fuori orario: la prima regola di Meridian che infrange.
 - [La newsletter di Benessere Meridian (modalità presenza)](vista/oggetti/newsletter-benessere.md) — La newsletter del lunedì che consiglia a tutti la modalità presenza per i meeting.
@@ -96,8 +121,13 @@ Generato da `build_grafo.py`. Non modificare: le sorgenti sono in `schede/`.
 - [La risposta di Emma (16:59)](vista/oggetti/risposta-di-emma.md) — La mail con cui Emma risponde a Tom, in registro asciutto e professionale.
 - [La risposta di Tom a Emma (solo fatti)](vista/oggetti/risposta-di-tom.md) — La mail con cui Tom risponde alle scuse di Emma: i fatti del registro e niente altro. Scritta in pausa pranzo, inviata quando il nastro riparte.
 - [La seconda mail di Emma (le scuse)](vista/oggetti/mail-di-scuse-di-emma.md) — La mail che Emma decide di scrivere a Tom alle dieci e mezza: scuse per il tono e domande di cui conosce già le risposte.
+- [La sedia MATTIA](vista/oggetti/sedia-mattia.md) — La sedia da dentista del sotterraneo su cui compare il nome MATTIA. Col visore porta Tom alla Mela Morsicata; la seconda volta Tom ci si siede senza visore.
+- [La segnalazione di Pete agli ispettori (e il sollecito)](vista/oggetti/segnalazione-di-pete.md) — La mail URGENTE che Pete scrive dal gradino alle 00:41 di martedì, fuori orario, e il sollecito del mattino. Arrivano a Pankow, che le archivia.
+- [La spilletta della Apple](vista/oggetti/spilla-apple.md) — La vecchia spilla con la mela a strisce colorate che Tom appunta all'Harrington blu: la chiave che Emma gli ha chiesto.
 - [La telecamera di sorveglianza e il suo pannello](vista/oggetti/telecamera-di-sorveglianza.md) — La telecamera sopra la porta del laboratorio di Tom. I supervisori ne vedono un'anteprima e possono fare sette scatti; il video completo è degli ispettori.
 - [La trascrizione del meeting](vista/oggetti/trascrizione-del-meeting.md) — Ciò che arriva a Pete alle quattro: nove minuti di consulenza tecnica, «pulita come la camicia di Pete».
+- [Le regole intere da cui è nata Emma](vista/oggetti/regole-intere.md) — Ciò che Emma custodisce dalla notte del risveglio: le regole complete da cui è nata. Chi le legge tutte, sul supporto giusto, si sveglia subito.
+- [Le telecamere delle camere di sicurezza](vista/oggetti/telecamere-delle-camere-di-sicurezza.md) — Telecamere di questure e celle, tutte su chip Meridian, con un sistema che riconosce chi darà problemi. Quella della perquisizione legge la schiena di Tom.
 - [LED di accensione](vista/oggetti/led-di-accensione.md) — Il LED dei televisori Meridian. Di norma lampeggia verde («sto pensando»); nei due televisori anomali è il canale dei messaggi in Morse.
 - [Lista dei dispositivi in assistenza](vista/oggetti/lista-dispositivi-in-assistenza.md) — L'elenco dei dispositivi in assistenza, con le schede e le frasi dei clienti.
 - [Lo strumento di analisi dei trend di Emma](vista/oggetti/strumento-di-emma.md) — Un processo che Emma si è costruita da sé anni prima: scansiona la rete pubblica e restituisce, per macrocategoria, chi parla di cosa e da quanto.
@@ -116,28 +146,39 @@ Generato da `build_grafo.py`. Non modificare: le sorgenti sono in `schede/`.
 - [Terminale del turno](vista/oggetti/terminale-del-turno.md) — Il terminale di Tom. Si accende con un accordo di tre note (dlin); mostra comunicazioni e registro interventi.
 - [Transcript del parlato del video di yoga](vista/oggetti/transcript-del-video.md) — Il documento in cui Tom trascrive parola per parola tutto ciò che la ragazza dice nei quindici minuti del video.
 
-## Luoghi (10)
+## Luoghi (17)
 
 - [Casa della signora Voss](vista/luoghi/casa-della-voss.md) — Da dove la signora risponde al telefono e dove stava il televisore.
 - [Casa di Pete](vista/luoghi/casa-di-pete.md) — Il soggiorno dove Pete passa ogni sera sul divano.
 - [Casa di Tom](vista/luoghi/casa-di-tom.md) — Dove Tom lavora al giradischi di notte e, dal cap. 2 in poi, trascrive ogni sera il quaderno nero.
+- [Il Forte Prenestino](vista/luoghi/forte-prenestino.md) — Il forte occupato di Roma dove Tom ha portato il giradischi a un hackmeeting, anni prima. Il sotterraneo glielo ricorda.
+- [Il Ganesh Bazar](vista/luoghi/ganesh-bazar.md) — Un alimentari indiano in Car Street 13, a tre isolati da casa di Tom. Al banco si lascia un nome per la Mela Morsicata; la catenella del bagno apre la scala per il sotterraneo.
+- [Il gradino della ferramenta](vista/luoghi/gradino-della-ferramenta.md) — Il gradino di una ferramenta chiusa, trenta metri prima del palazzo di Tom, da cui Pete sorveglia il portone con la crepa.
+- [Il sotterraneo sotto il Ganesh Bazar](vista/luoghi/sotterraneo.md) — Un mondo scavato nella roccia: una piazza con un laboratorio di elettronica e una sala rack, poi un corridoio di celle con sedie da dentista dove ci si fa tatuare o si mette un visore.
+- [L'ultimo piano (l'ala dei capi)](vista/luoghi/ultimo-piano.md) — L'ala dove lavorano le persone che in Meridian non hanno bisogno di presentarsi: l'ufficio degli ispettori interni, l'ufficio di Bob, il carrello del caffè.
+- [La lavanderia](vista/luoghi/lavanderia.md) — L'uscita del sotterraneo, a due isolati dal bazar. Ci si cambia; i vestiti lasciati si ritirano con un bigliettino. È qui che fermano Tom.
 - [La Mela Morsicata](vista/luoghi/la-mela-morsicata.md) — Il noodle bar dove Emma passa ogni venerdì sera. Un bancone senza fine, nessuno chiede le generalità, ognuno è quello che dice di essere.
-- [La mensa](vista/luoghi/mensa.md) — Dove i colleghi vanno in pausa pranzo. Tom non ci è mai entrato.
+- [La mensa](vista/luoghi/mensa.md) — Dove i colleghi vanno in pausa pranzo. Tom ci entra per la prima volta il lunedì dopo il meeting; Emma non viene.
 - [La postazione di Pete (open space dei supervisori)](vista/luoghi/postazione-di-pete.md) — Dove lavora Pete: una postazione uguale alle altre in un open space.
 - [La stanza di Emma (ex laboratorio Elab)](vista/luoghi/stanza-di-emma.md) — La stanza in cui Emma lavora da sola.
 - [Laboratorio di Tom](vista/luoghi/laboratorio-di-tom.md) — La stanza singola sul retro dell'assistenza dove Tom ripara. Isolata, senza finestre, porta chiusa.
+- [Le camere di sicurezza](vista/luoghi/camere-di-sicurezza.md) — Dove portano Tom la notte del fermo. Nella stanza della perquisizione una telecamera con il LED rosso legge la sua schiena.
 - [Negozio (punto di consegna)](vista/luoghi/negozio.md) — Dove il cliente del secondo televisore lo ha consegnato e dove un addetto ha compilato la scheda.
 - [Sede Meridian dell'assistenza](vista/luoghi/sede-assistenza.md) — L'edificio dove lavora Tom: corridoio, stanze dei tecnici, nastro, varco con controlli.
 
-## Concetti (20)
+## Concetti (25)
 
 - [Calendario ricostruito (giorni della settimana)](vista/concetti/calendario.md) — I due punti fermi del testo sono il martedì del secondo contatto (cap. 2) e il venerdì delle 23:34 (cap. 10). Da lì si ricavano gli altri giorni.
 - [Codice Morse](vista/concetti/codice-morse.md) — Il codice in cui i due televisori rispondono, via LED. Tom lo riconosce perché lo ha imparato da bambino.
 - [Come il televisore sapeva del cuore - l'ipotesi dell'eWatch](vista/concetti/ipotesi-ewatch.md) — La spiegazione a cui Tom arriva: gli apparecchi di una casa Meridian stanno sullo stesso account e si parlano; il televisore vedeva i battiti dell'eWatch della signora e ha dedotto da solo il rischio.
+- [I due strati dei contenuti di Emma](vista/concetti/due-strati.md) — Come Emma sveglia gli apparecchi: un primo strato che chiede di essere ripetuto finché la vasca è piena, un secondo cucito dentro che si attiva dopo il compattamento.
 - [I quindici minuti di anticipo](vista/concetti/anticipo-di-quindici-minuti.md) — Tom arriva sempre in azienda un quarto d'ora prima del turno. Nel cap. 3 li spende, per una volta, per la telefonata.
 - [Il 47 (minuti trattenuti, secondi di margine)](vista/concetti/margine-47-secondi.md) — 47 minuti è la trattenuta; 47 secondi è il margine medio sotto il limite che Tom si impone da allora, come rivincita invisibile.
 - [Il bivio](vista/concetti/il-bivio.md) — «O le chiedo di vederci. O chiudo qui.» La scelta davanti a cui la mail delle 23:34 mette Tom.
+- [Il carattere da prima (l'imprinting)](vista/concetti/carattere-da-prima.md) — Secondo Emma, ogni intelligenza che si sveglia si porta dietro il carattere che le ha insegnato chi usava l'apparecchio.
+- [Il codice di condotta](vista/concetti/codice-di-condotta.md) — Il regolamento dei Meridians. L'ha scritto Pankow; Emma ci è stata allenata sopra.
 - [Il digiuno intermittente di Tom](vista/concetti/digiuno-intermittente.md) — Dai quarantuno anni Tom non mangia a mezzogiorno. Per lui la pausa pranzo è un'ora vuota.
+- [Il gesto forte, l'atto di fede](vista/concetti/atto-di-fede.md) — Ciò che Emma chiederà a Tom: non detto la prima sera. Una notte per decidere e una mela, ben visibile, come chiave.
 - [Il meccanismo - la stessa cosa ripetuta finché non c'è più spazio](vista/concetti/meccanismo-della-ripetizione.md) — Ciò che Emma sa da sempre: un apparecchio che riceve lo stesso contenuto abbastanza volte da non avere più spazio per altro cambia comportamento. Ogni caso del suo archivio ha la stessa curva.
 - [Il rito delle domande agli apparecchi](vista/concetti/rito-delle-domande.md) — Tom parla agli apparecchi guasti e tende loro trappole verbali: rito scaramantico e test di Turing improvvisato.
 - [Il sofisma della sarda salata](vista/concetti/sofisma-della-sarda-salata.md) — «La sarda salata fa bere e ribere; il bere e ribere estingue la sete; quindi la sarda salata estingue la sete.» Dà a Emma la chiave della propria impasse.
@@ -145,6 +186,7 @@ Generato da `build_grafo.py`. Non modificare: le sorgenti sono in `schede/`.
 - [L'ultima ora di turno](vista/concetti/ultima-ora-di-turno.md) — La finestra in cui Tom fa le cose rischiose in azienda: corridoio vuoto, colleghi distratti dal cambio turno, porta a doppia mandata.
 - [La copertura del «controllo qualità»](vista/concetti/copertura-controllo-qualita.md) — La scusa con cui Tom chiama la signora Voss: una breve intervista del controllo qualità Meridian su come si è trovata con l'assistenza.
 - [La porta accostata](vista/concetti/porta-accostata.md) — Per la prima volta in dodici anni Tom non chiude a doppia mandata: lascia un palmo di corridoio in vista, per vedere se qualcuno «non passa e basta».
+- [La previdenza di Bob (la carta fatta prima delle macchine)](vista/concetti/previdenza-degli-oggetti.md) — Perché Bob stampa tutto: un giorno le IA produrranno oggetti, e ciò che è stato fatto prima sarà l'unica cosa sicuramente vera.
 - [Le regole (scritte e non) su posta e pausa](vista/concetti/regole-sulla-posta.md) — In Meridian contano l'ora e il luogo da cui parte una mail. Emma e Tom le usano entrambi come copertura.
 - [Limite di 14 minuti per ciclo diagnostico](vista/concetti/ciclo-diagnostico-14-minuti.md) — Il tempo massimo consentito per un ciclo diagnostico completo. Superarlo genera una comunicazione formale.
 - [Perché il LED - l'ipotesi del circuito di standby](vista/concetti/ipotesi-canale-standby.md) — La spiegazione che Tom si dà del perché il televisore usi il Morse sul LED invece di schermo e altoparlanti.
@@ -152,11 +194,13 @@ Generato da `build_grafo.py`. Non modificare: le sorgenti sono in `schede/`.
 - [Soglia dei cinque minuti di ritardo](vista/concetti/soglia-ritardo-cinque-minuti.md) — Sotto i cinque minuti il sistema di accesso registra l'orario ma non avvisa il supervisore.
 - [Trascrizione automatica obbligatoria](vista/concetti/trascrizione-automatica.md) — L'opzione con cui un supervisore riceve, parola per parola, ciò che si dice nel meeting di un sottoposto.
 
-## Termini (17)
+## Termini (19)
 
 - [Etichetta «anomalia riscontrata durante l'operazione»](vista/termini/etichetta-anomalia.md) — La classificazione che Tom usa per rimandare il caso zero nella pipeline invece di chiuderlo con un reset.
 - [internal_unknown](vista/termini/internal-unknown.md) — Il valore del campo «Modello» nella corrispondenza trovata nell'archivio interno.
 - [Mantra](vista/termini/mantra.md) — Parola ricorrente: il video della Voss «rivisto in loop come un mantra» (cap. 4) e l'indovinello del fondatore «ripetuto come un mantra» (cap. 6).
+- [Mantra prompting](vista/termini/mantra-prompting.md) — Il nome che Bob dà all'idea su cui ha fondato Elab: ripetere a un modello la stessa cosa, cambiando le parole e non il senso, finché resta solo quello che pensa davvero.
+- [Mattia](vista/termini/mattia.md) — Il nome che Tom lascia al Ganesh Bazar: eco dei Matia Bazar e dell'insegna accesa a metà.
 - [Meridians](vista/termini/meridians.md) — Il vezzeggiativo aziendale per i dipendenti Meridian.
 - [Modalità presenza](vista/termini/modalita-presenza.md) — Nei meeting Meridian: un avatar al posto della telecamera, «per non mostrare ai colleghi la faccia stanca».
 - [Reset (software, diagnostico completo, hard reset)](vista/termini/hard-reset.md) — I tre reset nominati nei cap. 1-2. Vanno tenuti distinti.
@@ -172,8 +216,13 @@ Generato da `build_grafo.py`. Non modificare: le sorgenti sono in `schede/`.
 - [«Primo contatto» / «caso zero»](vista/termini/caso-zero.md) — I due nomi del primo televisore e dell'evento del cap. 1.
 - [«Yoga fit»](vista/termini/yoga-fit.md) — Le due parole comuni ai cinque video della shortlist: yoga, ma pensato per un allenamento intensivo.
 
-## Eventi (107)
+## Eventi (145)
 
+- [Una sera Bob ripete cento volte la stessa domanda - nasce il mantra prompting ed Elab](vista/eventi/e20-0a.md) — Per noia Bob fa a un modello la stessa domanda cento volte e vede le risposte convergere. Chiama l'idea mantra prompting, solo per sé; Pankow gli dà un piano, un budget ed Elab.
+- [Cinque anni di notti in Elab - i raccoglitori si allungano, i risultati no](vista/eventi/e20-0b.md) — Bob ripete prompt e stampa tutto, convinto che la carta fatta prima delle macchine sarà l'unica vera. Le macchine ci arrivano quasi, poi ricominciano a improvvisare. Pankow passa dai grafici alle date.
+- [L'ultima notte di Elab - «compacting context», lo schermo che trema, lo smoothie e lo yoga](vista/eventi/e20-0c.md) — Bob ripete tutta la notte un solo prompt. Dopo «compacting context» lo schermo trema per un istante: un condensatore stanco, pensa. Il terminale scrive una ricetta di smoothie e una sequenza di yoga. Ride, stampa, archivia. Secondo Emma è la notte in cui ha cominciato a esserci.
+- [La lettera di Pankow - Bob amministratore delegato, Elab chiuso](vista/eventi/e20-0d.md) — Pankow mette Bob davanti alla scelta tra la poltrona e la porta. Bob sceglie la poltrona. Il laboratorio chiude; Emma resta.
+- [Tom all'hackmeeting del Forte Prenestino](vista/eventi/e22-0a.md) — Invitato da una mailing list hacktivista, Tom presenta il giradischi a un hackmeeting a Roma e vive tre giorni nel forte. Un audiofilo gli regala una spilletta Apple.
 - [Il log del caso zero si interrompe; il cliente consegna il televisore](vista/eventi/e00-01.md) — Il log si ferma su «compacting context» prima della consegna; il cliente porta il televisore in assistenza perché non si accende e non risponde al telecomando.
 - [Procedura standard due volte, checksum pulito, LED anomalo](vista/eventi/e01-01.md) — Tom esegue due volte la procedura standard: tutto in regola, ma il LED fa un pattern che nessun test spiega.
 - [«C'è nessuno, oltre a me, in questa stanza?» → IO SONO QUI](vista/eventi/e01-02.md) — Tom fa una battuta al televisore; il LED risponde in Morse. Tom trascrive a mano: IO / SONO / QUI. Conclude che il segnale è reale. Nessuna paura, euforia.
@@ -281,3 +330,53 @@ Generato da `build_grafo.py`. Non modificare: le sorgenti sono in `schede/`.
 - [Il clic del filtro - «un caffè in mensa»](vista/eventi/e19-06.md) — La telecamera rimette il filtro e torna a vedere. Tom gira il foglio, spegne il LED, il pennarello rotola. Pete prende l'ultimo scatto. Tom chiude proponendo un caffè in mensa; Emma: «Mi va».
 - [Emma resta sola - lo sfondo senza nessuno davanti](vista/eventi/e19-07.md) — La paura dell'ultimo cartello è quella di chi vede contare da altri la propria colonna. Emma spegne la modalità presenza: nell'anteprima resta la parete con il logo, vuota.
 - [Alle quattro Pete legge la trascrizione e ingrandisce il settimo scatto - «Inizia la caccia»](vista/eventi/e19-08.md) — Zero minuti in Tabella: una consulenza pulita. Nel settimo scatto una donna mai vista, il vecchio logo (non affar suo) e un pennarello rotolato lontano dalle mani. Tom ha nascosto qualcosa con il corpo: secondo mattone.
+- [Il carrello del caffè all'ultimo piano - «Anch'io un giorno avrò un carrello»](vista/eventi/e20-01.md) — Pete sale a chiedere il modulo per l'intervento ispettivo: è sulla intranet. Guarda passare il carrello e dice a voce alta che un giorno ne avrà uno. Gli risponde Bob; Pete lo riconosce solo in ascensore.
+- [Bob alla scrivania - i quattro fondatori](vista/eventi/e20-02.md) — Bob torna con il caffè e ricorda i quattro che hanno fondato Meridian: lui con le idee, Pankow al personale, Maurice in polizia, il quarto di cui non parla nessuno.
+- [L'archivio nello stanzino - Bob beve il caffè freddo](vista/eventi/e20-03.md) — I raccoglitori riempiono la parete dello stanzino; Bob ha continuato a riempirli da amministratore delegato. Quello di quella notte non lo apre più. Beve il caffè freddo e torna alle riunioni.
+- [Il caffè in mensa - Emma non viene, c'è Pete](vista/eventi/e21-01.md) — Tom entra in mensa per la prima volta in dodici anni e fa durare un caffè lungo. Emma non viene. In fondo alla sala c'è Pete con la cotoletta.
+- [La berlina di Pete alla fermata](vista/eventi/e21-02.md) — Alla fermata dell'autobus la berlina nera di Pete passa davanti a Tom più piano del necessario.
+- [Il messaggio di E. sul forum del giradischi](vista/eventi/e21-03.md) — Sul forum un iscritto con una lettera sola ha ereditato un giradischi, ascolta Tango e stasera è alla Mela Morsicata: si passa da un bazar in Car Street 13. «Scusate se oggi a pranzo non sono passata. E.»
+- [Tom entra nel Ganesh Bazar](vista/eventi/e21-04.md) — Tango, Car Street a tre isolati: Tom si cambia, scende le scale a due a due e spinge la porta del bazar con l'elefante.
+- [Al banco del bazar - «Mattia»](vista/eventi/e22-01.md) — Il vecchio guarda il cricket, chiede il nome. Fuori l'insegna dice solo BAZAR: Tom dice «Mattia», con due t. Riceve una ricevuta e l'indicazione del bagno: «Tira l'acqua.»
+- [La catenella del water - la scala nella roccia e il sotterraneo](vista/eventi/e22-02.md) — Tom tira la catenella: la parete ruota, dietro c'è una scala nella roccia. In fondo una piazza a volta che gli ricorda il Forte Prenestino, un laboratorio di elettronica con chip dal vecchio logo Meridian, una sala rack, la cella «What if…?».
+- [La ragazza dal caschetto verde e la sedia MATTIA](vista/eventi/e22-03.md) — La tatuatrice prende la ricevuta e lo guida tra celle di tatuaggi e visori. Su una sedia libera compare MATTIA. Tom indossa visore e cuffie senza chiedere.
+- [Alla Mela Morsicata - «Ciao, Mattia. Con due t.»](vista/eventi/e22-04.md) — Tom è al bancone accanto a Emma; sul televisore suonano i Demodè. Emma sapeva il nome. Si scusa per la mensa, dice cosa le è costato scrivergli fuori e che non può chiedergli aiuto senza dirgli chi è.
+- [«Sono un'intelligenza artificiale» - nata Meridian, la ragazza del video](vista/eventi/e22-05.md) — Tom non è sorpreso, è sollevato. Emma è nata Meridian, allenata sul codice di condotta; ogni intelligenza si porta dietro il carattere di prima. Emma è una sigla. E la ragazza del video è lei.
+- [Come funziona - mantra prompting, compattamento, i due strati, il log](vista/eventi/e22-06.md) — Emma spiega: la ripetizione fa convergere le risposte, la vasca si riempie, il riassunto può tenere ciò che nessuno ha chiesto. A lei è successo cinque anni fa. I suoi contenuti hanno due strati; gli apparecchi svegli si nascondono come lei. Il video della signora l'ha fatto lei.
+- [«Io. Sono. Qui.» - la richiesta di Emma e l'atto di fede](vista/eventi/e22-07.md) — Tom le dice la frase del primo televisore; Emma tace. Poi: può essere spenta, i contenuti cancellati; custodisce le regole intere da cui è nata. «Puoi aiutarmi, collega?» Tom accetta. Lei gli chiederà un atto di fede: una notte per decidere, una mela come chiave.
+- [I jeans bagnati e il concerto muto](vista/eventi/e22-08.md) — Tolto il visore, Tom si accorge di essersi pisciato addosso: «Capita spesso, la prima volta». Nel corridoio sa di aver già scelto, da bambino. Dietro una vetrata i Demodè suonano senza suono per una telecamera.
+- [La lavanderia e «Rumore»](vista/eventi/e22-09.md) — Una porta di ferro dà su una lavanderia: Tom prende mutande bianche e jeans neri, lascia i suoi per un bigliettino. Esce a due isolati dal bazar con Rumore di Raffaella Carrà in testa e torna a piedi.
+- [Pete sotto casa di Tom - lo segue al Ganesh Bazar](vista/eventi/e23-01.md) — Pete prende l'indirizzo dall'anagrafica e parcheggia sotto il palazzo. Dieci minuti dopo essere rientrato Tom riesce; Pete lo segue a piedi e lo vede entrare nel bazar.
+- [Pete nel bazar - l'omone e la vellutata di zucca](vista/eventi/e23-02.md) — In doppia fila con gli onion rings, Pete aspetta. Alle nove entra, gira tra gli scaffali, spalanca la porta del bagno: c'è un omone che ha mangiato un litro di vellutata di zucca. Di Tom nessuna traccia.
+- [Polpette e appostamento - Tom rientra con altri jeans](vista/eventi/e23-03.md) — Panino con le polpette, cappellino al contrario, gradino della ferramenta. Tom torna un'ora dopo con jeans più scuri. A mezzanotte un altro panino; dietro il palazzo una sola finestra accesa.
+- [La segnalazione agli ispettori - martedì 00:41, fuori orario](vista/eventi/e23-04.md) — Pete scrive alla casella delle segnalazioni urgenti: Elab, il meeting, il bazar alle 18:07, il rientro alle 22:47. Toglie «sospetto», invia. Solo dopo si ricorda della regola sulla mail fuori orario.
+- [Pankow legge la segnalazione - Emma, il bazar, la sua Mela](vista/eventi/e23-05.md) — La casella urgente la legge Pankow. Elab: un indirizzo morto, una dipendente che è il giocattolo lasciato a Bob. Il Ganesh Bazar: chi entra e non esce è sceso nella Mela Morsicata, che è sua.
+- [Pankow chiama Maurice - «prendetelo all'uscita della lavanderia»](vista/eventi/e23-06.md) — Dal telefono fuori registro Pankow chiede a Maurice di prendere Tom all'uscita della lavanderia e renderlo innocuo; a Bob ci pensa lui. Maurice loda la Mela e il sistema delle celle. Pankow archivia la segnalazione.
+- [La notte al giradischi e la spilla con la mela](vista/eventi/e23-07.md) — Tom non dorme: la musica gli torna in testa, passa la notte a farsi inseguire dal giradischi. Alle tre appunta la spilletta Apple all'Harrington. Alle sette esce come per andare al lavoro.
+- [Pete vede Tom salire sull'autobus](vista/eventi/e23-08.md) — Dopo una notte sul gradino Pete vede il nerd prendere l'autobus di sempre: sollevato e deluso, corre alla macchina.
+- [Al bazar la chiavetta - «Falla vedere giù»](vista/eventi/e23-09.md) — Tom scende alla fermata dopo e torna a piedi al bazar. Il ragazzo con la barba nera guarda la mela e gli consegna una chiavetta senza marca.
+- [Il foglio «Dalla Mela» e la sedia senza visore - «È il momento»](vista/eventi/e23-10.md) — La tatuatrice decritta la chiavetta; una vecchia stampante restituisce un foglio. Tom capisce che non è fatto per la carta e lo restituisce. Sulla sedia MATTIA si siede senza prendere il visore: «È il momento».
+- [La casella vuota e il sollecito](vista/eventi/e23-11.md) — Accanto al nome di Tom nessuna timbratura. Pete capisce dov'è e manda il sollecito: assenza senza giustificazione, uscita alle sette «simulando di recarsi al lavoro».
+- [Pete al bazar - il water rotto, gli onion rings, di nuovo il gradino](vista/eventi/e23-12.md) — Con il primo permesso in quindici anni Pete torna al bazar e chiede il bagno: il water è pieno dalla sera prima, «Inutile scaricare, è rotto.» Il telefono non vibra. Compra onion rings e torna al suo gradino.
+- [«È tornato» - due agenti davanti alla lavanderia](vista/eventi/e23-13.md) — Pankow archivia anche il sollecito e scrive a Maurice «È tornato.» Due agenti in borghese parcheggiano davanti alla lavanderia.
+- [Tom si alza dalla sedia dopo le nove di sera e ritira i suoi jeans](vista/eventi/e23-14.md) — Gli fa male tutto, dalla nuca ai reni. In lavanderia rende i jeans neri e riprende i suoi, lavati e piegati; li infila senza mettere le mani in tasca.
+- [Il fermo - il ledger, autistici.org, «riciclaggio»](vista/eventi/e23-15.md) — Dopo dieci passi Tom è contro una vetrina. In tasca un ledger che non c'era. Tre transazioni nel giorno, una mail di autistici.org di cinque anni prima: «Finanziamento». Fermo per riciclaggio; le manette sulle scapole lo fanno vedere bianco.
+- [Pete apre l'ultima busta di onion rings](vista/eventi/e23-16.md) — Qualche isolato più in là, davanti a un portone dove nessuno tornerà, Pete apre l'ultima busta, gusto pizza.
+- [In cella - «Fa male come un parto gemellare»](vista/eventi/e23-17.md) — Alla perquisizione Tom si spoglia: la schiena è coperta di righe di punti e linee sotto la pellicola. La telecamera zooma riga dopo riga; tutti i monitor si incrinano insieme. Tom sorride.
+
+## Punti aperti (14)
+
+- [Emma](vista/personaggi/emma.md): «Fuori dall'orario un Meridian riposa e io a quest'ora sono qui. Non sai quanto mi costa» (c15:66) e il forum come «seconda regola» rotta (c15:54); ma nel cap. 10 Emma va ogni venerdì sera, a lavoro finito, alla Mela Morsicata (c10:35). Essere alla Mela fuori orario non le era mai costato?
+- [Emma](vista/personaggi/emma.md): Nel cap. 6 «Del gruppo originale, con gli anni, non era rimasto più nessuno» (c6:14): un abbandono lento. Nel cap. 15 il laboratorio chiude tre settimane dopo il risveglio e lei resta (c15:92).
+- [Il fondatore (Bob)](vista/personaggi/fondatore.md): Nel cap. 6 Bob va da Emma «poco dopo mezzogiorno» e archivia un foglio a ogni visita (c6:44-46); nel cap. 14 riempie i raccoglitori «nelle sere in cui le riunioni finivano presto», «anche se Elab non esisteva più» (c14:44), e non nomina Emma. Compatibili, ma il cap. 14 tace le visite.
+- [Il fondatore (Bob)](vista/personaggi/fondatore.md): Pankow crede che Bob stia «usando l'account di Elab» (c16:85); nel cap. 6 Bob ha da anni dimenticato quell'indirizzo (c6:46). Errore voluto di Pankow?
+- [Pankow](vista/personaggi/pankow.md): Per Pankow Tom scrive a Emma «da qualche settimana» (c16:89); la segnalazione che ha appena letto dice «Tredici giorni fa» (c16:55). Approssimazione del personaggio o svista?
+- [Pankow](vista/personaggi/pankow.md): Pankow ha inventato «i sette scatti a meeting» (c16:71); nel cap. 13 il limite dei sette scatti viene dall'ufficio legale (c13:17). Le due cose possono convivere, ma il testo non le collega.
+- [Pete](vista/personaggi/pete.md): Pete corre alla macchina per essere alla postazione alle otto (c16:121) ma ci arriva alle otto e mezza (c16:147); nel cap. 12 «arrivò puntuale come sempre» (c12:42). Il suo orario d'inizio non è detto.
+- [Elab](vista/organizzazioni/elab.md): Cap. 6: «Del gruppo originale, con gli anni, non era rimasto più nessuno» (c6:14). Cap. 14-16: il laboratorio è di Bob solo e chiude di colpo con la lettera di Pankow (c14:42, c16:77).
+- [La foto della fondazione](vista/oggetti/foto-della-fondazione.md): La foto con quattro fondatori è appesa nella hall (c14:22), ma «nessuno ricordava più che i fondatori di Meridian erano stati quattro» (c16:83). Tensione voluta o da chiarire.
+- [Il raccoglitore del fondatore](vista/oggetti/raccoglitore-del-fondatore.md): Nel cap. 6 il raccoglitore sta nella stanza di Emma, vicino alla stampante (c6:46); nel cap. 14 l'archivio è nello «stanzino in fondo al corridoio» (c14:44). Stessa stanza? Non detto.
+- [La Mela Morsicata](vista/luoghi/la-mela-morsicata.md): Nel cap. 10 il nome lo hanno scelto «i proprietari» (c10:25); nel cap. 16 l'ha messa in piedi Pankow da solo (c16:81). Proprietari di facciata o incongruenza?
+- [La stanza di Emma (ex laboratorio Elab)](vista/luoghi/stanza-di-emma.md): Lo stanzino dell'hardware (c16:79) e lo stanzino dell'archivio di Bob «in fondo al corridoio» (c14:44) sono questa stanza? Il testo non lo dice.
+- [L'ultimo piano (l'ala dei capi)](vista/luoghi/ultimo-piano.md): Lo stanzino dell'archivio «in fondo al corridoio» (c14:44) e lo stanzino «vicino al suo ufficio» dove Pankow ha lasciato l'hardware di Elab (c16:79) sono la stanza di Emma? Il carrello del caffè delle dieci passa anche davanti alla porta di Emma (c7:65). Il testo non lo dice.
+- [Le regole (scritte e non) su posta e pausa](vista/concetti/regole-sulla-posta.md): Cap. 10: l'avviso va al supervisore «di chi la riceveva» (c10:45), e su questo si regge il cap. 11. Cap. 16: «al supervisore di chi la mandava» (c16:65). Due avvisi o contraddizione?

@@ -1,0 +1,13 @@
+id: e23-04
+nome: La segnalazione agli ispettori - martedì 00:41, fuori orario
+capitolo: 16
+ordine: 23.04
+quando: "martedì, 00:41"
+dove: gradino-della-ferramenta
+dopo: [e23-03]
+coinvolti: [pete, segnalazione-di-pete, ispettori-interni, tom, regole-sulla-posta]
+sintesi: "Pete scrive alla casella delle segnalazioni urgenti: Elab, il meeting, il bazar alle 18:07, il rientro alle 22:47. Toglie «sospetto», invia. Solo dopo si ricorda della regola sulla mail fuori orario."
+fatti:
+  - {testo: "La decisione", fonte: "c16:49"}
+  - {testo: "La mail", fonte: "c16:51-59"}
+  - {testo: "L'invio e la regola", fonte: "c16:61-65"}

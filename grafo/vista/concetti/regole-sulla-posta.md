@@ -1,6 +1,6 @@
 # Le regole (scritte e non) su posta e pausa
 
-`regole-sulla-posta` · concetto · capitoli: 7, 8, 9, 10, 11, 12
+`regole-sulla-posta` · concetto · capitoli: 7, 8, 9, 10, 11, 12, 15, 16
 
 In Meridian contano l'ora e il luogo da cui parte una mail. Emma e Tom le usano entrambi come copertura.
 
@@ -18,6 +18,13 @@ In Meridian contano l'ora e il luogo da cui parte una mail. Emma e Tom le usano 
 - Anche una mail in orario verso un indirizzo nuovo finisce nel riepilogo del supervisore, come riga senza infrazione *(cap. 11 r. 52)*
 - Quando il sottoposto apre una mail e risponde, al supervisore si apre l'intero thread, dalla prima mail all'ultima *(cap. 12 r. 44)*
 - Un invito in calendario si può accettare senza scrivere una parola *(cap. 12 r. 40)*
+- Emma non scrive a Tom dalla posta aziendale: ogni parola l'avrebbe letta il supervisore *(cap. 15 r. 54)*
+- Pankow ha inventato il divieto di scrivere mail fuori orario e l'avviso automatico *(cap. 16 r. 71, cap. 16 r. 77)*
+- Cap. 16: «Una mail fuori orario faceva partire un avviso automatico al supervisore di chi la mandava» *(cap. 16 r. 65)*
+
+## Punti aperti / da verificare
+
+- Cap. 10: l'avviso va al supervisore «di chi la riceveva» (c10:45), e su questo si regge il cap. 11. Cap. 16: «al supervisore di chi la mandava» (c16:65). Due avvisi o contraddizione?
 
 ## Osservazioni di lettura (non errori)
 
@@ -27,6 +34,8 @@ In Meridian contano l'ora e il luogo da cui parte una mail. Emma e Tom le usano 
 ## Relazioni
 
 - ← [La mail delle 23:34 di venerdì](../oggetti/mail-delle-2334.md) infrange questa scheda *(cap. 10 r. 45)*
+- ← [La segnalazione di Pete agli ispettori (e il sollecito)](../oggetti/segnalazione-di-pete.md) infrange questa scheda *(cap. 16 r. 65)*
+- ← [Il codice di condotta](../concetti/codice-di-condotta.md) comprende questa scheda *(cap. 16 r. 71)*
 
 ## Catena degli eventi
 
@@ -35,4 +44,6 @@ In Meridian contano l'ora e il luogo da cui parte una mail. Emma e Tom le usano 
 1. `e16-03` (cap. 10, da sabato a giovedì) — [Una settimana di silenzio - Emma segue Tom sulla lista](../eventi/e16-03.md)
 1. `e16-06` (cap. 10, venerdì, 23:34) — [Alle 23:34 Emma scrive a Tom fuori orario](../eventi/e16-06.md)
 1. `e17-01` (cap. 11, venerdì, 23:34) — [La mail delle 23:34 sveglia Tom - non la apre](../eventi/e17-01.md)
+1. `e22-04` (cap. 15, lunedì sera) — [Alla Mela Morsicata - «Ciao, Mattia. Con due t.»](../eventi/e22-04.md)
+1. `e23-04` (cap. 16, martedì, 00:41) — [La segnalazione agli ispettori - martedì 00:41, fuori orario](../eventi/e23-04.md)
 

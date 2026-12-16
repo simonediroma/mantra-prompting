@@ -1,6 +1,6 @@
 # Casa di Tom
 
-`casa-di-tom` · luogo · capitoli: 1, 2, 3, 4, 5, 11
+`casa-di-tom` · luogo · capitoli: 1, 2, 3, 4, 5, 11, 15, 16
 
 Dove Tom lavora al giradischi di notte e, dal cap. 2 in poi, trascrive ogni sera il quaderno nero.
 
@@ -18,6 +18,10 @@ Dove Tom lavora al giradischi di notte e, dal cap. 2 in poi, trascrive ogni sera
 - Libreria di dischi ben fornita: uno dei pochi oggetti che occupa più spazio dei manuali di elettronica *(cap. 4 r. 42)*
 - Dopo le undici di sera la stanza si è raffreddata *(cap. 5 r. 12)*
 - Camera con comodino; cucina con pavimento freddo, frigorifero che ronza, lavello, tavolo col computer *(cap. 11 r. 10-12, cap. 11 r. 24)*
+- A tre isolati da Car Street; Tom riscende le scale a due a due *(cap. 15 r. 16)*
+- Palazzo di quattro piani, persiane verdi, portone di vetro con una crepa nell'angolo *(cap. 16 r. 15)*
+- Una sola finestra accesa al terzo piano, con un'ombra lunga dietro le tende *(cap. 16 r. 47)*
+- Divano davanti al giradischi; un cassetto dei cavi *(cap. 16 r. 111, cap. 16 r. 115)*
 
 ## Relazioni
 
@@ -26,6 +30,8 @@ Dove Tom lavora al giradischi di notte e, dal cap. 2 in poi, trascrive ogni sera
 - ← [Tom](../personaggi/tom.md) abita in questa scheda *(cap. 2 r. 54)*
 - ← [Computer di Tom (a casa)](../oggetti/computer-di-tom.md) si trova in questa scheda *(cap. 4 r. 48)*
 - ← [Foglio con l'avvertimento decifrato](../oggetti/foglio-avvertimento.md) si trova in questa scheda *(cap. 3 r. 62)*
+- ← [Il Ganesh Bazar](../luoghi/ganesh-bazar.md) a tre isolati da questa scheda *(cap. 15 r. 16)*
+- ← [Il gradino della ferramenta](../luoghi/gradino-della-ferramenta.md) guarda il portone di questa scheda *(cap. 16 r. 41)*
 
 ## Catena degli eventi
 
@@ -54,4 +60,8 @@ Dove Tom lavora al giradischi di notte e, dal cap. 2 in poi, trascrive ogni sera
 1. `e14-06` (cap. 8, pomeriggio e sera dello stesso giorno) — [Un pomeriggio a controllare la casella; la sera il quaderno resta vuoto](../eventi/e14-06.md)
 1. `e17-01` (cap. 11, venerdì, 23:34) — [La mail delle 23:34 sveglia Tom - non la apre](../eventi/e17-01.md)
 1. `e17-02` (cap. 11, subito dopo) — [Il bivio - vederla o chiudere](../eventi/e17-02.md)
+1. `e21-03` (cap. 15, lunedì, rientrato a casa) — [Il messaggio di E. sul forum del giradischi](../eventi/e21-03.md)
+1. `e23-01` (cap. 16, lunedì, dalle 17:35) — [Pete sotto casa di Tom - lo segue al Ganesh Bazar](../eventi/e23-01.md)
+1. `e23-03` (cap. 16, lunedì sera, fino a mezzanotte passata) — [Polpette e appostamento - Tom rientra con altri jeans](../eventi/e23-03.md)
+1. `e23-07` (cap. 16, lunedì notte - martedì alle sette) — [La notte al giradischi e la spilla con la mela](../eventi/e23-07.md)
 

@@ -1,0 +1,14 @@
+id: e23-03
+nome: Polpette e appostamento - Tom rientra con altri jeans
+capitolo: 16
+ordine: 23.03
+quando: "lunedì sera, fino a mezzanotte passata"
+dove: gradino-della-ferramenta
+dopo: [e23-02, e22-09]
+coinvolti: [pete, tom, berlina-di-pete, casa-di-tom]
+sintesi: "Panino con le polpette, cappellino al contrario, gradino della ferramenta. Tom torna un'ora dopo con jeans più scuri. A mezzanotte un altro panino; dietro il palazzo una sola finestra accesa."
+fatti:
+  - {testo: "La rosticceria", fonte: "c16:37-39"}
+  - {testo: "Il travestimento e il gradino", fonte: "c16:41"}
+  - {testo: "Il rientro di Tom", fonte: "c16:43"}
+  - {testo: "La finestra", fonte: "c16:45-47"}

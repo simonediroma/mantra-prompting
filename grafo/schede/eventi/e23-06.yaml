@@ -1,0 +1,12 @@
+id: e23-06
+nome: Pankow chiama Maurice - «prendetelo all'uscita della lavanderia»
+capitolo: 16
+ordine: 23.06
+quando: "martedì notte"
+dopo: [e23-05]
+coinvolti: [pankow, maurice, tom, fondatore, lavanderia, telecamere-delle-camere-di-sicurezza, segnalazione-di-pete]
+sintesi: "Dal telefono fuori registro Pankow chiede a Maurice di prendere Tom all'uscita della lavanderia e renderlo innocuo; a Bob ci pensa lui. Maurice loda la Mela e il sistema delle celle. Pankow archivia la segnalazione."
+fatti:
+  - {testo: "Maurice e i chip", fonte: "c16:83"}
+  - {testo: "La telefonata", fonte: "c16:85-101"}
+  - {testo: "L'archiviazione", fonte: "c16:103"}

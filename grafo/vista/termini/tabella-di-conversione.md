@@ -1,6 +1,6 @@
 # Tabella di Conversione (di Pete)
 
-`tabella-di-conversione` · termine · capitoli: 11, 12, 13
+`tabella-di-conversione` · termine · capitoli: 11, 12, 13, 16
 
 Alias: la Tabella
 
@@ -23,6 +23,7 @@ Il «sistema matematico» privato con cui Pete traduce le infrazioni Meridian in
 - Abbreviata «la Tabella» nel cap. 12 *(cap. 12 r. 48)*
 - Verificato sui cap. 1-10: né la Tabella né la smutandata compaiono prima del cap. 11
 - Meeting inutile (fuori dalla lista di riparazioni): doppia smutandata, trenta minuti. Ma «per essere sanzionato, doveva prima esserci» *(cap. 12 r. 50)*
+- Per capire dove sia Tom, martedì, Pete «non ebbe bisogno di nessuna Tabella» *(cap. 16 r. 147)*
 
 ## Cosa NON dice il testo
 
@@ -42,4 +43,5 @@ Il «sistema matematico» privato con cui Pete traduce le infrazioni Meridian in
 1. `e17-04` (cap. 11, dopo le 23:59) — [Pete fiuta l'osso - «Dai. Aprila.»](../eventi/e17-04.md)
 1. `e18-03` (cap. 12, sabato, dalle 8:01 alle 8:26 e oltre) — [Pete legge il thread intero - il primo mattone](../eventi/e18-03.md)
 1. `e19-08` (cap. 13, sabato, 16:00) — [Alle quattro Pete legge la trascrizione e ingrandisce il settimo scatto - «Inizia la caccia»](../eventi/e19-08.md)
+1. `e23-11` (cap. 16, martedì, 8:30) — [La casella vuota e il sollecito](../eventi/e23-11.md)
 

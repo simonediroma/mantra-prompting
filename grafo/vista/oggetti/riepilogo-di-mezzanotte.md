@@ -1,6 +1,6 @@
 # Il riepilogo di mezzanotte
 
-`riepilogo-di-mezzanotte` · oggetto · capitoli: 11
+`riepilogo-di-mezzanotte` · oggetto · capitoli: 11, 15
 
 L'elenco di infrazioni e segnalazioni della giornata che Meridian manda a ogni supervisore alle 23:59.
 
@@ -10,6 +10,7 @@ L'elenco di infrazioni e segnalazioni della giornata che Meridian manda a ogni s
 - Di solito: un ritardo di sei minuti, un cognome di cliente scritto in una nota *(cap. 11 r. 42)*
 - Venerdì: «Riepilogo giornaliero · Divisione Assistenza Tecnica · Segnalazione: mail fuori orario ricevuta · Destinatario: Tom · Ora di ricezione: 23:34 · Mittente: fuori giurisdizione · Contenuto: non disponibile · Infrazione: nessuna» *(cap. 11 r. 44-50)*
 - Una decina di giorni prima vi era comparsa la prima mail di Tom a un indirizzo nuovo, senza infrazione *(cap. 11 r. 52)*
+- Emma ci è stata allenata sopra, con il codice di condotta *(cap. 15 r. 66)*
 
 ## Osservazioni di lettura (non errori)
 

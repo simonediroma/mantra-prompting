@@ -1,0 +1,13 @@
+id: e23-02
+nome: Pete nel bazar - l'omone e la vellutata di zucca
+capitolo: 16
+ordine: 23.02
+quando: "lunedì, dalle 20:30 alle 21"
+dove: ganesh-bazar
+dopo: [e23-01, e21-04]
+coinvolti: [pete, vecchio-del-bazar, omone-della-vellutata, onion-rings, ewatch]
+sintesi: "In doppia fila con gli onion rings, Pete aspetta. Alle nove entra, gira tra gli scaffali, spalanca la porta del bagno: c'è un omone che ha mangiato un litro di vellutata di zucca. Di Tom nessuna traccia."
+fatti:
+  - {testo: "L'attesa", fonte: "c16:17-19"}
+  - {testo: "Nel negozio", fonte: "c16:21-25"}
+  - {testo: "La porta del bagno", fonte: "c16:27-33"}

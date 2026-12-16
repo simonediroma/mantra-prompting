@@ -1,0 +1,12 @@
+id: e23-14
+nome: Tom si alza dalla sedia dopo le nove di sera e ritira i suoi jeans
+capitolo: 16
+ordine: 23.14
+quando: "martedì, dopo le nove di sera"
+dove: lavanderia
+dopo: [e23-10]
+coinvolti: [tom, sedia-mattia, inserviente-della-lavanderia, tatuaggio-sulla-schiena]
+sintesi: "Gli fa male tutto, dalla nuca ai reni. In lavanderia rende i jeans neri e riprende i suoi, lavati e piegati; li infila senza mettere le mani in tasca."
+fatti:
+  - {testo: "Il dolore", fonte: "c16:171"}
+  - {testo: "I jeans", fonte: "c16:173"}

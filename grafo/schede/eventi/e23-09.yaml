@@ -1,0 +1,12 @@
+id: e23-09
+nome: Al bazar la chiavetta - «Falla vedere giù»
+capitolo: 16
+ordine: 23.09
+quando: "martedì mattina"
+dove: ganesh-bazar
+dopo: [e23-07]
+coinvolti: [tom, ragazzo-del-bazar, spilla-apple, chiavetta]
+sintesi: "Tom scende alla fermata dopo e torna a piedi al bazar. Il ragazzo con la barba nera guarda la mela e gli consegna una chiavetta senza marca."
+fatti:
+  - {testo: "La fermata dopo", fonte: "c16:125"}
+  - {testo: "La chiavetta", fonte: "c16:127-131"}

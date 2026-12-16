@@ -1,0 +1,11 @@
+id: e23-01
+nome: Pete sotto casa di Tom - lo segue al Ganesh Bazar
+capitolo: 16
+ordine: 23.01
+quando: "lunedì, dalle 17:35"
+dove: casa-di-tom
+dopo: [e21-02]
+coinvolti: [pete, tom, berlina-di-pete, ganesh-bazar]
+sintesi: "Pete prende l'indirizzo dall'anagrafica e parcheggia sotto il palazzo. Dieci minuti dopo essere rientrato Tom riesce; Pete lo segue a piedi e lo vede entrare nel bazar."
+fatti:
+  - {testo: "L'appostamento e il pedinamento", fonte: "c16:15"}

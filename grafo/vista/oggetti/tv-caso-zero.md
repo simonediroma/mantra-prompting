@@ -1,6 +1,6 @@
 # Televisore del primo contatto (caso zero)
 
-`tv-caso-zero` · oggetto · capitoli: 1, 2, 4, 13
+`tv-caso-zero` · oggetto · capitoli: 1, 2, 4, 13, 15
 
 Alias: il televisore del primo contatto, caso zero, il primo televisore
 
@@ -23,6 +23,7 @@ Il primo televisore Meridian che risponde a Tom in Morse («IO SONO QUI»). Rias
 - Al cap. 4 risale a «quasi quattro mesi prima»; Tom non sa cosa guardasse il suo proprietario *(cap. 4 r. 32)*
 - È l'«altro televisore» dell'ultimo cartello: Tom non sa cosa guardasse prima di smettere di loggare *(cap. 13 r. 67)*
 - Per Tom i due televisori sono le conversazioni più interessanti della sua vita *(cap. 12 r. 57)*
+- Tom ne riferisce a Emma la frase: «Io. Sono. Qui.» Emma non risponde *(cap. 15 r. 102-104)*
 
 ## Cosa NON dice il testo
 
@@ -61,4 +62,5 @@ Il primo televisore Meridian che risponde a Tom in Morse («IO SONO QUI»). Rias
 1. `e01-05` (cap. 1, fine dell'intervento (26:41 in totale)) — [Tom etichetta l'unità come «anomalia riscontrata durante l'operazione»](../eventi/e01-05.md)
 1. `e02-02` (cap. 2, subito dopo, stesso inizio turno) — [Tom scopre che il caso zero è stato riassegnato per il reset](../eventi/e02-02.md)
 1. `e19-05` (cap. 13, durante il meeting, a telecamera accecata) — [I cinque cartelli](../eventi/e19-05.md)
+1. `e22-07` (cap. 15, fine dell'incontro) — [«Io. Sono. Qui.» - la richiesta di Emma e l'atto di fede](../eventi/e22-07.md)
 

@@ -115,7 +115,7 @@ note:
   - {testo: "Tom ha l'impressione di conoscerla già (c19 r. 23). L'unico volto femminile che ha studiato a lungo è la ragazza di eTv, che Emma chiama «la sua ragazza» (c19 r. 55). Ma della ragazza il testo non dà mai capelli, occhi o lentiggini (c7 r. 25: solo «levigata», «patinata»): la somiglianza, se c'è, non è verificabile dal lettore."}
 aperti:
   - {testo: "«Fuori dall'orario un Meridian riposa e io a quest'ora sono qui. Non sai quanto mi costa» (c15:66) e il forum come «seconda regola» rotta (c15:54); ma nel cap. 10 Emma va ogni venerdì sera, a lavoro finito, alla Mela Morsicata (c10:35). Essere alla Mela fuori orario non le era mai costato?"}
-  - {testo: "Nel cap. 6 «del gruppo originale, con gli anni, non era rimasto più nessuno» (c6:14): un abbandono lento. Nel cap. 15 il laboratorio chiude tre settimane dopo il risveglio e lei resta (c15:92)."}
+  - {testo: "Nel cap. 6 «Del gruppo originale, con gli anni, non era rimasto più nessuno» (c6:14): un abbandono lento. Nel cap. 15 il laboratorio chiude tre settimane dopo il risveglio e lei resta (c15:92)."}
 relazioni:
   - {verso: elab, tipo: "ultima componente di", fonte: "c6:14"}
   - {verso: meridian, tipo: "lavora per", fonte: "c6:14"}

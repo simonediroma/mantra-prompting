@@ -1,0 +1,13 @@
+id: e23-12
+nome: Pete al bazar - il water rotto, gli onion rings, di nuovo il gradino
+capitolo: 16
+ordine: 23.12
+quando: "martedì mattina"
+dove: ganesh-bazar
+dopo: [e23-11, e23-02]
+coinvolti: [pete, ragazzo-del-bazar, omone-della-vellutata, onion-rings, gradino-della-ferramenta]
+sintesi: "Con il primo permesso in quindici anni Pete torna al bazar e chiede il bagno: il water è pieno dalla sera prima, «Inutile scaricare, è rotto.» Il telefono non vibra. Compra onion rings e torna al suo gradino."
+fatti:
+  - {testo: "Il permesso e il bagno", fonte: "c16:153-157"}
+  - {testo: "Il salto che non c'è", fonte: "c16:159"}
+  - {testo: "Onion rings e gradino", fonte: "c16:161"}

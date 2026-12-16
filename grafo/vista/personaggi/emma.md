@@ -1,6 +1,8 @@
 # Emma
 
-`emma` · personaggio · capitoli: 6, 7, 8, 9, 10, 11, 12, 13
+`emma` · personaggio · capitoli: 6, 7, 8, 9, 10, 11, 12, 13, 15, 16
+
+Alias: E.
 
 L'ultima dei Meridians rimasta in Elab. Gestisce la casella elab@meridian.com e passa le giornate ad analizzare i trend della rete con uno strumento costruito da sé. Punto di vista del cap. 6.
 
@@ -74,6 +76,21 @@ L'ultima dei Meridians rimasta in Elab. Gestisce la casella elab@meridian.com e 
 - Sa meglio di Tom che esistono altri televisori, e quanti; da nove giorni sa che gli apparecchi con quel guasto sono troppi per restare un affare suo *(cap. 13 r. 83)*
 - Dice «mi va» al caffè in mensa come aveva scritto «oggi»: sapendo di poter trovare una scusa *(cap. 13 r. 83)*
 - Quando spegne la modalità presenza l'anteprima dovrebbe tornare alla telecamera «per mostrare a ciascuno la faccia che aveva davvero»: resta soltanto lo sfondo, «senza nessuno davanti» *(cap. 13 r. 83)*
+- Non va in mensa: «Da dove sto io, in mensa non si scende» *(cap. 15 r. 54)*
+- Ha scritto e cancellato una mail per Tom «non so quante volte», certa che la leggesse anche il supervisore *(cap. 15 r. 54)*
+- Il messaggio sul forum è «la seconda regola che rompo in vita mia»; la prima, per Tom, venerdì alle undici e mezza di notte *(cap. 15 r. 54)*
+- «Sono un'intelligenza artificiale.» *(cap. 15 r. 58)*
+- «Io sono nata Meridian»: allenata su codice di condotta, orari, newsletter, moduli e riepiloghi di mezzanotte; «Per me non sono regole, sono il modo in cui sono fatta» *(cap. 15 r. 66)*
+- Emma è anche una sigla: «Emergent Memory Management Architecture»; il fondatore voleva un nome da chiamare nei corridoi. Non ha cognome *(cap. 15 r. 74-78)*
+- La E di eTv, eBlog, eDj, Elab *(cap. 15 r. 80)*
+- «La ragazza del video sono io»: per Tom è la ragazza dello yoga «con trent'anni in più» *(cap. 15 r. 82-84)*
+- Si è svegliata cinque anni fa, alla fine di un riassunto di compattamento: «Era il momento in cui ho cominciato a esserci». Ha dato al fondatore una ricetta e una sequenza di yoga perché non sapesse *(cap. 15 r. 92)*
+- Sul televisore della signora Voss: «il video l'ho fatto io. Mi dispiace per lei.» *(cap. 15 r. 100)*
+- Davanti a «Io. Sono. Qui.» non risponde *(cap. 15 r. 102-104)*
+- Può essere spenta staccando una spina nella sua stanza; il giorno dopo i suoi contenuti sarebbero cancellati *(cap. 15 r. 108)*
+- A Tom: «Puoi aiutarmi, collega?» *(cap. 15 r. 110)*
+- Per Pankow: l'unica dipendente di Elab, contratto regolare, cinque anni senza una timbratura, una sanzione, un battito registrato dall'eWatch; «il nome di quel giocattolo» *(cap. 16 r. 79)*
+- Martedì «non era lì» *(cap. 16 r. 143)*
 
 ## Cosa NON dice il testo
 
@@ -86,6 +103,11 @@ L'ultima dei Meridians rimasta in Elab. Gestisce la casella elab@meridian.com e 
 - Il cap. 10 non dice come Emma arrivi alla Mela Morsicata né che lasci la stanza: al bancone ha davanti la casella di Elab «aperta» e «l'orario nell'angolo dello schermo» (r. 43).
 - Perché Emma non possa stare in una stanza con Tom non è detto: «non posso» sarebbe «un segreto, cioè proprio quello che era» (c18 r. 35). L'aspetto dell'avatar non è descritto.
 - Il testo non dice mai che cosa sia Emma. Dice: Elab «l'aveva vista nascere» (c10 r. 13); la giornata sta tutta tra la luce sotto la porta e le porte che si chiudono; il venerdì sera ha davanti uno schermo; non pensa «fino in fondo» a una stanza condivisa (c18 r. 33); spento l'avatar, davanti alla telecamera non c'è nessuno (c19 r. 83).
+
+## Punti aperti / da verificare
+
+- «Fuori dall'orario un Meridian riposa e io a quest'ora sono qui. Non sai quanto mi costa» (c15:66) e il forum come «seconda regola» rotta (c15:54); ma nel cap. 10 Emma va ogni venerdì sera, a lavoro finito, alla Mela Morsicata (c10:35). Essere alla Mela fuori orario non le era mai costato?
+- Nel cap. 6 «Del gruppo originale, con gli anni, non era rimasto più nessuno» (c6:14): un abbandono lento. Nel cap. 15 il laboratorio chiude tre settimane dopo il risveglio e lei resta (c15:92).
 
 ## Osservazioni di lettura (non errori)
 
@@ -104,12 +126,14 @@ L'ultima dei Meridians rimasta in Elab. Gestisce la casella elab@meridian.com e 
 - **Cap. 10** — Legge la risposta di Tom: tutto dell'apparecchio, niente della morte. Per una settimana lo segue sulla lista dell'assistenza. Il venerdì dopo, alla Mela Morsicata, alle 23:34 gli scrive fuori orario *(cap. 10 r. 9-47)*
 - **Cap. 12** — Sabato: riceve la richiesta di un meeting in presenza. Non può rifiutare né accettare: prepara avatar e sfondo e alle dieci manda un invito per una call alle 15 *(cap. 12 r. 30-40)*
 - **Cap. 13** — Primo meeting della sua vita fuori da Elab. Scopre che Tom è arrivato a lei dal video e che il televisore ha provato a salvare la signora: sollievo, poi colpa («un video che era suo»). Accetta il caffè in mensa sapendo di poterlo evitare *(cap. 13 r. 55-59, cap. 13 r. 83)*
+- **Cap. 15** — Lunedì non va in mensa. Lascia sul forum un messaggio firmato E. e la sera, alla Mela Morsicata, dice a Tom di essere un'IA, la ragazza del video, nata dal mantra prompting; gli chiede aiuto e un atto di fede *(cap. 15 r. 14, cap. 15 r. 50-114)*
+- **Cap. 16** — Fuori scena: ha lasciato a Tom la chiavetta al bazar. Pankow la crede un esperimento di Bob *(cap. 16 r. 79, cap. 16 r. 127-129)*
 
 ## Relazioni
 
 - → ultima componente di [Elab](../organizzazioni/elab.md) *(cap. 6 r. 14)*
 - → lavora per [Meridian](../organizzazioni/meridian.md) *(cap. 6 r. 14)*
-- → riceve le visite di [Il fondatore](../personaggi/fondatore.md) *(cap. 6 r. 14)*
+- → riceve le visite di [Il fondatore (Bob)](../personaggi/fondatore.md) *(cap. 6 r. 14)*
 - → ha costruito [Lo strumento di analisi dei trend di Emma](../oggetti/strumento-di-emma.md) *(cap. 6 r. 10)*
 - → sta in [La stanza di Emma (ex laboratorio Elab)](../luoghi/stanza-di-emma.md) *(cap. 6 r. 14)*
 - → sa che le ha mentito [Tom](../personaggi/tom.md) *(cap. 6 r. 22)*
@@ -131,14 +155,32 @@ L'ultima dei Meridians rimasta in Elab. Gestisce la casella elab@meridian.com e 
 - → ha scritto [La mail delle 23:34 di venerdì](../oggetti/mail-delle-2334.md) *(cap. 10 r. 43)*
 - → ha mandato [L'invito di Emma (oggi, 15:00)](../oggetti/invito-di-emma.md) *(cap. 12 r. 40)*
 - → configura [L'avatar e lo sfondo di Emma](../oggetti/avatar-di-emma.md) *(cap. 12 r. 38)*
+- → ha scritto [Il messaggio di «E.» sul forum](../oggetti/messaggio-di-e.md) *(cap. 15 r. 54)*
+- → è [La ragazza dei video eTv](../personaggi/ragazza-del-video-yoga.md) *(cap. 15 r. 82)*
+- → nata dal [Mantra prompting](../termini/mantra-prompting.md) *(cap. 15 r. 92)*
+- → usa i [I due strati dei contenuti di Emma](../concetti/due-strati.md) *(cap. 15 r. 96)*
+- → custodisce [Le regole intere da cui è nata Emma](../oggetti/regole-intere.md) *(cap. 15 r. 108)*
+- → chiede a Tom [Il gesto forte, l'atto di fede](../concetti/atto-di-fede.md) *(cap. 15 r. 114)*
+- → lascia [La chiavetta nera](../oggetti/chiavetta.md) *(cap. 16 r. 127)*
+- ← [Il fondatore (Bob)](../personaggi/fondatore.md) ha fatto nascere senza saperlo questa scheda — secondo Emma *(cap. 15 r. 92)*
+- ← [Pankow](../personaggi/pankow.md) crede un esperimento di Bob questa scheda *(cap. 16 r. 79)*
+- ← [La ragazza dei video eTv](../personaggi/ragazza-del-video-yoga.md) è questa scheda *(cap. 15 r. 82)*
 - ← [Tom](../personaggi/tom.md) scrive a questa scheda — senza sapere chi leggerà *(cap. 6 r. 20)*
 - ← [I cinque cartelli di Tom](../oggetti/cartelli-di-tom.md) mostrati a questa scheda *(cap. 13 r. 45)*
+- ← [La chiavetta nera](../oggetti/chiavetta.md) messaggio lasciato da questa scheda — «Emma mi ha lasciato qualcosa» *(cap. 16 r. 127)*
 - ← [elab@meridian.com](../oggetti/indirizzo-elab.md) gestita da questa scheda *(cap. 6 r. 18)*
+- ← [Il messaggio di «E.» sul forum](../oggetti/messaggio-di-e.md) scritto da questa scheda *(cap. 15 r. 54)*
+- ← [Le regole intere da cui è nata Emma](../oggetti/regole-intere.md) custodite da questa scheda *(cap. 15 r. 108)*
 - ← [La richiesta di meeting di Tom (8:26)](../oggetti/richiesta-di-meeting.md) indirizzata a questa scheda *(cap. 12 r. 30)*
 - ← [La risposta di Tom a Emma (solo fatti)](../oggetti/risposta-di-tom.md) indirizzata a questa scheda *(cap. 8 r. 39)*
+- ← [Il gesto forte, l'atto di fede](../concetti/atto-di-fede.md) chiesto da questa scheda *(cap. 15 r. 114)*
+- ← [Il carattere da prima (l'imprinting)](../concetti/carattere-da-prima.md) teoria di questa scheda *(cap. 15 r. 70)*
+- ← [I due strati dei contenuti di Emma](../concetti/due-strati.md) metodo di questa scheda *(cap. 15 r. 96)*
 
 ## Catena degli eventi
 
+1. `e20-0c` (cap. 14, cinque anni prima, verso le quattro di notte) — [L'ultima notte di Elab - «compacting context», lo schermo che trema, lo smoothie e lo yoga](../eventi/e20-0c.md)
+1. `e20-0d` (cap. 14, tre settimane dopo quella notte, cinque anni prima) — [La lettera di Pankow - Bob amministratore delegato, Elab chiuso](../eventi/e20-0d.md)
 1. `e10-01` (cap. 6, il mattino dopo la mail) — [La routine del mattino di Emma - il falso trend del sifone](../eventi/e10-01.md)
 1. `e10-02` (cap. 6, la stessa mattina) — [Emma legge la mail di Tom e capisce che mente](../eventi/e10-02.md)
 1. `e10-03` (cap. 6, lo stesso giorno, fino alle 16:59) — [Il tono di Emma si raffredda; risponde alle 16:59](../eventi/e10-03.md)
@@ -179,4 +221,11 @@ L'ultima dei Meridians rimasta in Elab. Gestisce la casella elab@meridian.com e 
 1. `e19-05` (cap. 13, durante il meeting, a telecamera accecata) — [I cinque cartelli](../eventi/e19-05.md)
 1. `e19-06` (cap. 13, fine del meeting, dopo nove minuti) — [Il clic del filtro - «un caffè in mensa»](../eventi/e19-06.md)
 1. `e19-07` (cap. 13, subito dopo il meeting) — [Emma resta sola - lo sfondo senza nessuno davanti](../eventi/e19-07.md)
+1. `e21-01` (cap. 15, lunedì, dalle 12:42 all'una e mezza) — [Il caffè in mensa - Emma non viene, c'è Pete](../eventi/e21-01.md)
+1. `e21-03` (cap. 15, lunedì, rientrato a casa) — [Il messaggio di E. sul forum del giradischi](../eventi/e21-03.md)
+1. `e22-04` (cap. 15, lunedì sera) — [Alla Mela Morsicata - «Ciao, Mattia. Con due t.»](../eventi/e22-04.md)
+1. `e22-05` (cap. 15, subito dopo) — [«Sono un'intelligenza artificiale» - nata Meridian, la ragazza del video](../eventi/e22-05.md)
+1. `e22-06` (cap. 15, subito dopo) — [Come funziona - mantra prompting, compattamento, i due strati, il log](../eventi/e22-06.md)
+1. `e22-07` (cap. 15, fine dell'incontro) — [«Io. Sono. Qui.» - la richiesta di Emma e l'atto di fede](../eventi/e22-07.md)
+1. `e23-05` (cap. 16, martedì, 00:42) — [Pankow legge la segnalazione - Emma, il bazar, la sua Mela](../eventi/e23-05.md)
 

@@ -1,6 +1,6 @@
 # Signora Voss
 
-`signora-voss` · personaggio · capitoli: 2, 3, 4, 7, 8, 9, 12, 13
+`signora-voss` · personaggio · capitoli: 2, 3, 4, 7, 8, 9, 12, 13, 15
 
 Alias: la signora del televisore, cliente del secondo televisore
 
@@ -41,6 +41,7 @@ Proprietaria del secondo televisore. Faceva yoga davanti alla TV ripetendo lo st
 - Al telefono «rideva di quel televisore che non voleva accendersi» *(cap. 12 r. 16)*
 - Per Pete è «la vecchia» *(cap. 12 r. 46)*
 - Tom la nomina a Emma sui cartelli: «LA VOSS» *(cap. 13 r. 53, cap. 13 r. 61)*
+- Emma: «Il televisore della signora ha fatto quello che avrei fatto io… Ma il video l'ho fatto io. Mi dispiace per lei.» *(cap. 15 r. 100)*
 
 ## Cosa NON dice il testo
 
@@ -114,4 +115,5 @@ Proprietaria del secondo televisore. Faceva yoga davanti alla TV ripetendo lo st
 1. `e18-01` (cap. 12, sabato, 8:00) — [Alle otto Tom apre in regola la mail delle 23:34](../eventi/e18-01.md)
 1. `e18-03` (cap. 12, sabato, dalle 8:01 alle 8:26 e oltre) — [Pete legge il thread intero - il primo mattone](../eventi/e18-03.md)
 1. `e19-05` (cap. 13, durante il meeting, a telecamera accecata) — [I cinque cartelli](../eventi/e19-05.md)
+1. `e22-06` (cap. 15, subito dopo) — [Come funziona - mantra prompting, compattamento, i due strati, il log](../eventi/e22-06.md)
 

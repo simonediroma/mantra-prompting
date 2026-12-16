@@ -1,0 +1,15 @@
+id: e23-17
+nome: In cella - «Fa male come un parto gemellare»
+capitolo: 16
+ordine: 23.17
+quando: "martedì notte"
+dove: camere-di-sicurezza
+dopo: [e23-15]
+coinvolti: [tom, secondino, agenti-in-borghese, tatuaggio-sulla-schiena, telecamere-delle-camere-di-sicurezza, spilla-apple]
+sintesi: "Alla perquisizione Tom si spoglia: la schiena è coperta di righe di punti e linee sotto la pellicola. La telecamera zooma riga dopo riga; tutti i monitor si incrinano insieme. Tom sorride."
+fatti:
+  - {testo: "La stanza", fonte: "c16:211"}
+  - {testo: "La schiena", fonte: "c16:213-221"}
+  - {testo: "«Fa male come un parto gemellare»", fonte: "c16:223"}
+  - {testo: "La telecamera e i monitor", fonte: "c16:225-227"}
+  - {testo: "Il sorriso", fonte: "c16:229"}

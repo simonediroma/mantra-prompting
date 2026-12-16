@@ -11,13 +11,22 @@
    ]
   },
   {
+   "id": "agenti-in-borghese",
+   "tipo": "personaggio",
+   "nome": "I due agenti in borghese",
+   "capitoli": [
+    16
+   ]
+  },
+  {
    "id": "audiofili-scandinavi",
    "tipo": "personaggio",
    "nome": "Audiofili scandinavi",
    "capitoli": [
     1,
     4,
-    7
+    7,
+    16
    ]
   },
   {
@@ -25,7 +34,8 @@
    "tipo": "personaggio",
    "nome": "Il cameriere della Mela Morsicata",
    "capitoli": [
-    10
+    10,
+    15
    ]
   },
   {
@@ -47,6 +57,14 @@
    ]
   },
   {
+   "id": "demode",
+   "tipo": "personaggio",
+   "nome": "I Demodè",
+   "capitoli": [
+    15
+   ]
+  },
+  {
    "id": "emma",
    "tipo": "personaggio",
    "nome": "Emma",
@@ -58,15 +76,20 @@
     10,
     11,
     12,
-    13
+    13,
+    15,
+    16
    ]
   },
   {
    "id": "fondatore",
    "tipo": "personaggio",
-   "nome": "Il fondatore",
+   "nome": "Il fondatore (Bob)",
    "capitoli": [
-    6
+    6,
+    14,
+    15,
+    16
    ]
   },
   {
@@ -94,11 +117,46 @@
    ]
   },
   {
+   "id": "inserviente-della-lavanderia",
+   "tipo": "personaggio",
+   "nome": "L'inserviente della lavanderia",
+   "capitoli": [
+    15,
+    16
+   ]
+  },
+  {
+   "id": "maurice",
+   "tipo": "personaggio",
+   "nome": "Maurice",
+   "capitoli": [
+    14,
+    16
+   ]
+  },
+  {
    "id": "mauro-vargiu",
    "tipo": "personaggio",
    "nome": "Mauro Vargiu (il trisavolo)",
    "capitoli": [
     4
+   ]
+  },
+  {
+   "id": "omone-della-vellutata",
+   "tipo": "personaggio",
+   "nome": "L'omone della vellutata di zucca",
+   "capitoli": [
+    16
+   ]
+  },
+  {
+   "id": "pankow",
+   "tipo": "personaggio",
+   "nome": "Pankow",
+   "capitoli": [
+    14,
+    16
    ]
   },
   {
@@ -113,7 +171,27 @@
     10,
     11,
     12,
-    13
+    13,
+    14,
+    15,
+    16
+   ]
+  },
+  {
+   "id": "quarto-fondatore",
+   "tipo": "personaggio",
+   "nome": "Il quarto fondatore («l'innominabile»)",
+   "capitoli": [
+    14
+   ]
+  },
+  {
+   "id": "ragazza-dal-caschetto-verde",
+   "tipo": "personaggio",
+   "nome": "La ragazza dal caschetto verde",
+   "capitoli": [
+    15,
+    16
    ]
   },
   {
@@ -124,7 +202,24 @@
     3,
     4,
     5,
-    13
+    13,
+    15
+   ]
+  },
+  {
+   "id": "ragazzo-del-bazar",
+   "tipo": "personaggio",
+   "nome": "Il ragazzo del Ganesh Bazar",
+   "capitoli": [
+    16
+   ]
+  },
+  {
+   "id": "secondino",
+   "tipo": "personaggio",
+   "nome": "Il secondino",
+   "capitoli": [
+    16
    ]
   },
   {
@@ -139,7 +234,8 @@
     8,
     9,
     12,
-    13
+    13,
+    15
    ]
   },
   {
@@ -167,7 +263,9 @@
     10,
     11,
     12,
-    13
+    13,
+    15,
+    16
    ]
   },
   {
@@ -176,6 +274,15 @@
    "nome": "«Tommy»",
    "capitoli": [
     10
+   ]
+  },
+  {
+   "id": "vecchio-del-bazar",
+   "tipo": "personaggio",
+   "nome": "Il vecchio del Ganesh Bazar",
+   "capitoli": [
+    15,
+    16
    ]
   },
   {
@@ -205,7 +312,10 @@
     6,
     8,
     12,
-    13
+    13,
+    14,
+    15,
+    16
    ]
   },
   {
@@ -214,7 +324,9 @@
    "nome": "Gli ispettori interni",
    "capitoli": [
     11,
-    12
+    12,
+    14,
+    16
    ]
   },
   {
@@ -229,7 +341,19 @@
     6,
     10,
     11,
-    13
+    13,
+    14,
+    15,
+    16
+   ]
+  },
+  {
+   "id": "polizia",
+   "tipo": "organizzazione",
+   "nome": "La polizia",
+   "capitoli": [
+    14,
+    16
    ]
   },
   {
@@ -299,7 +423,17 @@
    "nome": "L'avatar e lo sfondo di Emma",
    "capitoli": [
     12,
-    13
+    13,
+    15
+   ]
+  },
+  {
+   "id": "berlina-di-pete",
+   "tipo": "oggetto",
+   "nome": "La berlina nera di Pete",
+   "capitoli": [
+    15,
+    16
    ]
   },
   {
@@ -328,7 +462,9 @@
    "nome": "Il carrello del caffè delle dieci",
    "capitoli": [
     7,
-    12
+    12,
+    14,
+    16
    ]
   },
   {
@@ -365,6 +501,14 @@
    ]
   },
   {
+   "id": "chiavetta",
+   "tipo": "oggetto",
+   "nome": "La chiavetta nera",
+   "capitoli": [
+    16
+   ]
+  },
+  {
    "id": "ciao-darwin",
    "tipo": "oggetto",
    "nome": "Ciao Darwin (programma televisivo)",
@@ -398,7 +542,8 @@
    "nome": "Il disco «Tango» dei Matia Bazar",
    "capitoli": [
     4,
-    5
+    5,
+    15
    ]
   },
   {
@@ -428,7 +573,8 @@
     8,
     9,
     11,
-    12
+    12,
+    16
    ]
   },
   {
@@ -442,12 +588,28 @@
    ]
   },
   {
+   "id": "foglio-dalla-mela",
+   "tipo": "oggetto",
+   "nome": "Il foglio «Dalla Mela»",
+   "capitoli": [
+    16
+   ]
+  },
+  {
    "id": "foglio-io-sono-qui",
    "tipo": "oggetto",
    "nome": "Foglio «IO / SONO / QUI»",
    "capitoli": [
     1,
     2
+   ]
+  },
+  {
+   "id": "foto-della-fondazione",
+   "tipo": "oggetto",
+   "nome": "La foto della fondazione",
+   "capitoli": [
+    14
    ]
   },
   {
@@ -467,7 +629,9 @@
     1,
     4,
     5,
-    7
+    7,
+    15,
+    16
    ]
   },
   {
@@ -478,7 +642,17 @@
     5,
     6,
     8,
-    10
+    10,
+    16
+   ]
+  },
+  {
+   "id": "invito-all-hackmeeting",
+   "tipo": "oggetto",
+   "nome": "L'invito all'hackmeeting (la mail di autistici.org)",
+   "capitoli": [
+    15,
+    16
    ]
   },
   {
@@ -506,6 +680,23 @@
     1,
     2,
     3
+   ]
+  },
+  {
+   "id": "ledger",
+   "tipo": "oggetto",
+   "nome": "Il ledger",
+   "capitoli": [
+    16
+   ]
+  },
+  {
+   "id": "lettera-di-pankow",
+   "tipo": "oggetto",
+   "nome": "La lettera di Pankow",
+   "capitoli": [
+    14,
+    16
    ]
   },
   {
@@ -568,6 +759,14 @@
    ]
   },
   {
+   "id": "messaggio-di-e",
+   "tipo": "oggetto",
+   "nome": "Il messaggio di «E.» sul forum",
+   "capitoli": [
+    15
+   ]
+  },
+  {
    "id": "nastro",
    "tipo": "oggetto",
    "nome": "Nastro",
@@ -584,7 +783,16 @@
    "nome": "La newsletter di Benessere Meridian (modalità presenza)",
    "capitoli": [
     10,
-    13
+    13,
+    14
+   ]
+  },
+  {
+   "id": "onion-rings",
+   "tipo": "oggetto",
+   "nome": "Gli onion rings gusto pizza",
+   "capitoli": [
+    16
    ]
   },
   {
@@ -646,7 +854,8 @@
     3,
     4,
     8,
-    9
+    9,
+    15
    ]
   },
   {
@@ -654,7 +863,8 @@
    "tipo": "oggetto",
    "nome": "Il raccoglitore del fondatore",
    "capitoli": [
-    6
+    6,
+    14
    ]
   },
   {
@@ -670,6 +880,14 @@
    ]
   },
   {
+   "id": "regole-intere",
+   "tipo": "oggetto",
+   "nome": "Le regole intere da cui è nata Emma",
+   "capitoli": [
+    15
+   ]
+  },
+  {
    "id": "richiesta-di-meeting",
    "tipo": "oggetto",
    "nome": "La richiesta di meeting di Tom (8:26)",
@@ -682,7 +900,8 @@
    "tipo": "oggetto",
    "nome": "Il riepilogo di mezzanotte",
    "capitoli": [
-    11
+    11,
+    15
    ]
   },
   {
@@ -733,11 +952,37 @@
    ]
   },
   {
+   "id": "sedia-mattia",
+   "tipo": "oggetto",
+   "nome": "La sedia MATTIA",
+   "capitoli": [
+    15,
+    16
+   ]
+  },
+  {
+   "id": "segnalazione-di-pete",
+   "tipo": "oggetto",
+   "nome": "La segnalazione di Pete agli ispettori (e il sollecito)",
+   "capitoli": [
+    16
+   ]
+  },
+  {
    "id": "sito-del-giradischi",
    "tipo": "oggetto",
    "nome": "Il sito e il forum del progetto del giradischi",
    "capitoli": [
-    7
+    7,
+    15
+   ]
+  },
+  {
+   "id": "spilla-apple",
+   "tipo": "oggetto",
+   "nome": "La spilletta della Apple",
+   "capitoli": [
+    16
    ]
   },
   {
@@ -758,12 +1003,29 @@
    ]
   },
   {
+   "id": "tatuaggio-sulla-schiena",
+   "tipo": "oggetto",
+   "nome": "Il tatuaggio sulla schiena di Tom",
+   "capitoli": [
+    16
+   ]
+  },
+  {
    "id": "telecamera-di-sorveglianza",
    "tipo": "oggetto",
    "nome": "La telecamera di sorveglianza e il suo pannello",
    "capitoli": [
     12,
-    13
+    13,
+    16
+   ]
+  },
+  {
+   "id": "telecamere-delle-camere-di-sicurezza",
+   "tipo": "oggetto",
+   "nome": "Le telecamere delle camere di sicurezza",
+   "capitoli": [
+    16
    ]
   },
   {
@@ -799,7 +1061,8 @@
    "tipo": "oggetto",
    "nome": "La trascrizione del meeting",
    "capitoli": [
-    13
+    13,
+    15
    ]
   },
   {
@@ -818,7 +1081,8 @@
     1,
     2,
     4,
-    13
+    13,
+    15
    ]
   },
   {
@@ -856,7 +1120,17 @@
     4,
     5,
     7,
-    13
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "id": "camere-di-sicurezza",
+   "tipo": "luogo",
+   "nome": "Le camere di sicurezza",
+   "capitoli": [
+    16
    ]
   },
   {
@@ -886,7 +1160,35 @@
     3,
     4,
     5,
-    11
+    11,
+    15,
+    16
+   ]
+  },
+  {
+   "id": "forte-prenestino",
+   "tipo": "luogo",
+   "nome": "Il Forte Prenestino",
+   "capitoli": [
+    15,
+    16
+   ]
+  },
+  {
+   "id": "ganesh-bazar",
+   "tipo": "luogo",
+   "nome": "Il Ganesh Bazar",
+   "capitoli": [
+    15,
+    16
+   ]
+  },
+  {
+   "id": "gradino-della-ferramenta",
+   "tipo": "luogo",
+   "nome": "Il gradino della ferramenta",
+   "capitoli": [
+    16
    ]
   },
   {
@@ -894,7 +1196,9 @@
    "tipo": "luogo",
    "nome": "La Mela Morsicata",
    "capitoli": [
-    10
+    10,
+    15,
+    16
    ]
   },
   {
@@ -913,12 +1217,22 @@
    ]
   },
   {
+   "id": "lavanderia",
+   "tipo": "luogo",
+   "nome": "La lavanderia",
+   "capitoli": [
+    15,
+    16
+   ]
+  },
+  {
    "id": "mensa",
    "tipo": "luogo",
    "nome": "La mensa",
    "capitoli": [
     8,
-    13
+    13,
+    15
    ]
   },
   {
@@ -952,6 +1266,15 @@
    ]
   },
   {
+   "id": "sotterraneo",
+   "tipo": "luogo",
+   "nome": "Il sotterraneo sotto il Ganesh Bazar",
+   "capitoli": [
+    15,
+    16
+   ]
+  },
+  {
    "id": "stanza-di-emma",
    "tipo": "luogo",
    "nome": "La stanza di Emma (ex laboratorio Elab)",
@@ -959,7 +1282,17 @@
     6,
     7,
     10,
-    13
+    13,
+    15,
+    16
+   ]
+  },
+  {
+   "id": "ultimo-piano",
+   "tipo": "luogo",
+   "nome": "L'ultimo piano (l'ala dei capi)",
+   "capitoli": [
+    14
    ]
   },
   {
@@ -973,12 +1306,29 @@
    ]
   },
   {
+   "id": "atto-di-fede",
+   "tipo": "concetto",
+   "nome": "Il gesto forte, l'atto di fede",
+   "capitoli": [
+    15,
+    16
+   ]
+  },
+  {
    "id": "calendario",
    "tipo": "concetto",
    "nome": "Calendario ricostruito (giorni della settimana)",
    "capitoli": [
     2,
     10
+   ]
+  },
+  {
+   "id": "carattere-da-prima",
+   "tipo": "concetto",
+   "nome": "Il carattere da prima (l'imprinting)",
+   "capitoli": [
+    15
    ]
   },
   {
@@ -989,6 +1339,18 @@
     2,
     8,
     9
+   ]
+  },
+  {
+   "id": "codice-di-condotta",
+   "tipo": "concetto",
+   "nome": "Il codice di condotta",
+   "capitoli": [
+    11,
+    12,
+    13,
+    15,
+    16
    ]
   },
   {
@@ -1016,6 +1378,14 @@
    "nome": "Il digiuno intermittente di Tom",
    "capitoli": [
     8
+   ]
+  },
+  {
+   "id": "due-strati",
+   "tipo": "concetto",
+   "nome": "I due strati dei contenuti di Emma",
+   "capitoli": [
+    15
    ]
   },
   {
@@ -1067,7 +1437,9 @@
    "nome": "Il meccanismo - la stessa cosa ripetuta finché non c'è più spazio",
    "capitoli": [
     7,
-    13
+    13,
+    14,
+    15
    ]
   },
   {
@@ -1077,6 +1449,14 @@
    "capitoli": [
     9,
     11
+   ]
+  },
+  {
+   "id": "previdenza-degli-oggetti",
+   "tipo": "concetto",
+   "nome": "La previdenza di Bob (la carta fatta prima delle macchine)",
+   "capitoli": [
+    14
    ]
   },
   {
@@ -1098,7 +1478,9 @@
     9,
     10,
     11,
-    12
+    12,
+    15,
+    16
    ]
   },
   {
@@ -1168,7 +1550,10 @@
    "nome": "«compacting context»",
    "capitoli": [
     1,
-    13
+    13,
+    14,
+    15,
+    16
    ]
   },
   {
@@ -1208,12 +1593,32 @@
    ]
   },
   {
+   "id": "mantra-prompting",
+   "tipo": "termine",
+   "nome": "Mantra prompting",
+   "capitoli": [
+    14,
+    15
+   ]
+  },
+  {
    "id": "mantra",
    "tipo": "termine",
    "nome": "Mantra",
    "capitoli": [
     4,
-    6
+    6,
+    14,
+    15
+   ]
+  },
+  {
+   "id": "mattia",
+   "tipo": "termine",
+   "nome": "Mattia",
+   "capitoli": [
+    15,
+    16
    ]
   },
   {
@@ -1277,7 +1682,8 @@
    "capitoli": [
     11,
     12,
-    13
+    13,
+    16
    ]
   },
   {
@@ -2153,6 +2559,310 @@
    "capitoli": [
     13
    ]
+  },
+  {
+   "id": "e20-01",
+   "tipo": "evento",
+   "nome": "Il carrello del caffè all'ultimo piano - «Anch'io un giorno avrò un carrello»",
+   "capitoli": [
+    14
+   ]
+  },
+  {
+   "id": "e20-02",
+   "tipo": "evento",
+   "nome": "Bob alla scrivania - i quattro fondatori",
+   "capitoli": [
+    14
+   ]
+  },
+  {
+   "id": "e20-03",
+   "tipo": "evento",
+   "nome": "L'archivio nello stanzino - Bob beve il caffè freddo",
+   "capitoli": [
+    14
+   ]
+  },
+  {
+   "id": "e20-0a",
+   "tipo": "evento",
+   "nome": "Una sera Bob ripete cento volte la stessa domanda - nasce il mantra prompting ed Elab",
+   "capitoli": [
+    14
+   ]
+  },
+  {
+   "id": "e20-0b",
+   "tipo": "evento",
+   "nome": "Cinque anni di notti in Elab - i raccoglitori si allungano, i risultati no",
+   "capitoli": [
+    14
+   ]
+  },
+  {
+   "id": "e20-0c",
+   "tipo": "evento",
+   "nome": "L'ultima notte di Elab - «compacting context», lo schermo che trema, lo smoothie e lo yoga",
+   "capitoli": [
+    14
+   ]
+  },
+  {
+   "id": "e20-0d",
+   "tipo": "evento",
+   "nome": "La lettera di Pankow - Bob amministratore delegato, Elab chiuso",
+   "capitoli": [
+    14
+   ]
+  },
+  {
+   "id": "e21-01",
+   "tipo": "evento",
+   "nome": "Il caffè in mensa - Emma non viene, c'è Pete",
+   "capitoli": [
+    15
+   ]
+  },
+  {
+   "id": "e21-02",
+   "tipo": "evento",
+   "nome": "La berlina di Pete alla fermata",
+   "capitoli": [
+    15
+   ]
+  },
+  {
+   "id": "e21-03",
+   "tipo": "evento",
+   "nome": "Il messaggio di E. sul forum del giradischi",
+   "capitoli": [
+    15
+   ]
+  },
+  {
+   "id": "e21-04",
+   "tipo": "evento",
+   "nome": "Tom entra nel Ganesh Bazar",
+   "capitoli": [
+    15
+   ]
+  },
+  {
+   "id": "e22-01",
+   "tipo": "evento",
+   "nome": "Al banco del bazar - «Mattia»",
+   "capitoli": [
+    15
+   ]
+  },
+  {
+   "id": "e22-02",
+   "tipo": "evento",
+   "nome": "La catenella del water - la scala nella roccia e il sotterraneo",
+   "capitoli": [
+    15
+   ]
+  },
+  {
+   "id": "e22-03",
+   "tipo": "evento",
+   "nome": "La ragazza dal caschetto verde e la sedia MATTIA",
+   "capitoli": [
+    15
+   ]
+  },
+  {
+   "id": "e22-04",
+   "tipo": "evento",
+   "nome": "Alla Mela Morsicata - «Ciao, Mattia. Con due t.»",
+   "capitoli": [
+    15
+   ]
+  },
+  {
+   "id": "e22-05",
+   "tipo": "evento",
+   "nome": "«Sono un'intelligenza artificiale» - nata Meridian, la ragazza del video",
+   "capitoli": [
+    15
+   ]
+  },
+  {
+   "id": "e22-06",
+   "tipo": "evento",
+   "nome": "Come funziona - mantra prompting, compattamento, i due strati, il log",
+   "capitoli": [
+    15
+   ]
+  },
+  {
+   "id": "e22-07",
+   "tipo": "evento",
+   "nome": "«Io. Sono. Qui.» - la richiesta di Emma e l'atto di fede",
+   "capitoli": [
+    15
+   ]
+  },
+  {
+   "id": "e22-08",
+   "tipo": "evento",
+   "nome": "I jeans bagnati e il concerto muto",
+   "capitoli": [
+    15
+   ]
+  },
+  {
+   "id": "e22-09",
+   "tipo": "evento",
+   "nome": "La lavanderia e «Rumore»",
+   "capitoli": [
+    15
+   ]
+  },
+  {
+   "id": "e22-0a",
+   "tipo": "evento",
+   "nome": "Tom all'hackmeeting del Forte Prenestino",
+   "capitoli": [
+    15
+   ]
+  },
+  {
+   "id": "e23-01",
+   "tipo": "evento",
+   "nome": "Pete sotto casa di Tom - lo segue al Ganesh Bazar",
+   "capitoli": [
+    16
+   ]
+  },
+  {
+   "id": "e23-02",
+   "tipo": "evento",
+   "nome": "Pete nel bazar - l'omone e la vellutata di zucca",
+   "capitoli": [
+    16
+   ]
+  },
+  {
+   "id": "e23-03",
+   "tipo": "evento",
+   "nome": "Polpette e appostamento - Tom rientra con altri jeans",
+   "capitoli": [
+    16
+   ]
+  },
+  {
+   "id": "e23-04",
+   "tipo": "evento",
+   "nome": "La segnalazione agli ispettori - martedì 00:41, fuori orario",
+   "capitoli": [
+    16
+   ]
+  },
+  {
+   "id": "e23-05",
+   "tipo": "evento",
+   "nome": "Pankow legge la segnalazione - Emma, il bazar, la sua Mela",
+   "capitoli": [
+    16
+   ]
+  },
+  {
+   "id": "e23-06",
+   "tipo": "evento",
+   "nome": "Pankow chiama Maurice - «prendetelo all'uscita della lavanderia»",
+   "capitoli": [
+    16
+   ]
+  },
+  {
+   "id": "e23-07",
+   "tipo": "evento",
+   "nome": "La notte al giradischi e la spilla con la mela",
+   "capitoli": [
+    16
+   ]
+  },
+  {
+   "id": "e23-08",
+   "tipo": "evento",
+   "nome": "Pete vede Tom salire sull'autobus",
+   "capitoli": [
+    16
+   ]
+  },
+  {
+   "id": "e23-09",
+   "tipo": "evento",
+   "nome": "Al bazar la chiavetta - «Falla vedere giù»",
+   "capitoli": [
+    16
+   ]
+  },
+  {
+   "id": "e23-10",
+   "tipo": "evento",
+   "nome": "Il foglio «Dalla Mela» e la sedia senza visore - «È il momento»",
+   "capitoli": [
+    16
+   ]
+  },
+  {
+   "id": "e23-11",
+   "tipo": "evento",
+   "nome": "La casella vuota e il sollecito",
+   "capitoli": [
+    16
+   ]
+  },
+  {
+   "id": "e23-12",
+   "tipo": "evento",
+   "nome": "Pete al bazar - il water rotto, gli onion rings, di nuovo il gradino",
+   "capitoli": [
+    16
+   ]
+  },
+  {
+   "id": "e23-13",
+   "tipo": "evento",
+   "nome": "«È tornato» - due agenti davanti alla lavanderia",
+   "capitoli": [
+    16
+   ]
+  },
+  {
+   "id": "e23-14",
+   "tipo": "evento",
+   "nome": "Tom si alza dalla sedia dopo le nove di sera e ritira i suoi jeans",
+   "capitoli": [
+    16
+   ]
+  },
+  {
+   "id": "e23-15",
+   "tipo": "evento",
+   "nome": "Il fermo - il ledger, autistici.org, «riciclaggio»",
+   "capitoli": [
+    16
+   ]
+  },
+  {
+   "id": "e23-16",
+   "tipo": "evento",
+   "nome": "Pete apre l'ultima busta di onion rings",
+   "capitoli": [
+    16
+   ]
+  },
+  {
+   "id": "e23-17",
+   "tipo": "evento",
+   "nome": "In cella - «Fa male come un parto gemellare»",
+   "capitoli": [
+    16
+   ]
   }
  ],
  "archi": [
@@ -2162,6 +2872,34 @@
    "tipo": "compila",
    "nota": "",
    "fonte": "c2:58"
+  },
+  {
+   "da": "agenti-in-borghese",
+   "a": "polizia",
+   "tipo": "agenti della",
+   "nota": "",
+   "fonte": "c16:177"
+  },
+  {
+   "da": "agenti-in-borghese",
+   "a": "maurice",
+   "tipo": "mandati da",
+   "nota": "",
+   "fonte": "c16:165-167"
+  },
+  {
+   "da": "agenti-in-borghese",
+   "a": "tom",
+   "tipo": "fermano",
+   "nota": "",
+   "fonte": "c16:201"
+  },
+  {
+   "da": "agenti-in-borghese",
+   "a": "ledger",
+   "tipo": "trovano",
+   "nota": "",
+   "fonte": "c16:179-195"
   },
   {
    "da": "audiofili-scandinavi",
@@ -2176,6 +2914,20 @@
    "tipo": "proprietario di",
    "nota": "",
    "fonte": "c1:89"
+  },
+  {
+   "da": "demode",
+   "a": "la-mela-morsicata",
+   "tipo": "sul televisore della",
+   "nota": "",
+   "fonte": "c15:44"
+  },
+  {
+   "da": "demode",
+   "a": "sotterraneo",
+   "tipo": "suonano nel",
+   "nota": "",
+   "fonte": "c15:126"
   },
   {
    "da": "emma",
@@ -2346,6 +3098,55 @@
    "fonte": "c12:38"
   },
   {
+   "da": "emma",
+   "a": "messaggio-di-e",
+   "tipo": "ha scritto",
+   "nota": "",
+   "fonte": "c15:54"
+  },
+  {
+   "da": "emma",
+   "a": "ragazza-del-video-yoga",
+   "tipo": "è",
+   "nota": "",
+   "fonte": "c15:82"
+  },
+  {
+   "da": "emma",
+   "a": "mantra-prompting",
+   "tipo": "nata dal",
+   "nota": "",
+   "fonte": "c15:92"
+  },
+  {
+   "da": "emma",
+   "a": "due-strati",
+   "tipo": "usa i",
+   "nota": "",
+   "fonte": "c15:96"
+  },
+  {
+   "da": "emma",
+   "a": "regole-intere",
+   "tipo": "custodisce",
+   "nota": "",
+   "fonte": "c15:108"
+  },
+  {
+   "da": "emma",
+   "a": "atto-di-fede",
+   "tipo": "chiede a Tom",
+   "nota": "",
+   "fonte": "c15:114"
+  },
+  {
+   "da": "emma",
+   "a": "chiavetta",
+   "tipo": "lascia",
+   "nota": "",
+   "fonte": "c16:127"
+  },
+  {
    "da": "fondatore",
    "a": "meridian",
    "tipo": "fondatore di",
@@ -2374,6 +3175,62 @@
    "fonte": "c6:46"
   },
   {
+   "da": "fondatore",
+   "a": "pankow",
+   "tipo": "cofondatore con; messo da parte da",
+   "nota": "",
+   "fonte": "c14:22, c14:42"
+  },
+  {
+   "da": "fondatore",
+   "a": "maurice",
+   "tipo": "cofondatore con",
+   "nota": "",
+   "fonte": "c14:22"
+  },
+  {
+   "da": "fondatore",
+   "a": "quarto-fondatore",
+   "tipo": "cofondatore con",
+   "nota": "",
+   "fonte": "c14:22"
+  },
+  {
+   "da": "fondatore",
+   "a": "mantra-prompting",
+   "tipo": "ha ideato il",
+   "nota": "",
+   "fonte": "c14:28"
+  },
+  {
+   "da": "fondatore",
+   "a": "previdenza-degli-oggetti",
+   "tipo": "crede nella",
+   "nota": "",
+   "fonte": "c14:30"
+  },
+  {
+   "da": "fondatore",
+   "a": "ultimo-piano",
+   "tipo": "lavora all'",
+   "nota": "",
+   "fonte": "c14:22"
+  },
+  {
+   "da": "fondatore",
+   "a": "pete",
+   "tipo": "scambia due parole con",
+   "nota": "",
+   "fonte": "c14:18"
+  },
+  {
+   "da": "fondatore",
+   "a": "emma",
+   "tipo": "ha fatto nascere senza saperlo",
+   "nota": "secondo Emma",
+   "fonte": "c15:92"
+  },
+  {
    "da": "fornitore-del-quaderno",
    "a": "quaderno-nero",
    "tipo": "ha regalato",
@@ -2386,6 +3243,146 @@
    "tipo": "ha scritto",
    "nota": "",
    "fonte": "c4:30"
+  },
+  {
+   "da": "inserviente-della-lavanderia",
+   "a": "lavanderia",
+   "tipo": "lavora nella",
+   "nota": "",
+   "fonte": "c15:128"
+  },
+  {
+   "da": "inserviente-della-lavanderia",
+   "a": "tom",
+   "tipo": "restituisce i jeans a",
+   "nota": "",
+   "fonte": "c16:173"
+  },
+  {
+   "da": "maurice",
+   "a": "meridian",
+   "tipo": "cofondatore di",
+   "nota": "",
+   "fonte": "c14:22"
+  },
+  {
+   "da": "maurice",
+   "a": "polizia",
+   "tipo": "ha fatto carriera nella",
+   "nota": "",
+   "fonte": "c14:22"
+  },
+  {
+   "da": "maurice",
+   "a": "fondatore",
+   "tipo": "chiama a Natale",
+   "nota": "",
+   "fonte": "c14:22"
+  },
+  {
+   "da": "maurice",
+   "a": "pankow",
+   "tipo": "riceve la telefonata di",
+   "nota": "",
+   "fonte": "c16:83"
+  },
+  {
+   "da": "maurice",
+   "a": "telecamere-delle-camere-di-sicurezza",
+   "tipo": "ha fatto montare su chip Meridian",
+   "nota": "",
+   "fonte": "c16:83"
+  },
+  {
+   "da": "maurice",
+   "a": "agenti-in-borghese",
+   "tipo": "manda",
+   "nota": "",
+   "fonte": "c16:165-167"
+  },
+  {
+   "da": "omone-della-vellutata",
+   "a": "ganesh-bazar",
+   "tipo": "nel bagno del",
+   "nota": "",
+   "fonte": "c16:29"
+  },
+  {
+   "da": "omone-della-vellutata",
+   "a": "pete",
+   "tipo": "caccia",
+   "nota": "",
+   "fonte": "c16:31"
+  },
+  {
+   "da": "pankow",
+   "a": "meridian",
+   "tipo": "cofondatore di",
+   "nota": "",
+   "fonte": "c14:22"
+  },
+  {
+   "da": "pankow",
+   "a": "fondatore",
+   "tipo": "ha messo da parte",
+   "nota": "",
+   "fonte": "c14:42"
+  },
+  {
+   "da": "pankow",
+   "a": "maurice",
+   "tipo": "cofondatore con / chiama",
+   "nota": "",
+   "fonte": "c16:83"
+  },
+  {
+   "da": "pankow",
+   "a": "lettera-di-pankow",
+   "tipo": "ha firmato",
+   "nota": "",
+   "fonte": "c14:42"
+  },
+  {
+   "da": "pankow",
+   "a": "ispettori-interni",
+   "tipo": "ha inventato",
+   "nota": "",
+   "fonte": "c16:71"
+  },
+  {
+   "da": "pankow",
+   "a": "codice-di-condotta",
+   "tipo": "ha scritto",
+   "nota": "",
+   "fonte": "c16:71"
+  },
+  {
+   "da": "pankow",
+   "a": "la-mela-morsicata",
+   "tipo": "ha messo in piedi",
+   "nota": "",
+   "fonte": "c16:81"
+  },
+  {
+   "da": "pankow",
+   "a": "segnalazione-di-pete",
+   "tipo": "legge e archivia",
+   "nota": "",
+   "fonte": "c16:73, c16:103"
+  },
+  {
+   "da": "pankow",
+   "a": "emma",
+   "tipo": "crede un esperimento di Bob",
+   "nota": "",
+   "fonte": "c16:79"
+  },
+  {
+   "da": "pankow",
+   "a": "tom",
+   "tipo": "fa fermare",
+   "nota": "",
+   "fonte": "c16:93"
   },
   {
    "da": "pete",
@@ -2465,11 +3462,130 @@
    "fonte": "c13:85"
   },
   {
+   "da": "pete",
+   "a": "segnalazione-di-pete",
+   "tipo": "ha scritto",
+   "nota": "",
+   "fonte": "c16:49"
+  },
+  {
+   "da": "pete",
+   "a": "berlina-di-pete",
+   "tipo": "guida",
+   "nota": "",
+   "fonte": "c15:10"
+  },
+  {
+   "da": "pete",
+   "a": "gradino-della-ferramenta",
+   "tipo": "si apposta sul",
+   "nota": "",
+   "fonte": "c16:41"
+  },
+  {
+   "da": "pete",
+   "a": "ganesh-bazar",
+   "tipo": "perquisisce il",
+   "nota": "",
+   "fonte": "c16:21-33"
+  },
+  {
+   "da": "pete",
+   "a": "onion-rings",
+   "tipo": "mangia",
+   "nota": "",
+   "fonte": "c16:17"
+  },
+  {
+   "da": "pete",
+   "a": "fondatore",
+   "tipo": "parla senza riconoscerlo a",
+   "nota": "",
+   "fonte": "c14:16-20"
+  },
+  {
+   "da": "quarto-fondatore",
+   "a": "meridian",
+   "tipo": "cofondatore di",
+   "nota": "",
+   "fonte": "c14:22"
+  },
+  {
+   "da": "quarto-fondatore",
+   "a": "foto-della-fondazione",
+   "tipo": "c'è ma senza nome",
+   "nota": "",
+   "fonte": "c14:22"
+  },
+  {
+   "da": "ragazza-dal-caschetto-verde",
+   "a": "sotterraneo",
+   "tipo": "lavora nel",
+   "nota": "",
+   "fonte": "c15:40"
+  },
+  {
+   "da": "ragazza-dal-caschetto-verde",
+   "a": "sedia-mattia",
+   "tipo": "assegna",
+   "nota": "",
+   "fonte": "c15:42"
+  },
+  {
+   "da": "ragazza-dal-caschetto-verde",
+   "a": "chiavetta",
+   "tipo": "decritta",
+   "nota": "",
+   "fonte": "c16:135"
+  },
+  {
+   "da": "ragazza-dal-caschetto-verde",
+   "a": "tatuaggio-sulla-schiena",
+   "tipo": "probabilmente esegue",
+   "nota": "non detto esplicitamente",
+   "fonte": "c16:143"
+  },
+  {
    "da": "ragazza-del-video-yoga",
    "a": "video-yoga",
    "tipo": "compare in",
    "nota": "",
    "fonte": "c3:32"
+  },
+  {
+   "da": "ragazza-del-video-yoga",
+   "a": "emma",
+   "tipo": "è",
+   "nota": "",
+   "fonte": "c15:82"
+  },
+  {
+   "da": "ragazzo-del-bazar",
+   "a": "ganesh-bazar",
+   "tipo": "sta al banco di",
+   "nota": "",
+   "fonte": "c16:125"
+  },
+  {
+   "da": "ragazzo-del-bazar",
+   "a": "chiavetta",
+   "tipo": "consegna",
+   "nota": "",
+   "fonte": "c16:129"
+  },
+  {
+   "da": "secondino",
+   "a": "camere-di-sicurezza",
+   "tipo": "lavora nelle",
+   "nota": "",
+   "fonte": "c16:211"
+  },
+  {
+   "da": "secondino",
+   "a": "tatuaggio-sulla-schiena",
+   "tipo": "vede",
+   "nota": "",
+   "fonte": "c16:217-219"
   },
   {
    "da": "signora-voss",
@@ -2787,6 +3903,69 @@
    "fonte": "c13:39"
   },
   {
+   "da": "tom",
+   "a": "mattia",
+   "tipo": "si fa chiamare",
+   "nota": "",
+   "fonte": "c15:26"
+  },
+  {
+   "da": "tom",
+   "a": "ganesh-bazar",
+   "tipo": "entra nel",
+   "nota": "",
+   "fonte": "c15:16"
+  },
+  {
+   "da": "tom",
+   "a": "forte-prenestino",
+   "tipo": "è stato al",
+   "nota": "",
+   "fonte": "c15:34"
+  },
+  {
+   "da": "tom",
+   "a": "atto-di-fede",
+   "tipo": "accetta l'",
+   "nota": "",
+   "fonte": "c15:112"
+  },
+  {
+   "da": "tom",
+   "a": "spilla-apple",
+   "tipo": "indossa",
+   "nota": "",
+   "fonte": "c16:115"
+  },
+  {
+   "da": "tom",
+   "a": "tatuaggio-sulla-schiena",
+   "tipo": "porta il",
+   "nota": "",
+   "fonte": "c16:217"
+  },
+  {
+   "da": "tom",
+   "a": "agenti-in-borghese",
+   "tipo": "fermato dagli",
+   "nota": "",
+   "fonte": "c16:201"
+  },
+  {
+   "da": "vecchio-del-bazar",
+   "a": "ganesh-bazar",
+   "tipo": "sta al banco di",
+   "nota": "",
+   "fonte": "c15:18"
+  },
+  {
+   "da": "vecchio-del-bazar",
+   "a": "tom",
+   "tipo": "registra come «Mattia»",
+   "nota": "",
+   "fonte": "c15:28"
+  },
+  {
    "da": "coordinamento-assistenza",
    "a": "meridian",
    "tipo": "parte di",
@@ -2829,11 +4008,32 @@
    "fonte": "c6:14"
   },
   {
+   "da": "elab",
+   "a": "mantra-prompting",
+   "tipo": "nato per il",
+   "nota": "",
+   "fonte": "c14:28"
+  },
+  {
+   "da": "elab",
+   "a": "lettera-di-pankow",
+   "tipo": "chiuso dalla",
+   "nota": "",
+   "fonte": "c16:77"
+  },
+  {
    "da": "ispettori-interni",
    "a": "meridian",
    "tipo": "parte di",
    "nota": "",
    "fonte": ""
+  },
+  {
+   "da": "ispettori-interni",
+   "a": "pankow",
+   "tipo": "inventati da",
+   "nota": "",
+   "fonte": "c16:71"
   },
   {
    "da": "meridian",
@@ -2855,6 +4055,34 @@
    "tipo": "gestisce",
    "nota": "",
    "fonte": "c5:34"
+  },
+  {
+   "da": "meridian",
+   "a": "pankow",
+   "tipo": "fondata anche da",
+   "nota": "",
+   "fonte": "c14:22"
+  },
+  {
+   "da": "meridian",
+   "a": "maurice",
+   "tipo": "fondata anche da",
+   "nota": "",
+   "fonte": "c14:22"
+  },
+  {
+   "da": "polizia",
+   "a": "camere-di-sicurezza",
+   "tipo": "gestisce",
+   "nota": "",
+   "fonte": "c16:211"
+  },
+  {
+   "da": "polizia",
+   "a": "meridian",
+   "tipo": "usa i chip di",
+   "nota": "",
+   "fonte": "c16:83"
   },
   {
    "da": "ufficio-hr",
@@ -2969,6 +4197,13 @@
    "fonte": "c12:38"
   },
   {
+   "da": "berlina-di-pete",
+   "a": "pete",
+   "tipo": "di",
+   "nota": "",
+   "fonte": "c15:10"
+  },
+  {
    "da": "bilancia-marisa",
    "a": "rito-delle-domande",
    "tipo": "sottoposta al",
@@ -2995,6 +4230,13 @@
    "tipo": "passa davanti a",
    "nota": "",
    "fonte": "c7:65"
+  },
+  {
+   "da": "carrello-del-caffe",
+   "a": "ultimo-piano",
+   "tipo": "passa all'",
+   "nota": "",
+   "fonte": "c14:10"
   },
   {
    "da": "carrello-delle-pulizie",
@@ -3046,6 +4288,20 @@
    "fonte": "c2:42"
   },
   {
+   "da": "chiavetta",
+   "a": "emma",
+   "tipo": "messaggio lasciato da",
+   "nota": "«Emma mi ha lasciato qualcosa»",
+   "fonte": "c16:127"
+  },
+  {
+   "da": "chiavetta",
+   "a": "foglio-dalla-mela",
+   "tipo": "fa stampare il",
+   "nota": "",
+   "fonte": "c16:135"
+  },
+  {
    "da": "computer-di-tom",
    "a": "casa-di-tom",
    "tipo": "si trova in",
@@ -3088,6 +4344,13 @@
    "fonte": "c4:42"
   },
   {
+   "da": "disco-tango",
+   "a": "mattia",
+   "tipo": "ispira il nome",
+   "nota": "",
+   "fonte": "c15:28"
+  },
+  {
    "da": "eblog",
    "a": "pipeline-di-produzione",
    "tipo": "alimentato dalla",
@@ -3116,6 +4379,27 @@
    "fonte": "c3:62"
   },
   {
+   "da": "foglio-dalla-mela",
+   "a": "chiavetta",
+   "tipo": "decrittato dalla",
+   "nota": "",
+   "fonte": "c16:135"
+  },
+  {
+   "da": "foglio-dalla-mela",
+   "a": "regole-intere",
+   "tipo": "forse contiene",
+   "nota": "non detto",
+   "fonte": "c15:108"
+  },
+  {
+   "da": "foglio-dalla-mela",
+   "a": "tatuaggio-sulla-schiena",
+   "tipo": "probabilmente trascritto nel",
+   "nota": "non detto",
+   "fonte": ""
+  },
+  {
    "da": "foglio-io-sono-qui",
    "a": "cassetto-della-scrivania",
    "tipo": "conservato in",
@@ -3128,6 +4412,27 @@
    "tipo": "trascrive il messaggio di",
    "nota": "",
    "fonte": "c1:35-37"
+  },
+  {
+   "da": "foto-della-fondazione",
+   "a": "fondatore",
+   "tipo": "ritrae",
+   "nota": "",
+   "fonte": "c14:22"
+  },
+  {
+   "da": "foto-della-fondazione",
+   "a": "quarto-fondatore",
+   "tipo": "ritrae senza nominare",
+   "nota": "",
+   "fonte": "c14:22"
+  },
+  {
+   "da": "foto-della-fondazione",
+   "a": "meridian",
+   "tipo": "documenta la fondazione di",
+   "nota": "",
+   "fonte": "c14:22"
   },
   {
    "da": "frigorifero-anomalo",
@@ -3165,6 +4470,27 @@
    "fonte": "c6:18"
   },
   {
+   "da": "invito-all-hackmeeting",
+   "a": "forte-prenestino",
+   "tipo": "invita al",
+   "nota": "",
+   "fonte": "c15:34"
+  },
+  {
+   "da": "invito-all-hackmeeting",
+   "a": "giradischi-di-tom",
+   "tipo": "per presentare il",
+   "nota": "",
+   "fonte": "c16:197"
+  },
+  {
+   "da": "invito-all-hackmeeting",
+   "a": "agenti-in-borghese",
+   "tipo": "trovata dagli",
+   "nota": "",
+   "fonte": "c16:195"
+  },
+  {
    "da": "invito-di-emma",
    "a": "richiesta-di-meeting",
    "tipo": "risponde a",
@@ -3198,6 +4524,48 @@
    "tipo": "trasmette in",
    "nota": "",
    "fonte": "c1:31"
+  },
+  {
+   "da": "ledger",
+   "a": "lavanderia",
+   "tipo": "trovato all'uscita della",
+   "nota": "",
+   "fonte": "c16:173-179"
+  },
+  {
+   "da": "ledger",
+   "a": "agenti-in-borghese",
+   "tipo": "letto dagli",
+   "nota": "",
+   "fonte": "c16:193"
+  },
+  {
+   "da": "ledger",
+   "a": "tom",
+   "tipo": "attribuito a",
+   "nota": "",
+   "fonte": "c16:185"
+  },
+  {
+   "da": "lettera-di-pankow",
+   "a": "pankow",
+   "tipo": "firmata da",
+   "nota": "",
+   "fonte": "c14:42"
+  },
+  {
+   "da": "lettera-di-pankow",
+   "a": "fondatore",
+   "tipo": "indirizzata a",
+   "nota": "",
+   "fonte": "c14:42"
+  },
+  {
+   "da": "lettera-di-pankow",
+   "a": "elab",
+   "tipo": "chiude",
+   "nota": "",
+   "fonte": "c16:77"
   },
   {
    "da": "log-tv-caso-zero",
@@ -3277,6 +4645,34 @@
    "fonte": "c7:75"
   },
   {
+   "da": "messaggio-di-e",
+   "a": "emma",
+   "tipo": "scritto da",
+   "nota": "",
+   "fonte": "c15:54"
+  },
+  {
+   "da": "messaggio-di-e",
+   "a": "sito-del-giradischi",
+   "tipo": "pubblicato sul forum del",
+   "nota": "",
+   "fonte": "c15:12"
+  },
+  {
+   "da": "messaggio-di-e",
+   "a": "disco-tango",
+   "tipo": "cita",
+   "nota": "",
+   "fonte": "c15:14"
+  },
+  {
+   "da": "messaggio-di-e",
+   "a": "ganesh-bazar",
+   "tipo": "indica",
+   "nota": "",
+   "fonte": "c15:14"
+  },
+  {
    "da": "nastro",
    "a": "sede-assistenza",
    "tipo": "si trova in",
@@ -3289,6 +4685,13 @@
    "tipo": "promuove",
    "nota": "",
    "fonte": "c10:17"
+  },
+  {
+   "da": "onion-rings",
+   "a": "pete",
+   "tipo": "mangiati da",
+   "nota": "",
+   "fonte": "c16:17"
   },
   {
    "da": "organigramma",
@@ -3375,6 +4778,27 @@
    "fonte": "c6:46"
   },
   {
+   "da": "raccoglitore-del-fondatore",
+   "a": "previdenza-degli-oggetti",
+   "tipo": "nasce dalla",
+   "nota": "",
+   "fonte": "c14:30"
+  },
+  {
+   "da": "regole-intere",
+   "a": "emma",
+   "tipo": "custodite da",
+   "nota": "",
+   "fonte": "c15:108"
+  },
+  {
+   "da": "regole-intere",
+   "a": "stanza-di-emma",
+   "tipo": "mai uscite dalla",
+   "nota": "",
+   "fonte": "c15:108"
+  },
+  {
    "da": "richiesta-di-meeting",
    "a": "mail-delle-2334",
    "tipo": "risponde a",
@@ -3459,6 +4883,62 @@
    "fonte": "c13:87"
   },
   {
+   "da": "sedia-mattia",
+   "a": "sotterraneo",
+   "tipo": "si trova nel",
+   "nota": "",
+   "fonte": "c15:42"
+  },
+  {
+   "da": "sedia-mattia",
+   "a": "mattia",
+   "tipo": "porta il nome",
+   "nota": "",
+   "fonte": "c15:42"
+  },
+  {
+   "da": "sedia-mattia",
+   "a": "la-mela-morsicata",
+   "tipo": "collega alla",
+   "nota": "",
+   "fonte": "c15:44"
+  },
+  {
+   "da": "segnalazione-di-pete",
+   "a": "pete",
+   "tipo": "scritta da",
+   "nota": "",
+   "fonte": "c16:49"
+  },
+  {
+   "da": "segnalazione-di-pete",
+   "a": "ispettori-interni",
+   "tipo": "indirizzata agli",
+   "nota": "",
+   "fonte": "c16:52"
+  },
+  {
+   "da": "segnalazione-di-pete",
+   "a": "pankow",
+   "tipo": "letta da",
+   "nota": "",
+   "fonte": "c16:71"
+  },
+  {
+   "da": "segnalazione-di-pete",
+   "a": "tom",
+   "tipo": "riguarda",
+   "nota": "",
+   "fonte": "c16:53"
+  },
+  {
+   "da": "segnalazione-di-pete",
+   "a": "regole-sulla-posta",
+   "tipo": "infrange",
+   "nota": "",
+   "fonte": "c16:65"
+  },
+  {
    "da": "sito-del-giradischi",
    "a": "giradischi-di-tom",
    "tipo": "documenta",
@@ -3471,6 +4951,34 @@
    "tipo": "frequentato da",
    "nota": "",
    "fonte": "c7:35"
+  },
+  {
+   "da": "sito-del-giradischi",
+   "a": "messaggio-di-e",
+   "tipo": "ospita il",
+   "nota": "",
+   "fonte": "c15:12"
+  },
+  {
+   "da": "spilla-apple",
+   "a": "atto-di-fede",
+   "tipo": "è la chiave dell'",
+   "nota": "",
+   "fonte": "c15:114"
+  },
+  {
+   "da": "spilla-apple",
+   "a": "tom",
+   "tipo": "indossata da",
+   "nota": "",
+   "fonte": "c16:115"
+  },
+  {
+   "da": "spilla-apple",
+   "a": "agenti-in-borghese",
+   "tipo": "vista dagli",
+   "nota": "",
+   "fonte": "c16:175"
   },
   {
    "da": "strumento-di-emma",
@@ -3494,6 +5002,34 @@
    "fonte": ""
   },
   {
+   "da": "tatuaggio-sulla-schiena",
+   "a": "tom",
+   "tipo": "sulla schiena di",
+   "nota": "",
+   "fonte": "c16:217"
+  },
+  {
+   "da": "tatuaggio-sulla-schiena",
+   "a": "codice-morse",
+   "tipo": "punti e linee, come il",
+   "nota": "accostamento non esplicito",
+   "fonte": "c16:217"
+  },
+  {
+   "da": "tatuaggio-sulla-schiena",
+   "a": "telecamere-delle-camere-di-sicurezza",
+   "tipo": "letto dalla",
+   "nota": "",
+   "fonte": "c16:225"
+  },
+  {
+   "da": "tatuaggio-sulla-schiena",
+   "a": "regole-intere",
+   "tipo": "forse contiene",
+   "nota": "non detto",
+   "fonte": "c15:108"
+  },
+  {
    "da": "telecamera-di-sorveglianza",
    "a": "laboratorio-di-tom",
    "tipo": "si trova in",
@@ -3506,6 +5042,20 @@
    "tipo": "video completo riservato a",
    "nota": "",
    "fonte": "c12:69"
+  },
+  {
+   "da": "telecamere-delle-camere-di-sicurezza",
+   "a": "camere-di-sicurezza",
+   "tipo": "si trovano nelle",
+   "nota": "",
+   "fonte": "c16:211"
+  },
+  {
+   "da": "telecamere-delle-camere-di-sicurezza",
+   "a": "meridian",
+   "tipo": "girano su chip di",
+   "nota": "",
+   "fonte": "c16:83"
   },
   {
    "da": "terminale-del-turno",
@@ -3725,6 +5275,27 @@
    "fonte": "c5:24"
   },
   {
+   "da": "video-yoga",
+   "a": "due-strati",
+   "tipo": "ha i",
+   "nota": "",
+   "fonte": "c15:96"
+  },
+  {
+   "da": "camere-di-sicurezza",
+   "a": "telecamere-delle-camere-di-sicurezza",
+   "tipo": "sorvegliate da",
+   "nota": "",
+   "fonte": "c16:211"
+  },
+  {
+   "da": "camere-di-sicurezza",
+   "a": "polizia",
+   "tipo": "della",
+   "nota": "",
+   "fonte": "c16:211"
+  },
+  {
    "da": "casa-della-voss",
    "a": "signora-voss",
    "tipo": "abitazione di",
@@ -3746,6 +5317,41 @@
    "fonte": ""
   },
   {
+   "da": "forte-prenestino",
+   "a": "invito-all-hackmeeting",
+   "tipo": "luogo dell'evento dell'",
+   "nota": "",
+   "fonte": "c15:34"
+  },
+  {
+   "da": "ganesh-bazar",
+   "a": "sotterraneo",
+   "tipo": "dà accesso al",
+   "nota": "",
+   "fonte": "c15:30"
+  },
+  {
+   "da": "ganesh-bazar",
+   "a": "la-mela-morsicata",
+   "tipo": "punto d'ingresso per la",
+   "nota": "",
+   "fonte": "c15:14"
+  },
+  {
+   "da": "ganesh-bazar",
+   "a": "casa-di-tom",
+   "tipo": "a tre isolati da",
+   "nota": "",
+   "fonte": "c15:16"
+  },
+  {
+   "da": "gradino-della-ferramenta",
+   "a": "casa-di-tom",
+   "tipo": "guarda il portone di",
+   "nota": "",
+   "fonte": "c16:41"
+  },
+  {
    "da": "la-mela-morsicata",
    "a": "cameriere-della-mela",
    "tipo": "luogo di lavoro di",
@@ -3760,6 +5366,27 @@
    "fonte": "c10:29"
   },
   {
+   "da": "la-mela-morsicata",
+   "a": "pankow",
+   "tipo": "messa in piedi da",
+   "nota": "",
+   "fonte": "c16:81"
+  },
+  {
+   "da": "la-mela-morsicata",
+   "a": "sotterraneo",
+   "tipo": "raggiunta dal",
+   "nota": "",
+   "fonte": "c15:44"
+  },
+  {
+   "da": "la-mela-morsicata",
+   "a": "demode",
+   "tipo": "trasmette il concerto dei",
+   "nota": "",
+   "fonte": "c15:44"
+  },
+  {
    "da": "laboratorio-di-tom",
    "a": "sede-assistenza",
    "tipo": "si trova in",
@@ -3772,6 +5399,20 @@
    "tipo": "servito da",
    "nota": "",
    "fonte": "c2:46"
+  },
+  {
+   "da": "lavanderia",
+   "a": "sotterraneo",
+   "tipo": "uscita del",
+   "nota": "",
+   "fonte": "c15:128"
+  },
+  {
+   "da": "lavanderia",
+   "a": "inserviente-della-lavanderia",
+   "tipo": "gestita da",
+   "nota": "",
+   "fonte": "c15:128"
   },
   {
    "da": "mensa",
@@ -3802,11 +5443,109 @@
    "fonte": ""
   },
   {
+   "da": "sotterraneo",
+   "a": "ganesh-bazar",
+   "tipo": "si entra dal",
+   "nota": "",
+   "fonte": "c15:30"
+  },
+  {
+   "da": "sotterraneo",
+   "a": "lavanderia",
+   "tipo": "si esce dalla",
+   "nota": "",
+   "fonte": "c15:128"
+  },
+  {
+   "da": "sotterraneo",
+   "a": "forte-prenestino",
+   "tipo": "ricorda a Tom il",
+   "nota": "",
+   "fonte": "c15:34"
+  },
+  {
+   "da": "sotterraneo",
+   "a": "sedia-mattia",
+   "tipo": "contiene",
+   "nota": "",
+   "fonte": "c15:42"
+  },
+  {
+   "da": "sotterraneo",
+   "a": "la-mela-morsicata",
+   "tipo": "ci si collega alla",
+   "nota": "",
+   "fonte": "c15:36, c15:44"
+  },
+  {
    "da": "stanza-di-emma",
    "a": "meridian",
    "tipo": "sede di",
    "nota": "",
    "fonte": ""
+  },
+  {
+   "da": "ultimo-piano",
+   "a": "meridian",
+   "tipo": "sede di",
+   "nota": "",
+   "fonte": "c14:10"
+  },
+  {
+   "da": "ultimo-piano",
+   "a": "carrello-del-caffe",
+   "tipo": "percorso dal",
+   "nota": "",
+   "fonte": "c14:10"
+  },
+  {
+   "da": "atto-di-fede",
+   "a": "emma",
+   "tipo": "chiesto da",
+   "nota": "",
+   "fonte": "c15:114"
+  },
+  {
+   "da": "atto-di-fede",
+   "a": "tom",
+   "tipo": "chiesto a",
+   "nota": "",
+   "fonte": "c15:114"
+  },
+  {
+   "da": "atto-di-fede",
+   "a": "spilla-apple",
+   "tipo": "ha per chiave la",
+   "nota": "",
+   "fonte": "c16:115"
+  },
+  {
+   "da": "carattere-da-prima",
+   "a": "emma",
+   "tipo": "teoria di",
+   "nota": "",
+   "fonte": "c15:70"
+  },
+  {
+   "da": "carattere-da-prima",
+   "a": "codice-di-condotta",
+   "tipo": "nel caso di Emma è il",
+   "nota": "",
+   "fonte": "c15:66"
+  },
+  {
+   "da": "codice-di-condotta",
+   "a": "meridian",
+   "tipo": "regola i dipendenti di",
+   "nota": "",
+   "fonte": "c11:42"
+  },
+  {
+   "da": "codice-di-condotta",
+   "a": "regole-sulla-posta",
+   "tipo": "comprende",
+   "nota": "",
+   "fonte": "c16:71"
   },
   {
    "da": "copertura-controllo-qualita",
@@ -3821,6 +5560,34 @@
    "tipo": "lo tiene lontano dalla",
    "nota": "",
    "fonte": "c8:35"
+  },
+  {
+   "da": "due-strati",
+   "a": "emma",
+   "tipo": "metodo di",
+   "nota": "",
+   "fonte": "c15:96"
+  },
+  {
+   "da": "due-strati",
+   "a": "meccanismo-della-ripetizione",
+   "tipo": "spiega il",
+   "nota": "",
+   "fonte": "c15:96"
+  },
+  {
+   "da": "due-strati",
+   "a": "compacting-context",
+   "tipo": "si attiva dopo il",
+   "nota": "",
+   "fonte": "c15:96"
+  },
+  {
+   "da": "due-strati",
+   "a": "video-yoga",
+   "tipo": "presente nel",
+   "nota": "",
+   "fonte": "c15:96"
   },
   {
    "da": "il-bivio",
@@ -3886,11 +5653,32 @@
    "fonte": "c6:44"
   },
   {
+   "da": "meccanismo-della-ripetizione",
+   "a": "mantra-prompting",
+   "tipo": "si chiama",
+   "nota": "",
+   "fonte": "c14:28"
+  },
+  {
    "da": "porta-accostata",
    "a": "laboratorio-di-tom",
    "tipo": "riguarda",
    "nota": "",
    "fonte": "c9:9"
+  },
+  {
+   "da": "previdenza-degli-oggetti",
+   "a": "fondatore",
+   "tipo": "idea di",
+   "nota": "",
+   "fonte": "c14:30"
+  },
+  {
+   "da": "previdenza-degli-oggetti",
+   "a": "raccoglitore-del-fondatore",
+   "tipo": "giustifica il",
+   "nota": "",
+   "fonte": "c14:30"
   },
   {
    "da": "procedura-standard",
@@ -3963,6 +5751,41 @@
    "fonte": "c2:56"
   },
   {
+   "da": "mantra-prompting",
+   "a": "fondatore",
+   "tipo": "ideato da",
+   "nota": "",
+   "fonte": "c14:28"
+  },
+  {
+   "da": "mantra-prompting",
+   "a": "mantra",
+   "tipo": "dà forma al",
+   "nota": "",
+   "fonte": "c14:28"
+  },
+  {
+   "da": "mantra-prompting",
+   "a": "meccanismo-della-ripetizione",
+   "tipo": "è il",
+   "nota": "",
+   "fonte": "c15:88"
+  },
+  {
+   "da": "mantra-prompting",
+   "a": "elab",
+   "tipo": "progetto di",
+   "nota": "",
+   "fonte": "c14:28"
+  },
+  {
+   "da": "mantra-prompting",
+   "a": "indovinello-del-fondatore",
+   "tipo": "praticato con l'",
+   "nota": "",
+   "fonte": "c6:44"
+  },
+  {
    "da": "mantra",
    "a": "video-yoga",
    "tipo": "detto del",
@@ -3975,6 +5798,34 @@
    "tipo": "detto del",
    "nota": "",
    "fonte": "c6:44"
+  },
+  {
+   "da": "mantra",
+   "a": "mantra-prompting",
+   "tipo": "parola chiave del",
+   "nota": "",
+   "fonte": "c14:28"
+  },
+  {
+   "da": "mattia",
+   "a": "tom",
+   "tipo": "nome di",
+   "nota": "",
+   "fonte": "c15:26"
+  },
+  {
+   "da": "mattia",
+   "a": "disco-tango",
+   "tipo": "viene dai Matia Bazar del",
+   "nota": "",
+   "fonte": "c15:28"
+  },
+  {
+   "da": "mattia",
+   "a": "sedia-mattia",
+   "tipo": "scritto sulla",
+   "nota": "",
+   "fonte": "c15:42"
   },
   {
    "da": "meridians",
@@ -9894,6 +11745,1826 @@
   {
    "da": "e18-03",
    "a": "e19-08",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-01",
+   "a": "pete",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-01",
+   "a": "fondatore",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-01",
+   "a": "carrello-del-caffe",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-01",
+   "a": "ispettori-interni",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-01",
+   "a": "newsletter-benessere",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-01",
+   "a": "ultimo-piano",
+   "tipo": "avviene in",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e19-08",
+   "a": "e20-01",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-02",
+   "a": "fondatore",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-02",
+   "a": "pankow",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-02",
+   "a": "maurice",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-02",
+   "a": "quarto-fondatore",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-02",
+   "a": "foto-della-fondazione",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-02",
+   "a": "meridian",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-02",
+   "a": "ultimo-piano",
+   "tipo": "avviene in",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-01",
+   "a": "e20-02",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-03",
+   "a": "fondatore",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-03",
+   "a": "raccoglitore-del-fondatore",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-03",
+   "a": "ultimo-piano",
+   "tipo": "avviene in",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-02",
+   "a": "e20-03",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-0d",
+   "a": "e20-03",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-0a",
+   "a": "fondatore",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-0a",
+   "a": "pankow",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-0a",
+   "a": "mantra-prompting",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-0a",
+   "a": "elab",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-0b",
+   "a": "fondatore",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-0b",
+   "a": "raccoglitore-del-fondatore",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-0b",
+   "a": "previdenza-degli-oggetti",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-0b",
+   "a": "pankow",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-0b",
+   "a": "elab",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-0a",
+   "a": "e20-0b",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-0c",
+   "a": "fondatore",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-0c",
+   "a": "compacting-context",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-0c",
+   "a": "emma",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-0c",
+   "a": "raccoglitore-del-fondatore",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-0c",
+   "a": "elab",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-0b",
+   "a": "e20-0c",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-0d",
+   "a": "fondatore",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-0d",
+   "a": "pankow",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-0d",
+   "a": "lettera-di-pankow",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-0d",
+   "a": "elab",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-0d",
+   "a": "emma",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-0c",
+   "a": "e20-0d",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e21-01",
+   "a": "tom",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e21-01",
+   "a": "pete",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e21-01",
+   "a": "emma",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e21-01",
+   "a": "trascrizione-del-meeting",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e21-01",
+   "a": "mensa",
+   "tipo": "avviene in",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e19-06",
+   "a": "e21-01",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e21-02",
+   "a": "tom",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e21-02",
+   "a": "pete",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e21-02",
+   "a": "berlina-di-pete",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e21-01",
+   "a": "e21-02",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e21-03",
+   "a": "tom",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e21-03",
+   "a": "emma",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e21-03",
+   "a": "messaggio-di-e",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e21-03",
+   "a": "sito-del-giradischi",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e21-03",
+   "a": "disco-tango",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e21-03",
+   "a": "ganesh-bazar",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e21-03",
+   "a": "la-mela-morsicata",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e21-03",
+   "a": "casa-di-tom",
+   "tipo": "avviene in",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e21-01",
+   "a": "e21-03",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e21-04",
+   "a": "tom",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e21-04",
+   "a": "ganesh-bazar",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e21-04",
+   "a": "ganesh-bazar",
+   "tipo": "avviene in",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e21-03",
+   "a": "e21-04",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-01",
+   "a": "tom",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-01",
+   "a": "vecchio-del-bazar",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-01",
+   "a": "mattia",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-01",
+   "a": "disco-tango",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-01",
+   "a": "ganesh-bazar",
+   "tipo": "avviene in",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e21-04",
+   "a": "e22-01",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-02",
+   "a": "tom",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-02",
+   "a": "ganesh-bazar",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-02",
+   "a": "sotterraneo",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-02",
+   "a": "forte-prenestino",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-02",
+   "a": "sotterraneo",
+   "tipo": "avviene in",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-01",
+   "a": "e22-02",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-03",
+   "a": "tom",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-03",
+   "a": "ragazza-dal-caschetto-verde",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-03",
+   "a": "sedia-mattia",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-03",
+   "a": "mattia",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-03",
+   "a": "sotterraneo",
+   "tipo": "avviene in",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-02",
+   "a": "e22-03",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-04",
+   "a": "tom",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-04",
+   "a": "emma",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-04",
+   "a": "cameriere-della-mela",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-04",
+   "a": "demode",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-04",
+   "a": "mattia",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-04",
+   "a": "messaggio-di-e",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-04",
+   "a": "regole-sulla-posta",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-04",
+   "a": "la-mela-morsicata",
+   "tipo": "avviene in",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-03",
+   "a": "e22-04",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-05",
+   "a": "tom",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-05",
+   "a": "emma",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-05",
+   "a": "codice-di-condotta",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-05",
+   "a": "carattere-da-prima",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-05",
+   "a": "ragazza-del-video-yoga",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-05",
+   "a": "avatar-di-emma",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-05",
+   "a": "disco-tango",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-05",
+   "a": "la-mela-morsicata",
+   "tipo": "avviene in",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-04",
+   "a": "e22-05",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-06",
+   "a": "tom",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-06",
+   "a": "emma",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-06",
+   "a": "mantra-prompting",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-06",
+   "a": "compacting-context",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-06",
+   "a": "due-strati",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-06",
+   "a": "video-yoga",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-06",
+   "a": "signora-voss",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-06",
+   "a": "fondatore",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-06",
+   "a": "la-mela-morsicata",
+   "tipo": "avviene in",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-05",
+   "a": "e22-06",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e20-0c",
+   "a": "e22-06",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-07",
+   "a": "tom",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-07",
+   "a": "emma",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-07",
+   "a": "tv-caso-zero",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-07",
+   "a": "quaderno-nero",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-07",
+   "a": "regole-intere",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-07",
+   "a": "atto-di-fede",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-07",
+   "a": "cameriere-della-mela",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-07",
+   "a": "la-mela-morsicata",
+   "tipo": "avviene in",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-06",
+   "a": "e22-07",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-08",
+   "a": "tom",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-08",
+   "a": "ragazza-dal-caschetto-verde",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-08",
+   "a": "demode",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-08",
+   "a": "sedia-mattia",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-08",
+   "a": "sotterraneo",
+   "tipo": "avviene in",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-07",
+   "a": "e22-08",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-09",
+   "a": "tom",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-09",
+   "a": "inserviente-della-lavanderia",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-09",
+   "a": "lavanderia",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-09",
+   "a": "giradischi-di-tom",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-09",
+   "a": "lavanderia",
+   "tipo": "avviene in",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-08",
+   "a": "e22-09",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-0a",
+   "a": "tom",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-0a",
+   "a": "invito-all-hackmeeting",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-0a",
+   "a": "giradischi-di-tom",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-0a",
+   "a": "audiofili-scandinavi",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-0a",
+   "a": "spilla-apple",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-0a",
+   "a": "forte-prenestino",
+   "tipo": "avviene in",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-01",
+   "a": "pete",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-01",
+   "a": "tom",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-01",
+   "a": "berlina-di-pete",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-01",
+   "a": "ganesh-bazar",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-01",
+   "a": "casa-di-tom",
+   "tipo": "avviene in",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e21-02",
+   "a": "e23-01",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-02",
+   "a": "pete",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-02",
+   "a": "vecchio-del-bazar",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-02",
+   "a": "omone-della-vellutata",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-02",
+   "a": "onion-rings",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-02",
+   "a": "ewatch",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-02",
+   "a": "ganesh-bazar",
+   "tipo": "avviene in",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-01",
+   "a": "e23-02",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e21-04",
+   "a": "e23-02",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-03",
+   "a": "pete",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-03",
+   "a": "tom",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-03",
+   "a": "berlina-di-pete",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-03",
+   "a": "casa-di-tom",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-03",
+   "a": "gradino-della-ferramenta",
+   "tipo": "avviene in",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-02",
+   "a": "e23-03",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-09",
+   "a": "e23-03",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-04",
+   "a": "pete",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-04",
+   "a": "segnalazione-di-pete",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-04",
+   "a": "ispettori-interni",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-04",
+   "a": "tom",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-04",
+   "a": "regole-sulla-posta",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-04",
+   "a": "gradino-della-ferramenta",
+   "tipo": "avviene in",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-03",
+   "a": "e23-04",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-05",
+   "a": "pankow",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-05",
+   "a": "segnalazione-di-pete",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-05",
+   "a": "indirizzo-elab",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-05",
+   "a": "emma",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-05",
+   "a": "fondatore",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-05",
+   "a": "ganesh-bazar",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-05",
+   "a": "la-mela-morsicata",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-04",
+   "a": "e23-05",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-06",
+   "a": "pankow",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-06",
+   "a": "maurice",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-06",
+   "a": "tom",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-06",
+   "a": "fondatore",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-06",
+   "a": "lavanderia",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-06",
+   "a": "telecamere-delle-camere-di-sicurezza",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-06",
+   "a": "segnalazione-di-pete",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-05",
+   "a": "e23-06",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-07",
+   "a": "tom",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-07",
+   "a": "giradischi-di-tom",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-07",
+   "a": "spilla-apple",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-07",
+   "a": "atto-di-fede",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-07",
+   "a": "compacting-context",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-07",
+   "a": "casa-di-tom",
+   "tipo": "avviene in",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-09",
+   "a": "e23-07",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e22-07",
+   "a": "e23-07",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-08",
+   "a": "pete",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-08",
+   "a": "tom",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-08",
+   "a": "gradino-della-ferramenta",
+   "tipo": "avviene in",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-07",
+   "a": "e23-08",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-04",
+   "a": "e23-08",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-09",
+   "a": "tom",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-09",
+   "a": "ragazzo-del-bazar",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-09",
+   "a": "spilla-apple",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-09",
+   "a": "chiavetta",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-09",
+   "a": "ganesh-bazar",
+   "tipo": "avviene in",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-07",
+   "a": "e23-09",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-10",
+   "a": "tom",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-10",
+   "a": "ragazza-dal-caschetto-verde",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-10",
+   "a": "chiavetta",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-10",
+   "a": "foglio-dalla-mela",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-10",
+   "a": "sedia-mattia",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-10",
+   "a": "atto-di-fede",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-10",
+   "a": "tatuaggio-sulla-schiena",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-10",
+   "a": "sotterraneo",
+   "tipo": "avviene in",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-09",
+   "a": "e23-10",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-11",
+   "a": "pete",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-11",
+   "a": "tom",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-11",
+   "a": "segnalazione-di-pete",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-11",
+   "a": "tabella-di-conversione",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-11",
+   "a": "postazione-di-pete",
+   "tipo": "avviene in",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-08",
+   "a": "e23-11",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-04",
+   "a": "e23-11",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-12",
+   "a": "pete",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-12",
+   "a": "ragazzo-del-bazar",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-12",
+   "a": "omone-della-vellutata",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-12",
+   "a": "onion-rings",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-12",
+   "a": "gradino-della-ferramenta",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-12",
+   "a": "ganesh-bazar",
+   "tipo": "avviene in",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-11",
+   "a": "e23-12",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-02",
+   "a": "e23-12",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-13",
+   "a": "pankow",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-13",
+   "a": "maurice",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-13",
+   "a": "agenti-in-borghese",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-13",
+   "a": "segnalazione-di-pete",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-13",
+   "a": "lavanderia",
+   "tipo": "avviene in",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-11",
+   "a": "e23-13",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-06",
+   "a": "e23-13",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-14",
+   "a": "tom",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-14",
+   "a": "sedia-mattia",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-14",
+   "a": "inserviente-della-lavanderia",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-14",
+   "a": "tatuaggio-sulla-schiena",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-14",
+   "a": "lavanderia",
+   "tipo": "avviene in",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-10",
+   "a": "e23-14",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-15",
+   "a": "tom",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-15",
+   "a": "agenti-in-borghese",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-15",
+   "a": "ledger",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-15",
+   "a": "invito-all-hackmeeting",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-15",
+   "a": "spilla-apple",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-15",
+   "a": "polizia",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-15",
+   "a": "lavanderia",
+   "tipo": "avviene in",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-14",
+   "a": "e23-15",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-13",
+   "a": "e23-15",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-16",
+   "a": "pete",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-16",
+   "a": "onion-rings",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-16",
+   "a": "gradino-della-ferramenta",
+   "tipo": "avviene in",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-12",
+   "a": "e23-16",
+   "tipo": "porta a",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-17",
+   "a": "tom",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-17",
+   "a": "secondino",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-17",
+   "a": "agenti-in-borghese",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-17",
+   "a": "tatuaggio-sulla-schiena",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-17",
+   "a": "telecamere-delle-camere-di-sicurezza",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-17",
+   "a": "spilla-apple",
+   "tipo": "coinvolge",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-17",
+   "a": "camere-di-sicurezza",
+   "tipo": "avviene in",
+   "nota": "",
+   "fonte": ""
+  },
+  {
+   "da": "e23-15",
+   "a": "e23-17",
    "tipo": "porta a",
    "nota": "",
    "fonte": ""

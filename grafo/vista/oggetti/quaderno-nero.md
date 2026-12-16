@@ -1,6 +1,6 @@
 # Quaderno nero
 
-`quaderno-nero` · oggetto · capitoli: 2, 3, 4, 8, 9
+`quaderno-nero` · oggetto · capitoli: 2, 3, 4, 8, 9, 15
 
 Alias: l'archivio di Tom
 
@@ -26,6 +26,7 @@ L'archivio privato di Tom: un quaderno tenuto solo a casa, dove ogni sera regist
 - Ha colonne; «non rispondeva»: è l'unico a cui Tom ha mostrato ciò che ha visto *(cap. 8 r. 27, cap. 8 r. 43)*
 - La sera del cap. 8 Tom lo apre e lo richiude senza scrivere: solo guasti veri *(cap. 8 r. 45)*
 - La riga sull'eWatch della signora, scritta la sera del ricondizionamento nella colonna dei dati del proprietario: è da lì che nasce l'ipotesi *(cap. 9 r. 27)*
+- Tom ci ha trascritto la frase del primo televisore: la scandisce a Emma «come l'aveva trascritta nel quaderno» *(cap. 15 r. 102)*
 
 ## Osservazioni di lettura (non errori)
 
@@ -53,4 +54,5 @@ L'archivio privato di Tom: un quaderno tenuto solo a casa, dove ogni sera regist
 1. `e14-06` (cap. 8, pomeriggio e sera dello stesso giorno) — [Un pomeriggio a controllare la casella; la sera il quaderno resta vuoto](../eventi/e14-06.md)
 1. `e15-04` (cap. 9, primo intervento del turno) — [Riparando un tritatutto, Tom arriva all'ipotesi dell'eWatch](../eventi/e15-04.md)
 1. `e17-02` (cap. 11, subito dopo) — [Il bivio - vederla o chiudere](../eventi/e17-02.md)
+1. `e22-07` (cap. 15, fine dell'incontro) — [«Io. Sono. Qui.» - la richiesta di Emma e l'atto di fede](../eventi/e22-07.md)
 

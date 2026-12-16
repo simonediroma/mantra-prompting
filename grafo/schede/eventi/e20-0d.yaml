@@ -9,5 +9,5 @@ coinvolti: [fondatore, pankow, lettera-di-pankow, elab, emma]
 sintesi: "Pankow mette Bob davanti alla scelta tra la poltrona e la porta. Bob sceglie la poltrona. Il laboratorio chiude; Emma resta."
 fatti:
   - {testo: "La lettera", fonte: "c14:42"}
-  - {testo: "«Io sono rimasta»", fonte: "c15:92"}
+  - {testo: "«io sono rimasta»", fonte: "c15:92"}
   - {testo: "La lettera di chiusura, per Pankow", fonte: "c16:77"}

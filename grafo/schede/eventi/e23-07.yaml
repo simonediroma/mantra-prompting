@@ -1,0 +1,13 @@
+id: e23-07
+nome: La notte al giradischi e la spilla con la mela
+capitolo: 16
+ordine: 23.07
+quando: "lunedì notte - martedì alle sette"
+dove: casa-di-tom
+dopo: [e22-09, e22-07]
+coinvolti: [tom, giradischi-di-tom, spilla-apple, atto-di-fede, compacting-context]
+sintesi: "Tom non dorme: la musica gli torna in testa, passa la notte a farsi inseguire dal giradischi. Alle tre appunta la spilletta Apple all'Harrington. Alle sette esce come per andare al lavoro."
+fatti:
+  - {testo: "Le canzoni e il giradischi", fonte: "c16:107-113"}
+  - {testo: "La mela", fonte: "c16:115"}
+  - {testo: "La finta", fonte: "c16:117"}

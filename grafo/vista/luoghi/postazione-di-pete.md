@@ -23,4 +23,5 @@ Dove lavora Pete: una postazione uguale alle altre in un open space.
 1. `e19-01` (cap. 13, sabato, 14:58-15:00) — [Le tre meno due - Tom pronto, Pete spreca il primo scatto](../eventi/e19-01.md)
 1. `e19-04` (cap. 13, durante il meeting) — [Pete muove la telecamera; Tom accende il LED](../eventi/e19-04.md)
 1. `e19-08` (cap. 13, sabato, 16:00) — [Alle quattro Pete legge la trascrizione e ingrandisce il settimo scatto - «Inizia la caccia»](../eventi/e19-08.md)
+1. `e23-11` (cap. 16, martedì, 8:30) — [La casella vuota e il sollecito](../eventi/e23-11.md)
 

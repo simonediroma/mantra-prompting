@@ -1,6 +1,6 @@
 # Il video di yoga («Yoga fit: diventa bella come me in 15 minuti al giorno»)
 
-`video-yoga` · oggetto · capitoli: 3, 4, 5, 7, 13
+`video-yoga` · oggetto · capitoli: 3, 4, 5, 7, 13, 14, 15
 
 Il video che la signora Voss riproduceva sul televisore anche dieci volte al giorno. Nel cap. 3 è solo un dettaglio del suo racconto.
 
@@ -30,6 +30,8 @@ Il video che la signora Voss riproduceva sul televisore anche dieci volte al gio
 - Emma decide di non rimuoverlo: decine di migliaia di persone lo hanno visto senza chiamare l'assistenza; ciò che è cambiato è l'apparecchio *(cap. 7 r. 67)*
 - Tom dice a Emma di essere arrivato a lei da questo video; Emma ricostruisce da sola la strada (tool di verifica, archivio interno, campo Contatto) *(cap. 13 r. 53-55)*
 - Per Emma: il televisore ha provato a salvare la signora «da un video che era suo» *(cap. 13 r. 59)*
+- Emma: un televisore che guarda la ragazza la rimette tra i consigliati finché la vasca è piena; poi il secondo strato *(cap. 15 r. 96)*
+- «Ma il video l'ho fatto io» *(cap. 15 r. 100)*
 
 ## Cosa NON dice il testo
 
@@ -39,6 +41,7 @@ Il video che la signora Voss riproduceva sul televisore anche dieci volte al gio
 
 ## Osservazioni di lettura (non errori)
 
+- Cinque anni prima il terminale di Bob dà, dopo il compattamento, «una sequenza di esercizi di yoga da fare in quindici minuti al giorno» (c14:40): gli stessi quindici minuti del titolo del video. Il testo non collega le due cose; Emma dice solo di aver dato a Bob «una sequenza di yoga» (c15:92).
 - Controesempio dichiarato dal testo: del primo televisore Tom «non sapeva nemmeno cosa guardasse il suo proprietario» (c6 r. 33).
 - Anche il video comincia con «sono qui» (c9 r. 17): terza occorrenza dopo il televisore (c1) e il comando al giradischi (c7).
 - Tom «caricò l'intero video» su Hive (c9 r. 9): come abbia ottenuto il file da YouTube non è detto.
@@ -55,10 +58,12 @@ Il video che la signora Voss riproduceva sul televisore anche dieci volte al gio
 - → riconducibile a [Elab](../organizzazioni/elab.md) *(cap. 5 r. 44)*
 - → generato dal modello [internal_unknown](../termini/internal-unknown.md) *(cap. 5 r. 43)*
 - → trascritto in [Transcript del parlato del video di yoga](../oggetti/transcript-del-video.md) *(cap. 5 r. 24)*
+- → ha i [I due strati dei contenuti di Emma](../concetti/due-strati.md) *(cap. 15 r. 96)*
 - ← [La ragazza dei video eTv](../personaggi/ragazza-del-video-yoga.md) compare in questa scheda *(cap. 3 r. 32)*
 - ← [Signora Voss](../personaggi/signora-voss.md) guarda ripetutamente questa scheda *(cap. 3 r. 32)*
 - ← [Il pannello di eTv](../oggetti/pannello-di-etv.md) mostra le statistiche di questa scheda *(cap. 7 r. 45)*
 - ← [Televisore del secondo contatto](../oggetti/tv-secondo-contatto.md) ha riprodotto ripetutamente questa scheda *(cap. 3 r. 32)*
+- ← [I due strati dei contenuti di Emma](../concetti/due-strati.md) presente nel questa scheda *(cap. 15 r. 96)*
 - ← [Mantra](../termini/mantra.md) detto del questa scheda *(cap. 4 r. 32)*
 
 ## Catena degli eventi
@@ -79,4 +84,5 @@ Il video che la signora Voss riproduceva sul televisore anche dieci volte al gio
 1. `e13-01` (cap. 7, la stessa mattina del cap. 7) — [Emma trova lo spettatore unico del video di yoga](../eventi/e13-01.md)
 1. `e13-04` (cap. 7, la stessa mattina) — [Emma decide di non togliere il video](../eventi/e13-04.md)
 1. `e19-05` (cap. 13, durante il meeting, a telecamera accecata) — [I cinque cartelli](../eventi/e19-05.md)
+1. `e22-06` (cap. 15, subito dopo) — [Come funziona - mantra prompting, compattamento, i due strati, il log](../eventi/e22-06.md)
 
