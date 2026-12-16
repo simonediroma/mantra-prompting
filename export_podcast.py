@@ -989,7 +989,7 @@ def feed(project_dir):
       <itunes:title>{escape(meta.get('title', script.stem))}</itunes:title>
       <description>{escape(meta.get('description', ''))}</description>
       <enclosure url="{escape(url)}" length="{entry['length']}" type="audio/mpeg"/>
-      <guid isPermaLink="false">{escape((settings.get('guid_prefix') or '') + script.stem)}</guid>
+      <guid isPermaLink="false">{escape(entry.get('guid') or (settings.get('guid_prefix') or '') + script.stem)}</guid>
       <pubDate>{format_datetime(date)}</pubDate>
       <itunes:duration>{seconds // 60}:{seconds % 60:02d}</itunes:duration>
       <itunes:episode>{escape(meta.get('episode', ''))}</itunes:episode>
