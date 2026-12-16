@@ -6,6 +6,7 @@ source: chapters/06-il-bluff.md
 status: "script"
 recap: "l'archivio di Meridian ha portato Tom a Elab, un laboratorio silenzioso da cinque anni."
 teaser: "un articolo di giornale, e una fotografia."
+audio: "alta"
 ---
 Mantra Prompting. Incontrando Emma. Episodio sei.
 
