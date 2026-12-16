@@ -227,52 +227,52 @@ Nota: il capitolo è il modello della voce (alcune battute sono citate in `voice
 
 ## Cap. 13 — Il meeting
 
-1. **[forte]** riga 10 — «La modalità presenza non l'aveva mai configurata[, perché un tecnico che non fa meeting non ha bisogno di sembrare riposato].»
+1. **[forte]** riga 10 — «La modalità presenza non l'aveva mai configurata[, perché un tecnico che non fa meeting non ha bisogno di sembrare riposato].» — **tolta**
    Motivo: sentenza «un X che… » che giustifica un fatto ovvio; stesso stampo dell'esempio guida.
 
-2. **[media]** riga 12 — «Alle tre meno uno il telefono di lavoro di Pete vibrò sulla scrivania[, perché il promemoria dell'appuntamento "Doppia" l'aveva messo lui, per scrupolo, a un minuto dall'inizio].»
+2. **[media]** riga 12 — «Alle tre meno uno il telefono di lavoro di Pete vibrò sulla scrivania[, perché il promemoria dell'appuntamento "Doppia" l'aveva messo lui, per scrupolo, a un minuto dall'inizio].» — **tenuta**
    Motivo: ripete la chiusa del cap. 12; tenere solo se si vuole il promemoria per chi ascolta un episodio alla volta.
 
-3. **[media]** riga 12 — «c'era il secondo sacchetto di onion rings della giornata, gusto pizza come il primo[, perché la macchinetta del corridoio il sabato non veniva rifornita].»
+3. **[media]** riga 12 — «c'era il secondo sacchetto di onion rings della giornata, gusto pizza come il primo[, perché la macchinetta del corridoio il sabato non veniva rifornita].» — **tolta**
    Motivo: coda giustificativa di un dettaglio che non ne ha bisogno.
 
-4. **[forte]** riga 17 — «Era tutto in bianco e nero, come le riprese di notte, perché Tom lavorava con il neon spento e la sola lampada da banco[, cosa che la newsletter del benessere avrebbe trovato esemplare].»
+4. **[forte]** riga 17 — «Era tutto in bianco e nero, come le riprese di notte, perché Tom lavorava con il neon spento e la sola lampada da banco[, cosa che la newsletter del benessere avrebbe trovato esemplare].» — **tolta**
    Motivo: precisazione ironica dopo virgola che non aggiunge nulla.
 
-5. **[media]** riga 17 — «sette fotografie nitide erano il massimo che un dipendente potesse sopportare senza fare causa[, mentre otto, a quanto pareva, no].»
+5. **[media]** riga 17 — «sette fotografie nitide erano il massimo che un dipendente potesse sopportare senza fare causa[, mentre otto, a quanto pareva, no].» — **tolta**
    Motivo: coda che ripete la battuta appena fatta.
 
-6. **[media]** riga 17 — «Pete premette il tasto dello scatto[, perché il promemoria aveva suonato e lui faceva sempre quello che gli diceva il telefono], poi guardò il contatore scendere a sei e capì di aver fotografato un uomo che aspettava.»
+6. **[media]** riga 17 — «Pete premette il tasto dello scatto[, perché il promemoria aveva suonato e lui faceva sempre quello che gli diceva il telefono], poi guardò il contatore scendere a sei e capì di aver fotografato un uomo che aspettava.» — **tolta**
    Motivo: giustificazione del gesto; è anche caratterizzazione di Pete.
 
-7. **[media]** riga 19 — «Le venne la paura di essere l'unica dei due ad avere qualcosa da nascondere[, che era anche la paura per cui aveva rimandato tutta la mattina].»
+7. **[media]** riga 19 — «Le venne la paura di essere l'unica dei due ad avere qualcosa da nascondere[, che era anche la paura per cui aveva rimandato tutta la mattina].» — **tolta**
    Motivo: spiega a posteriori il rinvio, già chiaro dal cap. 12.
 
-8. **[media]** riga 23 — «Si costrinse a staccare gli occhi da quel volto[, perché quella call aveva uno scopo e non erano le lentiggini].»
+8. **[media]** riga 23 — «Si costrinse a staccare gli occhi da quel volto[, perché quella call aveva uno scopo e non erano le lentiggini].» — **tolta**
    Motivo: coda "perché" che motiva un gesto già chiaro dalla frase prima (contava le lentiggini).
 
-9. **[forte]** riga 31 — «Emma lo guardò. Per la trascrizione. [Tom si aspettava di essere ascoltato e stava reagendo a una cosa che aveva previsto.] Capì in quel momento il «meeting in presenza», …»
+9. **[forte]** riga 31 — «Emma lo guardò. Per la trascrizione. [Tom si aspettava di essere ascoltato e stava reagendo a una cosa che aveva previsto.] Capì in quel momento il «meeting in presenza», …» — **tolta**
    Motivo: pensiero che spiega in anticipo ciò che le frasi dopo fanno capire da sole («Tom non le stava rispondendo. Stava dettando.»).
 
-10. **[forte]** riga 43 — «Un tecnico che prendeva appunti a mano durante un meeting trascritto parola per parola era una cosa che Pete non aveva mai visto[, anche se non ne aveva visti molti].»
+10. **[forte]** riga 43 — «Un tecnico che prendeva appunti a mano durante un meeting trascritto parola per parola era una cosa che Pete non aveva mai visto[, anche se non ne aveva visti molti].» — **tolta**
     Motivo: precisazione ironica dopo virgola, stesso tipo di «cioè di pochi centimetri».
 
-11. **[media]** riga 51 — «Pete rilasciò la freccia, poi la premette dall'altra parte, poi di nuovo, con il risultato che si ottiene di solito premendo i tasti di una cosa rotta. [L'aveva mossa lui e si era rotta, il che, nella sua esperienza con gli apparecchi, era l'ordine normale degli eventi.]»
+11. **[media]** riga 51 — «Pete rilasciò la freccia, poi la premette dall'altra parte, poi di nuovo, con il risultato che si ottiene di solito premendo i tasti di una cosa rotta. [L'aveva mossa lui e si era rotta, il che, nella sua esperienza con gli apparecchi, era l'ordine normale degli eventi.]» — **tolta**
     Motivo: seconda battuta di fila sullo stesso concetto (Pete rompe gli apparecchi).
 
-12. **[media]** riga 59 — «Emma si accorse che l'avatar stava annuendo a una frase di Tom sugli intervalli di scrittura che non aveva ascoltato[, il che, per la trascrizione, andava benissimo].»
+12. **[media]** riga 59 — «Emma si accorse che l'avatar stava annuendo a una frase di Tom sugli intervalli di scrittura che non aveva ascoltato[, il che, per la trascrizione, andava benissimo].» — **tolta**
     Motivo: coda "il che" ironica in chiusura di paragrafo.
 
-13. **[media]** riga 81 — «Qualche secondo dopo, dall'angolo sopra la porta, arrivò un altro *clic*[, perché la stanza era tornata buia e la telecamera si rimetteva a guardarlo in bianco e nero].»
+13. **[media]** riga 81 — «Qualche secondo dopo, dall'angolo sopra la porta, arrivò un altro *clic*[, perché la stanza era tornata buia e la telecamera si rimetteva a guardarlo in bianco e nero].» — **tolta**
     Motivo: il meccanismo del filtro è già stato spiegato due volte (cap. 12 e riga 71).
 
-14. **[media]** riga 85 — «La lesse due volte[, perché la prima volta aveva aspettato che a un certo punto cominciasse, mentre la seconda per essere sicuro che fosse tutto lì].»
+14. **[media]** riga 85 — «La lesse due volte[, perché la prima volta aveva aspettato che a un certo punto cominciasse, mentre la seconda per essere sicuro che fosse tutto lì].» — **tolta**
     Motivo: coda giustificativa; la frase dopo («Era una consulenza tecnica… Zero minuti.») dice già la delusione.
 
-15. **[forte]** riga 87 — «una donna sulla cinquantina, i capelli rossi, che Pete non aveva mai visto in azienda, il che con ventimila dipendenti non voleva dire niente[, perché anche il suo vicino di banco, i primi tempi, non l'aveva mai visto].»
+15. **[forte]** riga 87 — «una donna sulla cinquantina, i capelli rossi, che Pete non aveva mai visto in azienda, il che con ventimila dipendenti non voleva dire niente[, perché anche il suo vicino di banco, i primi tempi, non l'aveva mai visto].» — **tolta**
     Motivo: battuta che spiega una cosa già detta («con ventimila dipendenti non voleva dire niente»).
 
-16. **[forte]** riga 89 — «che Pete lo vedeva nascondere qualcosa con il corpo invece che con il silenzio. [Un uomo che nasconde con il corpo, al liceo, era un uomo che prima o poi sarebbe finito dentro il suo armadietto.]»
+16. **[forte]** riga 89 — «che Pete lo vedeva nascondere qualcosa con il corpo invece che con il silenzio. [Un uomo che nasconde con il corpo, al liceo, era un uomo che prima o poi sarebbe finito dentro il suo armadietto.]» — **tolta**
     Motivo: sentenza «un uomo che… era un uomo che…», identica allo stampo dell'esempio guida; la battuta dopo («Quel pennarello te lo faccio mangiare») richiama già il liceo.
 
 ## Cap. 14 — Il fondatore
