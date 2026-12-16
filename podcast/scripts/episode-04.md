@@ -6,6 +6,7 @@ source: chapters/04-la-ragazza-con-sei-dita.md
 status: "script"
 recap: "Tom ha decifrato il messaggio nel video della signora Voss. Poi la signora ha smesso di rispondere."
 teaser: "chi c'è dietro un canale che non vuole farsi riconoscere?"
+audio: "alta"
 ---
 Mantra Prompting. Incontrando Emma. Episodio quattro.
 
