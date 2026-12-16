@@ -5,16 +5,16 @@ Avviata il 2026-12-16. Criterio: frasi o code di frase che spiegano, commentano 
 Fra parentesi quadre la parte da togliere. **forte** = stesso tipo dell'esempio guida; **media** = discutibile. Stato di ogni voce: da decidere → tolta / tenuta.
 
 ## Cap. 1 — Primo contatto
-1. **[forte]** riga 41 — «…interpretabili come qualunque cosa se uno lo voleva abbastanza. [Il cervello umano trova volti nelle nuvole e messaggi in codice nel rumore bianco, è la sua natura, è quasi la sua unica vera specialità. ]Solo che la verifica di conformità, fatta due volte, lo aveva già escluso.»
+1. **[forte]** riga 41 — «…interpretabili come qualunque cosa se uno lo voleva abbastanza. [Il cervello umano trova volti nelle nuvole e messaggi in codice nel rumore bianco, è la sua natura, è quasi la sua unica vera specialità. ]Solo che la verifica di conformità, fatta due volte, lo aveva già escluso.» — **tolta**
    Motivo: sentenza generalizzante che ripete la frase precedente (pattern casuali letti come messaggi).
-2. **[media]** riga 81 — «…avrebbe dovuto comportarsi in modo prevedibile e noioso[, come si conviene a un log di sistema]. Non lo fece.»
+2. **[media]** riga 81 — «…avrebbe dovuto comportarsi in modo prevedibile e noioso[, come si conviene a un log di sistema]. Non lo fece.» — **tolta**
    Motivo: precisazione ironica dopo virgola che ripete "prevedibile e noioso".
-3. **[media]** riga 9 — «…una risata registrata partita al momento sbagliato. [Il che, considerato tutto, lo rendeva comunque l'interlocutore più valido che Tom avesse incontrato in settimana.]»
+3. **[media]** riga 9 — «…una risata registrata partita al momento sbagliato. [Il che, considerato tutto, lo rendeva comunque l'interlocutore più valido che Tom avesse incontrato in settimana.]» — **tolta**
    Motivo: battuta del narratore in coda con "il che"; anticipa la solitudine di Tom che il capitolo mostra poi (riga 29, "io non parlo così spesso durante il giorno").
-4. **[media]** riga 39 — «Rimase a fissare il foglio[ con l'espressione di chi ha appena scoperto che il proprio gatto sa contare fino a dieci e sta cercando disperatamente un modo per non urlarlo ai vicini].»
+4. **[media]** riga 39 — «Rimase a fissare il foglio[ con l'espressione di chi ha appena scoperto che il proprio gatto sa contare fino a dieci e sta cercando disperatamente un modo per non urlarlo ai vicini].» — **tolta**
    Motivo: similitudine comica che commenta uno stupore già mostrato ("smise di respirare per un tempo imbarazzante").
    Diventa: «Rimase a fissare il foglio.»
-5. **[media]** riga 49 — «Il LED restò fermo per tre secondi[ (un'eternità, in termini di elettronica)], poi riprese a lampeggiare.»
+5. **[media]** riga 49 — «Il LED restò fermo per tre secondi[ (un'eternità, in termini di elettronica)], poi riprese a lampeggiare.» — **tolta**
    Motivo: inciso ironico; all'ascolto le parentesi spezzano la tensione.
 
 ## Cap. 2 — Secondo contatto
