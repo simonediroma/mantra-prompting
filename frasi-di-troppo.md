@@ -277,17 +277,17 @@ Nota: il capitolo è il modello della voce (alcune battute sono citate in `voice
 
 ## Cap. 14 — Il fondatore
 
-1. **[forte]** riga 12 — «con la giacca abbottonata e gli occhiali da sole nel taschino[, perché un uomo che chiede un modulo agli ispettori deve sembrare uno che un giorno quel modulo lo riceverà].»
+1. **[forte]** riga 12 — «con la giacca abbottonata e gli occhiali da sole nel taschino[, perché un uomo che chiede un modulo agli ispettori deve sembrare uno che un giorno quel modulo lo riceverà].» — **tolta**
    Motivo: sentenza "un uomo che… deve sembrare uno che…", stesso stampo dell'esempio guida; il gesto (giacca abbottonata, occhiali) parla già da sé.
-2. **[media]** riga 12 — «nella sezione Moduli, sotto la voce Moduli[, il che a Pete era sembrato un modo molto elegante di mandarlo via].»
+2. **[media]** riga 12 — «nella sezione Moduli, sotto la voce Moduli[, il che a Pete era sembrato un modo molto elegante di mandarlo via].» — **tolta**
    Motivo: spiega la battuta "Moduli / Moduli" che funziona già da sola.
-3. **[media]** riga 20 — «Era Bob, il fondatore e amministratore delegato[, che lui aveva trattato da sottoposto].»
+3. **[media]** riga 20 — «Era Bob, il fondatore e amministratore delegato[, che lui aveva trattato da sottoposto].» — **tolta**
    Motivo: la scena del cenno col mento lo ha appena mostrato; i tre colpi sul pulsante bastano a dire l'imbarazzo.
-4. **[media]** riga 24 — «come ogni volta che si metteva a rivangare gli ultimi anni di Elab[, cosa che dopo i sessant'anni gli succedeva sempre più spesso].»
+4. **[media]** riga 24 — «come ogni volta che si metteva a rivangare gli ultimi anni di Elab[, cosa che dopo i sessant'anni gli succedeva sempre più spesso].» — **tolta**
    Motivo: precisazione-commento in coda dopo virgola; "come ogni volta" dice già che è un'abitudine.
-5. **[media]** riga 40 — «Bob aveva riso[, perché il mantra prompting gli aveva dato proprio il corso di yoga che aveva sempre avuto paura di sembrare].»
+5. **[media]** riga 40 — «Bob aveva riso[, perché il mantra prompting gli aveva dato proprio il corso di yoga che aveva sempre avuto paura di sembrare].» — **tenuta**
    Motivo: spiega il richiamo alla riga 28 ("sarebbe sembrato il nome di un corso di yoga"); media perché all'ascolto il callback potrebbe sfuggire.
-6. **[media]** riga 42 — «che gli metteva davanti una scelta tra diventare amministratore delegato e prendere la porta. [Pankow lo aveva messo da parte nel modo più elegante che conosceva, mettendolo in cima.] In azienda la raccontavano…»
+6. **[media]** riga 42 — «che gli metteva davanti una scelta tra diventare amministratore delegato e prendere la porta. [Pankow lo aveva messo da parte nel modo più elegante che conosceva, mettendolo in cima.] In azienda la raccontavano…» — **tenuta**
    Motivo: battuta del narratore che ripete il concetto della lettera appena raccontata.
 
 ## Cap. 15 — Un caffè in mensa
