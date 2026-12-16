@@ -82,7 +82,19 @@ def inline(s, b="b", i="i", mono='<font name="Mono" size="9">%s</font>'):
 
 
 # --- PDF ----------------------------------------------------------------
-def pdf(caps, dest):
+def nota_finale():
+    """Pagina finale facoltativa: manuscript/process-note.md (titolo in '# ...', poi paragrafi)."""
+    f = ROOT / "manuscript" / "process-note.md"
+    if not f.exists():
+        return None
+    righe = f.read_text(encoding="utf-8").strip().split("\n")
+    titolo = righe[0].lstrip("# ").strip()
+    corpo = "\n".join(righe[1:])
+    blocchi = [b.strip("\n") for b in re.split(r"\n\s*\n", corpo) if b.strip()]
+    return {"titolo": titolo, "blocchi": [tipo(b) for b in blocchi]}
+
+
+def pdf(caps, dest, nota=None):
     for nome, file in FONT.items():
         pdfmetrics.registerFont(TTFont(nome, str(FONT_DIR / f"{file}.ttf")))
     pdfmetrics.registerFontFamily("Serif", normal="Serif", bold="Serif-Bold", italic="Serif-Italic", boldItalic="Serif-BoldItalic")
@@ -167,6 +179,17 @@ def pdf(caps, dest):
             else:
                 st.append(Paragraph(inline(righe[0]), S["primo" if primo else "testo"]))
                 primo = False
+    if nota:
+        st += [PageBreak()]
+        t = Paragraph(escape(nota["titolo"]), ParagraphStyle("nota", parent=S["cap"], fontSize=15, leading=20,
+                                                            spaceBefore=30 * mm, spaceAfter=12 * mm))
+        t.voce = escape(nota["titolo"])
+        st.append(t)
+        for k, (genere, righe) in enumerate(nota["blocchi"]):
+            stile = S["primo"] if k == 0 else S["testo"]
+            if k == len(nota["blocchi"]) - 1 and len(righe[0].split()) <= 4:   # firma
+                stile = ParagraphStyle("firma", parent=base, firstLineIndent=0, alignment=2, spaceBefore=8)
+            st.append(Paragraph(inline(righe[0]), stile))
     doc.multiBuild(st)
 
 
@@ -194,7 +217,7 @@ XHTML = ('<?xml version="1.0" encoding="utf-8"?>\n<!DOCTYPE html>\n<html xmlns="
          '<link rel="stylesheet" type="text/css" href="stile.css"/></head><body>%s</body></html>')
 
 
-def epub(caps, dest):
+def epub(caps, dest, nota=None):
     uid = "urn:uuid:" + str(uuid.uuid5(uuid.NAMESPACE_URL, "https://simonediroma.github.io/mantra-prompting"))
     tag = dict(b="strong", i="em", mono="<code>%s</code>")
     file = [("fronte.xhtml", TITOLO, f'<div class="fronte"><h1>{TITOLO}</h1><p><em>{SOTTOTITOLO}</em></p><p>&#160;</p>'
@@ -210,6 +233,11 @@ def epub(caps, dest):
                 h.append(f'<p class="{genere}">{"<br/>".join(inline(r, **tag) for r in righe)}</p>')
                 primo = True
         file.append((f'cap{c["n"]:02d}.xhtml', f'{c["n"]}. {c["titolo"]}', "".join(h)))
+    if nota:
+        h = [f'<h1>{escape(nota["titolo"])}</h1>']
+        h += [f'<p{" class=%sprimo%s" % (chr(34), chr(34)) if k == 0 else ""}>{inline(r[0], **tag)}</p>'
+              for k, (_, r) in enumerate(nota["blocchi"])]
+        file.append(("nota.xhtml", nota["titolo"], "".join(h)))
     nav = "".join(f'<li><a href="{f}">{escape(t)}</a></li>' for f, t, _ in file[1:])
     manifest = "".join(f'<item id="f{k}" href="{f}" media-type="application/xhtml+xml"/>' for k, (f, _, _) in enumerate(file))
     spine = "".join(f'<itemref idref="f{k}"/>' for k in range(len(file)))
@@ -262,10 +290,11 @@ def immagine_copertina():
 
 def main():
     caps = capitoli()
+    nota = nota_finale()
     nome = f"Mantra_Prompting_Capitoli_1-{caps[-1]['n']}"
-    pdf(caps, ROOT / f"{nome}.pdf")
+    pdf(caps, ROOT / f"{nome}.pdf", nota)
     pagine = correggi_specchio(ROOT / f"{nome}.pdf")
-    epub(caps, ROOT / f"{nome}.epub")
+    epub(caps, ROOT / f"{nome}.epub", nota)
     parole = sum(len(r.split()) for c in caps for _, righe in c["blocchi"] for r in righe)
     print(f"OK: {nome}.pdf ({pagine} pagine) e {nome}.epub · {len(caps)} capitoli · {parole} parole")
 
