@@ -11,7 +11,7 @@ Il quarto dei fondatori di Meridian. È nella foto della fondazione ma non nella
 
 ## Cosa NON dice il testo
 
-- Nome, aspetto e motivo del silenzio non sono detti. Il cap. 16 ricorda solo che «i fondatori di Meridian erano stati quattro» (c16:83).
+- Nome, aspetto e motivo del silenzio non sono detti. Il cap. 16 non lo nomina.
 
 ## Relazioni
 

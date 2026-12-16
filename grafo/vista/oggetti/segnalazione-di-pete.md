@@ -8,7 +8,7 @@ La mail URGENTE che Pete scrive dal gradino alle 00:41 di martedì, fuori orario
 
 - Alla casella delle segnalazioni urgenti, che nessuno usa mai: come tirare l'allarme antincendio, «Se poi l'incendio non c'era, bruciavi tu» *(cap. 16 r. 49)*
 - Oggetto: «URGENTE · Possibile esfiltrazione di dati sensibili · Tom, Divisione Assistenza Tecnica» *(cap. 16 r. 53)*
-- «Tredici giorni fa» la prima mail a elab@meridian.com; il meeting di nove minuti con supporti cartacei e un pennarello coperti con il corpo *(cap. 16 r. 55)*
+- «Due settimane fa» la prima mail a elab@meridian.com; il meeting di nove minuti con supporti cartacei e un pennarello coperti con il corpo *(cap. 16 r. 55)*
 - Tom entrato nel Ganesh Bazar alle 18:07 senza uscirne dall'ingresso principale; rientrato alle 22:47 con abbigliamento diverso *(cap. 16 r. 57)*
 - Pete toglie un aggettivo, «sospetto», poi invia: «mar 00:41» *(cap. 16 r. 61-63)*
 - Partita fuori orario: fa scattare l'avviso automatico *(cap. 16 r. 65, cap. 16 r. 77)*

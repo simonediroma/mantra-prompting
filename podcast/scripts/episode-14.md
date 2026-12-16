@@ -16,7 +16,7 @@ Nell'episodio precedente, Tom ed Emma si sono incontrati in un meeting: a voce u
 # Capitolo quattordici. Il fondatore
 
 [sfx carrello]
-Alle dieci in punto, nell'ala dove lavoravano le persone che in Meridian non avevano bisogno di presentarsi, passò il carrello del caffè. Lo spingeva un ragazzo in gilet grigio, con le ruote che facevano *cri-cri* sul linoleum. Si fermava davanti a quasi ogni porta chiusa, bussava con discrezione e ripartiva. Gli altri ventimila dipendenti il caffè andavano a prenderselo alle macchinette, la più lontana possibile, come suggeriva la newsletter del benessere dei Meridian nel numero sulla sedentarietà.
+Alle dieci in punto, nell'ala dove lavoravano le persone che in Meridian non avevano bisogno di presentarsi, passò il carrello del caffè. Lo spingeva un ragazzo in gilet grigio, con le ruote che facevano *cri-cri* sul linoleum. Si fermava davanti a quasi ogni porta chiusa, bussava con discrezione e ripartiva. Gli altri ventimila dipendenti il caffè andavano a prenderselo alle macchinette, la più lontana possibile, come suggeriva la newsletter del benessere dei Meridians nel numero sulla sedentarietà.
 
 Pete era lì da dieci minuti. Era salito all'ultimo piano per chiedere all'ufficio degli ispettori interni il modulo per la richiesta d'intervento ispettivo, con la giacca abbottonata e gli occhiali da sole nel taschino. La segretaria gli aveva sorriso e gli aveva detto che il modulo era sull'intranet, nella sezione Moduli, sotto la voce Moduli.
 

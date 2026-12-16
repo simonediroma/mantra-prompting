@@ -6,6 +6,6 @@ caratteristiche:
   - {testo: "Bob lo chiama «l'innominabile»", fonte: "c14:22"}
   - {testo: "«Del quarto non parlava nessuno»", fonte: "c14:22"}
 non_detto:
-  - {testo: "Nome, aspetto e motivo del silenzio non sono detti. Il cap. 16 ricorda solo che «i fondatori di Meridian erano stati quattro» (c16:83)."}
+  - {testo: "Nome, aspetto e motivo del silenzio non sono detti. Il cap. 16 non lo nomina."}
 relazioni:
   - {verso: meridian, tipo: "cofondatore di", fonte: "c14:22"}

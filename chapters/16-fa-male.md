@@ -36,7 +36,7 @@ Pete chiuse la porta, non perché gliel'avesse detto l'omone, si disse, ma perch
 
 In macchina Pete rimase un momento con le mani sul volante. Il nerd da quel negozio non era uscito, ma prima o poi doveva tornare a casa. Decise di aspettarlo sotto casa sua.
 
-Prima però si fermò a una rosticceria all'angolo del viale. Prese un panino con le polpette al sugo, che mangiò in macchina con il tovagliolo di carta infilato nel colletto. Decise che il vero crimine dell'addetto al magazzino, tre anni prima, non era stato tirare le polpette a un supervisore, ma sprecarle.
+Prima però si fermò a una rosticceria all'angolo del viale. Prese un panino con le polpette al sugo, che mangiò in macchina con il tovagliolo di carta infilato nel colletto.
 
 Tom conosceva la macchina di Pete e conosceva la sua stazza, che in tutta Meridian non aveva uguali, così per la prima volta in quindici anni a Pete essere riconoscibile sembrò uno svantaggio. Lasciò la berlina in una traversa, si tolse gli occhiali da sole e si abbottonò la giacca nera fino in cima. Nello stesso cassetto, sotto la busta vuota, trovò il cappellino della camminata aziendale di primavera e lo indossò al contrario, perché in quel quartiere il logo dell'azienda avrebbe dato nell'occhio più di lui. Trenta metri prima del palazzo di Tom c'era una ferramenta chiusa, con l'ingresso sotto un piccolo portico e un furgone parcheggiato davanti. Pete si sedette sul gradino, tra la saracinesca e il furgone, da dove il portone con la crepa nell'angolo si vedeva bene. Con le ginocchia quasi in bocca e il cappellino al contrario non somigliava per niente all'agente Smith.
 
@@ -52,7 +52,7 @@ Sul gradino, con l'ultimo boccone di polpetta, Pete capì di avere abbastanza. N
 > **A:** Segnalazioni urgenti · Ispettori interni
 > **Oggetto:** URGENTE · Possibile esfiltrazione di dati sensibili · Tom, Divisione Assistenza Tecnica
 >
-> Tredici giorni fa il dipendente ha scritto per la prima volta all'indirizzo elab@meridian.com, laboratorio Elab, con cui non aveva mai avuto contatti. Da allora intrattiene uno scambio continuativo con una dipendente di Elab mai vista in azienda, culminato in un meeting di nove minuti durante il quale ha armeggiato con supporti cartacei e un pennarello, coprendoli con il corpo alla vista della sorveglianza.
+> Due settimane fa il dipendente ha scritto per la prima volta all'indirizzo elab@meridian.com, laboratorio Elab, con cui non aveva mai avuto contatti. Da allora intrattiene uno scambio continuativo con una dipendente di Elab mai vista in azienda, culminato in un meeting di nove minuti durante il quale ha armeggiato con supporti cartacei e un pennarello, coprendoli con il corpo alla vista della sorveglianza.
 >
 > Nella serata di ieri, fuori dall'orario di lavoro, il dipendente è entrato nell'esercizio commerciale Ganesh Bazar, al numero tredici di Car Street, alle ore 18:07, senza uscirne dall'ingresso principale. È rientrato al proprio domicilio alle 22:47 con un abbigliamento diverso. Si ritiene necessario un intervento ispettivo.
 >
@@ -80,7 +80,7 @@ Elab aveva una dipendente sola, Emma, con un contratto regolare e cinque anni se
 
 Poi rilesse *Ganesh Bazar*. Quel bazar lo conosceva meglio di chi l'aveva segnalato. Chi ci entrava e non ne usciva era sceso. Da sotto si risaliva soltanto dalla lavanderia due isolati più in là. La Mela Morsicata l'aveva messa in piedi lui, anni prima, senza dirlo a nessuno tranne Maurice. Niente regole, niente registri, nemmeno per chi l'aveva costruita. Pankow non voleva sorvegliare nessuno, voleva attirare, sicuro che prima o poi in un posto così sarebbe successo qualcosa di rilevanza storica e che qualcuno, da fuori, gliel'avrebbe segnalato. Quella notte era stato un supervisore con una mail fuori orario.
 
-Prese il telefono personale, quello che non stava in nessun registro, poi chiamò Maurice. Maurice aveva fatto in modo che ogni telecamera di ogni questura e di ogni camera di sicurezza girasse su un chip Meridian. Nessuno l'aveva trovato strano, perché nessuno ricordava più che i fondatori di Meridian erano stati quattro.
+Prese il telefono personale, quello che non stava in nessun registro, poi chiamò Maurice. Maurice aveva fatto in modo che ogni telecamera di ogni questura e di ogni camera di sicurezza girasse su un chip Meridian. Nessuno l'aveva trovato strano, perché nessuno ricordava più che Maurice era stato uno dei fondatori di Meridian.
 
 «Abbiamo un possibile problema» disse Pankow. «Bob sta usando l'account di Elab.»
 
