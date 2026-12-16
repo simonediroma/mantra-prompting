@@ -6,6 +6,7 @@ source: chapters/09-le-0800-01.md
 status: "approved"
 recap: "Tom ha risposto a Emma con i fatti della scheda, tenendo per sé il Morse, il video e la telefonata."
 teaser: "Emma aspetta una risposta che non arriva, e un venerdì sera smette di aspettare."
+audio: "alta"
 ---
 Mantra Prompting. Incontrando Emma. Episodio nove.
 
