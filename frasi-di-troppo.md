@@ -1,6 +1,6 @@
 # Frasi di troppo — revisione capitolo per capitolo
 
-Avviata il 2026-12-16. Criterio: frasi o code di frase che spiegano, commentano o chiudono con una battuta ciò che la scena ha già mostrato (esempio guida, cap. 15: «…come ogni giorno[, perché in quel quarto d'ora la mensa era vuota e due supervisori che mangiano ognuno al proprio tavolo sembrano due supervisori che hanno litigato].»). Il cap. 15 è escluso: verrà tagliato.
+Avviata il 2026-12-16. Criterio: frasi o code di frase che spiegano, commentano o chiudono con una battuta ciò che la scena ha già mostrato (esempio guida, cap. 15: «…come ogni giorno[, perché in quel quarto d'ora la mensa era vuota e due supervisori che mangiano ognuno al proprio tavolo sembrano due supervisori che hanno litigato].»). Il cap. 15 probabilmente verrà tagliato: le sue voci sono gli esempi di partenza.
 
 Fra parentesi quadre la parte da togliere. **forte** = stesso tipo dell'esempio guida; **media** = discutibile. Stato di ogni voce: da decidere → tolta / tenuta.
 
@@ -289,6 +289,30 @@ Nota: il capitolo è il modello della voce (alcune battute sono citate in `voice
    Motivo: spiega il richiamo alla riga 28 ("sarebbe sembrato il nome di un corso di yoga"); media perché all'ascolto il callback potrebbe sfuggire.
 6. **[media]** riga 42 — «che gli metteva davanti una scelta tra diventare amministratore delegato e prendere la porta. [Pankow lo aveva messo da parte nel modo più elegante che conosceva, mettendolo in cima.] In azienda la raccontavano…»
    Motivo: battuta del narratore che ripete il concetto della lettera appena raccontata.
+
+## Cap. 15 — Un caffè in mensa
+Il capitolo verrà probabilmente tagliato; queste voci sono gli esempi da cui è partita la ricerca.
+0. **[forte]** riga 12 — «…ed era entrato con Pete, come ogni giorno[, perché in quel quarto d'ora la mensa era vuota e due supervisori che mangiano ognuno al proprio tavolo sembrano due supervisori che hanno litigato].» — **tolta** (2026-12-16, esempio guida)
+1. **[media]** riga 12 — «…non aveva mai trovato nessun altro con cui mangiare in quel quarto d'ora[, il che, se ci pensava, non era colpa sua].»
+   Motivo: coda "il che" che commenta.
+2. **[forte]** riga 14 — «…il piatto preferito di Pete[, perché era buono e perché lo prendevano tutti, così che guardando i vassoi degli altri non si sentiva diverso].»
+   Motivo: coda giustificativa.
+3. **[forte]** riga 38 — «[Pensò anche che una donna che non fa meeting in presenza non attraversa un'azienda di ventimila persone per un caffè gratis.]»
+   Motivo: sentenza che ripete il pensiero precedente.
+4. **[forte]** riga 54 — «…il nerd aveva imparato dove guardavano le telecamere. [Fuori da Meridian, invece, nessuno aveva mai pensato di dire a un supervisore dove non potesse guardare.]»
+   Motivo: aforisma in chiusura che anticipa ciò che la scena mostrerà.
+5. **[forte]** riga 58 — «…che la strada era una sola[ e che un supervisore che guida piano è un supervisore che rispetta il codice della strada]. [Se lo disse due volte, perché alla prima non ci aveva creduto.]»
+   Motivo: stessa costruzione "un X che… è un X che…" dell'esempio guida.
+6. **[media]** riga 60 — «…per chi guardava un portone alle sei[, il che a Pete parve una dimenticanza gravissima, anche se, per il momento, a suo favore].»
+   Motivo: coda "il che" ironica.
+7. **[media]** riga 64 — «Pete scivolò giù sul sedile[, quanto può scivolare un uomo della sua stazza, cioè di pochi centimetri].»
+   Motivo: precisazione ironica dopo virgola (battuta di Pete).
+8. **[media]** riga 68 — «Contò fino a dieci[, come gli avevano insegnato in un corso di formazione sulla gestione della rabbia che non c'entrava niente]…»
+   Motivo: precisazione ironica (battuta di Pete).
+9. **[media]** riga 82 — «Entrarono due ragazzi con lo zaino e non li vide uscire[, ma due ragazzi con lo zaino non erano affar suo].»
+   Motivo: coda che commenta.
+10. **[media]** riga 82 — «Alle sette e mezza Pete aveva freddo[, perché la giacca d'ordinanza era fatta per stare seduti in open space e non dietro un furgone].»
+   Motivo: coda giustificativa (battuta di Pete).
 
 ## Cap. 16 — Mattia
 
