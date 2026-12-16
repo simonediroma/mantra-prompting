@@ -167,28 +167,28 @@ Nota: il capitolo è il modello della voce (alcune battute sono citate in `voice
 
 ## Cap. 11 — Il bivio
 
-1. **[forte]** riga 10 — «perché Meridian, per il benessere dei dipendenti, faceva arrivare le notifiche di lavoro su ogni dispositivo collegato al loro account, così che nessuno si sentisse tagliato fuori e a nessuno mancasse l'occasione di sbagliare. [Solo che il computer, a differenza dell'orologio, non si spegneva dopo tre secondi.]»
+1. **[forte]** riga 10 — «perché Meridian, per il benessere dei dipendenti, faceva arrivare le notifiche di lavoro su ogni dispositivo collegato al loro account, così che nessuno si sentisse tagliato fuori e a nessuno mancasse l'occasione di sbagliare. [Solo che il computer, a differenza dell'orologio, non si spegneva dopo tre secondi.]» — **tolta**
    Motivo: ripete il contrasto già detto con «Il computer no.» e con l'orologio che «tornava a dormire».
 
-2. **[media]** riga 10 — «faceva arrivare le notifiche di lavoro su ogni dispositivo collegato al loro account[, così che nessuno si sentisse tagliato fuori e a nessuno mancasse l'occasione di sbagliare].»
+2. **[media]** riga 10 — «faceva arrivare le notifiche di lavoro su ogni dispositivo collegato al loro account[, così che nessuno si sentisse tagliato fuori e a nessuno mancasse l'occasione di sbagliare].» — **tenuta**
    Motivo: coda "così che" satirica che motiva una regola; la battuta («l'occasione di sbagliare») è buona, ma è la seconda giustificazione nella stessa frase dopo «per il benessere dei dipendenti».
 
-3. **[media]** riga 26 — «Pete era la versione meno nobile dell'agente Smith di Matrix e ne portava avanti la stessa lotta[, o almeno quella che lui aveva capito esserci dietro Matrix].»
+3. **[media]** riga 26 — «Pete era la versione meno nobile dell'agente Smith di Matrix e ne portava avanti la stessa lotta[, o almeno quella che lui aveva capito esserci dietro Matrix].» — **tolta**
    Motivo: precisazione ironica dopo virgola; la frase dopo («A morte i nerd, evviva le bistecche…») mostra già che ha capito male.
 
-4. **[forte]** riga 38 — «promise una doppia smutandata a un'altra della stessa squadra. [Che nella sua testa la stessa parola servisse a punire un secchione e a fare apprezzamenti su una ragazza non gli era mai sembrato strano.]»
+4. **[forte]** riga 38 — «promise una doppia smutandata a un'altra della stessa squadra. [Che nella sua testa la stessa parola servisse a punire un secchione e a fare apprezzamenti su una ragazza non gli era mai sembrato strano.]» — **tolta**
    Motivo: il narratore spiega una cosa appena mostrata (e già detta: «il vocabolario di Pete restava lo stesso… mentre cambiava il tono»).
 
-5. **[media]** riga 38 — «che in sei anni non gli aveva mai detto niente che non fosse il volume o, a notte fonda, se stesse ancora guardando. [Pete non gli aveva mai chiesto altro.]»
+5. **[media]** riga 38 — «che in sei anni non gli aveva mai detto niente che non fosse il volume o, a notte fonda, se stesse ancora guardando. [Pete non gli aveva mai chiesto altro.]» — **tenuta**
    Motivo: battuta di chiusura che ripete il concetto; il «se stesse ancora guardando» torna comunque in fondo al capitolo.
 
-6. **[media]** riga 40 — «Pete lo leggeva alle undici e cinquantanove in punto, come altri leggono l'oroscopo[, con la stessa speranza e più o meno la stessa base scientifica].»
+6. **[media]** riga 40 — «Pete lo leggeva alle undici e cinquantanove in punto, come altri leggono l'oroscopo[, con la stessa speranza e più o meno la stessa base scientifica].» — **tenuta**
    Motivo: coda aforistica che spiega la similitudine dell'oroscopo, già chiara da sola.
 
-7. **[forte]** riga 52 — «Il mittente non lo guardò nemmeno. Era un indirizzo di qualche reparto che non era sotto il suo controllo[ e alla fine gli importava poco chi scrivesse a quell'ora e perché]. Gli importava il destinatario.»
+7. **[forte]** riga 52 — «Il mittente non lo guardò nemmeno. Era un indirizzo di qualche reparto che non era sotto il suo controllo[ e alla fine gli importava poco chi scrivesse a quell'ora e perché]. Gli importava il destinatario.» — **tolta**
    Motivo: ripete «Il mittente non lo guardò nemmeno»; «Gli importava il destinatario» basta.
 
-8. **[media]** riga 52 — «consegnava gli interventi con un margine che nessuno gli chiedeva. [Un dipendente così non lasciava niente da fare a un supervisore come Pete, che per questo non lo sopportava.]»
+8. **[media]** riga 52 — «consegnava gli interventi con un margine che nessuno gli chiedeva. [Un dipendente così non lasciava niente da fare a un supervisore come Pete, che per questo non lo sopportava.]» — **tolta**
    Motivo: il narratore spiega il rancore di Pete, che la frase sull'unica «soddisfazione» dei quarantasette minuti ha già mostrato.
 
 ## Cap. 12 — La richiesta di meeting
