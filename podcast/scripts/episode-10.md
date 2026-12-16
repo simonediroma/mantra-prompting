@@ -6,6 +6,7 @@ source: chapters/10-le-2334-di-venerdi.md
 status: "approved"
 recap: "Tom ha trovato la domanda di Emma già in casella alle otto e un secondo, ha capito come il televisore sapeva del cuore della signora e non ha risposto."
 teaser: "nel cuore della notte, una notifica si accende in una cucina buia."
+audio: "alta"
 ---
 Mantra Prompting. Incontrando Emma. Episodio dieci.
 
