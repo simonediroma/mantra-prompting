@@ -6,6 +6,7 @@ source: chapters/08-la-fiducia-di-tom.md
 status: "approved"
 recap: "Emma ha capito cosa ha fatto il suo video e ha deciso di riscrivere a Tom, scusandosi."
 teaser: "alle otto e un secondo, una mail aspetta già Tom in casella."
+audio: "alta"
 ---
 Mantra Prompting. Incontrando Emma. Episodio otto.
 
