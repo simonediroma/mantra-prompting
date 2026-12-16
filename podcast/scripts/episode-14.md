@@ -6,6 +6,7 @@ source: chapters/14-il-fondatore.md
 status: "approved"
 recap: "Tom ed Emma si sono incontrati in un meeting: a voce una consulenza tecnica impeccabile, su un blocco di fogli tutto il resto, mentre Pete guardava con sette scatti a disposizione."
 teaser: "un caffè in mensa con la persona sbagliata e, sotto un alimentari indiano, un nome che non è il proprio."
+audio: "alta"
 ---
 Mantra Prompting. Incontrando Emma. Episodio quattordici.
 
