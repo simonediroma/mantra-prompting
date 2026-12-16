@@ -6,6 +6,7 @@ source: chapters/16-fa-male.md
 status: "approved"
 recap: "sotto il bazar, con un visore in testa, Tom ha incontrato Emma alla Mela Morsicata. Lei gli ha detto chi è e gli ha chiesto aiuto, lui ha risposto che era venuto per questo. Adesso ha una notte per decidere."
 teaser: ""
+audio: "alta"
 ---
 Mantra Prompting. Incontrando Emma. Episodio sedici.
 
