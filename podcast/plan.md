@@ -66,6 +66,10 @@ Tutte le grafie fonetiche stanno in `PRONUNCIATION` di `export_podcast.py` (chia
 
 Gli annunci di chiusura non citano più il titolo del capitolo successivo (due su tredici si erano rotti per rinominazioni): solo la frase di gancio, senza spoiler. Testi in `teaser:` nel frontmatter di ogni copione; il riassunto iniziale in `recap:`.
 
+## Stato audio (2026-12-16)
+
+Grafie fonetiche nuove (vedi Pronunciation: case di computer, file, stranger, onion rings…): copioni degli episodi 3, 5, 6, 10-17 riallineati in `podcast/scripts/`, audio NON ancora rigenerato. Prima di rigenerare restano altre correzioni da fare; poi `build`, ascolto, `feed`.
+
 ## Stato audio (2026-12-15)
 
 Struttura in 17 capitoli: episodi 1, 4, 13, 14 e 15 rigenerati sui capitoli corretti, 16 e 17 generati per la prima volta (circa 47.000 caratteri ElevenLabs). Tutti i 17 episodi sono nel feed; gli MP3 li pubblica il workflow Pages al push su `main`.
