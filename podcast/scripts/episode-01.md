@@ -7,6 +7,7 @@ status: "approved"
 recap: ""
 teaser: "la curiosità di Tom ha un prezzo, che Meridian sa bene come fargli pagare."
 sfx_open: "neon"
+audio: "alta"
 ---
 Mantra Prompting. Incontrando Emma. Episodio uno.
 

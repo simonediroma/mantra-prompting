@@ -6,6 +6,7 @@ source: chapters/02-secondo-contatto.md
 status: "script"
 recap: "Tom ha ricevuto un messaggio in Morse da un televisore che non avrebbe dovuto avere niente da dire."
 teaser: "Tom prova il suo metodo su un essere umano."
+audio: "alta"
 ---
 Mantra Prompting. Incontrando Emma. Episodio due.
 

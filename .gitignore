@@ -6,3 +6,4 @@ podcast/cache/**/*.pcm
 __pycache__/
 podcast/*.zip
 docs/episodes/
+prova-voce/

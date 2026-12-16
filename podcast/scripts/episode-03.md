@@ -6,6 +6,7 @@ source: chapters/03-lavvertimento.md
 status: "script"
 recap: "un secondo televisore ha parlato a Tom. Il fenomeno si ripete."
 teaser: "un televisore con l'etichetta gialla torna sul banco di Tom."
+audio: "alta"
 ---
 Mantra Prompting. Incontrando Emma. Episodio tre.
 

@@ -193,6 +193,8 @@ def pack_cache_file(pcm_path):
 def synthesize_elevenlabs(project_dir, text, voice_cfg, previous_text=None, next_text=None):
     """One paragraph via the ElevenLabs API, cached by text + voice settings."""
     params = {k: voice_cfg.get(k) for k in ("voice", "model", "speed", "stability", "similarity_boost", "style")}
+    if voice_cfg.get("format"):   # alta qualità: il formato entra nella chiave, la cache a 22 kHz resta valida per gli altri
+        params["format"] = voice_cfg["format"]
     key = hashlib.sha256(json.dumps([text, params], sort_keys=True).encode()).hexdigest()[:24]
     cache = Path(project_dir) / "podcast" / "cache" / "elevenlabs" / f"{key}.pcm"
     packed = cache.with_suffix(".flac")   # lossless copy committed to git (the .pcm is ignored)
@@ -216,7 +218,11 @@ def synthesize_elevenlabs(project_dir, text, voice_cfg, previous_text=None, next
             payload["previous_text"] = previous_text
         if next_text:
             payload["next_text"] = next_text
-        pcm = elevenlabs_request(f"/text-to-speech/{params['voice']}?output_format=pcm_{SAMPLE_RATE}", payload)
+        fmt = params.get("format") or f"pcm_{SAMPLE_RATE}"
+        pcm = elevenlabs_request(f"/text-to-speech/{params['voice']}?output_format={fmt}", payload)
+        if fmt.startswith("mp3"):
+            pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", "pipe:0", "-f", "s16le", "-ac", "1", "-ar", str(SAMPLE_RATE), "-"],
+                                 input=pcm, capture_output=True, check=True).stdout
         cache.parent.mkdir(parents=True, exist_ok=True)
         cache.write_bytes(pcm)
     if not packed.exists():
@@ -321,6 +327,8 @@ def parse_script(text):
 
 def voice_config(settings, name):
     base = {k: settings[k] for k in ("engine", "voice", "speaker", "speed", "model", "stability", "similarity_boost", "style")}
+    if settings.get("format"):
+        base["format"] = settings["format"]
     if name is None:
         return base
     extra = settings["voices"].get(name)
@@ -455,8 +463,18 @@ def build(project_dir, names):
     out_dir = project_dir / "podcast" / "episodes"
     out_dir.mkdir(parents=True, exist_ok=True)
 
+    global SAMPLE_RATE
+    base_settings = settings
     for script in scripts:
         meta, body = split_frontmatter(script.read_text(encoding="utf-8"))
+        # `audio: "alta"` nel frontmatter: 44,1 kHz da ElevenLabs (mp3_44100_192) e MP3 finale a 128 kbps.
+        # Senza il campo l'episodio si rimonta com'era (22,05 kHz, bitrate di config), identico a quello pubblicato.
+        if str(meta.get("audio", "")).strip() == "alta":
+            SAMPLE_RATE = 44100
+            settings = {**base_settings, "format": "mp3_44100_192", "bitrate": "128k"}
+        else:
+            SAMPLE_RATE = 22050
+            settings = base_settings
         events = parse_script(body)
         audio = render_events(project_dir, events, settings)
         wav_path = out_dir / f"{script.stem}.wav"
@@ -1184,8 +1202,8 @@ SFX_PALETTE = ["terminale", "nastro", "ewatch-mail", "ewatch-timer", "neon", "st
 _sfx_cache = {}
 
 def load_sfx(project_dir, name):
-    if name in _sfx_cache:
-        return _sfx_cache[name]
+    if (name, SAMPLE_RATE) in _sfx_cache:
+        return _sfx_cache[(name, SAMPLE_RATE)]
     custom = sorted((Path(project_dir) / "podcast" / "sfx").glob(f"{name}.*"))
     custom = [c for c in custom if c.suffix.lower() in (".wav", ".mp3", ".flac", ".ogg")]
     if custom:
@@ -1194,7 +1212,7 @@ def load_sfx(project_dir, name):
         audio = np.frombuffer(raw, dtype=np.int16)
     else:
         audio = synth_sfx(name)
-    _sfx_cache[name] = audio
+    _sfx_cache[(name, SAMPLE_RATE)] = audio
     return audio
 
 def mix_under(voice, bed, level, seconds):
@@ -1268,8 +1286,11 @@ def cost(project_dir, names):
                 current = None
         new = allc = 0
         for voice_name, sents in blocks:
-            text = " ".join(sents); vc = voice_config(settings, voice_name)
+            text = " ".join(sents)
+            vc = voice_config({**settings, "format": "mp3_44100_192"} if str(meta.get("audio", "")).strip() == "alta" else settings, voice_name)
             params = {k: vc.get(k) for k in ("voice", "model", "speed", "stability", "similarity_boost", "style")}
+            if vc.get("format"):
+                params["format"] = vc["format"]
             key = hashlib.sha256(json.dumps([text, params], sort_keys=True).encode()).hexdigest()[:24]
             allc += len(text)
             if not (cache_dir / f"{key}.pcm").exists() and not (cache_dir / f"{key}.flac").exists():
@@ -1495,8 +1516,9 @@ def render_script(project_dir, chapter, existing_meta=None):
         "recap": old.get("recap", ""),
         "teaser": old.get("teaser", ""),
         "sfx_open": old.get("sfx_open", ""),
+        "audio": old.get("audio", ""),
     }
-    head = "---\n" + "\n".join(f'{k}: "{v}"' if k not in ("episode", "source") else f"{k}: {v}" for k, v in fm.items() if not (k == "sfx_open" and not v)) + "\n---\n"
+    head = "---\n" + "\n".join(f'{k}: "{v}"' if k not in ("episode", "source") else f"{k}: {v}" for k, v in fm.items() if not (k in ("sfx_open", "audio") and not v)) + "\n---\n"
     parts = [f"{book} Episodio {italian_number(n)}."]
     if fm["recap"]:
         parts.append(fm["recap"] if fm["recap"].startswith("Nell'episodio precedente") else "Nell'episodio precedente, " + fm["recap"])
