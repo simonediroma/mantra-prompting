@@ -1,6 +1,6 @@
 # Frasi di troppo — revisione capitolo per capitolo
 
-Avviata il 2026-12-16. Criterio: frasi o code di frase che spiegano, commentano o chiudono con una battuta ciò che la scena ha già mostrato (esempio guida, cap. 15: «…come ogni giorno[, perché in quel quarto d'ora la mensa era vuota e due supervisori che mangiano ognuno al proprio tavolo sembrano due supervisori che hanno litigato].»). Il cap. 15 probabilmente verrà tagliato: le sue voci sono gli esempi di partenza.
+Avviata il 2026-12-16. Criterio: frasi o code di frase che spiegano, commentano o chiudono con una battuta ciò che la scena ha già mostrato (esempio guida, cap. 15: «…come ogni giorno[, perché in quel quarto d'ora la mensa era vuota e due supervisori che mangiano ognuno al proprio tavolo sembrano due supervisori che hanno litigato].»). Il vecchio cap. 15 è stato tagliato il 2026-12-16; i capitoli 16 e 17 sono diventati 15 e 16 (i numeri di riga si riferiscono alla numerazione precedente).
 
 Fra parentesi quadre la parte da togliere. **forte** = stesso tipo dell'esempio guida; **media** = discutibile. Stato di ogni voce: da decidere → tolta / tenuta.
 
@@ -290,8 +290,8 @@ Nota: il capitolo è il modello della voce (alcune battute sono citate in `voice
 6. **[media]** riga 42 — «che gli metteva davanti una scelta tra diventare amministratore delegato e prendere la porta. [Pankow lo aveva messo da parte nel modo più elegante che conosceva, mettendolo in cima.] In azienda la raccontavano…» — **tenuta**
    Motivo: battuta del narratore che ripete il concetto della lettera appena raccontata.
 
-## Cap. 15 — Un caffè in mensa
-Il capitolo verrà probabilmente tagliato; queste voci sono gli esempi da cui è partita la ricerca.
+## Ex cap. 15 — Un caffè in mensa
+**Capitolo tagliato dall'autore il 2026-12-16** (l'essenziale è passato in apertura di «Mattia» e «Fa male»). Queste voci sono gli esempi da cui è partita la ricerca.
 0. **[forte]** riga 12 — «…ed era entrato con Pete, come ogni giorno[, perché in quel quarto d'ora la mensa era vuota e due supervisori che mangiano ognuno al proprio tavolo sembrano due supervisori che hanno litigato].» — **tolta** (2026-12-16, esempio guida)
 1. **[media]** riga 12 — «…non aveva mai trovato nessun altro con cui mangiare in quel quarto d'ora[, il che, se ci pensava, non era colpa sua].»
    Motivo: coda "il che" che commenta.
@@ -314,7 +314,7 @@ Il capitolo verrà probabilmente tagliato; queste voci sono gli esempi da cui è
 10. **[media]** riga 82 — «Alle sette e mezza Pete aveva freddo[, perché la giacca d'ordinanza era fatta per stare seduti in open space e non dietro un furgone].»
    Motivo: coda giustificativa (battuta di Pete).
 
-## Cap. 16 — Mattia
+## Cap. 15 (ex 16) — Mattia
 
 1. **[media]** riga 46 — «Si fermò. [Tom capì che non stava cercando le parole ma il coraggio di dire l'ultima.] «Non posso chiederti aiuto senza dirti chi sono.»» — **tolta**
    Motivo: pensiero che spiega una pausa che la scena (e i "tre secondi" di silenzio dopo) mostra già.
@@ -330,7 +330,7 @@ Il capitolo verrà probabilmente tagliato; queste voci sono gli esempi da cui è
 6. **[media]** riga 118 — «Erano i tre del televisore della Mela Morsicata. [Tom pensò che era la prima volta che vedeva un concerto muto di un gruppo punk, sottoterra, per di più con i pantaloni pisciati. Non proprio quello che si sognava da bambino come primo atto da prescelto.]» — **tenuta**
    Motivo: battuta di chiusura che riassume ciò che la scena ha appena mostrato (concerto muto, jeans bagnati); media perché sgonfia volutamente il "prescelto" del paragrafo precedente.
 
-## Cap. 17 — Fa male
+## Cap. 16 (ex 17) — Fa male
 
 1. **[forte]** riga 43 — «gli chiese se voleva il solito, cosa che a Pete fece piacere e insieme lo preoccupò[, perché un uomo che in una sera diventa il solito di qualcuno non sta tenendo un profilo basso].» — **tolta**
    Motivo: sentenza "un uomo che… non sta…", identica per costruzione all'esempio guida.

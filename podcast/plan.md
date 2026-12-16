@@ -49,7 +49,7 @@ Con ElevenLabs i termini inglesi restano come nel libro: valgono solo le regole 
 | 8:00:01 (cap. 9, futuro) | le otto, zero zero e un secondo | da scrivere così nel copione |
 | compacting context, checksum, LED, IA, Meridian(s), reset, log | invariati | letti correttamente |
 | ribere (cap. 10) | ribére | altrimenti rischia "rìbere"; applicato dal generatore (`PRONUNCIATION` in `export_podcast.py`), vale anche con ElevenLabs |
-| case di computer (cap. 16) | chéis di computer | omografo: letto "càse" (abitazioni). Grafia fonetica solo in quel contesto |
+| case di computer (cap. 15) | chéis di computer | omografo: letto "càse" (abitazioni). Grafia fonetica solo in quel contesto |
 | il file (cap. 3) | il fàil | omografo di "file" (fila) |
 | stranger, ledger, noodle bar, onion ring(s), smoothie | stréinger, lèdger, nùdol bar, ànion ring, smùdi | inglese a rischio lettura all'italiana (2026-12-15, da verificare all'ascolto) |
 | Jobs, Blade Runner, Car Street, Easy Tempo, What if, New email from | Giòbs, Bléid Ràner, Car Strìt, Ìsi Tempo, Uòt if, Niù ìmeil from | idem |
@@ -67,6 +67,8 @@ Tutte le grafie fonetiche stanno in `PRONUNCIATION` di `export_podcast.py` (chia
 Gli annunci di chiusura non citano più il titolo del capitolo successivo (due su tredici si erano rotti per rinominazioni): solo la frase di gancio, senza spoiler. Testi in `teaser:` nel frontmatter di ogni copione; il riassunto iniziale in `recap:`.
 
 ## Stato audio (2026-12-16)
+
+**Rinumerazione**: tagliato il cap. 15 «Un caffè in mensa», l'essenziale è in apertura di «Mattia» (ora cap. 15) e «Fa male» (ora cap. 16). Il libro ha 16 capitoli, i copioni in `podcast/scripts/` sono 16: `episode-15.md` è Mattia, `episode-16.md` è Fa male. Il feed **non è ancora toccato**: `episodes.json` e `podcast/published/` hanno ancora gli episodi 15 (mensa), 16 (Mattia) e 17 (Fa male) del 2026-12-15, e il workflow Pages continua a pubblicarli. Alla rigenerazione: togliere `episode-17` da `episodes.json` e da `podcast/published/`, poi `build` e `feed` per 15 e 16 con GUID nuovi (contenuto diverso), così chi è iscritto riceve i nuovi episodi.
 
 Grafie fonetiche nuove (vedi Pronunciation: case di computer, file, stranger, onion rings…): copioni degli episodi 3, 5, 6, 10-17 riallineati in `podcast/scripts/`, audio NON ancora rigenerato. Prima di rigenerare restano altre correzioni da fare; poi `build`, ascolto, `feed`.
 

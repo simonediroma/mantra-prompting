@@ -1393,7 +1393,7 @@ def spoken_panel(line):
 PRONUNCIATION = {
     "ribere": "ribére",
     # omografi italiani
-    "case di computer": "chéis di computer",      # cap. 16, non "case" (abitazioni)
+    "case di computer": "chéis di computer",      # cap. 15, non "case" (abitazioni)
     "partire il file": "partire il fàil",          # cap. 3, non "file" (fila)
     # inglese letto all'italiana
     "stranger": "stréinger",

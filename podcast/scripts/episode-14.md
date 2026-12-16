@@ -5,7 +5,7 @@ description: "Un lunedì mattina, all'ultimo piano, Pete incrocia l'uomo del rit
 source: chapters/14-il-fondatore.md
 status: "approved"
 recap: "Tom ed Emma si sono incontrati in un meeting: a voce una consulenza tecnica impeccabile, su un blocco di fogli tutto il resto, mentre Pete guardava con sette scatti a disposizione."
-teaser: "a mezzogiorno e venticinque, un quarto d'ora prima di tutti, qualcuno si siede di fronte alla macchina del caffè."
+teaser: "un caffè in mensa con la persona sbagliata e, sotto un alimentari indiano, un nome che non è il proprio."
 ---
 Mantra Prompting. Incontrando Emma. Episodio quattordici.
 
@@ -54,4 +54,4 @@ L'archivio adesso occupava tutta la parete dello stanzino in fondo al corridoio.
 
 [pause 1.5]
 
-Nel prossimo episodio, a mezzogiorno e venticinque, un quarto d'ora prima di tutti, qualcuno si siede di fronte alla macchina del caffè.
+Nel prossimo episodio, un caffè in mensa con la persona sbagliata e, sotto un alimentari indiano, un nome che non è il proprio.
