@@ -1,7 +1,7 @@
 ---
 title: L'avvertimento
-version: 1.0
-revised: 2026-11-28
+version: 1.1
+revised: 2026-12-16
 merged_from: "04-la-chiamata-alla-signora (v3.7) + 05-lavvertimento (v3.8)"
 claim: "Tom porta il proprio metodo (sondare, non affermare) dalle macchine alle persone e scopre che la signora Voss ha visto lo stesso comportamento, abbastanza da filmarlo. Il video gli dà la prova che il fenomeno non è ostile ma protettivo, ma la conferma arriva troppo tardi: la signora Voss non risponde più."
 status: complete
@@ -21,7 +21,7 @@ La voce arrivava da una stanza con una radio accesa, abbassata subito dopo.
 
 «Ah, finalmente!» La voce della signora Voss si accese di colpo, con l'energia di chi aspettava da giorni l'occasione di lamentarsi con qualcuno di competente. «Guardi, le dico subito che non sono per niente soddisfatta. Il mio televisore me lo dovevano restituire, e invece niente, silenzio totale.»
 
-Tom sentì la propria bocca muoversi prima ancora di aver finito di pensare la frase. «Guardi, il televisore è appena uscito dall'assistenza tecnica, dovrebbe...» Si interruppe da solo, a metà. Nessun addetto al controllo qualità avrebbe dovuto saperlo con quella sicurezza, tantomeno al presente, per un evento di poche ore prima. «...dovrebbe essere pronto per il ritiro, intendo. È quello che mi dice il sistema da qui, ma le tempistiche di ritiro non le gestiamo noi» aggiunse, un po' troppo in fretta.
+Tom sentì la propria bocca muoversi prima ancora di aver finito di pensare la frase. «Guardi, il televisore è appena uscito dall'assistenza tecnica, dovrebbe…» Si interruppe da solo, a metà. Nessun addetto al controllo qualità avrebbe dovuto saperlo con quella sicurezza, tantomeno al presente, per un evento di poche ore prima. «…dovrebbe essere pronto per il ritiro, intendo. È quello che mi dice il sistema da qui, ma le tempistiche di ritiro non le gestiamo noi» aggiunse, un po' troppo in fretta.
 
 Se la signora notò qualcosa di strano, non lo diede a vedere. «Va bene, va bene. Comunque mi faccia dire come sono andate le cose, così almeno qualcuno lo sa.»
 
@@ -37,7 +37,7 @@ Tom non disse altro, dopo. Lasciò che il silenzio facesse il suo lavoro.
 
 Tom strinse il telefono un po' più forte.
 
-«È una sensazione comprensibile, con questi modelli nuovi» disse, con il tono più neutro e rassicurante che riuscì a mettere insieme. «Capita che il pubblico li percepisca come più... presenti, diciamo, di un vecchio televisore. Ha notato altro, in quei giorni? Qualcosa che le fosse sembrato fuori posto, anche solo un dettaglio?»
+«È una sensazione comprensibile, con questi modelli nuovi» disse, con il tono più neutro e rassicurante che riuscì a mettere insieme. «Capita che il pubblico li percepisca come più… presenti, diciamo, di un vecchio televisore. Ha notato altro, in quei giorni? Qualcosa che le fosse sembrato fuori posto, anche solo un dettaglio?»
 
 «Ho un video, sa?» disse lei. Era chiaro dal tono che ci teneva a dirlo, che lo aveva già raccontato ad altri e voleva raccontarlo anche a lui. «L'ho girato col telefono apposta, per portarlo in assistenza, perché sapevo che altrimenti non mi avrebbero creduta. Si vede il televisore che lampeggia in un modo strano, e io che gli dico di accendersi, e niente. Chi l'ha visto in negozio ha dato un'occhiata veloce al telefono e ha buttato lì un "sarà un codice di servizio, niente di grave", senza nemmeno contare i lampeggi. Io quel video lo riguardo ogni tanto e le giuro che non sembra affatto un guasto. Sembra un rifiuto.»
 
@@ -61,7 +61,7 @@ A casa aspettò ancora, fino a dopo cena. Si disse che era una precauzione, ma l
 
 Dopo cena lavò il piatto, spense la luce della cucina e si sedette alla scrivania con la sola lampada accesa e il telefono appoggiato contro una pila di libri, per tenerlo fermo. Fece partire il file.
 
-Il video era girato in prima persona dalla signora Voss stessa, il telefono tenuto a pochi centimetri dal televisore, ma con una mano tutt'altro che ferma. L'inquadratura sbandava ogni pochi secondi e mostrava, al posto del LED, pezzi di un salotto qualunque, un divano chiaro, un tappetino da yoga srotolato sul pavimento. Poi tornava sul LED di accensione, per perderlo di nuovo proprio nei momenti peggiori. Si sentiva la sua voce, con il tono paziente di chi lo ha già ripetuto altre volte quel giorno: «Dai, accenditi, e proiettami il video yoga di quella bella ragazza con cui mi alleno.» Il televisore restava spento. L'unico segno di vita che dava era una sequenza di lampeggiamenti del LED.
+Il video era girato in prima persona dalla signora Voss stessa, il telefono tenuto a pochi centimetri dal televisore, ma con una mano tutt'altro che ferma. L'inquadratura sbandava ogni pochi secondi e mostrava, al posto del LED, pezzi di un salotto qualunque, un divano chiaro, un tappetino da yoga srotolato sul pavimento. Poi tornava sul LED di accensione, per perderlo di nuovo proprio nei momenti peggiori. Si sentiva la sua voce, con il tono paziente di chi l'aveva già ripetuto altre volte quel giorno: «Dai, accenditi, e proiettami il video yoga di quella bella ragazza con cui mi alleno.» Il televisore restava spento. L'unico segno di vita che dava era una sequenza di lampeggiamenti del LED.
 
 Tom dovette ricostruire il messaggio a tratti. Mandò indietro il video decine di volte, fermandolo fotogramma per fotogramma ogni volta che l'inquadratura tornava sul LED. I frammenti raccolti gli lasciarono solo una manciata di lettere da completare su un'intera frase, abbastanza per non avere alcun dubbio. Tra le parole della signora Voss e i propri sospetti, si era preparato a trovare qualcosa di ostile. Il senso della frase, una volta ricomposta, andava nella direzione opposta.
 

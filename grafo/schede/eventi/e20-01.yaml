@@ -6,7 +6,7 @@ quando: "alle dieci in punto (il giorno non è detto nel testo)"
 dove: ultimo-piano
 dopo: [e19-08]
 coinvolti: [pete, fondatore, carrello-del-caffe, ispettori-interni, newsletter-benessere]
-sintesi: "Pete sale a chiedere il modulo per l'intervento ispettivo: è sulla intranet. Guarda passare il carrello e dice a voce alta che un giorno ne avrà uno. Gli risponde Bob; Pete lo riconosce solo in ascensore."
+sintesi: "Pete sale a chiedere il modulo per l'intervento ispettivo: è sull'intranet. Guarda passare il carrello e dice a voce alta che un giorno ne avrà uno. Gli risponde Bob; Pete lo riconosce solo in ascensore."
 fatti:
   - {testo: "Il carrello del caffè nell'ala dei capi", fonte: "c14:10"}
   - {testo: "Il modulo «nella sezione Moduli, sotto la voce Moduli»", fonte: "c14:12"}

@@ -1,6 +1,6 @@
 ---
 title: Il fondatore
-version: 2.5
+version: 2.6
 revised: 2026-12-16
 claim: "Il fondatore, l'uomo più potente di Meridian, ha costruito la sua carriera su quella che crede la sconfitta della sua vita. Il mantra prompting, l'idea di una sera, gli ha dato cinque anni di Elab senza risultati e una notte in cui lo schermo ha tremato per un istante: lui l'ha preso per un condensatore stanco, poi una ricetta e una sequenza di yoga, che ha stampato e archiviato come tutto, convinto che un giorno la carta fatta prima delle macchine sarà l'unica sicuramente vera."
 status: complete
@@ -9,7 +9,7 @@ summary: "G34, lunedì. Alle dieci il carrello del caffè nell'ala dei capi; Pet
 
 Alle dieci in punto, nell'ala dove lavoravano le persone che in Meridian non avevano bisogno di presentarsi, passò il carrello del caffè. Lo spingeva un ragazzo in gilet grigio, con le ruote che facevano *cri-cri* sul linoleum. Si fermava davanti a quasi ogni porta chiusa, bussava con discrezione e ripartiva. Gli altri ventimila dipendenti il caffè andavano a prenderselo alle macchinette, la più lontana possibile, come suggeriva la newsletter del benessere dei Meridian nel numero sulla sedentarietà.
 
-Pete era lì da dieci minuti. Era salito all'ultimo piano per chiedere all'ufficio degli ispettori interni il modulo per la richiesta d'intervento ispettivo, con la giacca abbottonata e gli occhiali da sole nel taschino. La segretaria gli aveva sorriso e gli aveva detto che il modulo era sulla intranet, nella sezione Moduli, sotto la voce Moduli.
+Pete era lì da dieci minuti. Era salito all'ultimo piano per chiedere all'ufficio degli ispettori interni il modulo per la richiesta d'intervento ispettivo, con la giacca abbottonata e gli occhiali da sole nel taschino. La segretaria gli aveva sorriso e gli aveva detto che il modulo era sull'intranet, nella sezione Moduli, sotto la voce Moduli.
 
 Il carrello gli passò davanti senza rallentare. Pete lo seguì con gli occhi come al liceo seguiva le ragazze dell'ultimo anno, sapendo che non era roba per lui.
 

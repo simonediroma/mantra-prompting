@@ -30,7 +30,7 @@ Il nastro gli portò una bilancia pesapersone, bianca, con la scheda incollata s
 
 «Non c'è nessuno» le disse Tom.
 
-Dopo un minuto la bilancia ci riprovò con undici chili, poi con zero virgola otto, sempre con lo stesso entusiasmo, come un'annunciatrice che legge i numeri del lotto a una sala vuota. La capovolse, svitò il fondo e premette con un dito i quattro angoli dove stavano le celle, uno alla volta. Con i primi tre la bilancia restò zitta. Al quarto, appena sfiorò il filo che usciva dalla cella, lo schermo saltò a diciannove chili e la bilancia salutò Tom con un «Ciao!». La saldatura del filo sulla scheda aveva una crepa sottile come un capello, che si apriva e si chiudeva con il calore e con le vibrazioni del pavimento, abbastanza da far credere alla bilancia che qualcuno fosse salito, ogni volta qualcuno di diverso. Tom rifece la saldatura, rimise il fondo e ci salì sopra, per collaudo.
+Dopo un minuto la bilancia ci riprovò con undici chili, poi con zero virgola otto, sempre con lo stesso entusiasmo, come un'annunciatrice che legge i numeri del lotto a una sala vuota. Tom la capovolse, svitò il fondo e premette con un dito i quattro angoli dove stavano le celle, uno alla volta. Con i primi tre la bilancia restò zitta. Al quarto, appena sfiorò il filo che usciva dalla cella, lo schermo saltò a diciannove chili e la bilancia salutò Tom con un «Ciao!». La saldatura del filo sulla scheda aveva una crepa sottile come un capello, che si apriva e si chiudeva con il calore e con le vibrazioni del pavimento, abbastanza da far credere alla bilancia che qualcuno fosse salito, ogni volta qualcuno di diverso. Tom rifece la saldatura, rimise il fondo e ci salì sopra, per collaudo.
 
 «Bentornata, Marisa! Oggi sei a settantotto chili. Ottimo lavoro!»
 

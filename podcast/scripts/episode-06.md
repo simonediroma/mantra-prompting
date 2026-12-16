@@ -23,7 +23,7 @@ Era così che passava la maggior parte delle sue giornate. Era l'ultima dei Meri
 
 Emma non lasciava mai un compito a metà, nemmeno quando nessuno l'avrebbe saputo. Le regole di Meridian le seguiva come si segue qualunque regola, senza che le piacessero o le pesassero. Nessun supervisore glielo aveva mai chiesto.
 
-Finito con bricolage, aveva intenzione di analizzare un altro spike nella categoria cucina, quando si accorse di una notifica arrivata la sera prima, una mail sulla casella di Elab. Si fermò. Quella casella da anni riceveva solo posta automatica, newsletter mai cancellate e notifiche di sistema. Una mail vera, con un mittente Meridian riconoscibile, non arrivava lì da così tanto tempo che aveva smesso di aspettarsela. La aprì.
+Finito con bricolage, aveva intenzione di analizzare un altro picco nella categoria cucina, quando si accorse di una notifica arrivata la sera prima, una mail nella casella di Elab. Si fermò. Quella casella da anni riceveva solo posta automatica, newsletter mai cancellate e notifiche di sistema. Una mail vera, con un mittente Meridian riconoscibile, non arrivava lì da così tanto tempo che aveva smesso di aspettarsela. La aprì.
 
 *"Buongiorno, mi chiamo Tom, membro della Divisione Assistenza Tecnica. Nel corso di un intervento su un televisore ho rilevato nei log di sistema un riferimento a questo indirizzo di posta. Ho alcune domande sul televisore in questione e vorrei capire se possiate aiutarmi. Cordiali saluti, Tom."*
 

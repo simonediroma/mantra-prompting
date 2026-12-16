@@ -1,7 +1,7 @@
 ---
 title: Secondo contatto
-version: 1.0
-revised: 2026-11-28
+version: 1.1
+revised: 2026-12-16
 merged_from: "02-stallo-burocratico (v3.8) + 03-secondo-contatto (v3.10)"
 claim: "Tom paga la propria curiosità con una sanzione minima ma precisa e impara a indagare con più cautela, con il cronometro e un archivio privato. Tre mesi dopo un secondo apparecchio identico gli risponde \"sono qui con te\", più personale della prima volta, e l'anomalia diventa metodo: ce n'è più di uno."
 status: complete
@@ -47,7 +47,7 @@ Avrebbe continuato a parlare agli elettrodomestici guasti come aveva sempre fatt
 
 ***
 
-Nei tre mesi successivi alla decurtazione, Tom diventò, agli occhi di chiunque in Meridian si fosse preso la briga di controllare i suoi tempi (nessuno lo fece, ma il principio restava), il tecnico più efficiente del reparto assistenza. Cronometrava ogni intervento con l'eWatch che Meridian aveva regalato quell'inverno a tutti i ventimila e passa dipendenti, un regalo che presto si trasformò in un obbligo con la scusa del benessere del dipendente. Ogni ciclo diagnostico rientrava nei quattordici minuti concessi con un margine medio di quarantasette secondi, un numero che Tom aveva scelto apposta, perché quarantasette erano anche i minuti che Meridian gli aveva trattenuto dallo stipendio. Tenersi quel numero cucito addosso, ogni giorno, in una unità di misura diversa dove nessun sistema automatico avrebbe mai potuto notarlo, era l'unica forma di rivincita che si fosse concesso, invisibile a chiunque tranne lui, proprio per questo perfetta.
+Nei tre mesi successivi alla decurtazione, Tom diventò, agli occhi di chiunque in Meridian si fosse preso la briga di controllare i suoi tempi (nessuno lo fece, ma il principio restava), il tecnico più efficiente del reparto assistenza. Cronometrava ogni intervento con l'eWatch che Meridian aveva regalato quell'inverno a tutti i ventimila e passa dipendenti, un regalo che presto si trasformò in un obbligo con la scusa del benessere del dipendente. Ogni ciclo diagnostico rientrava nei quattordici minuti concessi con un margine medio di quarantasette secondi, un numero che Tom aveva scelto apposta, perché quarantasette erano anche i minuti che Meridian gli aveva trattenuto dallo stipendio. Tenersi quel numero cucito addosso, ogni giorno, in un'unità di misura diversa dove nessun sistema automatico avrebbe mai potuto notarlo, era l'unica forma di rivincita che si fosse concesso, invisibile a chiunque tranne lui, proprio per questo perfetta.
 
 Sotto l'apparenza innocua cronometrata con precisione quasi affettuosa, teneva un archivio altrettanto preciso.
 

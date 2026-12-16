@@ -1,7 +1,7 @@
 ---
 title: internal_unknown
-version: 1.0
-revised: 2026-11-28
+version: 1.1
+revised: 2026-12-16
 merged_from: "08-il-canale-etv (v4.5) + 09-internal-unknown (v5.1)"
 claim: "Il canale eTv che ospita il video è un'operazione sistematica e anonima, molte visualizzazioni e pochi iscritti, con un ritmo di pubblicazione a singhiozzo. Tom cerca con quale IA sia stato generato: i tool pubblici falliscono sul video ma non sul testo del parlato, e l'archivio interno di Meridian lo porta a un laboratorio Meridian silenzioso da cinque anni, coinvolto nella morte della signora Voss."
 status: complete
@@ -9,7 +9,7 @@ status: complete
 
 Riaprì la pagina del canale con il mento appoggiato sulla mano e scorse l'elenco dei video, mentre il disco passava alla terza traccia. Un video su come sturare un lavandino senza chiamare un idraulico. Una ricetta di pasta al forno "che nessuno indovinerebbe essere senza glutine". Una cover acustica cantata con una voce impeccabile, priva di qualunque imperfezione che di solito rende una voce umana interessante da ascoltare. In ognuno c'era la stessa ragazza, sempre lei, esperta apparentemente di qualunque cosa a qualcuno fosse mai venuto in mente di cercare online. Le descrizioni erano vuote, senza un link, senza un nome, senza un logo. Ogni video aveva decine di migliaia di visualizzazioni, ma gli iscritti al canale erano pochi, come se a chi lo gestiva non interessasse che qualcuno si ricordasse della ragazza, solo che i video venissero visti. Eppure le date di pubblicazione non seguivano nessun calendario, con raffiche di tre video in un'ora e poi settimane di silenzio. Era un'operazione, sistematica quanto anonima, un supermercato aperto di notte con tutte le luci accese e nessuno alla cassa.
 
-Erano ormai le undici passate e la stanza si era raffreddata. Domani avrebbe provato a capire con quale intelligenza artificiale fosse stato generato quel video, perché lo strumento, chiunque fosse, aveva dei clienti e tra quelli, forse, c'era anche chi stava dietro eTv.
+Erano ormai le undici passate e la stanza si era raffreddata. Domani avrebbe provato a capire con quale intelligenza artificiale fosse stato generato quel video, perché lo strumento, qualunque fosse, aveva dei clienti e tra quelli, forse, c'era anche chi stava dietro eTv.
 
 Il lato A era finito da un pezzo, *crr crr* a vuoto, senza che se ne accorgesse. Girò il disco, lasciò partire *Il video sono io*, poi spense il giradischi e andò a dormire.
 

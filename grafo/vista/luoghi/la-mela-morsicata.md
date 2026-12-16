@@ -16,7 +16,7 @@ Il noodle bar dove Emma passa ogni venerdì sera. Un bancone senza fine, nessuno
 - Neon, vapore, acqua dalla tettoia sono «quello che i clienti si raccontavano di quel posto» *(cap. 10 r. 31)*
 - Due tipi di clienti: i logorroici e i silenziosi *(cap. 10 r. 33)*
 - Ci si arriva dal Ganesh Bazar e dal sotterraneo: sulla sedia, con visore e cuffie, Tom «Si ritrovò seduto su uno sgabello accanto a Emma» *(cap. 15 r. 44)*
-- Bancone che, girando il capo, prosegue «a perdita d'occhio»; un televisore sopra il bancone con il concerto dei Demodè *(cap. 15 r. 44)*
+- Bancone che, a destra e a sinistra, prosegue «a perdita d'occhio»; un televisore sopra il bancone con il concerto dei Demodè *(cap. 15 r. 44)*
 - Si può avere uno sgabello riservato: «Domani alla Mela Morsicata non ti aspetta nessuno sgabello» *(cap. 15 r. 114)*
 - L'ha messa in piedi Pankow, anni prima, dicendolo solo a Maurice; «Niente regole, niente registri»; per attirare, non per sorvegliare *(cap. 16 r. 81)*
 - Per Pankow è «nel mio ristorante»; per Maurice: «Tutti quelli che vogliono sparire vanno a sparire nello stesso posto, il tuo» *(cap. 16 r. 89, cap. 16 r. 95)*

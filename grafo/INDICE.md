@@ -5,21 +5,21 @@ Generato da `build_grafo.py`. Non modificare: le sorgenti sono in `schede/`.
 ## Capitoli analizzati
 
 - [Cap. 1 — Primo contatto](vista/capitoli/01.md) (v3.8)
-- [Cap. 2 — Secondo contatto](vista/capitoli/02.md) (v1.0)
-- [Cap. 3 — L'avvertimento](vista/capitoli/03.md) (v1.0)
-- [Cap. 4 — La ragazza con sei dita](vista/capitoli/04.md) (v1.1)
-- [Cap. 5 — internal_unknown](vista/capitoli/05.md) (v1.0)
-- [Cap. 6 — Il bluff](vista/capitoli/06.md) (v1.1)
-- [Cap. 7 — La correlazione](vista/capitoli/07.md) (v1.0)
-- [Cap. 8 — La fiducia di Tom](vista/capitoli/08.md) (v3.1)
+- [Cap. 2 — Secondo contatto](vista/capitoli/02.md) (v1.1)
+- [Cap. 3 — L'avvertimento](vista/capitoli/03.md) (v1.1)
+- [Cap. 4 — La ragazza con sei dita](vista/capitoli/04.md) (v1.2)
+- [Cap. 5 — internal_unknown](vista/capitoli/05.md) (v1.1)
+- [Cap. 6 — Il bluff](vista/capitoli/06.md) (v1.2)
+- [Cap. 7 — La correlazione](vista/capitoli/07.md) (v1.1)
+- [Cap. 8 — La fiducia di Tom](vista/capitoli/08.md) (v3.2)
 - [Cap. 9 — Le 08:00:01](vista/capitoli/09.md) (v3.1)
-- [Cap. 10 — Le 23:34 di venerdì](vista/capitoli/10.md) (v5.25)
+- [Cap. 10 — Le 23:34 di venerdì](vista/capitoli/10.md) (v5.26)
 - [Cap. 11 — Il bivio](vista/capitoli/11.md) (v1.19)
-- [Cap. 12 — La richiesta di meeting](vista/capitoli/12.md) (v5.7)
-- [Cap. 13 — Il meeting](vista/capitoli/13.md) (v3.14)
-- [Cap. 14 — Il fondatore](vista/capitoli/14.md) (v2.5)
-- [Cap. 15 — Mattia](vista/capitoli/15.md) (v3.13)
-- [Cap. 16 — Fa male](vista/capitoli/16.md) (v1.8)
+- [Cap. 12 — La richiesta di meeting](vista/capitoli/12.md) (v5.8)
+- [Cap. 13 — Il meeting](vista/capitoli/13.md) (v3.15)
+- [Cap. 14 — Il fondatore](vista/capitoli/14.md) (v2.6)
+- [Cap. 15 — Mattia](vista/capitoli/15.md) (v3.14)
+- [Cap. 16 — Fa male](vista/capitoli/16.md) (v1.9)
 
 ## Personaggi (28)
 
@@ -329,7 +329,7 @@ Generato da `build_grafo.py`. Non modificare: le sorgenti sono in `schede/`.
 - [Il clic del filtro - «un caffè in mensa»](vista/eventi/e19-06.md) — La telecamera rimette il filtro e torna a vedere. Tom gira il foglio, spegne il LED, il pennarello rotola. Pete prende l'ultimo scatto. Tom chiude proponendo un caffè in mensa; Emma: «Mi va».
 - [Emma resta sola - lo sfondo senza nessuno davanti](vista/eventi/e19-07.md) — La paura dell'ultimo cartello è quella di chi vede contare da altri la propria colonna. Emma spegne la modalità presenza: nell'anteprima resta la parete con il logo, vuota.
 - [Alle quattro Pete legge la trascrizione e ingrandisce il settimo scatto - «Inizia la caccia»](vista/eventi/e19-08.md) — Zero minuti in Tabella: una consulenza pulita. Nel settimo scatto una donna mai vista, il vecchio logo (non affar suo) e un pennarello rotolato lontano dalle mani. Tom ha nascosto qualcosa con il corpo: secondo mattone.
-- [Il carrello del caffè all'ultimo piano - «Anch'io un giorno avrò un carrello»](vista/eventi/e20-01.md) — Pete sale a chiedere il modulo per l'intervento ispettivo: è sulla intranet. Guarda passare il carrello e dice a voce alta che un giorno ne avrà uno. Gli risponde Bob; Pete lo riconosce solo in ascensore.
+- [Il carrello del caffè all'ultimo piano - «Anch'io un giorno avrò un carrello»](vista/eventi/e20-01.md) — Pete sale a chiedere il modulo per l'intervento ispettivo: è sull'intranet. Guarda passare il carrello e dice a voce alta che un giorno ne avrà uno. Gli risponde Bob; Pete lo riconosce solo in ascensore.
 - [Bob alla scrivania - i quattro fondatori](vista/eventi/e20-02.md) — Bob torna con il caffè e ricorda i quattro che hanno fondato Meridian: lui con le idee, Pankow al personale, Maurice in polizia, il quarto di cui non parla nessuno.
 - [L'archivio nello stanzino - Bob beve il caffè freddo](vista/eventi/e20-03.md) — I raccoglitori riempiono la parete dello stanzino; Bob ha continuato a riempirli da amministratore delegato. Quello di quella notte non lo apre più. Beve il caffè freddo e torna alle riunioni.
 - [Il caffè in mensa - Emma non viene, c'è Pete](vista/eventi/e21-01.md) — Tom entra in mensa per la prima volta in dodici anni e fa durare un caffè lungo. Emma non viene. In fondo alla sala c'è Pete con la cotoletta.

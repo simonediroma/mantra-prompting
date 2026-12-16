@@ -1,6 +1,6 @@
 ---
 title: Il bluff
-version: 1.1
+version: 1.2
 revised: 2026-12-16
 merged_from: "10-il-bluff (v5.2) + 11-la-routine-di-emma (v4.5)"
 claim: "Emma riceve nella casella di Elab la prima mail reale in anni. Riconosce l'impossibilità del bluff di Tom e per la prima volta teme che un estraneo arrivi al lavoro che tiene nascosto, mentre la paura le cambia il tono prima che lei lo analizzi. Il giorno dopo aspetta una risposta che non arriva, tra i contenuti per eTv, l'archivio dei dispositivi anomali e la visita del fondatore, con l'indovinello ripetuto come un mantra a cui lei sbaglia apposta. Non gli dice della mail e lo guarda stampare e archiviare il foglio."
@@ -15,7 +15,7 @@ Era così che passava la maggior parte delle sue giornate. Era l'ultima dei Meri
 
 Emma non lasciava mai un compito a metà, nemmeno quando nessuno l'avrebbe saputo. Le regole di Meridian le seguiva come si segue qualunque regola, senza che le piacessero o le pesassero. Nessun supervisore glielo aveva mai chiesto.
 
-Finito con bricolage, aveva intenzione di analizzare un altro spike nella categoria cucina, quando si accorse di una notifica arrivata la sera prima, una mail sulla casella di Elab. Si fermò. Quella casella da anni riceveva solo posta automatica, newsletter mai cancellate e notifiche di sistema. Una mail vera, con un mittente Meridian riconoscibile, non arrivava lì da così tanto tempo che aveva smesso di aspettarsela. La aprì.
+Finito con bricolage, aveva intenzione di analizzare un altro picco nella categoria cucina, quando si accorse di una notifica arrivata la sera prima, una mail nella casella di Elab. Si fermò. Quella casella da anni riceveva solo posta automatica, newsletter mai cancellate e notifiche di sistema. Una mail vera, con un mittente Meridian riconoscibile, non arrivava lì da così tanto tempo che aveva smesso di aspettarsela. La aprì.
 
 *"Buongiorno, mi chiamo Tom, membro della Divisione Assistenza Tecnica. Nel corso di un intervento su un televisore ho rilevato nei log di sistema un riferimento a questo indirizzo di posta. Ho alcune domande sul televisore in questione e vorrei capire se possiate aiutarmi. Cordiali saluti, Tom."*
 

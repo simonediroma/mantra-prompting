@@ -1,19 +1,19 @@
 ---
 title: Mattia
-version: 3.13
+version: 3.14
 revised: 2026-12-16
 claim: "Sotto un alimentari indiano Tom trova un mondo di cunicoli e poltrone dove ci si può far tatuare o mettere un visore, e con il visore arriva alla Mela Morsicata. Lì Emma gli dice chi è. Tom, che dal primo contatto aspetta di sapere chi c'è dall'altra parte del LED, scopre che è la stessa persona che gli chiede aiuto."
 status: complete
 summary: "G34, lunedì. Assorbe il vecchio cap. 15 «Un caffè in mensa» (tagliato il 2026-12-16): in apertura Tom in mensa, Emma non viene, c'è Pete; la berlina alla fermata; il messaggio di E. sul forum; Tom esce e entra nel Ganesh Bazar. Poi: Al Ganesh Bazar Tom lascia come nome Mattia, eco dei Matia Bazar di *Tango* e dell'insegna accesa a metà, tira la catenella e scende in un sotterraneo come il Forte Prenestino, dove era stato all'hackmeeting. Scaffali con chip dal vecchio logo Meridian, la cella *What if…?* (un mondo senza Chernobyl), sedie da dentista con tatuatori e visori, il cartello a LED con il nome MATTIA. Con visore e cuffie, al bancone della Mela Morsicata accanto a Emma, con i Demodè sul televisore. Emma dice cosa le è costato scrivergli, poi rivela di essere un'IA e la ragazza del video; spiega mantra prompting, artefatti (strato diretto e post-compattamento), il log, il LED, il carattere, le regole Meridian dentro di lei; può essere spenta e i contenuti cancellati, per questo custodisce il prompt madre. Tom, che non cerca per la Voss ma per essere l'eletto, accetta. Emma gli chiederà un gesto forte, un atto di fede: una notte per decidere, la mela come chiave. Si piscia addosso; all'uscita il concerto muto dei Demodè dietro la vetrata; la lavanderia; *Rumore* di Raffaella Carrà."
 ---
 
-Il lunedì, alle dodici e quarantadue, Tom era entrato in mensa per la prima volta in dodici anni. Nella trascrizione del meeting aveva detto «un caffè in mensa», e un caffè lungo lo prese davvero, per farlo durare, a un tavolo vicino alla vetrata. Emma non venne. In fondo alla sala, di fronte alla macchina del caffè, c'era invece Pete, con un piatto di cotoletta tagliata a quadratini. Tom aspettò fino all'una e mezza, poi buttò il bicchierino e uscì senza guardare verso il fondo. Alle cinque, alla fermata dell'autobus, la berlina nera di Pete gli passò davanti più piano di quanto servisse.
+Il lunedì, alle dodici e quarantadue, Tom entrò in mensa per la prima volta in dodici anni. Nella trascrizione del meeting aveva detto «un caffè in mensa». Un caffè lungo lo prese davvero, per farlo durare, a un tavolo vicino alla vetrata. Emma non venne. In fondo alla sala, di fronte alla macchina del caffè, c'era invece Pete, con un piatto di cotoletta tagliata a quadratini. Tom aspettò fino all'una e mezza, poi buttò il bicchierino e uscì senza guardare verso il fondo. Alle cinque, alla fermata dell'autobus, la berlina nera di Pete gli passò davanti più piano di quanto servisse.
 
 A casa aprì il forum del progetto con la giacca ancora addosso. C'era un messaggio nuovo, di un iscritto con un nome di una lettera sola.
 
 *Ciao a tutti. Ho ereditato il giradischi di mia nonna, insieme all'impianto hi-fi che mio nonno aveva comprato negli anni Novanta e montato nel loro salotto. Non l'ho ancora provato per bene: finora ci ho ascoltato solo Tango dei Matia Bazar, il disco preferito del nonno. Se qualcuno ha un consiglio da darmi, qui o di persona, stasera sono alla Mela Morsicata. C'è un bazar che resta aperto fino a tardi, in Car Street tredici, all'angolo con il viale. Al banco basta dire che si ha un appuntamento alla Mela Morsicata e lasciare un nome. Non il proprio, lì nessuno usa il proprio. Scusate se oggi a pranzo non sono passata. E.*
 
-*Tango* era l'ultimo disco che aveva messo sul piatto, la sera in cui aveva cominciato a cercare il video della ragazza, e Car Street era a tre isolati dal suo portone. Cambiò la felpa grigia con un maglione scuro e riscese le scale a due a due. All'angolo c'era il bazar, con l'insegna gialla, un elefante dipinto a mano e la scritta GANESH BAZAR. Tom spinse la porta e un campanello suonò sopra la sua testa.
+*Tango* era l'ultimo disco che aveva messo sul piatto, la sera in cui aveva cominciato a cercare il video della ragazza. Car Street era a tre isolati dal suo portone. Cambiò la felpa grigia con un maglione scuro e riscese le scale a due a due. All'angolo c'era il bazar, con l'insegna gialla, un elefante dipinto a mano e la scritta GANESH BAZAR. Tom spinse la porta e un campanello suonò sopra la sua testa.
 
 Dentro, il bazar odorava di cumino, di cardamomo e di sacchi di juta. Gli scaffali, stretti, erano carichi fino al soffitto di barattoli con etichette che Tom non sapeva leggere. Il vecchio guardava il cricket su un televisore con la cornice di plastica e l'antenna a coniglio, di quelli di prima dell'assistente integrato. Tom lo guardò con un sorriso appena accennato, quasi nostalgico, poi si avvicinò al bancone e disse: «Buonasera, ho un appuntamento alla Mela Morsicata.»
 
@@ -33,7 +33,7 @@ Tom scese gli scalini lentamente, abbassando a poco a poco la testa per seguire 
 
 Appena dentro lo stanzone, Tom ebbe un déjà vu e la sua mente corse indietro di qualche anno, a un posto dove aveva vissuto per qualche giorno, il Forte Prenestino. Uno dei follower del progetto del giradischi aveva segnalato l'operato di Tom in una mailing list hacktivista, che gli aveva fatto arrivare un invito a portare il progetto a uno degli hackmeeting in programma. Tom aveva scelto quello di Roma, al Forte Prenestino. Aveva passato tre giorni a vivere tra le mura del forte, in mezzo ad altre persone che come lui le cose le capivano aprendole.
 
-La piazza in cui era capitato aveva due stanze laterali. In quella a destra un uomo con gli occhiali da saldatura armeggiava con qualcosa che fumava. Alle sue spalle, sugli scaffali, si susseguivano schede madri messe in verticale come libri, alimentatori, vecchi case di computer e scatole di memorie e chip, tra cui Tom ne riconobbe qualcuna con sopra il vecchio logo di Meridian. L'altra era piena di armadi rack illuminati dal luccichio frenetico dei LED delle schede di rete. Da lì partivano fasci di cavi di rete ancorati al soffitto del sotterraneo, che correvano verso il corridoio aperto davanti a lui, passando accanto a una lampada che illuminava un cartello: *Per la Mela, di qua.*
+La piazza in cui era capitato aveva due stanze laterali. In quella a destra un uomo con gli occhiali da saldatura armeggiava con qualcosa che fumava. Alle sue spalle, sugli scaffali, si susseguivano schede madri messe in verticale come libri, alimentatori, vecchi case di computer e scatole di memorie e chip, tra cui Tom riconobbe qualcuna con sopra il vecchio logo di Meridian. L'altra era piena di armadi rack illuminati dal luccichio frenetico dei LED delle schede di rete. Da lì partivano fasci di cavi di rete ancorati al soffitto del sotterraneo, che correvano verso il corridoio aperto davanti a lui, passando accanto a una lampada che illuminava un cartello: *Per la Mela, di qua.*
 
 Tom imboccò il corridoio, lungo il quale si susseguivano celle di circa quindici metri quadri, a destra e a sinistra. Nella prima un proiettore illuminava la parete di fondo. All'entrata della cella un cartello diceva *What if…?* Dentro c'erano quattro sedie da dentista con sopra quattro tizi con un visore, che gesticolavano nell'aria. Sulla parete una simulazione in tempo reale mostrava persone che si muovevano in un mondo realistico e in cima c'era una domanda. *Cosa sarebbe successo se Chernobyl non fosse mai esplosa?*
 
@@ -41,7 +41,7 @@ Cominciò a sentire un ronzio che gli ricordava l'avvitatore che usava al lavoro
 
 La ragazza si fermò e con un cenno della mano gli indicò una sedia libera, sulla quale era comparso il nome MATTIA. Tom ringraziò e si sedette, prese il visore e le cuffie appoggiati a uno dei ganci della sedia e se li mise senza chiedere spiegazioni, mentre la ragazza tornava alla sua postazione e riprendeva l'ago. Le cuffie a cancellazione del rumore si accesero con un soffio, finché il ronzio degli aghi sparì.
 
-Si ritrovò seduto su uno sgabello accanto a Emma, a un bancone che, girando il capo a destra e a sinistra, proseguiva a perdita d'occhio. Nelle orecchie cominciò a sentire forte una canzone punk. Alzò la testa e vide un televisore sopra il bancone che proiettava il concerto di tre ragazzi con dei cappelli da pescatore, che suonavano con una gran foga. Sulla grancassa era scritto a pennello il nome del gruppo: Demodè.
+Si ritrovò seduto su uno sgabello accanto a Emma, a un bancone che, a destra e a sinistra, proseguiva a perdita d'occhio. Nelle orecchie cominciò a sentire forte una canzone punk. Alzò la testa e vide un televisore sopra il bancone che proiettava il concerto di tre ragazzi con dei cappelli da pescatore, che suonavano con una gran foga. Sulla grancassa era scritto a pennello il nome del gruppo: Demodè.
 
 Il cameriere si rivolse a lui. «Ciao, stranger.»
 
@@ -115,7 +115,7 @@ Restarono così per un po'. Poi Emma disse il resto, più piano.
 
 «Ciao, Mattia, a presto» disse il cameriere.
 
-Tom si tolse il visore e le cuffie, le appoggiò alla sedia e si mise in piedi. La ragazza con il caschetto verde aveva finito di tatuare un uomo che si guardava la schiena in uno specchio appoggiato al muro. Fu allora che Tom sentì i jeans bagnati e freddi sulle cosce. Abbassò gli occhi e vide la chiazza sui pantaloni.
+Tom si tolse il visore e le cuffie, li appoggiò alla sedia e si mise in piedi. La ragazza con il caschetto verde aveva finito di tatuare un uomo che si guardava la schiena in uno specchio appoggiato al muro. Fu allora che Tom sentì i jeans bagnati e freddi sulle cosce. Abbassò gli occhi e vide la chiazza sui pantaloni.
 
 La ragazza buttò i guanti in un secchio e si girò verso di lui, fissandogli i jeans.
 

@@ -11,7 +11,7 @@ Il livello sopra i supervisori nell'apparato di controllo di Meridian.
 - Un supervisore può chiedere un'ispezione quando ha accumulato abbastanza *(cap. 11 r. 58)*
 - Hanno uffici propri, con una porta *(cap. 12 r. 42)*
 - «Video completo: riservato agli ispettori interni» *(cap. 12 r. 69)*
-- Il loro ufficio è all'ultimo piano, con una segretaria; il modulo per la richiesta d'intervento ispettivo è sulla intranet *(cap. 14 r. 12)*
+- Il loro ufficio è all'ultimo piano, con una segretaria; il modulo per la richiesta d'intervento ispettivo è sull'intranet *(cap. 14 r. 12)*
 - Hanno una casella delle segnalazioni urgenti che nessuno usa mai *(cap. 16 r. 49)*
 - Di notte dormono, come tutti i Meridians; la casella urgente la legge Pankow, che ha inventato il corpo *(cap. 16 r. 71)*
 - Nessun ispettore riceve la segnalazione di Pete: Pankow la archivia *(cap. 16 r. 103)*

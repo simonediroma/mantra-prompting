@@ -41,7 +41,7 @@ Supervisore della Divisione Assistenza Tecnica. Nei cap. 1-2 esiste solo come fi
 - Si sente limitato dalle stesse regole che fa rispettare; vuole essere ispettore, con accesso illimitato alla sorveglianza *(cap. 13 r. 93)*
 - Camicia pulita; secondo sacchetto di onion rings della giornata *(cap. 13 r. 12, cap. 13 r. 85)*
 - Guarda le date prima delle parole: vede che la morte era nel registro «da giorni, da prima del ricondizionamento» e quindi da prima che Tom rispondesse a Emma. È così che fiuta l'osso *(cap. 12 r. 48)*
-- Sale all'ultimo piano a chiedere il modulo per la richiesta d'intervento ispettivo: è sulla intranet, «nella sezione Moduli, sotto la voce Moduli» *(cap. 14 r. 12)*
+- Sale all'ultimo piano a chiedere il modulo per la richiesta d'intervento ispettivo: è sull'intranet, «nella sezione Moduli, sotto la voce Moduli» *(cap. 14 r. 12)*
 - Segue il carrello del caffè «come al liceo seguiva le ragazze dell'ultimo anno»: «Anch'io un giorno avrò un carrello che mi porta il caffè» *(cap. 14 r. 14-16)*
 - Non riconosce Bob: lo capisce in ascensore e preme il piano terra tre volte *(cap. 14 r. 20)*
 - In mensa, in fondo alla sala, con un piatto di cotoletta tagliata a quadratini *(cap. 15 r. 10)*
