@@ -358,3 +358,11 @@ Nota: il capitolo è il modello della voce (alcune battute sono citate in `voice
     Motivo: coda giustificativa; il fatto che la tenga "per la fine" (riga 209) dice già che è speciale.
 13. **[media]** riga 221 — «Aveva visto schiene con draghi, con nomi di donne, con madonne e con squadre di calcio. [Una schiena così non l'aveva mai vista.]» — **tenuta**
     Motivo: chiusa che esplicita ciò che l'elenco e il registro a mezz'aria mostrano già.
+
+## Aperture nuove dei cap. 15 e 16 (riassunto dell'ex cap. 15, 2026-12-16)
+1. **[forte]** cap. 15 — «[Per chiunque altro era il messaggio di una principiante. Per lui ]*Tango* era l'ultimo disco…» — **tolta**
+2. **[forte]** cap. 15 — «…la scritta GANESH BAZAR[, che di notte si accendeva a metà].» — **tolta** (ripete l'insegna accesa a metà poche righe dopo)
+3. **[media]** cap. 15 — «…cotoletta tagliata a quadratini[: la trascrizione l'aveva letta anche lui].» — **tolta**
+4. **[media]** cap. 15 — «…un caffè lungo lo prese davvero[, per farlo durare], a un tavolo…» — **tenuta**
+5. **[forte]** cap. 16 — «…aveva visto la porta chiudersi. [Il nerd non era più uscito.]» — **tolta**
+6. **[media]** cap. 16 — «…sotto il suo palazzo: [quattro piani, persiane verdi,] un portone di vetro…» — **tenuta**
