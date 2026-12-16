@@ -89,19 +89,19 @@ Fra parentesi quadre la parte da togliere. **forte** = stesso tipo dell'esempio 
    Motivo: spiega al lettore l'ansia di Emma, già evidente dai controlli ripetuti della casella.
 
 ## Cap. 7 — La correlazione
-1. **[forte]** riga 41 — «…un riquadro verde con i complimenti del sistema per la costanza delle pubblicazioni[, che costante non era mai stata].»
+1. **[forte]** riga 41 — «…un riquadro verde con i complimenti del sistema per la costanza delle pubblicazioni[, che costante non era mai stata].» — **tolta**
    Motivo: precisazione ironica dopo virgola; l'irregolarità è nota dal cap. 5.
-2. **[forte]** riga 39 — «Che Tom fosse un tecnico non era più in discussione, che lo fosse e basta non poteva ancora dirlo. [La mail l'aveva scritta lui, ma non sapeva per conto di chi, quindi doveva scoprire cosa o chi ci fosse dietro.] Prima, però, c'era la domanda…»
+2. **[forte]** riga 39 — «Che Tom fosse un tecnico non era più in discussione, che lo fosse e basta non poteva ancora dirlo. [La mail l'aveva scritta lui, ma non sapeva per conto di chi, quindi doveva scoprire cosa o chi ci fosse dietro.] Prima, però, c'era la domanda…» — **tolta**
    Motivo: ripete la frase precedente e le due ipotesi già esposte.
-3. **[media]** riga 67 — «Il primo impulso fu togliere il video. [Era la cosa più semplice da fare, il che bastava a renderla sospetta.] Lo stesso video…»
+3. **[media]** riga 67 — «Il primo impulso fu togliere il video. [Era la cosa più semplice da fare, il che bastava a renderla sospetta.] Lo stesso video…» — **tolta**
    Motivo: aforisma con "il che"; il ragionamento successivo basta.
-4. **[media]** riga 65 — «Il grafico non cambiava[ e il riquadro dei complimenti continuava a fidelizzare un pubblico che non c'era più].»
+4. **[media]** riga 65 — «Il grafico non cambiava[ e il riquadro dei complimenti continuava a fidelizzare un pubblico che non c'era più].» — **tolta**
    Motivo: battuta del narratore che ripete la morte della spettatrice.
-5. **[media]** riga 73 — «Riaprì la sua mail. [Non era più una domanda fatta male, era la scusa più debole che un tecnico potesse inventare per non dire che aveva davanti una cliente morta.] Lei gli aveva chiuso la porta…»
+5. **[media]** riga 73 — «Riaprì la sua mail. [Non era più una domanda fatta male, era la scusa più debole che un tecnico potesse inventare per non dire che aveva davanti una cliente morta.] Lei gli aveva chiuso la porta…» — **tolta**
    Motivo: spiega ciò che la deduzione appena fatta ("sapendo già della morte") ha già mostrato.
-6. **[media]** riga 19 — «Mancava il nome del tecnico. [Annotare i tecnici non le era mai sembrato utile, perché erano intercambiabili per definizione, mentre i clienti no.]»
+6. **[media]** riga 19 — «Mancava il nome del tecnico. [Annotare i tecnici non le era mai sembrato utile, perché erano intercambiabili per definizione, mentre i clienti no.]» — **tenuta**
    Motivo: coda giustificativa con sentenza (ma caratterizza Emma).
-7. **[media]** riga 75 — «Erano le dieci e mezza, nel pieno del turno del mattino[, quindi se Tom era in laboratorio poteva risponderle anche subito].»
+7. **[media]** riga 75 — «Erano le dieci e mezza, nel pieno del turno del mattino[, quindi se Tom era in laboratorio poteva risponderle anche subito].» — **tolta**
    Motivo: coda esplicativa ovvia.
 
 ## Cap. 8 — La fiducia di Tom
