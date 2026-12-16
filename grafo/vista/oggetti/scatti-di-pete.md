@@ -6,7 +6,7 @@ Le sette fotografie che Pete può fare durante il meeting: una sprecata, una uti
 
 ## Caratteristiche
 
-- 1: al promemoria, un uomo che aspetta davanti a uno schermo vuoto *(cap. 13 r. 17)*
+- 1: un uomo che aspetta davanti a uno schermo vuoto *(cap. 13 r. 17)*
 - 2: Tom con la schiena a coprire il banco e un pennarello nero in mano, punta in basso *(cap. 13 r. 43)*
 - 3-6: quattro rettangoli bianchi identici, premuti di fila con la telecamera abbagliata *(cap. 13 r. 51)*
 - 7: Tom di spalle, felpa grigia, piegato verso sinistra come a cercare qualcosa sotto il banco; sullo schermo una donna sulla cinquantina con i capelli rossi e il vecchio logo; il pennarello rotolato al bordo del banco *(cap. 13 r. 73, cap. 13 r. 87-89)*

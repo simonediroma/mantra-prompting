@@ -9,7 +9,7 @@ La mail che Emma decide di scrivere a Tom alle dieci e mezza: scuse per il tono 
 - Aprirà scusandosi per il tono: non è pentita, le scuse sono «l'appiglio più semplice» *(cap. 7 r. 75)*
 - Poi chiederà che apparecchio fosse, che guasto avesse, se sia mai tornato alla cliente, «come se non ne sapesse niente» *(cap. 7 r. 75)*
 - Scopo: capire se Tom dice la verità *(cap. 7 r. 75)*
-- Ore dieci e mezza, nel pieno del turno del mattino: Tom può rispondere subito *(cap. 7 r. 75)*
+- Ore dieci e mezza, nel pieno del turno del mattino *(cap. 7 r. 75)*
 - Testo: «Ciao Tom, ti scrivo per scusarmi. La mia risposta dell'altro giorno era più brusca del necessario. A questo indirizzo non scrive nessuno da anni e mi hai colta alla sprovvista. Ho riletto la tua mail con più calma e credo di aver frainteso il motivo per cui mi hai scritto. Se posso aiutarti, lo faccio volentieri, e qualsiasi cosa potrò dirti te la dirò. Però ho bisogno di qualche indizio in più per capire di cosa stiamo parlando. Di che apparecchio si trattava? Che guasto aveva? E sai se poi è tornato al cliente? Grazie, e scusami ancora. Emma» *(cap. 8 r. 17)*
 - Arriva a Tom come notifica sull'eWatch a metà di un intervento *(cap. 8 r. 13)*
 - Per Tom è «una mano tesa»: una porta da cui rientrare senza confessare niente *(cap. 8 r. 25)*

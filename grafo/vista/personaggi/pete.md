@@ -21,9 +21,9 @@ Supervisore della Divisione Assistenza Tecnica. Nei cap. 1-2 esiste solo come fi
 - Il completo nero con la camicia bianca stirata sta appeso alla porta del soggiorno, pronto per l'indomani, ogni giorno *(cap. 11 r. 26)*
 - «La versione meno nobile dell'agente Smith di Matrix»: a morte i nerd, evviva le bistecche, mai seguire il Bianconiglio. Vuole vendicare Smith facendo carriera nell'apparato di controllo di Meridian *(cap. 11 r. 26)*
 - Dal liceo non è mai uscito davvero: era Biff di Ritorno al futuro. «Pratico più che intelligente» *(cap. 11 r. 28)*
-- Guarda Ciao Darwin tifando per i «fighi»; usa «smutandata» anche per apprezzamenti lascivi sulle concorrenti *(cap. 11 r. 38)*
+- Guarda Ciao Darwin tifando per i «fighi»; usa «smutandata» anche per le concorrenti *(cap. 11 r. 38)*
 - Legge il riepilogo di mezzanotte alle 23:59 in punto, «come altri leggono l'oroscopo»; gli altri supervisori lo leggono il mattino o mai *(cap. 11 r. 40)*
-- Non sopporta Tom perché è il tecnico più pulito della divisione: non gli lascia niente da fare. La sanzione dei 47 minuti è l'unica soddisfazione che Tom gli abbia dato: l'ha firmata col nome per esteso e riletta due volte *(cap. 11 r. 52)*
+- Tom è il tecnico più pulito della divisione. La sanzione dei 47 minuti è l'unica soddisfazione che Tom gli abbia dato: l'ha firmata col nome per esteso e riletta due volte *(cap. 11 r. 52)*
 - Può leggere una mail solo quando è nella casella di un suo sottoposto, cioè dopo che Tom l'ha aperta; del mittente «fuori giurisdizione» non vede il contenuto *(cap. 11 r. 54)*
 - Odia il tetto dei sessanta minuti; sogna la sanzione che solo gli ispettori possono dare. Può solo accumulare fino a chiedere un'ispezione *(cap. 11 r. 58)*
 - Del sistema di sorveglianza vede solo screenshot, non i video *(cap. 11 r. 58)*

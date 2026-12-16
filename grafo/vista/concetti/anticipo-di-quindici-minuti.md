@@ -10,7 +10,7 @@ Tom arriva sempre in azienda un quarto d'ora prima del turno. Nel cap. 3 li spen
 - «Bruciati dalla telefonata» *(cap. 3 r. 54)*
 - Esito del cap. 3: Tom arriva con due minuti di ritardo *(cap. 3 r. 56)*
 - Il mattino dopo ha di nuovo il «consueto quarto d'ora», che si assottiglia per la seconda volta in due giorni *(cap. 3 r. 78, cap. 3 r. 84)*
-- Per avere tempo Tom anticipa la sveglia di un'ora, ed esce comunque col solito quarto d'ora di anticipo *(cap. 5 r. 18, cap. 5 r. 30)*
+- Tom anticipa la sveglia di un'ora, ed esce comunque col solito quarto d'ora di anticipo *(cap. 5 r. 18, cap. 5 r. 30)*
 - Scopo dichiarato: un quarto d'ora in cui non succede niente *(cap. 9 r. 9)*
 - Nel cap. 3 Tom spende i quindici minuti per indagare (le due telefonate alla signora Voss) *(cap. 3 r. 12, cap. 3 r. 78)*
 

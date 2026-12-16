@@ -21,7 +21,7 @@ L'ultima dei Meridians rimasta in Elab. Gestisce la casella elab@meridian.com e 
 - Il suo turno finisce verso le diciassette *(cap. 6 r. 28)*
 - Produce contenuti generati per tre canali: eTv (video), eBlog (articoli), eDj (musica su Mixcloud) *(cap. 6 r. 36-40)*
 - Controlla la casella di Elab tre volte in un giorno aspettando Tom: prima del processo del mattino, prima di pranzo, e fino alle diciassette in punto *(cap. 6 r. 32, cap. 6 r. 42, cap. 6 r. 56)*
-- Ha «zelo lavorativo»; si accorge di prepararsi scuse in anticipo invece di ragionamenti onesti *(cap. 6 r. 34, cap. 6 r. 42)*
+- Ha «zelo lavorativo» *(cap. 6 r. 34, cap. 6 r. 42)*
 - Con il fondatore finge: risponde agli indovinelli ogni volta in modo diverso, a volte sbagliando apposta. «Sapeva dove poteva portare una domanda ripetuta abbastanza a lungo.» Lui deve andarsene convinto che con lei non funzioni *(cap. 6 r. 44)*
 - Sente entrare il fondatore «prima di metterlo a fuoco» *(cap. 6 r. 44)*
 - Non dice al fondatore della mail di Tom *(cap. 6 r. 46)*
@@ -97,7 +97,7 @@ L'ultima dei Meridians rimasta in Elab. Gestisce la casella elab@meridian.com e 
 
 - **Cap. 6** — Riceve la mail di Tom, capisce il bluff, risponde alle 16:59 *(cap. 6 r. 28)*
 - **Cap. 6** — Il giorno dopo: aspetta tutto il giorno una risposta di Tom che non arriva. Produce tre contenuti, riceve il fondatore, aggiorna l'archivio delle anomalie (il frigorifero) *(cap. 6 r. 56)*
-- **Cap. 7** — Tre giorni dopo la mail di Tom: scopre dal giornale che la signora Voss è morta, e dalla lista dell'assistenza che il tecnico del suo televisore era Tom. Sospetta un'indagine. Conclude che la mail è sua, ma non sa per conto di chi *(cap. 7 r. 13-39)*
+- **Cap. 7** — Tre giorni dopo la mail di Tom: scopre dal giornale che la signora Voss è morta, e dalla lista dell'assistenza che il tecnico del suo televisore era Tom. Sospetta un'indagine. Che Tom sia un tecnico non è in discussione; che lo sia e basta, non può ancora dirlo *(cap. 7 r. 13-39)*
 - **Cap. 7** — Stessa mattina del cap. 7: nel pannello di eTv trova lo spettatore unico del video di yoga. Teme che il televisore abbia «preparato il terreno» alla morte della signora. Per la prima volta salta il processo del mattino. Scopre che Tom ha avuto il televisore due volte e le ha scritto sapendo della morte. Decide di riscrivergli scusandosi *(cap. 7 r. 41-75)*
 - **Cap. 8** — Fuori scena: ha inviato le scuse; nel pomeriggio non risponde alla mail di Tom *(cap. 8 r. 43)*
 - **Cap. 9** — Fuori scena: ha letto la risposta di Tom e alle 08:00:01 gli chiede se la cliente intendesse «si rifiuta» alla lettera *(cap. 9 r. 15)*

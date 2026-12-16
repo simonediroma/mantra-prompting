@@ -33,7 +33,7 @@ Secondo televisore, modello identico al caso zero, arrivato un martedì tre mesi
 - Sulla lista dell'assistenza ha due righe, entrambe di Tom: ingresso con la frase della signora, hard reset, «in attesa di ritiro»; poi, poco più di tre settimane dopo, «ricondizionato, in magazzino, in attesa di vendita» *(cap. 7 r. 73)*
 - È arrivato in laboratorio pochi giorni dopo la telefonata della signora *(cap. 7 r. 61)*
 - Guasto sulla scheda, con le parole della cliente battute sotto dettatura: «Si rifiuta di accendersi. Lampeggia in un modo strano.» *(cap. 9 r. 17)*
-- Ipotesi di Tom su come sapesse del cuore: stava sullo stesso account dell'eWatch della signora e ne vedeva i battiti; acceso otto ore al giorno, ha dedotto da solo dove andava a finire *(cap. 9 r. 27)*
+- Ipotesi di Tom su come sapesse del cuore: stava sullo stesso account dell'eWatch della signora e ne vedeva i battiti, e ha dedotto da solo dove andava a finire *(cap. 9 r. 27)*
 - Nelle parole di Tom: «la serie da salotto con l'assistente integrato» *(cap. 10 r. 11)*
 - L'unico caso in tutta l'assistenza in cui «si rifiuta» ha voluto dire proprio quello *(cap. 10 r. 21)*
 - Tom lo descrive per il verbale: «televisore della serie da salotto con assistente integrato, rientrato con il lotto del ricondizionamento» *(cap. 13 r. 29)*

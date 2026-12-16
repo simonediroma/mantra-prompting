@@ -18,7 +18,7 @@ caratteristiche:
   - {testo: "Il suo turno finisce verso le diciassette", fonte: "c6:28"}
   - {testo: "Produce contenuti generati per tre canali: eTv (video), eBlog (articoli), eDj (musica su Mixcloud)", fonte: "c6:36-40"}
   - {testo: "Controlla la casella di Elab tre volte in un giorno aspettando Tom: prima del processo del mattino, prima di pranzo, e fino alle diciassette in punto", fonte: "c6:32, c6:42, c6:56"}
-  - {testo: "Ha «zelo lavorativo»; si accorge di prepararsi scuse in anticipo invece di ragionamenti onesti", fonte: "c6:34, c6:42"}
+  - {testo: "Ha «zelo lavorativo»", fonte: "c6:34, c6:42"}
   - {testo: "Con il fondatore finge: risponde agli indovinelli ogni volta in modo diverso, a volte sbagliando apposta. «Sapeva dove poteva portare una domanda ripetuta abbastanza a lungo.» Lui deve andarsene convinto che con lei non funzioni", fonte: "c6:44"}
   - {testo: "Sente entrare il fondatore «prima di metterlo a fuoco»", fonte: "c6:44"}
   - {testo: "Non dice al fondatore della mail di Tom", fonte: "c6:46"}
@@ -84,7 +84,7 @@ non_detto:
 stato:
   - {cap: 6, testo: "Riceve la mail di Tom, capisce il bluff, risponde alle 16:59", fonte: "c6:28"}
   - {cap: 6, testo: "Il giorno dopo: aspetta tutto il giorno una risposta di Tom che non arriva. Produce tre contenuti, riceve il fondatore, aggiorna l'archivio delle anomalie (il frigorifero)", fonte: "c6:56"}
-  - {cap: 7, testo: "Tre giorni dopo la mail di Tom: scopre dal giornale che la signora Voss è morta, e dalla lista dell'assistenza che il tecnico del suo televisore era Tom. Sospetta un'indagine. Conclude che la mail è sua, ma non sa per conto di chi", fonte: "c7:13-39"}
+  - {cap: 7, testo: "Tre giorni dopo la mail di Tom: scopre dal giornale che la signora Voss è morta, e dalla lista dell'assistenza che il tecnico del suo televisore era Tom. Sospetta un'indagine. Che Tom sia un tecnico non è in discussione; che lo sia e basta, non può ancora dirlo", fonte: "c7:13-39"}
   - {cap: 7, testo: "Stessa mattina del cap. 7: nel pannello di eTv trova lo spettatore unico del video di yoga. Teme che il televisore abbia «preparato il terreno» alla morte della signora. Per la prima volta salta il processo del mattino. Scopre che Tom ha avuto il televisore due volte e le ha scritto sapendo della morte. Decide di riscrivergli scusandosi", fonte: "c7:41-75"}
   - {cap: 8, testo: "Fuori scena: ha inviato le scuse; nel pomeriggio non risponde alla mail di Tom", fonte: "c8:43"}
   - {cap: 9, testo: "Fuori scena: ha letto la risposta di Tom e alle 08:00:01 gli chiede se la cliente intendesse «si rifiuta» alla lettera", fonte: "c9:15"}
