@@ -31,9 +31,14 @@ PLUR = {"personaggio": "Personaggi", "organizzazione": "Organizzazioni", "oggett
 def puntate():
     durate = json.loads((ROOT / "podcast" / "episodes.json").read_text(encoding="utf-8"))
     out = []
-    for f in sorted((ROOT / "podcast" / "scripts").glob("episode-*.md")):
-        if f.stem not in durate:
-            continue   # solo le puntate pubblicate nel feed (podcast/episodes.json); gli MP3 li rimonta il workflow Pages
+    # Titoli e descrizioni dal copione con cui l'MP3 è stato generato (podcast/published/), non da quello
+    # riallineato in podcast/scripts/: dopo una rinumerazione i due possono non coincidere finché l'audio non si rigenera.
+    for stem in sorted(durate):
+        f = ROOT / "podcast" / "published" / f"{stem}.md"
+        if not f.exists():
+            f = ROOT / "podcast" / "scripts" / f"{stem}.md"
+        if not f.exists():
+            continue
         testa = f.read_text(encoding="utf-8").split("---")[1]
         meta = yaml.safe_load(testa)
         sec = durate.get(f.stem, {}).get("seconds", 0)

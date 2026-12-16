@@ -14,8 +14,8 @@ libro:
     - "Ha un'abitudine che nessun manuale gli ha insegnato: agli apparecchi guasti fa delle domande. Non si aspetta mai una risposta. Finché un televisore, un pomeriggio, non gli risponde con il LED di accensione, in codice Morse."
     - "Da lì comincia un'indagine fatta di quaderni tenuti a casa, telefonate sotto copertura e mail scritte un aggettivo alla volta, in un'azienda dove ogni clic ha un proprietario. Tra X-Files e l'ironia di Douglas Adams."
   download:
-    sorgente: "Mantra_Prompting_Capitoli_1-17.pdf"   # generato da export_libro.py
-    pubblicato: "download/mantra-prompting-capitoli-1-17.pdf"  # dove finisce in docs/
+    sorgente: "Mantra_Prompting_Capitoli_1-16.pdf"   # generato da export_libro.py
+    pubblicato: "download/mantra-prompting-capitoli-1-16.pdf"  # dove finisce in docs/
     etichetta: "Scarica il libro (PDF, libro completo)"
     nota: "Formato A5, lo stesso pronto per la stampa su Amazon KDP."
 
