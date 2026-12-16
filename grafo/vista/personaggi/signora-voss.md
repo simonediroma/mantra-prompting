@@ -47,7 +47,7 @@ Proprietaria del secondo televisore. Faceva yoga davanti alla TV ripetendo lo st
 
 - Nome di battesimo ed età non sono indicati nel cap. 3 (solo «alla mia età»). L'indirizzo è nel quaderno ma il testo non lo riporta.
 - Il cap. 3 non dice perché non risponde: Tom ipotizza doccia, cucina, telefono lontano.
-- La data della morte non è indicata: cade tra la telefonata con Tom e il ricondizionamento (poco più di tre settimane), dopo il rifiuto del ritiro.
+- La data della morte non è indicata: cade tra la telefonata con Tom e il ricondizionamento (quasi tre settimane), dopo il rifiuto del ritiro.
 - Perché non rispondesse a Tom pur avendo risposto all'assistenza: il testo non lo spiega.
 - Il televisore era in assistenza quando è morta facendo yoga: con cosa guardasse il video, se lo guardava, non è detto.
 

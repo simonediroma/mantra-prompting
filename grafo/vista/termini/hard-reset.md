@@ -12,10 +12,6 @@ I tre reset nominati nei cap. 1-2. Vanno tenuti distinti.
 - Confermato: qualunque cosa il televisore rispondesse, «l'aveva cancellata lui con un hard reset» *(cap. 4 r. 24)*
 - Anche il frigorifero anomalo viene «riconsegnato dopo hard reset» *(cap. 6 r. 50)*
 
-## Osservazioni di lettura (non errori)
-
-- Sul caso zero Tom esegue due volte la procedura standard, che comprende un reset software, e il televisore parla lo stesso (c1 r. 23); poi teme che «un reset qualunque» cancelli tutto (c1 r. 97). Conviene precisare che teme l'hard reset, l'unico che cancella (c6 r. 25).
-
 ## Catena degli eventi
 
 1. `e02-02` (cap. 2, subito dopo, stesso inizio turno) — [Tom scopre che il caso zero è stato riassegnato per il reset](../eventi/e02-02.md)

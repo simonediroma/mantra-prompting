@@ -18,7 +18,7 @@ Bob, fondatore di Meridian e di Elab, oggi amministratore delegato. L'idea del m
 - Nome: Bob, «il fondatore e amministratore delegato»; la sua faccia è in ogni video di benvenuto e messaggio di fine anno *(cap. 14 r. 20)*
 - Capelli bianchi corti, camicia azzurra senza cravatta, maniche arrotolate; «i sessant'anni passati» *(cap. 14 r. 18)*
 - Al carrello del caffè: «È l'unica cosa di questo piano che funziona sempre» *(cap. 14 r. 18)*
-- Uno dei quattro fondatori, con Maurice, Pankow e «l'innominabile»: università e fondazione insieme, «un buon ottanta per cento della sua vita» *(cap. 14 r. 22)*
+- Uno dei quattro fondatori, con Maurice, Pankow e «l'innominabile»: università e fondazione insieme, «più di due terzi della sua vita» *(cap. 14 r. 22)*
 - Dei quattro quello che le idee le aveva e il meno bravo a venderle: alle presentazioni controllava il proiettore in fondo alla sala *(cap. 14 r. 22)*
 - La visione che ha salvato Meridian dalla bolla dell'IA era sua; «Lo sapevano in pochi» *(cap. 14 r. 22)*
 - Per vent'anni responsabile della ricerca e sviluppo di Meridian *(cap. 14 r. 26)*

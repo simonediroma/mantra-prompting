@@ -20,7 +20,7 @@ caratteristiche:
   - {testo: "Dal liceo non è mai uscito davvero: era Biff di Ritorno al futuro. «Pratico più che intelligente»", fonte: "c11:28"}
   - {testo: "Guarda Ciao Darwin tifando per i «fighi»; usa «smutandata» anche per le concorrenti", fonte: "c11:38"}
   - {testo: "Legge il riepilogo di mezzanotte alle 23:59 in punto, «come altri leggono l'oroscopo»; gli altri supervisori lo leggono il mattino o mai", fonte: "c11:40"}
-  - {testo: "Tom è il tecnico più pulito della divisione. La sanzione dei 47 minuti è l'unica soddisfazione che Tom gli abbia dato: l'ha firmata col nome per esteso e riletta due volte", fonte: "c11:52"}
+  - {testo: "Tom è il tecnico più pulito della divisione. La sanzione dei 47 minuti è l'unica soddisfazione che Tom gli abbia dato: l'ha firmata con nome e qualifica per intero e riletta due volte", fonte: "c11:52"}
   - {testo: "Può leggere una mail solo quando è nella casella di un suo sottoposto, cioè dopo che Tom l'ha aperta; del mittente «fuori giurisdizione» non vede il contenuto", fonte: "c11:54"}
   - {testo: "Odia il tetto dei sessanta minuti; sogna la sanzione che solo gli ispettori possono dare. Può solo accumulare fino a chiedere un'ispezione", fonte: "c11:58"}
   - {testo: "Del sistema di sorveglianza vede solo screenshot, non i video", fonte: "c11:58"}
@@ -80,5 +80,3 @@ relazioni:
   - {verso: ganesh-bazar, tipo: "perquisisce il", fonte: "c16:21-33"}
   - {verso: onion-rings, tipo: "mangia", fonte: "c16:17"}
   - {verso: fondatore, tipo: "parla senza riconoscerlo a", fonte: "c14:16-20"}
-note:
-  - {testo: "Pete ha firmato la sanzione «con il nome per esteso» (c17 r. 52), ma la firma riportata nel cap. 2 è «Pete, Supervisore» (c2 r. 23). O Pete è già il nome per esteso, o la firma del cap. 2 va allungata."}

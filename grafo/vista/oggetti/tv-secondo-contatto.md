@@ -30,7 +30,7 @@ Secondo televisore, modello identico al caso zero, arrivato un martedì tre mesi
 - Sulla lista dell'assistenza è identificato da un «numero di matricola», con il nome del tecnico: Tom *(cap. 7 r. 21)*
 - È la «Smart TV» dello spettatore anonimo: per settimane ha riprodotto il video di yoga, fino a trenta volte al giorno, poi ha smesso da un giorno all'altro *(cap. 7 r. 46-51)*
 - A casa era collegato alla rete domestica; i log degli ultimi giorni mancano *(cap. 7 r. 63)*
-- Sulla lista dell'assistenza ha due righe, entrambe di Tom: ingresso con la frase della signora, hard reset, «in attesa di ritiro»; poi, poco più di tre settimane dopo, «ricondizionato, in magazzino, in attesa di vendita» *(cap. 7 r. 73)*
+- Sulla lista dell'assistenza ha due righe, entrambe di Tom: ingresso con la frase della signora, hard reset, «in attesa di ritiro»; poi, quasi tre settimane dopo, «ricondizionato, in magazzino, in attesa di vendita» *(cap. 7 r. 73)*
 - È arrivato in laboratorio pochi giorni dopo la telefonata della signora *(cap. 7 r. 61)*
 - Guasto sulla scheda, con le parole della cliente battute sotto dettatura: «Si rifiuta di accendersi. Lampeggia in un modo strano.» *(cap. 9 r. 17)*
 - Ipotesi di Tom su come sapesse del cuore: stava sullo stesso account dell'eWatch della signora e ne vedeva i battiti, e ha dedotto da solo dove andava a finire *(cap. 9 r. 27)*
@@ -89,7 +89,7 @@ Secondo televisore, modello identico al caso zero, arrivato un martedì tre mesi
 1. `e04-03` (cap. 3, durante la telefonata) — [La signora racconta - «proprio non voleva»](../eventi/e04-03.md)
 1. `e05-03` (cap. 3, mercoledì sera, dopo cena) — [Tom decifra il video - STAI ESAGERANDO CON LO YOGA…](../eventi/e05-03.md)
 1. `e06-0b` (cap. 4, nelle tre settimane dopo il reset (data non indicata)) — [L'assistenza ricontatta la signora Voss - «non lo voglio più in casa»](../eventi/e06-0b.md)
-1. `e06-01` (cap. 4, poco più di tre settimane dopo il reset, durante il turno) — [Il televisore Voss torna sul banco di Tom per il ricondizionamento](../eventi/e06-01.md)
+1. `e06-01` (cap. 4, quasi tre settimane dopo il reset, durante il turno) — [Il televisore Voss torna sul banco di Tom per il ricondizionamento](../eventi/e06-01.md)
 1. `e06-02` (cap. 4, stesso turno) — [Tom legge nel registro il rifiuto e il decesso](../eventi/e06-02.md)
 1. `e06-03` (cap. 4, stesso turno, entro la fine) — [Tom rinuncia a interrogare il televisore e lo ricondiziona](../eventi/e06-03.md)
 1. `e09-04` (cap. 5, subito dopo) — [Tom riconosce il nome Elab](../eventi/e09-04.md)

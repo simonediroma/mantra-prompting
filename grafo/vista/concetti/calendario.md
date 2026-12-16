@@ -15,7 +15,6 @@ I due punti fermi del testo sono il martedì del secondo contatto (cap. 2) e il 
 
 ## Osservazioni di lettura (non errori)
 
-- Dal martedì del secondo contatto al lunedì del ricondizionamento passano 20 o 27 giorni; «poco più di tre settimane» (c6 r. 13) è un'indicazione approssimativa, non un conteggio (scelta dell'autore).
 - Tom e Pete lavorano di sabato (cap. 9): la settimana Meridian è di sei giorni. Il testo lo dà per scontato.
 
 ## Catena degli eventi

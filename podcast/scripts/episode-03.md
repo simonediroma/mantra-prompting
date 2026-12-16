@@ -30,7 +30,7 @@ La voce arrivava da una stanza con una radio accesa, abbassata subito dopo.
 
 «Ah, finalmente!» La voce della signora Voss si accese di colpo, con l'energia di chi aspettava da giorni l'occasione di lamentarsi con qualcuno di competente. «Guardi, le dico subito che non sono per niente soddisfatta. Il mio televisore me lo dovevano restituire, e invece niente, silenzio totale.»
 
-Tom sentì la propria bocca muoversi prima ancora di aver finito di pensare la frase. «Guardi, il televisore è appena uscito dall'assistenza tecnica, dovrebbe…» Si interruppe da solo, a metà. Nessun addetto al controllo qualità avrebbe dovuto saperlo con quella sicurezza, tantomeno al presente, per un evento di poche ore prima. «…dovrebbe essere pronto per il ritiro, intendo. È quello che mi dice il sistema da qui, ma le tempistiche di ritiro non le gestiamo noi» aggiunse, un po' troppo in fretta.
+Tom sentì la propria bocca muoversi prima ancora di aver finito di pensare la frase. «Guardi, il televisore è appena uscito dall'assistenza tecnica, dovrebbe…» Si interruppe da solo, a metà. Nessun addetto al controllo qualità avrebbe dovuto saperlo con quella sicurezza, tantomeno al presente, per un evento del giorno prima. «…dovrebbe essere pronto per il ritiro, intendo. È quello che mi dice il sistema da qui, ma le tempistiche di ritiro non le gestiamo noi» aggiunse, un po' troppo in fretta.
 
 Se la signora notò qualcosa di strano, non lo diede a vedere. «Va bene, va bene. Comunque mi faccia dire come sono andate le cose, così almeno qualcuno lo sa.»
 

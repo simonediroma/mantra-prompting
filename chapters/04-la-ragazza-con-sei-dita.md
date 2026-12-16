@@ -11,7 +11,7 @@ Il televisore arrivò al suo banco sul nastro, il primo di una decina di apparec
 
 Lo confrontò con quello stampato sul retro dell'apparecchio. Coincideva. Era il televisore della signora Voss.
 
-Il protocollo standard di Meridian prevedeva un periodo minimo di centoventi giorni di giacenza prima che un apparecchio non ritirato potesse essere dichiarato disponibile per il ricondizionamento. Erano passate poco più di tre settimane da quando l'aveva azzerato l'ultima volta. C'era anche una scorciatoia, per i casi in cui il cliente, ricontattato per il ritiro, rifiutava di riprendersi il bene e accettava subito il rimborso. Il che significava che la signora Voss, a differenza di quanto aveva fatto con lui, a qualcuno aveva risposto.
+Il protocollo standard di Meridian prevedeva un periodo minimo di centoventi giorni di giacenza prima che un apparecchio non ritirato potesse essere dichiarato disponibile per il ricondizionamento. Erano passate quasi tre settimane da quando l'aveva azzerato l'ultima volta. C'era anche una scorciatoia, per i casi in cui il cliente, ricontattato per il ritiro, rifiutava di riprendersi il bene e accettava subito il rimborso. Il che significava che la signora Voss, a differenza di quanto aveva fatto con lui, a qualcuno aveva risposto.
 
 Nelle settimane precedenti aveva provato a richiamare la signora Voss più volte, sempre con la stessa voce annoiata da servizio qualità, senza nessuna risposta.
 

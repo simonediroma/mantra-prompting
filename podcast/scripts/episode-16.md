@@ -25,7 +25,7 @@ Alle nove Pete scese dalla macchina, si mise gli occhiali da sole, anche se era 
 
 «Buonasera» disse il vecchio, senza staccare gli occhi dal cricket. «Cosa le serve?»
 
-Pete non rispose. Al liceo non rispondeva mai a chi gli chiedeva cosa volesse, perché la risposta la scopriva l'altro, di solito con la testa nel cestino. Girò per il negozio con le mani dietro la schiena, come il lunedì mattina tra le postazioni dei suoi sottoposti. Dietro gli scaffali non c'era nessuno, mentre un uomo alto quasi due metri, lì dentro, non si poteva nascondere, a meno che non si nascondesse dove nessuno guarda.
+Pete non rispose. Al liceo non rispondeva mai a chi gli chiedeva cosa volesse, perché la risposta la scopriva l'altro, di solito con la testa nel cestino. Girò per il negozio con le mani dietro la schiena, come il lunedì mattina lungo il corridoio delle stanze dei suoi sottoposti. Dietro gli scaffali non c'era nessuno, mentre un uomo alto quasi due metri, lì dentro, non si poteva nascondere, a meno che non si nascondesse dove nessuno guarda.
 
 In fondo c'era la tenda a fiori. Dietro, in fondo al corridoio corto, la porticina con il cartello *WC* era chiusa. Pete sentì la stessa cosa che sentiva al liceo davanti al bagno dei professori, l'unica porta della scuola che non gli era permesso aprire, così fece quello che al liceo non aveva mai avuto il coraggio di fare. Spalancò la porta.
 
@@ -57,7 +57,7 @@ Oggetto: URGENTE. Possibile esfiltrazione di dati sensibili. Tom, Divisione Assi
 .
 Tredici giorni fa il dipendente ha scritto per la prima volta all'indirizzo elab@meridian.com, laboratorio Elab, con cui non aveva mai avuto contatti. Da allora intrattiene uno scambio continuativo con una dipendente di Elab mai vista in azienda, culminato in un meeting di nove minuti durante il quale ha armeggiato con supporti cartacei e un pennarello, coprendoli con il corpo alla vista della sorveglianza.
 .
-In data odierna, fuori dall'orario di lavoro, il dipendente è entrato nell'esercizio commerciale Ganesh Bazar, al numero tredici di Car Street, alle ore diciotto e sette, senza uscirne dall'ingresso principale. È rientrato al proprio domicilio alle ventidue e quarantasette con un abbigliamento diverso. Si ritiene necessario un intervento ispettivo.
+Nella serata di ieri, fuori dall'orario di lavoro, il dipendente è entrato nell'esercizio commerciale Ganesh Bazar, al numero tredici di Car Street, alle ore diciotto e sette, senza uscirne dall'ingresso principale. È rientrato al proprio domicilio alle ventidue e quarantasette con un abbigliamento diverso. Si ritiene necessario un intervento ispettivo.
 .
 Pete, Supervisore, Divisione Assistenza Tecnica.
 

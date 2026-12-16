@@ -23,7 +23,7 @@ Supervisore della Divisione Assistenza Tecnica. Nei cap. 1-2 esiste solo come fi
 - Dal liceo non è mai uscito davvero: era Biff di Ritorno al futuro. «Pratico più che intelligente» *(cap. 11 r. 28)*
 - Guarda Ciao Darwin tifando per i «fighi»; usa «smutandata» anche per le concorrenti *(cap. 11 r. 38)*
 - Legge il riepilogo di mezzanotte alle 23:59 in punto, «come altri leggono l'oroscopo»; gli altri supervisori lo leggono il mattino o mai *(cap. 11 r. 40)*
-- Tom è il tecnico più pulito della divisione. La sanzione dei 47 minuti è l'unica soddisfazione che Tom gli abbia dato: l'ha firmata col nome per esteso e riletta due volte *(cap. 11 r. 52)*
+- Tom è il tecnico più pulito della divisione. La sanzione dei 47 minuti è l'unica soddisfazione che Tom gli abbia dato: l'ha firmata con nome e qualifica per intero e riletta due volte *(cap. 11 r. 52)*
 - Può leggere una mail solo quando è nella casella di un suo sottoposto, cioè dopo che Tom l'ha aperta; del mittente «fuori giurisdizione» non vede il contenuto *(cap. 11 r. 54)*
 - Odia il tetto dei sessanta minuti; sogna la sanzione che solo gli ispettori possono dare. Può solo accumulare fino a chiedere un'ispezione *(cap. 11 r. 58)*
 - Del sistema di sorveglianza vede solo screenshot, non i video *(cap. 11 r. 58)*
@@ -60,10 +60,6 @@ Supervisore della Divisione Assistenza Tecnica. Nei cap. 1-2 esiste solo come fi
 ## Punti aperti / da verificare
 
 - Pete corre alla macchina per essere alla postazione alle otto (c16:121) ma ci arriva alle otto e mezza (c16:147); nel cap. 12 «arrivò puntuale come sempre» (c12:42). Il suo orario d'inizio non è detto.
-
-## Osservazioni di lettura (non errori)
-
-- Pete ha firmato la sanzione «con il nome per esteso» (c17 r. 52), ma la firma riportata nel cap. 2 è «Pete, Supervisore» (c2 r. 23). O Pete è già il nome per esteso, o la firma del cap. 2 va allungata.
 
 ## Stato capitolo per capitolo
 

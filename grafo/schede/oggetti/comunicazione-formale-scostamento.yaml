@@ -7,7 +7,7 @@ caratteristiche:
   - {testo: "Tempo massimo 14 minuti; impiegato 26 minuti 41 secondi; scostamento 12 minuti 41 secondi", fonte: "c2:14-16"}
   - {testo: "Richiamo formale con annotazione nel fascicolo personale", fonte: "c2:20"}
   - {testo: "Trattenuta: 47 minuti di retribuzione. Formula: 12:41 × 2,5 (fattore turno pomeriggio) + 15:00 (supplemento base) = 46:43, arrotondato per eccesso", fonte: "c2:20-22"}
-  - {testo: "Dal lato di Pete: l'unica soddisfazione che Tom gli abbia dato; firmata col nome per esteso e riletta due volte per il piacere di farlo", fonte: "c11:52"}
+  - {testo: "Dal lato di Pete: l'unica soddisfazione che Tom gli abbia dato; firmata con nome e qualifica per intero e riletta due volte per il piacere di farlo", fonte: "c11:52"}
 relazioni:
   - {verso: tom, tipo: "indirizzata a", fonte: "c2:10"}
   - {verso: tv-caso-zero, tipo: "riguarda l'intervento su", fonte: "c2:13"}
