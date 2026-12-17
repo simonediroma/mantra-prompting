@@ -1417,20 +1417,6 @@ PRONUNCIATION = {
     # omografi italiani
     "case di computer": "chéis di computer",      # cap. 15, non "case" (abitazioni)
     "partire il file": "partire il fàil",          # cap. 3, non "file" (fila)
-    # inglese letto all'italiana
-    "ledger": "lèdger",
-    "noodle bar": "nùdol bar",
-    "onion": "ànion",
-    "smoothie": "smùdi",
-    "Jobs": "Giòbs",
-    "Blade Runner": "Bléid Ràner",
-    "Car Street": "Car Strìt",
-    "Hive Moderation": "Hàiv Moderèiscion",
-    "Undetectable AI": "Anditèctabol ei-ài",
-    "ZeroGPT": "Zero gi-pi-tì",
-    "New email from": "Niù ìmeil from",
-    "Easy Tempo": "Ìsi Tempo",
-    "What if": "Uòt if",
 }
 
 def spoken_line(line):

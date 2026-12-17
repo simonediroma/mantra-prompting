@@ -57,6 +57,8 @@ Con ElevenLabs i termini inglesi restano come nel libro: valgono solo le regole 
 
 Tutte le grafie fonetiche stanno in `PRONUNCIATION` di `export_podcast.py` (chiavi anche frasi, per correggere un omografo solo nel suo contesto); valgono anche per i box di sistema.
 
+
+**2026-12-17**: tolte tutte le grafie fonetiche dei termini inglesi aggiunte il 2026-12-15/16 (stranger, onion rings, smoothie, ledger, noodle bar, Jobs, Blade Runner, Car Street, Hive Moderation, Undetectable AI, ZeroGPT, New email from, Easy Tempo, What if, Emergent Memory Management Architecture): all'ascolto peggioravano la lettura. ElevenLabs legge bene l'inglese così com'è scritto nel libro. Restano in `PRONUNCIATION` solo gli omografi italiani (case di computer → chéis, il file → fàil), WC → vi-ci e ribere → ribére.
 ## Suoni d'ambiente e Morse (2026-11-01)
 
 - **Onomatopee**: nel testo in corsivo (*clac*, *bzz bzz*, *driin*…), una o due per capitolo, sempre una macchina o l'edificio. Il generatore dei copioni le converte in `[sfx nome]`: la voce le legge e il suono vero suona (palette sintetizzata in `podcast/sfx/`, sostituibile con wav propri; livelli `sfx_level`, `sfx_bed_level`, `sfx_bed_seconds` nel config). `sfx_open` nel frontmatter del copione mette un sottofondo sotto l'apertura.

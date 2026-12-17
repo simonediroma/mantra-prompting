@@ -28,18 +28,18 @@
     "seconds": 779
   },
   "episode-05": {
-    "length": 6952511,
-    "md5": "e39938112ff0",
+    "length": 6923253,
+    "md5": "10c33485ec60",
     "pub": 1795901846,
-    "rev": 6,
-    "seconds": 434
+    "rev": 7,
+    "seconds": 432
   },
   "episode-06": {
-    "length": 12100924,
-    "md5": "043184b81abb",
+    "length": 12133943,
+    "md5": "a3b20c40dfe9",
     "pub": 1795901906,
-    "rev": 6,
-    "seconds": 756
+    "rev": 7,
+    "seconds": 758
   },
   "episode-07": {
     "length": 15103968,
@@ -63,54 +63,54 @@
     "seconds": 599
   },
   "episode-10": {
-    "length": 11291769,
-    "md5": "00b2a53384e5",
+    "length": 11251227,
+    "md5": "d06b9cf58e45",
     "pub": 1795902146,
-    "rev": 7,
-    "seconds": 705
+    "rev": 8,
+    "seconds": 703
   },
   "episode-11": {
-    "length": 11160936,
-    "md5": "8aa6357aa880",
+    "length": 11155502,
+    "md5": "7f09872035e9",
     "pub": 1795902206,
-    "rev": 5,
+    "rev": 6,
     "seconds": 697
   },
   "episode-12": {
-    "length": 15305852,
-    "md5": "a68eb5e39a31",
+    "length": 15271579,
+    "md5": "80d1168b734c",
     "pub": 1795902266,
-    "rev": 6,
-    "seconds": 956
+    "rev": 7,
+    "seconds": 954
   },
   "episode-13": {
-    "length": 18438861,
-    "md5": "8a6a802e4df5",
+    "length": 18414619,
+    "md5": "8b14b839bd4a",
     "pub": 1795902326,
-    "rev": 6,
-    "seconds": 1152
+    "rev": 7,
+    "seconds": 1150
   },
   "episode-14": {
-    "length": 8663634,
-    "md5": "a5a46abfe5b4",
+    "length": 8654438,
+    "md5": "2f346ef17c34",
     "pub": 1795902386,
-    "rev": 5,
-    "seconds": 541
+    "rev": 6,
+    "seconds": 540
   },
   "episode-15": {
     "guid": "ed3-episode-15",
-    "length": 18578037,
-    "md5": "4bf6e07e2bfe",
+    "length": 18569260,
+    "md5": "637e1d98b680",
     "pub": 1797431251,
-    "rev": 10,
-    "seconds": 1161
+    "rev": 11,
+    "seconds": 1160
   },
   "episode-16": {
     "guid": "ed3-episode-16",
-    "length": 25942061,
-    "md5": "f100d64e15a5",
+    "length": 25917402,
+    "md5": "92483e35f133",
     "pub": 1797434851,
-    "rev": 5,
-    "seconds": 1621
+    "rev": 6,
+    "seconds": 1619
   }
 }

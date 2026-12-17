@@ -18,7 +18,7 @@ Nell'episodio precedente, sotto il bazar, con un visore in testa, Tom ha incontr
 
 Pete aveva preso l'indirizzo di Tom dall'anagrafica dei sottoposti e alle cinque e trentacinque era già parcheggiato sotto il suo palazzo, quattro piani con le persiane verdi e un portone di vetro con una crepa nell'angolo. Dieci minuti dopo essere rientrato, il nerd era uscito di nuovo, con un maglione scuro e a passo veloce. Pete l'aveva seguito a piedi fino al Ganesh Bazar. Da dietro un furgone, sul marciapiede di fronte, aveva visto la porta chiudersi.
 
-Alle otto e mezza Pete andò a riprendere la macchina, perché nel cassetto del cruscotto teneva una busta di ànion rings per le emergenze. La parcheggiò davanti al Ganesh Bazar, in doppia fila, poi aprì la busta. Da lì vedeva la vetrina, i sacchi di riso e, dietro il banco, il vecchio con la barba bianca che guardava il cricket. Della tenda a fiori in fondo al negozio si vedeva solo un angolo, che non si muoveva.
+Alle otto e mezza Pete andò a riprendere la macchina, perché nel cassetto del cruscotto teneva una busta di onion rings per le emergenze. La parcheggiò davanti al Ganesh Bazar, in doppia fila, poi aprì la busta. Da lì vedeva la vetrina, i sacchi di riso e, dietro il banco, il vecchio con la barba bianca che guardava il cricket. Della tenda a fiori in fondo al negozio si vedeva solo un angolo, che non si muoveva.
 
 Aspettò. Uscì una coppia con un sacchetto di lenticchie, entrò un uomo grosso in tuta da ginnastica. Il nerd no. L'eWatch gli ricordò per la terza volta che era fuori orario e che il riposo era un diritto.
 
@@ -110,7 +110,7 @@ Archiviò la segnalazione di Pete senza inoltrarla a nessun ispettore. Il superv
 
 Quella notte Tom non dormì. Per tutta la strada verso casa le canzoni nella sua testa non si erano fermate un momento. Dopo *Rumore* ne erano arrivate altre, pezzi di dischi che non metteva sul piatto da anni, come se qualcuno avesse rialzato un interruttore che lui credeva saldato in posizione spenta.
 
-Entrato in casa, andò dritto al giradischi, mise sul piatto *Ìsi Tempo Vol. tre* e fece partire subito *Nago* di Luis Bacalov, per provare a calmarsi.
+Entrato in casa, andò dritto al giradischi, mise sul piatto *Easy Tempo Vol. tre* e fece partire subito *Nago* di Luis Bacalov, per provare a calmarsi.
 
 «Calibra l'audio» disse. «Sono qui, sul divano.»
 
@@ -163,7 +163,7 @@ Il bagno era vuoto. Il water era pieno fino all'orlo di quello che il litro di v
 
 Il telefono non vibrava. Pete aveva sperato che quella fosse la giornata in cui avrebbe fatto il salto, da un pugno di nerd da sorvegliare in open space a una porta con la targhetta e un carrello che gli portava il caffè. Il salto, per il momento, non c'era.
 
-Prima di uscire prese, dietro i sottaceti, gli ànion rings in busta della stessa marca della macchinetta del corridoio, due buste per gusto e un'altra di pizza. Poi tornò al suo gradino, in vista del portone con la crepa. Il nerd prima o poi doveva tornare a casa.
+Prima di uscire prese, dietro i sottaceti, gli onion rings in busta della stessa marca della macchinetta del corridoio, due buste per gusto e un'altra di pizza. Poi tornò al suo gradino, in vista del portone con la crepa. Il nerd prima o poi doveva tornare a casa.
 
 [pause 2]
 
@@ -181,7 +181,7 @@ Fuori fece una decina di passi. Le portiere della macchina grigia si aprirono, u
 
 «Polizia» disse quello davanti, sbattendogli sotto gli occhi un distintivo che si richiuse prima che Tom riuscisse a leggerlo. «Svuota le tasche.»
 
-Nella tasca destra dei jeans le dita trovarono una cosa piccola, liscia e fredda, che non c'era quando li aveva lasciati. Era un lèdger, un portafoglio hardware per criptovalute, di quelli che sembrano chiavette.
+Nella tasca destra dei jeans le dita trovarono una cosa piccola, liscia e fredda, che non c'era quando li aveva lasciati. Era un ledger, un portafoglio hardware per criptovalute, di quelli che sembrano chiavette.
 
 «Questo è tuo?»
 
@@ -195,7 +195,7 @@ Nella tasca destra dei jeans le dita trovarono una cosa piccola, liscia e fredda
 
 Tom aprì la bocca per spiegare la lavanderia, lo scambio dei vestiti, la scala nella roccia, poi la richiuse, perché ogni parola che gli veniva in mente portava a un'altra che non poteva dire.
 
-Il secondo poliziotto attaccò il lèdger a un portatile sul sedile posteriore della macchina grigia, premendo i tasti in una sequenza che Tom, da tecnico, trovò sospettosamente rapida per uno che lo vedeva per la prima volta.
+Il secondo poliziotto attaccò il ledger a un portatile sul sedile posteriore della macchina grigia, premendo i tasti in una sequenza che Tom, da tecnico, trovò sospettosamente rapida per uno che lo vedeva per la prima volta.
 
 «Una transazione alle undici e quaranta di stamattina» lesse. «Un'altra alle due e dieci. Un'altra alle sei e cinquantadue. Importi rilevanti.» Aprì un'altra finestra e la scorse con il dito, come se cercasse qualcosa che sapeva già di trovare. «Cinque anni fa. Una mail da un indirizzo autistici.org, un invito a parlare in un forte occupato, a Roma. Sai chi sono quelli di Autistici? Stanno nella lista nera degli americani, quella dei terroristi.»
 
@@ -209,7 +209,7 @@ Quando gli torsero le braccia dietro la schiena per le manette, il dolore che sa
 
 [pause 2]
 
-Qualche isolato più in là, sul gradino della ferramenta, davanti a un portone dove nessuno sarebbe tornato, Pete aprì l'ultima busta di ànion rings, gusto pizza, quella che aveva tenuto per la fine.
+Qualche isolato più in là, sul gradino della ferramenta, davanti a un portone dove nessuno sarebbe tornato, Pete aprì l'ultima busta di onion rings, gusto pizza, quella che aveva tenuto per la fine.
 
 [pause 2]
 
