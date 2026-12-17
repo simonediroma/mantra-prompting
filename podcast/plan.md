@@ -50,9 +50,10 @@ Con ElevenLabs i termini inglesi restano come nel libro: valgono solo le regole 
 | ribere (cap. 10) | ribére | altrimenti rischia "rìbere"; applicato dal generatore (`PRONUNCIATION` in `export_podcast.py`), vale anche con ElevenLabs |
 | case di computer (cap. 15) | chéis di computer | omografo: letto "càse" (abitazioni). Grafia fonetica solo in quel contesto |
 | il file (cap. 3) | il fàil | omografo di "file" (fila) |
-| stranger, ledger, noodle bar, onion ring(s), smoothie | stréinger, lèdger, nùdol bar, ànion ring, smùdi | inglese a rischio lettura all'italiana (2026-12-15, da verificare all'ascolto) |
+| ~~stranger~~, ledger, noodle bar, onion ring(s), smoothie | ~~stréinger~~ (tolta: ElevenLabs leggeva «strangher»; «stranger» invariato si sente all'inglese), lèdger, nùdol bar, ànion ring, smùdi | inglese a rischio lettura all'italiana (2026-12-15, da verificare all'ascolto) |
 | Jobs, Blade Runner, Car Street, Easy Tempo, What if, New email from | Giòbs, Bléid Ràner, Car Strìt, Ìsi Tempo, Uòt if, Niù ìmeil from | idem |
-| Hive Moderation, Undetectable AI, ZeroGPT, Emergent Memory Management Architecture | Hàiv Moderèiscion, Anditèctabol ei-ài, Zero gi-pi-tì, Imèrgent Mèmori Mènegiment Àrchitecciur | idem |
+| Hive Moderation, Undetectable AI, ZeroGPT | Hàiv Moderèiscion, Anditèctabol ei-ài, Zero gi-pi-tì | (Emergent Memory Management Architecture: grafia fonetica tolta il 2026-12-17, la leggeva alla francese) |
+| WC (cap. 15-16) | vi-ci | altrimenti «dàbliu-ci» (2026-12-17) | idem |
 
 Tutte le grafie fonetiche stanno in `PRONUNCIATION` di `export_podcast.py` (chiavi anche frasi, per correggere un omografo solo nel suo contesto); valgono anche per i box di sistema.
 

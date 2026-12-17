@@ -36,7 +36,7 @@ Fuori dalla vetrina l'insegna gialla aveva la prima parola spenta e la seconda a
 
 Lo disse con tutte e due le t ben piantate, come lo pronunciavano i suoi nonni quando parlavano del disco. Il vecchio lo scrisse sul blocchetto, staccò la ricevuta e gliela mise in mano, poi indicò con il mento la tenda a fiori in fondo al negozio. «Il bagno è dietro. Tira l'acqua.»
 
-Dietro la tenda c'era un corridoio corto, con una cassa di cipolle e una porticina con un cartello scritto a mano, *WC*. Tom entrò e chiuse la porticina dietro di sé. Il bagno era grande quanto un ripostiglio, con le piastrelle verdi, un lavandino con un rubinetto solo e un water di quelli vecchi, con la cassetta in alto vicino al soffitto e una catenella che finiva con un pomello di porcellana. Tom tirò la catenella. Dalla cassetta non venne giù niente. Dietro il muro scattò qualcosa di metallico, poi si sentì un rumore di contrappesi, mentre la parete delle piastrelle, lavandino compreso, ruotava di un quarto di giro. Dietro c'era una scala scavata nella roccia, con i gradini consumati al centro e una fila di lampadine appese a un cavo che scendeva con lei.
+Dietro la tenda c'era un corridoio corto, con una cassa di cipolle e una porticina con un cartello scritto a mano, *vi-ci*. Tom entrò e chiuse la porticina dietro di sé. Il bagno era grande quanto un ripostiglio, con le piastrelle verdi, un lavandino con un rubinetto solo e un water di quelli vecchi, con la cassetta in alto vicino al soffitto e una catenella che finiva con un pomello di porcellana. Tom tirò la catenella. Dalla cassetta non venne giù niente. Dietro il muro scattò qualcosa di metallico, poi si sentì un rumore di contrappesi, mentre la parete delle piastrelle, lavandino compreso, ruotava di un quarto di giro. Dietro c'era una scala scavata nella roccia, con i gradini consumati al centro e una fila di lampadine appese a un cavo che scendeva con lei.
 
 Tom scese gli scalini lentamente, abbassando a poco a poco la testa per seguire il soffitto di quel corridoio scavato nella roccia. A ogni passo aumentava l'odore di chiuso e di umido, insieme a uno che conosceva bene, quello dello stagno fuso. L'ultimo gradino dava su una stanza circolare con il soffitto a cupola che gli fece tirare un sospiro di sollievo, mentre si rimetteva con la schiena dritta.
 
@@ -52,7 +52,7 @@ La ragazza si fermò e con un cenno della mano gli indicò una sedia libera, sul
 
 Si ritrovò seduto su uno sgabello accanto a Emma, a un bancone che, a destra e a sinistra, proseguiva a perdita d'occhio. Nelle orecchie cominciò a sentire forte una canzone punk. Alzò la testa e vide un televisore sopra il bancone che proiettava il concerto di tre ragazzi con dei cappelli da pescatore, che suonavano con una gran foga. Sulla grancassa era scritto a pennello il nome del gruppo: Demodè.
 
-Il cameriere si rivolse a lui. «Ciao, stréinger.»
+Il cameriere si rivolse a lui. «Ciao, stranger.»
 
 «Ciao, sono Mattia» rispose Tom, senza accorgersene.
 
@@ -80,7 +80,7 @@ Tom pensò che di tutte le intelligenze artificiali che potevano nascere al mond
 
 «Emma è un nome o una sigla?» chiese Tom.
 
-«Tutte e due. Imèrgent Mèmori Mènegiment Àrchitecciur. Lui voleva una sigla che si potesse chiamare nei corridoi senza sembrare un modulo.»
+«Tutte e due. Emergent Memory Management Architecture. Lui voleva una sigla che si potesse chiamare nei corridoi senza sembrare un modulo.»
 
 «E il cognome?»
 

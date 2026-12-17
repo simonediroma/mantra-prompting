@@ -1413,11 +1413,11 @@ def spoken_panel(line):
 # Le chiavi possono essere frasi: servono per gli omografi (case, file) che vanno corretti solo in quel contesto.
 PRONUNCIATION = {
     "ribere": "ribére",
+    "WC": "vi-ci",                                # cap. 15-16, il cartello del bagno: non «dàbliu-ci»
     # omografi italiani
     "case di computer": "chéis di computer",      # cap. 15, non "case" (abitazioni)
     "partire il file": "partire il fàil",          # cap. 3, non "file" (fila)
     # inglese letto all'italiana
-    "stranger": "stréinger",
     "ledger": "lèdger",
     "noodle bar": "nùdol bar",
     "onion": "ànion",
@@ -1428,7 +1428,6 @@ PRONUNCIATION = {
     "Hive Moderation": "Hàiv Moderèiscion",
     "Undetectable AI": "Anditèctabol ei-ài",
     "ZeroGPT": "Zero gi-pi-tì",
-    "Emergent Memory Management Architecture": "Imèrgent Mèmori Mènegiment Àrchitecciur",
     "New email from": "Niù ìmeil from",
     "Easy Tempo": "Ìsi Tempo",
     "What if": "Uòt if",
