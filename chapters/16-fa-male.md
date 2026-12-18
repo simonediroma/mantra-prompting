@@ -1,6 +1,6 @@
 ---
 title: Fa male
-version: 2.16
+version: 2.17
 revised: 2026-12-18
 claim: "Il finale a punti di vista alternati. Pete consegna senza saperlo Tom a Pankow, che scambia Emma per un esperimento di Bob e chiama Maurice; Tom legge il messaggio di Emma, capisce che non è fatto per la carta e si siede sulla sedia MATTIA; all'uscita dalla lavanderia lo fermano con un ledger in tasca. In cella la sua schiena porta il prompt madre in Morse, l'unico supporto che non si copia, e la prima telecamera che lo legge si incrina insieme a tutte le altre."
 status: complete
@@ -12,9 +12,9 @@ merged_from:
   - 20-fa-male.md (v0.1)
 ---
 
-Quel lunedì, alle sei meno un quarto, mentre Tom scendeva dall'autobus, Pete era già parcheggiato sotto il suo palazzo, quattro piani con le persiane verdi e un portone di vetro con una crepa nell'angolo. L'indirizzo l'aveva preso dall'anagrafica dei sottoposti. Vide il nerd arrivare a piedi e sparire nel portone. Dieci minuti dopo lo vide uscire di nuovo, con un maglione scuro e il passo svelto. Lo seguì a piedi, mantenendo una distanza di sicurezza, finché non lo vide entrare in un alimentari indiano. Accelerò il passo per infilarsi dietro un furgone parcheggiato sul marciapiede di fronte, da cui poteva vedere l'interno dell'alimentari, e vide la porta chiudersi alle spalle di Tom.
+Quel lunedì, alle sei meno un quarto, mentre Tom scendeva dall'autobus, Pete era già parcheggiato sotto il suo palazzo, quattro piani con le persiane verdi e un portone di vetro con una crepa nell'angolo. L'indirizzo l'aveva preso dall'anagrafica dei sottoposti. Vide il nerd arrivare a piedi e sparire nel portone. Dieci minuti dopo lo vide uscire di nuovo, con un maglione scuro e il passo svelto. Lo seguì a piedi, mantenendo una distanza di sicurezza, finché non lo vide entrare in un alimentari indiano. Accelerò il passo per infilarsi dietro un furgone parcheggiato sul marciapiede di fronte, da cui poteva vedere l'interno dell'alimentari. Quando ci arrivò, la porta si era già chiusa e Tom stava sparendo dietro una tenda a fiori in fondo al negozio.
 
-Più tardi Pete andò a riprendere la macchina e la parcheggiò in doppia fila davanti al Ganesh Bazar. Appena si fermò, ricorse alla sua scorta di onion rings nel cassetto del cruscotto. Dalla vetrina vedeva un vecchio con la barba bianca che guardava il cricket e, in fondo al negozio, l'angolo di una tenda a fiori che non si muoveva. Uscì una coppia con un sacchetto di lenticchie, entrò un uomo grosso in tuta da ginnastica. Il nerd no.
+Più tardi Pete andò a riprendere la macchina e la parcheggiò in doppia fila davanti al Ganesh Bazar. Appena si fermò, ricorse alla sua scorta di onion rings nel cassetto del cruscotto. Dalla vetrina vedeva un vecchio con la barba bianca che guardava il cricket e, in fondo al negozio, l'angolo della tenda a fiori, che non si muoveva. Uscì una coppia con un sacchetto di lenticchie, entrò un uomo grosso in tuta da ginnastica. Il nerd no.
 
 Alle nove Pete scese dalla macchina, si mise gli occhiali da sole, anche se era buio, ed entrò. Il campanello suonò sopra la sua testa.
 
@@ -366,3 +366,4 @@ Tom guardò le piastrelle bianche davanti a sé e, per la prima volta da quando 
 | «con la busta di onion rings…» poco chiaro | clarity | integrated (v2.14) | «Appena si fermò, ricorse alla sua scorta di onion rings nel cassetto del cruscotto.» (autore). Allineato anche il copione dell'ep. 16. |
 | Il ragazzo al bazar: «lo stesso cricket» | style / continuity | integrated (v2.15) | «che guardava la stessa partita del vecchio» (autore). Allineato anche il copione dell'ep. 16. |
 | Il furgone e il vecchio visti da Pete | clarity / POV | integrated (v2.16) | Il furgone è il punto «da cui poteva vedere l'interno dell'alimentari»; dalla vetrina Pete vede «un vecchio», non «il vecchio», perché non lo conosce (autore). Allineato anche il copione dell'ep. 16. |
+| Pete vede dove sparisce Tom | logic | integrated (v2.17) | «Quando ci arrivò, la porta si era già chiusa e Tom stava sparendo dietro una tenda a fiori in fondo al negozio»; poi «l'angolo della tenda a fiori, che non si muoveva» (autore). Allineato anche il copione dell'ep. 16. |
