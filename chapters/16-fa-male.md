@@ -1,6 +1,6 @@
 ---
 title: Fa male
-version: 2.5
+version: 2.6
 revised: 2026-12-18
 claim: "Il finale a punti di vista alternati. Pete consegna senza saperlo Tom a Pankow, che scambia Emma per un esperimento di Bob e chiama Maurice; Tom legge il messaggio di Emma, capisce che non è fatto per la carta e si siede sulla sedia MATTIA; all'uscita dalla lavanderia lo fermano con un ledger in tasca. In cella la sua schiena porta il prompt madre in Morse, l'unico supporto che non si copia, e la prima telecamera che lo legge si incrina insieme a tutte le altre."
 status: complete
@@ -72,7 +72,7 @@ Lesse l'oggetto senza aspettarsi niente, come si legge l'ennesimo supervisore ch
 
 Per lui quell'indirizzo era morto insieme al laboratorio, cinque anni prima, il giorno in cui aveva firmato la lettera di chiusura. Cercò Elab nell'archivio dei dipendenti.
 
-Elab aveva una dipendente sola, Emma, con un contratto regolare e cinque anni senza una timbratura, senza una sanzione, senza un battito registrato da un eWatch. Chiudendo il laboratorio, a Bob aveva lasciato l'hardware del progetto in uno stanzino vicino al suo ufficio, attaccato alla rete dell'amministratore delegato, l'unica che nessuno controllava. Era una valvola di sfogo. Adesso sei l'amministratore delegato, gli aveva detto senza dirglielo, ma se apri quella porta puoi tornare il vecchio Bob. Emma era il nome di quella stanza. Una mail che dopo cinque anni scriveva come se dietro ci fosse qualcuno poteva essere soltanto un esperimento di Bob. Il problema era che quello che stava in quella stanza ne fosse uscito e avesse trovato un tecnico con un nome e una matricola.
+Elab aveva una dipendente sola, Emma, con un contratto regolare e cinque anni senza una timbratura, senza una sanzione, senza un battito registrato da un eWatch. Chiudendo il laboratorio, a Bob aveva lasciato l'hardware del progetto in uno stanzino vicino al suo ufficio, attaccato alla rete dell'amministratore delegato, l'unica che nessuno controllava. Era una valvola di sfogo. Adesso sei l'amministratore delegato, gli aveva detto senza dirglielo, ma se apri quella porta puoi tornare il vecchio Bob. Una mail che dopo cinque anni scriveva come se dietro ci fosse qualcuno poteva essere soltanto un esperimento di Bob. Il problema era che quello che stava in quella stanza ne fosse uscito e avesse trovato un tecnico con un nome e una matricola.
 
 Poi rilesse *Ganesh Bazar*. Quel bazar lo conosceva meglio di chi l'aveva segnalato. Chi ci entrava e non ne usciva era sceso. Da sotto si risaliva soltanto dalla lavanderia due isolati più in là. La Mela Morsicata l'aveva messa in piedi lui, anni prima, senza dirlo a nessuno tranne Maurice. Niente regole, niente registri, nemmeno per chi l'aveva costruita. Pankow non voleva sorvegliare nessuno, voleva attirare, sicuro che prima o poi in un posto così sarebbe successo qualcosa di rilevanza storica e che qualcuno, da fuori, gliel'avrebbe segnalato. Quella notte era stato un supervisore.
 
@@ -363,3 +363,4 @@ Tom guardò le piastrelle bianche davanti a sé e, per la prima volta da quando 
 | La mano tra le scapole: riscrittura del dolore | style | integrated (v2.3) | «Tom sentì un dolore acuto estendersi fino alle natiche, strinse i denti e non disse nulla.» (autore). |
 | Apertura che suona come un riepilogo (trapassato, salto indietro non segnalato); Pete sotto casa alle 17:35 incompatibile con la berlina alla fermata alle 17:00 (cap. 15) | structure / continuity | integrated (v2.4) | Riscritta al passato remoto come scena dal POV di Pete, con aggancio a lunedì; orario spostato alle sei meno un quarto, Tom arriva «appena sceso dall'autobus» (autore). |
 | Alleggerimento scena di Pete e di Pankow | pacing / logic | integrated (v2.5) | Tolti i pensieri di Pete sull'essere riconoscibile (cappellino, «il solito» in rosticceria, agente Smith); tolto il paragrafo dopo l'invio della prima mail, si passa subito a Pankow che riceve la notifica e sorride: la casella delle segnalazioni urgenti è sua (chi riceve legge); tolti gli altri riferimenti alla mail fuori orario (avviso automatico, «Fuori orario», «Le tue regole»); lo stanzino di Bob non è un giocattolo rotto ma una valvola di sfogo: da amministratore delegato, aprendo quella porta, può tornare il vecchio Bob (autore). |
+| «Emma era il nome di quella stanza» | style | integrated (v2.6) | Tolta (autore). |
