@@ -16,7 +16,7 @@ Nell'episodio precedente, sotto il bazar, con un visore in testa, Tom ha incontr
 
 # Capitolo sedici. Fa male
 
-Pete aveva preso l'indirizzo di Tom dall'anagrafica dei sottoposti e alle cinque e trentacinque era già parcheggiato sotto il suo palazzo, quattro piani con le persiane verdi e un portone di vetro con una crepa nell'angolo. Dieci minuti dopo essere rientrato, il nerd era uscito di nuovo, con un maglione scuro e a passo veloce. Pete l'aveva seguito a piedi fino al Ganesh Bazar. Da dietro un furgone, sul marciapiede di fronte, aveva visto la porta chiudersi.
+Pete aveva preso l'indirizzo di Tom dall'anagrafica dei sottoposti e alle cinque e trentacinque era già parcheggiato sotto il suo palazzo. Dieci minuti dopo essere rientrato, il nerd era uscito di nuovo, con un maglione scuro e a passo veloce. Pete l'aveva seguito a piedi fino al Ganesh Bazar. Da dietro un furgone, sul marciapiede di fronte, aveva visto la porta chiudersi.
 
 Alle otto e mezza Pete andò a riprendere la macchina, perché nel cassetto del cruscotto teneva una busta di onion rings per le emergenze. La parcheggiò davanti al Ganesh Bazar, in doppia fila, poi aprì la busta. Da lì vedeva la vetrina, i sacchi di riso e, dietro il banco, il vecchio con la barba bianca che guardava il cricket. Della tenda a fiori in fondo al negozio si vedeva solo un angolo, che non si muoveva.
 
@@ -42,7 +42,7 @@ In macchina Pete rimase un momento con le mani sul volante. Il nerd da quel nego
 
 Prima però si fermò a una rosticceria all'angolo del viale. Prese un panino con le polpette al sugo, che mangiò in macchina con il tovagliolo di carta infilato nel colletto.
 
-Tom conosceva la macchina di Pete e conosceva la sua stazza, che in tutta Meridian non aveva uguali, così per la prima volta in quindici anni a Pete essere riconoscibile sembrò uno svantaggio. Lasciò la berlina in una traversa, si tolse gli occhiali da sole e si abbottonò la giacca nera fino in cima. Nello stesso cassetto, sotto la busta vuota, trovò il cappellino della camminata aziendale di primavera e lo indossò al contrario, perché in quel quartiere il logo dell'azienda avrebbe dato nell'occhio più di lui. Trenta metri prima del palazzo di Tom c'era una ferramenta chiusa, con l'ingresso sotto un piccolo portico e un furgone parcheggiato davanti. Pete si sedette sul gradino, tra la saracinesca e il furgone, da dove il portone con la crepa nell'angolo si vedeva bene. Con le ginocchia quasi in bocca e il cappellino al contrario non somigliava per niente all'agente Smith.
+Tom conosceva la macchina di Pete e conosceva la sua stazza, che in tutta Meridian non aveva uguali, così per la prima volta in quindici anni a Pete essere riconoscibile sembrò uno svantaggio. Lasciò la berlina in una traversa, si tolse gli occhiali da sole e si abbottonò la giacca nera fino in cima. Nello stesso cassetto, sotto la busta vuota, trovò il cappellino della camminata aziendale di primavera e lo indossò al contrario, perché in quel quartiere il logo dell'azienda avrebbe dato nell'occhio più di lui. Trenta metri prima del palazzo di Tom c'era una ferramenta chiusa, con l'ingresso sotto un piccolo portico e un furgone parcheggiato davanti. Pete si sedette sul gradino, tra la saracinesca e il furgone, da dove il portone si vedeva bene. Con le ginocchia quasi in bocca e il cappellino al contrario non somigliava per niente all'agente Smith.
 
 Tom arrivò un'ora dopo, a passo svelto, con un paio di jeans che gli sembrarono più scuri di quelli del pomeriggio, aprì il portone e sparì dentro.
 
@@ -165,7 +165,7 @@ Il bagno era vuoto. Il water era pieno fino all'orlo di quello che il litro di v
 
 Il telefono non vibrava. Pete aveva sperato che quella fosse la giornata in cui avrebbe fatto il salto, da un pugno di nerd da sorvegliare in open space a una porta con la targhetta e un carrello che gli portava il caffè. Il salto, per il momento, non c'era.
 
-Prima di uscire prese, dietro i sottaceti, gli onion rings in busta della stessa marca della macchinetta del corridoio, due buste per gusto e un'altra di pizza. Poi tornò al suo gradino, in vista del portone con la crepa. Il nerd prima o poi doveva tornare a casa.
+Prima di uscire prese, dietro i sottaceti, gli onion rings in busta della stessa marca della macchinetta del corridoio, due buste per gusto e un'altra di pizza. Poi tornò al suo gradino, in vista del portone. Il nerd prima o poi doveva tornare a casa.
 
 [pause 2]
 
