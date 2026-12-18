@@ -1,6 +1,6 @@
 ---
 title: Fa male
-version: 2.23
+version: 2.24
 revised: 2026-12-18
 claim: "Il finale a punti di vista alternati. Pete consegna senza saperlo Tom a Pankow, che scambia Emma per un esperimento di Bob e chiama Maurice; Tom legge il messaggio di Emma, capisce che non è fatto per la carta e si siede sulla sedia MATTIA; all'uscita dalla lavanderia lo fermano con un ledger in tasca. In cella la sua schiena porta il prompt madre in Morse, l'unico supporto che non si copia, e la prima telecamera che lo legge si incrina insieme a tutte le altre."
 status: complete
@@ -12,7 +12,9 @@ merged_from:
   - 20-fa-male.md (v0.1)
 ---
 
-Quel lunedì, alle sei meno un quarto, mentre Tom scendeva dall'autobus, Pete era già parcheggiato sotto il suo palazzo, quattro piani con le persiane verdi e un portone di vetro con una crepa nell'angolo. L'indirizzo l'aveva preso dall'anagrafica dei sottoposti. Vide il nerd arrivare a piedi e sparire nel portone. Dieci minuti dopo lo vide uscire di nuovo, con un maglione scuro e il passo svelto. Lo seguì a piedi, mantenendo una distanza di sicurezza, finché non lo vide entrare in un alimentari indiano. Accelerò il passo per infilarsi dietro un furgone parcheggiato sul marciapiede di fronte, da cui poteva vedere l'interno dell'alimentari. Quando ci arrivò, la porta si era già chiusa e Tom stava sparendo dietro una tenda a fiori in fondo al negozio.
+Mentre Tom tornava a casa con *Rumore* in testa, a trenta metri dal suo portone c'era un uomo seduto su un gradino che lo teneva d'occhio da cinque ore.
+
+Pete lo aveva seguito da quando era tornato a casa dal lavoro. Alle sei meno un quarto era già parcheggiato sotto il suo palazzo, quattro piani con le persiane verdi e un portone di vetro con una crepa nell'angolo. L'indirizzo l'aveva preso dall'anagrafica dei sottoposti. Vide il nerd arrivare a piedi e sparire nel portone. Dieci minuti dopo lo vide uscire di nuovo, con un maglione scuro e il passo svelto. Lo seguì a piedi, mantenendo una distanza di sicurezza, finché non lo vide entrare in un alimentari indiano. Accelerò il passo per infilarsi dietro un furgone parcheggiato sul marciapiede di fronte, da cui poteva vedere l'interno dell'alimentari. Quando ci arrivò, la porta si era già chiusa e Tom stava sparendo dietro una tenda a fiori in fondo al negozio.
 
 Più tardi Pete andò a riprendere la macchina e la parcheggiò in doppia fila davanti al Ganesh Bazar. Appena si fermò, ricorse alla sua scorta di onion rings nel cassetto del cruscotto. Uscì una coppia con un sacchetto di lenticchie, entrò un uomo grosso in tuta da ginnastica. Del nerd non si vedeva l'ombra.
 
@@ -372,3 +374,4 @@ Tom guardò le piastrelle bianche davanti a sé e, per la prima volta da quando 
 | Battuta del liceo quando Pete non risponde al vecchio | style | integrated (v2.21) | Tolta «Al liceo non rispondeva mai… con la testa nel cestino»: resta «Pete non rispose» (autore). |
 | Battuta del bagno dei professori (il paragone col liceo è già in capp. 11, 13, 14) | style / repetition | integrated (v2.22) | «Dietro, un corridoio corto che finiva con una porta con su un cartello *WC*. Pete la spalancò.» (autore). Allineato anche il copione dell'ep. 16. |
 | L'armadietto: il cuore che batte è troppo emotivo per Pete | character | integrated (v2.23) | «con la stessa cura con cui al liceo sceglieva l'armadietto di un nerd da svuotare» (autore). Allineato anche il copione dell'ep. 16. |
+| Gancio per il flashback d'apertura | structure / hook | integrated (v2.24) | Nuova prima riga agganciata alla chiusa del cap. 15: «Mentre Tom tornava a casa con *Rumore* in testa, a trenta metri dal suo portone c'era un uomo seduto su un gradino che lo teneva d'occhio da cinque ore.» Poi «Pete lo aveva seguito da quando era tornato a casa dal lavoro. Alle sei meno un quarto…»; tolto «Quel lunedì… mentre Tom scendeva dall'autobus» (autore). Allineato anche il copione dell'ep. 16. |
