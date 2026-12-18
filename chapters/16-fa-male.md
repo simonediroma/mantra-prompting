@@ -1,6 +1,6 @@
 ---
 title: Fa male
-version: 2.2
+version: 2.3
 revised: 2026-12-18
 claim: "Il finale a punti di vista alternati. Pete consegna senza saperlo Tom a Pankow, che scambia Emma per un esperimento di Bob e chiama Maurice; Tom legge il messaggio di Emma, capisce che non è fatto per la carta e si siede sulla sedia MATTIA; all'uscita dalla lavanderia lo fermano con un ledger in tasca. In cella la sua schiena porta il prompt madre in Morse, l'unico supporto che non si copia, e la prima telecamera che lo legge si incrina insieme a tutte le altre."
 status: complete
@@ -172,7 +172,7 @@ Tom si alzò dalla sedia che erano passate le nove di sera. Di sotto il tempo lo
 
 In lavanderia l'inserviente guardò la mela sul bavero, poi si girò verso gli scaffali. Tom si sfilò i jeans neri e li posò sul bancone con il bigliettino del numero. L'inserviente gli diede in cambio i suoi, lavati e piegati con una cura che Tom non aveva mai avuto per un paio di jeans in vita sua. Se li infilò appoggiato al muro, senza mettere le mani in tasca, perché le mani gli servivano per stare in piedi.
 
-Fuori fece una decina di passi. Le portiere della macchina grigia si aprirono, uno dei due uomini gli si mise davanti, guardò la mela a strisce sul bavero, mentre l'altro gli arrivava alle spalle. Prima che Tom capisse cosa stesse succedendo si ritrovò con la faccia contro la vetrina di un negozio chiuso, una mano aperta tra le scapole che lo teneva lì. Sotto quella mano la schiena gli bruciava come se l'avessero appoggiato a una piastra. Tom strinse i denti e non disse niente.
+Fuori fece una decina di passi. Le portiere della macchina grigia si aprirono, uno dei due uomini gli si mise davanti, guardò la mela a strisce sul bavero, mentre l'altro gli arrivava alle spalle. Prima che Tom capisse cosa stesse succedendo si ritrovò con la faccia contro la vetrina di un negozio chiuso, una mano aperta tra le scapole che lo teneva lì. Tom sentì un dolore acuto estendersi fino alle natiche, strinse i denti e non disse nulla.
 
 «Polizia» disse quello davanti, sbattendogli sotto gli occhi un distintivo che si richiuse prima che Tom riuscisse a leggerlo. «Svuota le tasche.»
 
@@ -364,3 +364,4 @@ Tom guardò le piastrelle bianche davanti a sé e, per la prima volta da quando 
 | Gli agenti: far capire che l'appostamento è lungo | clarity | integrated (v2.0) | «Erano lì per restarci, fino a sera se fosse servito»; il thermos «pieno fino all'orlo, perché doveva bastare per tutta la giornata» (autore). |
 | La mano tra le scapole deve fare male (schiena appena tatuata) | logic | integrated (v2.1) | «Sotto quella mano la schiena gli bruciava come se l'avessero appoggiato a una piastra. Tom strinse i denti e non disse niente.» Il dolore resta sotto quello delle manette, che lo fa vedere bianco (autore). |
 | Il thermos: gesto concreto | descriptive | integrated (v2.2) | «svitò il primo thermos, pieno fino all'orlo perché doveva bastare per tutta la giornata, e riempì di caffè la tazza che gli faceva da tappo» (autore). |
+| La mano tra le scapole: riscrittura del dolore | style | integrated (v2.3) | «Tom sentì un dolore acuto estendersi fino alle natiche, strinse i denti e non disse nulla.» (autore). |
