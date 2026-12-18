@@ -1,6 +1,6 @@
 ---
 title: Fa male
-version: 2.1
+version: 2.2
 revised: 2026-12-18
 claim: "Il finale a punti di vista alternati. Pete consegna senza saperlo Tom a Pankow, che scambia Emma per un esperimento di Bob e chiama Maurice; Tom legge il messaggio di Emma, capisce che non è fatto per la carta e si siede sulla sedia MATTIA; all'uscita dalla lavanderia lo fermano con un ledger in tasca. In cella la sua schiena porta il prompt madre in Morse, l'unico supporto che non si copia, e la prima telecamera che lo legge si incrina insieme a tutte le altre."
 status: complete
@@ -164,7 +164,7 @@ Prima di uscire prese, dietro i sottaceti, gli onion rings in busta della stessa
 
 Il sollecito arrivò dove era arrivata la prima mail. Pankow lesse *senza giustificazione, per la prima volta in dodici anni* e *simulando di recarsi al lavoro*, poi sorrise. Archiviò anche quella e mandò a Maurice due parole. *È tornato.*
 
-Due agenti in borghese arrivarono davanti alla lavanderia a metà mattina, in una macchina grigia. Parcheggiarono dall'altra parte della strada e spensero il motore. Erano lì per restarci, fino a sera se fosse servito. Uno dei due aprì il primo thermos di caffè, pieno fino all'orlo, perché doveva bastare per tutta la giornata.
+Due agenti in borghese arrivarono davanti alla lavanderia a metà mattina, in una macchina grigia. Parcheggiarono dall'altra parte della strada e spensero il motore. Erano lì per restarci, fino a sera se fosse servito. Uno dei due svitò il primo thermos, pieno fino all'orlo perché doveva bastare per tutta la giornata, e riempì di caffè la tazza che gli faceva da tappo.
 
 ***
 
@@ -363,3 +363,4 @@ Tom guardò le piastrelle bianche davanti a sé e, per la prima volta da quando 
 | Chiusa più veloce e d'effetto | ending | integrated (v1.1) | Sequenza: «Deve far male», Tom sorride, «Fa male come un parto gemellare», lo *zzz* e lo zoom della telecamera, l'interferenza su tutti i monitor; tolto «Tom lo sentì. Non si girò», l'elenco dei monitor e la riga bianca; poi i monitor tornano a funzionare e il libro chiude sul sorriso di Tom («rispose Tom» per chiarezza) (autore). |
 | Gli agenti: far capire che l'appostamento è lungo | clarity | integrated (v2.0) | «Erano lì per restarci, fino a sera se fosse servito»; il thermos «pieno fino all'orlo, perché doveva bastare per tutta la giornata» (autore). |
 | La mano tra le scapole deve fare male (schiena appena tatuata) | logic | integrated (v2.1) | «Sotto quella mano la schiena gli bruciava come se l'avessero appoggiato a una piastra. Tom strinse i denti e non disse niente.» Il dolore resta sotto quello delle manette, che lo fa vedere bianco (autore). |
+| Il thermos: gesto concreto | descriptive | integrated (v2.2) | «svitò il primo thermos, pieno fino all'orlo perché doveva bastare per tutta la giornata, e riempì di caffè la tazza che gli faceva da tappo» (autore). |
