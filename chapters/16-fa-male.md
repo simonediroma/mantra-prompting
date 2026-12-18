@@ -1,6 +1,6 @@
 ---
 title: Fa male
-version: 2.6
+version: 2.7
 revised: 2026-12-18
 claim: "Il finale a punti di vista alternati. Pete consegna senza saperlo Tom a Pankow, che scambia Emma per un esperimento di Bob e chiama Maurice; Tom legge il messaggio di Emma, capisce che non è fatto per la carta e si siede sulla sedia MATTIA; all'uscita dalla lavanderia lo fermano con un ledger in tasca. In cella la sua schiena porta il prompt madre in Morse, l'unico supporto che non si copia, e la prima telecamera che lo legge si incrina insieme a tutte le altre."
 status: complete
@@ -128,7 +128,7 @@ Il ragazzo guardò la mela a strisce sul bavero dell'Harrington, poi annuì. Da 
 
 Tom tirò la catenella del bagno, aspettò lo scatto dietro il muro e scese. Di sotto il ronzio degli aghi lo accolse come la sera prima. Nella cella delle sedie da dentista la ragazza con il caschetto verde, china su un ragazzo a pancia in giù, alzò gli occhi, guardò i jeans neri e fece un mezzo sorriso, senza dire niente. Spense l'ago, si tolse un guanto e tese la mano.
 
-Tom le diede la chiavetta e lei la attaccò al tablet appeso al muro. Sul piccolo schermo si accese, per la prima volta, una parola sola, *decrittazione*. Quando la barra fu piena, la ragazza gli fece cenno di seguirla in una cella poco più in là, vuota, a parte una stampante grande e vecchia, di quelle da ufficio, sotto un cartello scritto a mano, *Dalla Mela*. La stampante si svegliò con un *frrr* e restituì un foglio ancora caldo.
+Tom le diede la chiavetta e lei la attaccò al tablet appeso al muro. La chiavetta si accese e sul suo piccolo schermo comparve una barra di avanzamento, con sopra una parola sola, *decrittazione*. Quando la barra fu piena, la ragazza gli fece cenno di seguirla in una cella poco più in là, vuota, a parte una stampante grande e vecchia, di quelle da ufficio, sotto un cartello scritto a mano, *Dalla Mela*. La stampante si svegliò con un *frrr* e restituì un foglio ancora caldo.
 
 Tom lo lesse in piedi, una volta sola. Da tecnico capì subito che quello che c'era scritto lì, così, su un foglio, non serviva a niente. Non era fatto per la carta, come certi schemi non sono fatti per lo schermo su cui li leggi ma per la piastra su cui andranno incisi. Lo ripiegò in quattro e glielo restituì.
 
@@ -364,3 +364,4 @@ Tom guardò le piastrelle bianche davanti a sé e, per la prima volta da quando 
 | Apertura che suona come un riepilogo (trapassato, salto indietro non segnalato); Pete sotto casa alle 17:35 incompatibile con la berlina alla fermata alle 17:00 (cap. 15) | structure / continuity | integrated (v2.4) | Riscritta al passato remoto come scena dal POV di Pete, con aggancio a lunedì; orario spostato alle sei meno un quarto, Tom arriva «appena sceso dall'autobus» (autore). |
 | Alleggerimento scena di Pete e di Pankow | pacing / logic | integrated (v2.5) | Tolti i pensieri di Pete sull'essere riconoscibile (cappellino, «il solito» in rosticceria, agente Smith); tolto il paragrafo dopo l'invio della prima mail, si passa subito a Pankow che riceve la notifica e sorride: la casella delle segnalazioni urgenti è sua (chi riceve legge); tolti gli altri riferimenti alla mail fuori orario (avviso automatico, «Fuori orario», «Le tue regole»); lo stanzino di Bob non è un giocattolo rotto ma una valvola di sfogo: da amministratore delegato, aprendo quella porta, può tornare il vecchio Bob (autore). |
 | «Emma era il nome di quella stanza» | style | integrated (v2.6) | Tolta (autore). |
+| La chiavetta: prima la barra, poi la stampante | clarity | integrated (v2.7) | «La chiavetta si accese e sul suo piccolo schermo comparve una barra di avanzamento, con sopra una parola sola, *decrittazione*»; tolto «si accese, per la prima volta» (autore). Allineato anche il copione dell'ep. 16. |

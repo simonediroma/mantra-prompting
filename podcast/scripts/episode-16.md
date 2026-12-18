@@ -136,7 +136,7 @@ Il ragazzo guardò la mela a strisce sul bavero dell'Harrington, poi annuì. Da 
 
 Tom tirò la catenella del bagno, aspettò lo scatto dietro il muro e scese. Di sotto il ronzio degli aghi lo accolse come la sera prima. Nella cella delle sedie da dentista la ragazza con il caschetto verde, china su un ragazzo a pancia in giù, alzò gli occhi, guardò i jeans neri e fece un mezzo sorriso, senza dire niente. Spense l'ago, si tolse un guanto e tese la mano.
 
-Tom le diede la chiavetta e lei la attaccò al tablet appeso al muro. Sul piccolo schermo si accese, per la prima volta, una parola sola, *decrittazione*. Quando la barra fu piena, la ragazza gli fece cenno di seguirla in una cella poco più in là, vuota, a parte una stampante grande e vecchia, di quelle da ufficio, sotto un cartello scritto a mano, *Dalla Mela*.
+Tom le diede la chiavetta e lei la attaccò al tablet appeso al muro. La chiavetta si accese e sul suo piccolo schermo comparve una barra di avanzamento, con sopra una parola sola, *decrittazione*. Quando la barra fu piena, la ragazza gli fece cenno di seguirla in una cella poco più in là, vuota, a parte una stampante grande e vecchia, di quelle da ufficio, sotto un cartello scritto a mano, *Dalla Mela*.
 
 [sfx stampante]
 La stampante si svegliò con un *frrr* e restituì un foglio ancora caldo.
