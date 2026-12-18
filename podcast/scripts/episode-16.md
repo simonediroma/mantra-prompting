@@ -24,7 +24,7 @@ Alle nove Pete scese dalla macchina, si mise gli occhiali da sole, anche se era 
 
 «Buonasera» disse un vecchio con la barba bianca dietro il bancone, senza staccare gli occhi da una partita di cricket. «Cosa le serve?»
 
-Pete non rispose. Al liceo non rispondeva mai a chi gli chiedeva cosa volesse, perché la risposta la scopriva l'altro, di solito con la testa nel cestino. Girò per il negozio con le mani dietro la schiena, come il lunedì mattina lungo il corridoio delle stanze dei suoi sottoposti. Dietro gli scaffali non c'era nessuno, mentre un uomo alto quasi due metri, lì dentro, non si poteva nascondere, a meno che non si nascondesse dove nessuno guarda.
+Pete non rispose. Girò per il negozio con le mani dietro la schiena, come il lunedì mattina lungo il corridoio delle stanze dei suoi sottoposti. Dietro gli scaffali non c'era nessuno, mentre un uomo alto quasi due metri, lì dentro, non si poteva nascondere, a meno che non si nascondesse dove nessuno guarda.
 
 In fondo c'era la tenda a fiori. Dietro, in fondo al corridoio corto, la porticina con il cartello *vi-ci* era chiusa. Pete sentì la stessa cosa che sentiva al liceo davanti al bagno dei professori, l'unica porta della scuola che non gli era permesso aprire, così fece quello che al liceo non aveva mai avuto il coraggio di fare. Spalancò la porta.
 
@@ -54,7 +54,7 @@ Nella serata di ieri, fuori dall'orario di lavoro, il dipendente è entrato nell
 .
 Pete, Supervisore, Divisione Assistenza Tecnica.
 
-La rilesse due volte. Tolse un aggettivo, *sospetto*, poi premette invio.
+La rilesse due volte, con il cuore che gli batteva come davanti all'armadietto di un nerd al liceo. Tolse un aggettivo, *sospetto*, poi premette invio.
 
 Inviata, A: Segnalazioni urgenti, Ispettori interni, martedì, zero e quarantuno.
 
