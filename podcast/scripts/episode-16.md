@@ -18,9 +18,9 @@ Nell'episodio precedente, sotto il bazar, con un visore in testa, Tom ha incontr
 
 Mentre Tom tornava a casa con *Rumore* in testa, a trenta metri dal suo portone c'era un uomo seduto su un gradino che lo teneva d'occhio da cinque ore.
 
-Pete lo aveva seguito da quando era tornato a casa dal lavoro. Alle sei meno un quarto era già parcheggiato sotto il suo palazzo, quattro piani con le persiane verdi e un portone di vetro con una crepa nell'angolo. L'indirizzo l'aveva preso dall'anagrafica dei sottoposti. Vide il nerd arrivare a piedi e sparire nel portone. Dieci minuti dopo lo vide uscire di nuovo, con un maglione scuro e il passo svelto. Lo seguì a piedi, mantenendo una distanza di sicurezza, finché non lo vide entrare in un alimentari indiano. Accelerò il passo per infilarsi dietro un furgone parcheggiato sul marciapiede di fronte, da cui poteva vedere l'interno dell'alimentari. Quando ci arrivò, la porta si era già chiusa e Tom stava sparendo dietro una tenda a fiori in fondo al negozio.
+Pete lo aveva seguito da quando era tornato a casa dal lavoro. Alle sei meno un quarto era già parcheggiato sotto il suo palazzo, l'indirizzo l'aveva preso dall'anagrafica dei sottoposti. Aveva visto il nerd arrivare a piedi e, dieci minuti dopo, andare via con un maglione al posto della felpa. Seguendolo a distanza di sicurezza era arrivato davanti a un alimentari indiano, dove Tom era sparito dietro una tenda a fiori in fondo al negozio e non era più uscito.
 
-Più tardi Pete andò a riprendere la macchina e la parcheggiò in doppia fila davanti al Ganesh Bazar. Appena si fermò, ricorse alla sua scorta di onion rings nel cassetto del cruscotto. Uscì una coppia con un sacchetto di lenticchie, entrò un uomo grosso in tuta da ginnastica. Del nerd non si vedeva l'ombra.
+Annoiato dall'attesa, Pete era tornato a prendere la macchina e si era appostato davanti al Ganesh Bazar, consumando i suoi fedelissimi onion rings. Aveva visto entrare un omone in tuta e uscire una coppia di ragazzi con un sacchetto di lenticchie in mano, ma del nerd neanche l'ombra.
 
 Alle nove Pete scese dalla macchina, si mise gli occhiali da sole, anche se era buio, ed entrò. Il campanello suonò sopra la sua testa.
 
