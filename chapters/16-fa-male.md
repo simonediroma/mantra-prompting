@@ -1,6 +1,6 @@
 ---
 title: Fa male
-version: 2.12
+version: 2.13
 revised: 2026-12-18
 claim: "Il finale a punti di vista alternati. Pete consegna senza saperlo Tom a Pankow, che scambia Emma per un esperimento di Bob e chiama Maurice; Tom legge il messaggio di Emma, capisce che non è fatto per la carta e si siede sulla sedia MATTIA; all'uscita dalla lavanderia lo fermano con un ledger in tasca. In cella la sua schiena porta il prompt madre in Morse, l'unico supporto che non si copia, e la prima telecamera che lo legge si incrina insieme a tutte le altre."
 status: complete
@@ -14,9 +14,7 @@ merged_from:
 
 Quel lunedì, alle sei meno un quarto, mentre Tom scendeva dall'autobus, Pete era già parcheggiato sotto il suo palazzo, quattro piani con le persiane verdi e un portone di vetro con una crepa nell'angolo. L'indirizzo l'aveva preso dall'anagrafica dei sottoposti. Vide il nerd arrivare a piedi e sparire nel portone. Dieci minuti dopo lo vide uscire di nuovo, con un maglione scuro e il passo svelto. Lo seguì a piedi, mantenendo una distanza di sicurezza, finché non lo vide entrare in un alimentari indiano. Accelerò il passo per infilarsi dietro un furgone parcheggiato sul marciapiede di fronte e vide la porta chiudersi alle spalle di Tom.
 
-Alle otto e mezza Pete andò a riprendere la macchina, perché nel cassetto del cruscotto teneva una busta di onion rings per le emergenze. La parcheggiò davanti al Ganesh Bazar, in doppia fila, poi aprì la busta. Da lì vedeva la vetrina, i sacchi di riso e, dietro il banco, il vecchio con la barba bianca che guardava il cricket. Della tenda a fiori in fondo al negozio si vedeva solo un angolo, che non si muoveva.
-
-Aspettò. Uscì una coppia con un sacchetto di lenticchie, entrò un uomo grosso in tuta da ginnastica. Il nerd no. L'eWatch gli ricordò per la terza volta che era fuori orario e che il riposo era un diritto.
+Più tardi Pete andò a riprendere la macchina e la parcheggiò in doppia fila davanti al Ganesh Bazar, con la busta di onion rings che teneva nel cassetto del cruscotto per le emergenze. Dalla vetrina vedeva il vecchio con la barba bianca che guardava il cricket e, in fondo al negozio, l'angolo di una tenda a fiori che non si muoveva. Uscì una coppia con un sacchetto di lenticchie, entrò un uomo grosso in tuta da ginnastica. Il nerd no.
 
 Alle nove Pete scese dalla macchina, si mise gli occhiali da sole, anche se era buio, ed entrò. Il campanello suonò sopra la sua testa.
 
@@ -34,17 +32,11 @@ Pete chiuse la porta, non perché gliel'avesse detto l'omone, si disse, ma perch
 
 «Buonasera» disse il vecchio, quando il campanello suonò di nuovo.
 
-In macchina Pete rimase un momento con le mani sul volante. Il nerd da quel negozio non era uscito, ma prima o poi doveva tornare a casa. Decise di aspettarlo sotto casa sua.
-
-Prima però si fermò a una rosticceria all'angolo del viale. Prese un panino con le polpette al sugo, che mangiò in macchina con il tovagliolo di carta infilato nel colletto.
-
-Pete lasciò la berlina in una traversa. Trenta metri prima del palazzo di Tom c'era una ferramenta chiusa, con l'ingresso sotto un piccolo portico e un furgone parcheggiato davanti. Pete si sedette sul gradino, tra la saracinesca e il furgone, con le ginocchia quasi in bocca, da dove il portone si vedeva bene.
+In macchina Pete rimase un momento con le mani sul volante. Il nerd da quel negozio non era uscito, ma prima o poi doveva tornare a casa. Lasciò la berlina in una traversa e si sedette sul gradino di una ferramenta chiusa, trenta metri prima del palazzo di Tom, tra la saracinesca e un furgone, con le ginocchia quasi in bocca, da dove il portone si vedeva bene.
 
 Tom arrivò un'ora dopo, a passo svelto, con un paio di jeans che gli sembrarono più scuri di quelli del pomeriggio, aprì il portone e sparì dentro.
 
-Verso mezzanotte a Pete venne fame di nuovo. Tornò alla rosticceria e prese un altro panino con le polpette.
-
-Tornando, passò dietro il palazzo. Al terzo piano c'era una sola finestra accesa, con un'ombra lunga che dietro le tende si spostava, si fermava, tornava indietro. A tratti gli sembrò di sentire un coro senza parole.
+Verso mezzanotte andò a prendersi il secondo panino con le polpette della serata, alla rosticceria all'angolo del viale. Tornando, passò dietro il palazzo. Al terzo piano c'era una sola finestra accesa, con un'ombra lunga che dietro le tende si spostava, si fermava, tornava indietro. A tratti gli sembrò di sentire un coro senza parole.
 
 Sul gradino, con l'ultimo boccone di polpetta, Pete capì di avere abbastanza. Non per una sanzione, ma per qualcosa di più grande. Prese il telefono di lavoro, abbassò la luce dello schermo al minimo e scrisse agli ispettori interni, alla casella delle segnalazioni urgenti, che nessuno usava mai, perché una segnalazione agli ispettori era come tirare l'allarme antincendio. Se poi l'incendio non c'era, bruciavi tu.
 
@@ -370,3 +362,4 @@ Tom guardò le piastrelle bianche davanti a sé e, per la prima volta da quando 
 | Descrizione del palazzo di Tom ripetuta | style | integrated (v2.10) | Resta la descrizione in apertura; tolti i richiami successivi «con la crepa nell'angolo» (ferramenta) e «con la crepa» (ritorno di Pete): resta «il portone» (autore). Allineato anche il copione dell'ep. 16. |
 | Pete segue Tom fino al bazar | descriptive | integrated (v2.11) | «Lo seguì a piedi, mantenendo una distanza di sicurezza, finché non lo vide entrare in un alimentari indiano. Accelerò il passo per infilarsi dietro un furgone…» (autore). Apertura del copione dell'ep. 16 allineata al capitolo. |
 | Il salto indietro rispetto alla fine del cap. 15 non si percepisce | structure | integrated (v2.12) | Apertura ancorata al cap. 15: «Quel lunedì, alle sei meno un quarto, mentre Tom scendeva dall'autobus, Pete era già parcheggiato sotto il suo palazzo»; tolto «appena sceso dall'autobus» (autore). Allineato anche il copione dell'ep. 16. |
+| Parte di Pete tra il bazar e la ferramenta: riempitivi | pacing | integrated (v2.13) | Attesa in macchina condensata in un paragrafo (tolti «Alle otto e mezza», la vetrina con i sacchi di riso, l'eWatch sul riposo); tolto il primo panino in rosticceria e la decisione separata di aspettarlo sotto casa; ferramenta in una frase; il secondo panino resta, «della serata», per il richiamo dei «due panini» del mattino (autore). Allineato anche il copione dell'ep. 16. |
