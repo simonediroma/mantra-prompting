@@ -1,6 +1,6 @@
 ---
 title: Fa male
-version: 2.13
+version: 2.14
 revised: 2026-12-18
 claim: "Il finale a punti di vista alternati. Pete consegna senza saperlo Tom a Pankow, che scambia Emma per un esperimento di Bob e chiama Maurice; Tom legge il messaggio di Emma, capisce che non è fatto per la carta e si siede sulla sedia MATTIA; all'uscita dalla lavanderia lo fermano con un ledger in tasca. In cella la sua schiena porta il prompt madre in Morse, l'unico supporto che non si copia, e la prima telecamera che lo legge si incrina insieme a tutte le altre."
 status: complete
@@ -14,7 +14,7 @@ merged_from:
 
 Quel lunedì, alle sei meno un quarto, mentre Tom scendeva dall'autobus, Pete era già parcheggiato sotto il suo palazzo, quattro piani con le persiane verdi e un portone di vetro con una crepa nell'angolo. L'indirizzo l'aveva preso dall'anagrafica dei sottoposti. Vide il nerd arrivare a piedi e sparire nel portone. Dieci minuti dopo lo vide uscire di nuovo, con un maglione scuro e il passo svelto. Lo seguì a piedi, mantenendo una distanza di sicurezza, finché non lo vide entrare in un alimentari indiano. Accelerò il passo per infilarsi dietro un furgone parcheggiato sul marciapiede di fronte e vide la porta chiudersi alle spalle di Tom.
 
-Più tardi Pete andò a riprendere la macchina e la parcheggiò in doppia fila davanti al Ganesh Bazar, con la busta di onion rings che teneva nel cassetto del cruscotto per le emergenze. Dalla vetrina vedeva il vecchio con la barba bianca che guardava il cricket e, in fondo al negozio, l'angolo di una tenda a fiori che non si muoveva. Uscì una coppia con un sacchetto di lenticchie, entrò un uomo grosso in tuta da ginnastica. Il nerd no.
+Più tardi Pete andò a riprendere la macchina e la parcheggiò in doppia fila davanti al Ganesh Bazar. Appena si fermò, ricorse alla sua scorta di onion rings nel cassetto del cruscotto. Dalla vetrina vedeva il vecchio con la barba bianca che guardava il cricket e, in fondo al negozio, l'angolo di una tenda a fiori che non si muoveva. Uscì una coppia con un sacchetto di lenticchie, entrò un uomo grosso in tuta da ginnastica. Il nerd no.
 
 Alle nove Pete scese dalla macchina, si mise gli occhiali da sole, anche se era buio, ed entrò. Il campanello suonò sopra la sua testa.
 
@@ -363,3 +363,4 @@ Tom guardò le piastrelle bianche davanti a sé e, per la prima volta da quando 
 | Pete segue Tom fino al bazar | descriptive | integrated (v2.11) | «Lo seguì a piedi, mantenendo una distanza di sicurezza, finché non lo vide entrare in un alimentari indiano. Accelerò il passo per infilarsi dietro un furgone…» (autore). Apertura del copione dell'ep. 16 allineata al capitolo. |
 | Il salto indietro rispetto alla fine del cap. 15 non si percepisce | structure | integrated (v2.12) | Apertura ancorata al cap. 15: «Quel lunedì, alle sei meno un quarto, mentre Tom scendeva dall'autobus, Pete era già parcheggiato sotto il suo palazzo»; tolto «appena sceso dall'autobus» (autore). Allineato anche il copione dell'ep. 16. |
 | Parte di Pete tra il bazar e la ferramenta: riempitivi | pacing | integrated (v2.13) | Attesa in macchina condensata in un paragrafo (tolti «Alle otto e mezza», la vetrina con i sacchi di riso, l'eWatch sul riposo); tolto il primo panino in rosticceria e la decisione separata di aspettarlo sotto casa; ferramenta in una frase; il secondo panino resta, «della serata», per il richiamo dei «due panini» del mattino (autore). Allineato anche il copione dell'ep. 16. |
+| «con la busta di onion rings…» poco chiaro | clarity | integrated (v2.14) | «Appena si fermò, ricorse alla sua scorta di onion rings nel cassetto del cruscotto.» (autore). Allineato anche il copione dell'ep. 16. |
