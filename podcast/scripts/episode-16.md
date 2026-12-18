@@ -143,11 +143,11 @@ La stampante si svegliò con un *frrr* e restituì un foglio ancora caldo.
 
 Tom lo lesse in piedi, una volta sola. Da tecnico capì subito che quello che c'era scritto lì, così, su un foglio, non serviva a niente. Non era fatto per la carta, come certi schemi non sono fatti per lo schermo su cui li leggi ma per la piastra su cui andranno incisi. Lo ripiegò in quattro e glielo restituì.
 
-Tornati nella cella, la ragazza gli indicò la sedia della sera prima, dove si accese di nuovo il nome MATTIA. Tom pensò alla prima radio smontata sul tavolo della cucina, a quarant'anni passati ad aspettare che una macchina gli rispondesse. Poi si sedette, piano, con le mani sui braccioli. Questa volta il visore non lo prese.
+Tornati nella cella, la ragazza gli indicò la sedia della sera prima, dove si accese di nuovo il nome MATTIA. Tom pensò alla prima radio smontata sul tavolo della cucina, a quarant'anni passati ad aspettare che una macchina gli rispondesse. Poi si sedette, piano, con le mani sui braccioli.
 
 «È il momento» disse.
 
-Non lo disse alla ragazza, che stava già riaccendendo l'ago, né a Emma, che non era lì.
+Non lo disse alla ragazza, né a Emma, che non era lì.
 
 [pause 2]
 
