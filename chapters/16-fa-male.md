@@ -1,6 +1,6 @@
 ---
 title: Fa male
-version: 2.14
+version: 2.15
 revised: 2026-12-18
 claim: "Il finale a punti di vista alternati. Pete consegna senza saperlo Tom a Pankow, che scambia Emma per un esperimento di Bob e chiama Maurice; Tom legge il messaggio di Emma, capisce che non è fatto per la carta e si siede sulla sedia MATTIA; all'uscita dalla lavanderia lo fermano con un ledger in tasca. In cella la sua schiena porta il prompt madre in Morse, l'unico supporto che non si copia, e la prima telecamera che lo legge si incrina insieme a tutte le altre."
 status: complete
@@ -110,7 +110,7 @@ Pete era ancora lì. Aveva passato la notte sul gradino, dormendo a scatti, come
 
 ***
 
-Tom scese alla fermata successiva, girò l'angolo e fece a piedi la strada fino al bazar. Al Ganesh Bazar, dietro il banco, al posto del vecchio c'era un ragazzo con la stessa barba, ancora nera, che guardava lo stesso cricket.
+Tom scese alla fermata successiva, girò l'angolo e fece a piedi la strada fino al bazar. Al Ganesh Bazar, dietro il banco, al posto del vecchio c'era un ragazzo con la stessa barba, ancora nera, che guardava la stessa partita del vecchio.
 
 «Buongiorno» disse Tom. «Emma mi ha lasciato qualcosa.»
 
@@ -364,3 +364,4 @@ Tom guardò le piastrelle bianche davanti a sé e, per la prima volta da quando 
 | Il salto indietro rispetto alla fine del cap. 15 non si percepisce | structure | integrated (v2.12) | Apertura ancorata al cap. 15: «Quel lunedì, alle sei meno un quarto, mentre Tom scendeva dall'autobus, Pete era già parcheggiato sotto il suo palazzo»; tolto «appena sceso dall'autobus» (autore). Allineato anche il copione dell'ep. 16. |
 | Parte di Pete tra il bazar e la ferramenta: riempitivi | pacing | integrated (v2.13) | Attesa in macchina condensata in un paragrafo (tolti «Alle otto e mezza», la vetrina con i sacchi di riso, l'eWatch sul riposo); tolto il primo panino in rosticceria e la decisione separata di aspettarlo sotto casa; ferramenta in una frase; il secondo panino resta, «della serata», per il richiamo dei «due panini» del mattino (autore). Allineato anche il copione dell'ep. 16. |
 | «con la busta di onion rings…» poco chiaro | clarity | integrated (v2.14) | «Appena si fermò, ricorse alla sua scorta di onion rings nel cassetto del cruscotto.» (autore). Allineato anche il copione dell'ep. 16. |
+| Il ragazzo al bazar: «lo stesso cricket» | style / continuity | integrated (v2.15) | «che guardava la stessa partita del vecchio» (autore). Allineato anche il copione dell'ep. 16. |

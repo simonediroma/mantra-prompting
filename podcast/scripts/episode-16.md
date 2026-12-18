@@ -118,7 +118,7 @@ Pete era ancora lì. Aveva passato la notte sul gradino, dormendo a scatti, come
 
 [pause 2]
 
-Tom scese alla fermata successiva, girò l'angolo e fece a piedi la strada fino al bazar. Al Ganesh Bazar, dietro il banco, al posto del vecchio c'era un ragazzo con la stessa barba, ancora nera, che guardava lo stesso cricket.
+Tom scese alla fermata successiva, girò l'angolo e fece a piedi la strada fino al bazar. Al Ganesh Bazar, dietro il banco, al posto del vecchio c'era un ragazzo con la stessa barba, ancora nera, che guardava la stessa partita del vecchio.
 
 «Buongiorno» disse Tom. «Emma mi ha lasciato qualcosa.»
 
