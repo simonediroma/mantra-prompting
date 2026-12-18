@@ -1,6 +1,6 @@
 ---
 title: Fa male
-version: 2.3
+version: 2.4
 revised: 2026-12-18
 claim: "Il finale a punti di vista alternati. Pete consegna senza saperlo Tom a Pankow, che scambia Emma per un esperimento di Bob e chiama Maurice; Tom legge il messaggio di Emma, capisce che non è fatto per la carta e si siede sulla sedia MATTIA; all'uscita dalla lavanderia lo fermano con un ledger in tasca. In cella la sua schiena porta il prompt madre in Morse, l'unico supporto che non si copia, e la prima telecamera che lo legge si incrina insieme a tutte le altre."
 status: complete
@@ -12,7 +12,7 @@ merged_from:
   - 20-fa-male.md (v0.1)
 ---
 
-Pete aveva preso l'indirizzo di Tom dall'anagrafica dei sottoposti e alle cinque e trentacinque era già parcheggiato sotto il suo palazzo, quattro piani con le persiane verdi e un portone di vetro con una crepa nell'angolo. Dieci minuti dopo essere rientrato, il nerd era uscito di nuovo, con un maglione scuro e a passo veloce. Pete l'aveva seguito a piedi fino al Ganesh Bazar. Da dietro un furgone, sul marciapiede di fronte, aveva visto la porta chiudersi.
+Alle sei meno un quarto di lunedì Pete era già parcheggiato sotto il palazzo di Tom, quattro piani con le persiane verdi e un portone di vetro con una crepa nell'angolo. L'indirizzo l'aveva preso dall'anagrafica dei sottoposti. Vide il nerd arrivare a piedi, appena sceso dall'autobus, e sparire nel portone. Dieci minuti dopo lo vide uscire di nuovo, con un maglione scuro e il passo svelto. Lo seguì a piedi fino al Ganesh Bazar e, da dietro un furgone sul marciapiede di fronte, guardò la porta chiudersi.
 
 Alle otto e mezza Pete andò a riprendere la macchina, perché nel cassetto del cruscotto teneva una busta di onion rings per le emergenze. La parcheggiò davanti al Ganesh Bazar, in doppia fila, poi aprì la busta. Da lì vedeva la vetrina, i sacchi di riso e, dietro il banco, il vecchio con la barba bianca che guardava il cricket. Della tenda a fiori in fondo al negozio si vedeva solo un angolo, che non si muoveva.
 
@@ -365,3 +365,4 @@ Tom guardò le piastrelle bianche davanti a sé e, per la prima volta da quando 
 | La mano tra le scapole deve fare male (schiena appena tatuata) | logic | integrated (v2.1) | «Sotto quella mano la schiena gli bruciava come se l'avessero appoggiato a una piastra. Tom strinse i denti e non disse niente.» Il dolore resta sotto quello delle manette, che lo fa vedere bianco (autore). |
 | Il thermos: gesto concreto | descriptive | integrated (v2.2) | «svitò il primo thermos, pieno fino all'orlo perché doveva bastare per tutta la giornata, e riempì di caffè la tazza che gli faceva da tappo» (autore). |
 | La mano tra le scapole: riscrittura del dolore | style | integrated (v2.3) | «Tom sentì un dolore acuto estendersi fino alle natiche, strinse i denti e non disse nulla.» (autore). |
+| Apertura che suona come un riepilogo (trapassato, salto indietro non segnalato); Pete sotto casa alle 17:35 incompatibile con la berlina alla fermata alle 17:00 (cap. 15) | structure / continuity | integrated (v2.4) | Riscritta al passato remoto come scena dal POV di Pete, con aggancio a lunedì; orario spostato alle sei meno un quarto, Tom arriva «appena sceso dall'autobus» (autore). |
