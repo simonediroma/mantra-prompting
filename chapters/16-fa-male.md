@@ -1,6 +1,6 @@
 ---
 title: Fa male
-version: 2.10
+version: 2.11
 revised: 2026-12-18
 claim: "Il finale a punti di vista alternati. Pete consegna senza saperlo Tom a Pankow, che scambia Emma per un esperimento di Bob e chiama Maurice; Tom legge il messaggio di Emma, capisce che non è fatto per la carta e si siede sulla sedia MATTIA; all'uscita dalla lavanderia lo fermano con un ledger in tasca. In cella la sua schiena porta il prompt madre in Morse, l'unico supporto che non si copia, e la prima telecamera che lo legge si incrina insieme a tutte le altre."
 status: complete
@@ -12,7 +12,7 @@ merged_from:
   - 20-fa-male.md (v0.1)
 ---
 
-Alle sei meno un quarto di lunedì Pete era già parcheggiato sotto il palazzo di Tom, quattro piani con le persiane verdi e un portone di vetro con una crepa nell'angolo. L'indirizzo l'aveva preso dall'anagrafica dei sottoposti. Vide il nerd arrivare a piedi, appena sceso dall'autobus, e sparire nel portone. Dieci minuti dopo lo vide uscire di nuovo, con un maglione scuro e il passo svelto. Lo seguì a piedi fino al Ganesh Bazar e, da dietro un furgone sul marciapiede di fronte, guardò la porta chiudersi.
+Alle sei meno un quarto di lunedì Pete era già parcheggiato sotto il palazzo di Tom, quattro piani con le persiane verdi e un portone di vetro con una crepa nell'angolo. L'indirizzo l'aveva preso dall'anagrafica dei sottoposti. Vide il nerd arrivare a piedi, appena sceso dall'autobus, e sparire nel portone. Dieci minuti dopo lo vide uscire di nuovo, con un maglione scuro e il passo svelto. Lo seguì a piedi, mantenendo una distanza di sicurezza, finché non lo vide entrare in un alimentari indiano. Accelerò il passo per infilarsi dietro un furgone parcheggiato sul marciapiede di fronte e vide la porta chiudersi alle spalle di Tom.
 
 Alle otto e mezza Pete andò a riprendere la macchina, perché nel cassetto del cruscotto teneva una busta di onion rings per le emergenze. La parcheggiò davanti al Ganesh Bazar, in doppia fila, poi aprì la busta. Da lì vedeva la vetrina, i sacchi di riso e, dietro il banco, il vecchio con la barba bianca che guardava il cricket. Della tenda a fiori in fondo al negozio si vedeva solo un angolo, che non si muoveva.
 
@@ -368,3 +368,4 @@ Tom guardò le piastrelle bianche davanti a sé e, per la prima volta da quando 
 | Tom sulla sedia MATTIA: non deve capirsi cosa farà | suspense | integrated (v2.8) | Tolti «Questa volta il visore non lo prese» e «che stava già riaccendendo l'ago»; il tatuaggio resta una sorpresa fino alla cella (autore). Allineato anche il copione dell'ep. 16. |
 | «come si fa con i tatuaggi appena fatti» | style | integrated (v2.9) | Tolta, inutile (autore). Allineato anche il copione dell'ep. 16. |
 | Descrizione del palazzo di Tom ripetuta | style | integrated (v2.10) | Resta la descrizione in apertura; tolti i richiami successivi «con la crepa nell'angolo» (ferramenta) e «con la crepa» (ritorno di Pete): resta «il portone» (autore). Allineato anche il copione dell'ep. 16. |
+| Pete segue Tom fino al bazar | descriptive | integrated (v2.11) | «Lo seguì a piedi, mantenendo una distanza di sicurezza, finché non lo vide entrare in un alimentari indiano. Accelerò il passo per infilarsi dietro un furgone…» (autore). Apertura del copione dell'ep. 16 allineata al capitolo. |
