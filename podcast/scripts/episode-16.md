@@ -18,11 +18,11 @@ Nell'episodio precedente, sotto il bazar, con un visore in testa, Tom ha incontr
 
 Quel lunedì, alle sei meno un quarto, mentre Tom scendeva dall'autobus, Pete era già parcheggiato sotto il suo palazzo, quattro piani con le persiane verdi e un portone di vetro con una crepa nell'angolo. L'indirizzo l'aveva preso dall'anagrafica dei sottoposti. Vide il nerd arrivare a piedi e sparire nel portone. Dieci minuti dopo lo vide uscire di nuovo, con un maglione scuro e il passo svelto. Lo seguì a piedi, mantenendo una distanza di sicurezza, finché non lo vide entrare in un alimentari indiano. Accelerò il passo per infilarsi dietro un furgone parcheggiato sul marciapiede di fronte, da cui poteva vedere l'interno dell'alimentari. Quando ci arrivò, la porta si era già chiusa e Tom stava sparendo dietro una tenda a fiori in fondo al negozio.
 
-Più tardi Pete andò a riprendere la macchina e la parcheggiò in doppia fila davanti al Ganesh Bazar. Appena si fermò, ricorse alla sua scorta di onion rings nel cassetto del cruscotto. Dalla vetrina vedeva un vecchio con la barba bianca che guardava il cricket e, in fondo al negozio, l'angolo della tenda a fiori, che non si muoveva. Uscì una coppia con un sacchetto di lenticchie, entrò un uomo grosso in tuta da ginnastica. Il nerd no.
+Più tardi Pete andò a riprendere la macchina e la parcheggiò in doppia fila davanti al Ganesh Bazar. Appena si fermò, ricorse alla sua scorta di onion rings nel cassetto del cruscotto. Uscì una coppia con un sacchetto di lenticchie, entrò un uomo grosso in tuta da ginnastica. Il nerd no.
 
 Alle nove Pete scese dalla macchina, si mise gli occhiali da sole, anche se era buio, ed entrò. Il campanello suonò sopra la sua testa.
 
-«Buonasera» disse il vecchio, senza staccare gli occhi dal cricket. «Cosa le serve?»
+«Buonasera» disse un vecchio con la barba bianca dietro il bancone, senza staccare gli occhi da una partita di cricket. «Cosa le serve?»
 
 Pete non rispose. Al liceo non rispondeva mai a chi gli chiedeva cosa volesse, perché la risposta la scopriva l'altro, di solito con la testa nel cestino. Girò per il negozio con le mani dietro la schiena, come il lunedì mattina lungo il corridoio delle stanze dei suoi sottoposti. Dietro gli scaffali non c'era nessuno, mentre un uomo alto quasi due metri, lì dentro, non si poteva nascondere, a meno che non si nascondesse dove nessuno guarda.
 
