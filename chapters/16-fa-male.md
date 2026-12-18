@@ -1,6 +1,6 @@
 ---
 title: Fa male
-version: 2.19
+version: 2.20
 revised: 2026-12-18
 claim: "Il finale a punti di vista alternati. Pete consegna senza saperlo Tom a Pankow, che scambia Emma per un esperimento di Bob e chiama Maurice; Tom legge il messaggio di Emma, capisce che non è fatto per la carta e si siede sulla sedia MATTIA; all'uscita dalla lavanderia lo fermano con un ledger in tasca. In cella la sua schiena porta il prompt madre in Morse, l'unico supporto che non si copia, e la prima telecamera che lo legge si incrina insieme a tutte le altre."
 status: complete
@@ -50,7 +50,7 @@ Sul gradino, con l'ultimo boccone di polpetta, Pete capì di avere abbastanza. N
 >
 > Pete, Supervisore, Divisione Assistenza Tecnica
 
-La rilesse due volte, con il cuore che gli batteva come davanti all'armadietto di un nerd al liceo. Tolse un aggettivo, *sospetto*, poi premette invio.
+La rilesse due volte. Tolse un aggettivo, *sospetto*, poi premette invio.
 
 > **Inviata** · A: Segnalazioni urgenti · Ispettori interni · mar 00:41
 
@@ -369,3 +369,4 @@ Tom guardò le piastrelle bianche davanti a sé e, per la prima volta da quando 
 | Pete vede dove sparisce Tom | logic | integrated (v2.17) | «Quando ci arrivò, la porta si era già chiusa e Tom stava sparendo dietro una tenda a fiori in fondo al negozio»; poi «l'angolo della tenda a fiori, che non si muoveva» (autore). Allineato anche il copione dell'ep. 16. |
 | Seconda vista del negozio dalla macchina, ridondante | pacing | integrated (v2.18) | Tolta la vetrina con il vecchio e la tenda; il vecchio è presentato quando Pete entra: «disse un vecchio con la barba bianca dietro il bancone, senza staccare gli occhi da una partita di cricket» (autore). Allineato anche il copione dell'ep. 16. |
 | «Il nerd no.» | style | integrated (v2.19) | «Del nerd non si vedeva l'ombra.» (autore). Allineato anche il copione dell'ep. 16. |
+| Battuta dell'armadietto del nerd al liceo | style | integrated (v2.20) | Tolta: «La rilesse due volte. Tolse un aggettivo…» (autore). Allineato anche il copione dell'ep. 16. |
