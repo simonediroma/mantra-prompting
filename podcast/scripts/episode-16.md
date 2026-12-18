@@ -26,7 +26,7 @@ Alle nove Pete scese dalla macchina, si mise gli occhiali da sole, anche se era 
 
 Pete non rispose. Girò per il negozio con le mani dietro la schiena, come il lunedì mattina lungo il corridoio delle stanze dei suoi sottoposti. Dietro gli scaffali non c'era nessuno, mentre un uomo alto quasi due metri, lì dentro, non si poteva nascondere, a meno che non si nascondesse dove nessuno guarda.
 
-In fondo c'era la tenda a fiori. Dietro, in fondo al corridoio corto, la porticina con il cartello *vi-ci* era chiusa. Pete sentì la stessa cosa che sentiva al liceo davanti al bagno dei professori, l'unica porta della scuola che non gli era permesso aprire, così fece quello che al liceo non aveva mai avuto il coraggio di fare. Spalancò la porta.
+In fondo c'era la tenda a fiori. Dietro, un corridoio corto che finiva con una porta con su un cartello *vi-ci*. Pete la spalancò.
 
 Seduto sul water, con i pantaloni della tuta alle caviglie e il telefono in mano, c'era un omone con la barba lunga e una canottiera bianca.
 

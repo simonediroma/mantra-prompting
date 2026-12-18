@@ -1,6 +1,6 @@
 ---
 title: Fa male
-version: 2.21
+version: 2.22
 revised: 2026-12-18
 claim: "Il finale a punti di vista alternati. Pete consegna senza saperlo Tom a Pankow, che scambia Emma per un esperimento di Bob e chiama Maurice; Tom legge il messaggio di Emma, capisce che non è fatto per la carta e si siede sulla sedia MATTIA; all'uscita dalla lavanderia lo fermano con un ledger in tasca. In cella la sua schiena porta il prompt madre in Morse, l'unico supporto che non si copia, e la prima telecamera che lo legge si incrina insieme a tutte le altre."
 status: complete
@@ -22,7 +22,7 @@ Alle nove Pete scese dalla macchina, si mise gli occhiali da sole, anche se era 
 
 Pete non rispose. Girò per il negozio con le mani dietro la schiena, come il lunedì mattina lungo il corridoio delle stanze dei suoi sottoposti. Dietro gli scaffali non c'era nessuno, mentre un uomo alto quasi due metri, lì dentro, non si poteva nascondere, a meno che non si nascondesse dove nessuno guarda.
 
-In fondo c'era la tenda a fiori. Dietro, in fondo al corridoio corto, la porticina con il cartello *WC* era chiusa. Pete sentì la stessa cosa che sentiva al liceo davanti al bagno dei professori, l'unica porta della scuola che non gli era permesso aprire, così fece quello che al liceo non aveva mai avuto il coraggio di fare. Spalancò la porta.
+In fondo c'era la tenda a fiori. Dietro, un corridoio corto che finiva con una porta con su un cartello *WC*. Pete la spalancò.
 
 Seduto sul water, con i pantaloni della tuta alle caviglie e il telefono in mano, c'era un omone con la barba lunga e una canottiera bianca.
 
@@ -370,3 +370,4 @@ Tom guardò le piastrelle bianche davanti a sé e, per la prima volta da quando 
 | Seconda vista del negozio dalla macchina, ridondante | pacing | integrated (v2.18) | Tolta la vetrina con il vecchio e la tenda; il vecchio è presentato quando Pete entra: «disse un vecchio con la barba bianca dietro il bancone, senza staccare gli occhi da una partita di cricket» (autore). Allineato anche il copione dell'ep. 16. |
 | «Il nerd no.» | style | integrated (v2.19) | «Del nerd non si vedeva l'ombra.» (autore). Allineato anche il copione dell'ep. 16. |
 | Battuta del liceo quando Pete non risponde al vecchio | style | integrated (v2.21) | Tolta «Al liceo non rispondeva mai… con la testa nel cestino»: resta «Pete non rispose» (autore). |
+| Battuta del bagno dei professori (il paragone col liceo è già in capp. 11, 13, 14) | style / repetition | integrated (v2.22) | «Dietro, un corridoio corto che finiva con una porta con su un cartello *WC*. Pete la spalancò.» (autore). Allineato anche il copione dell'ep. 16. |
