@@ -221,7 +221,7 @@ Lo portarono dritto alle camere di sicurezza, quella notte stessa, senza passare
 
 Tom si tolse l'Harrington, con la spilletta della mela ancora sul bavero, poi le scarpe, la felpa con il cappuccio e i jeans, che rimise in ordine sulla panca come se dovesse riportarli indietro. Quando si sfilò anche la maglietta, piano, con le braccia alzate e un sospiro tra i denti, il secondino alzò gli occhi dal registro per la prima volta.
 
-La schiena di Tom era coperta da una pellicola trasparente, fissata con il nastro di carta ai bordi, come si fa con i tatuaggi appena fatti. Sotto la pellicola, dalla nuca fino ai reni, da una scapola all'altra, correvano righe e righe di segni piccoli, punti e linee, tutti dello stesso nero, tutti alla stessa distanza. La pelle intorno era ancora rossa, gonfia, lucida di crema. In un paio di punti, vicino alla colonna, una goccia di inchiostro e di sangue si era fermata contro la pellicola.
+La schiena di Tom era coperta da una pellicola trasparente, fissata con il nastro di carta ai bordi. Sotto la pellicola, dalla nuca fino ai reni, da una scapola all'altra, correvano righe e righe di segni piccoli, punti e linee, tutti dello stesso nero, tutti alla stessa distanza. La pelle intorno era ancora rossa, gonfia, lucida di crema. In un paio di punti, vicino alla colonna, una goccia di inchiostro e di sangue si era fermata contro la pellicola.
 
 Il secondino rimase a guardarla con il registro a mezz'aria. Aveva visto schiene con draghi, con nomi di donne, con madonne e con squadre di calcio. Una schiena così non l'aveva mai vista.
 

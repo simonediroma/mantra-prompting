@@ -1,6 +1,6 @@
 ---
 title: Fa male
-version: 2.8
+version: 2.9
 revised: 2026-12-18
 claim: "Il finale a punti di vista alternati. Pete consegna senza saperlo Tom a Pankow, che scambia Emma per un esperimento di Bob e chiama Maurice; Tom legge il messaggio di Emma, capisce che non è fatto per la carta e si siede sulla sedia MATTIA; all'uscita dalla lavanderia lo fermano con un ledger in tasca. In cella la sua schiena porta il prompt madre in Morse, l'unico supporto che non si copia, e la prima telecamera che lo legge si incrina insieme a tutte le altre."
 status: complete
@@ -210,7 +210,7 @@ Lo portarono dritto alle camere di sicurezza, quella notte stessa, senza passare
 
 Tom si tolse l'Harrington, con la spilletta della mela ancora sul bavero, poi le scarpe, la felpa con il cappuccio e i jeans, che rimise in ordine sulla panca come se dovesse riportarli indietro. Quando si sfilò anche la maglietta, piano, con le braccia alzate e un sospiro tra i denti, il secondino alzò gli occhi dal registro per la prima volta.
 
-La schiena di Tom era coperta da una pellicola trasparente, fissata con il nastro di carta ai bordi, come si fa con i tatuaggi appena fatti. Sotto la pellicola, dalla nuca fino ai reni, da una scapola all'altra, correvano righe e righe di segni piccoli, punti e linee, tutti dello stesso nero, tutti alla stessa distanza. La pelle intorno era ancora rossa, gonfia, lucida di crema. In un paio di punti, vicino alla colonna, una goccia di inchiostro e di sangue si era fermata contro la pellicola.
+La schiena di Tom era coperta da una pellicola trasparente, fissata con il nastro di carta ai bordi. Sotto la pellicola, dalla nuca fino ai reni, da una scapola all'altra, correvano righe e righe di segni piccoli, punti e linee, tutti dello stesso nero, tutti alla stessa distanza. La pelle intorno era ancora rossa, gonfia, lucida di crema. In un paio di punti, vicino alla colonna, una goccia di inchiostro e di sangue si era fermata contro la pellicola.
 
 Il secondino rimase a guardarla con il registro a mezz'aria. Aveva visto schiene con draghi, con nomi di donne, con madonne e con squadre di calcio. Una schiena così non l'aveva mai vista.
 
@@ -366,3 +366,4 @@ Tom guardò le piastrelle bianche davanti a sé e, per la prima volta da quando 
 | «Emma era il nome di quella stanza» | style | integrated (v2.6) | Tolta (autore). |
 | La chiavetta: prima la barra, poi la stampante | clarity | integrated (v2.7) | «La chiavetta si accese e sul suo piccolo schermo comparve una barra di avanzamento, con sopra una parola sola, *decrittazione*»; tolto «si accese, per la prima volta» (autore). Allineato anche il copione dell'ep. 16. |
 | Tom sulla sedia MATTIA: non deve capirsi cosa farà | suspense | integrated (v2.8) | Tolti «Questa volta il visore non lo prese» e «che stava già riaccendendo l'ago»; il tatuaggio resta una sorpresa fino alla cella (autore). Allineato anche il copione dell'ep. 16. |
+| «come si fa con i tatuaggi appena fatti» | style | integrated (v2.9) | Tolta, inutile (autore). Allineato anche il copione dell'ep. 16. |
