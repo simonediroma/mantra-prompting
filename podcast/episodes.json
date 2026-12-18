@@ -99,18 +99,18 @@
   },
   "episode-15": {
     "guid": "ed3-episode-15",
-    "length": 18569260,
-    "md5": "637e1d98b680",
+    "length": 18615654,
+    "md5": "8fa5368f862e",
     "pub": 1797431251,
-    "rev": 11,
-    "seconds": 1160
+    "rev": 12,
+    "seconds": 1163
   },
   "episode-16": {
     "guid": "ed3-episode-16",
-    "length": 25917402,
-    "md5": "92483e35f133",
+    "length": 23871909,
+    "md5": "d131beecfd0a",
     "pub": 1797434851,
-    "rev": 6,
-    "seconds": 1619
+    "rev": 7,
+    "seconds": 1491
   }
 }

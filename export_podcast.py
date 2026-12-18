@@ -1435,7 +1435,7 @@ SFX_MAP = {"dlin": "terminale", "clac": "nastro", "bzz bzz": "ewatch-mail", "bzz
            "frrr": "stampante", "driin": "telefono", "clac clac": "porta", "crr": "vinile under", "crr crr": "vinile",
            "cri-cri": "carrello", "zzz": "neon under"}
 
-def adapt_chapter_body(body, sfx_map=None, morse_pov=False):
+def adapt_chapter_body(body, sfx_map=None, morse_pov=False, sfx_split=False):
     sfx_map = {**SFX_MAP, **(sfx_map or {})}
     out = []
     last_morse = None
@@ -1447,10 +1447,23 @@ def adapt_chapter_body(body, sfx_map=None, morse_pov=False):
             out.append("[pause 2]")
             continue
         spoken = []
+        sfx_tag, sfx_rx = None, None
         for word in sorted(sfx_map, key=len, reverse=True):
-            if re.search(r"\*" + re.escape(word) + r"[^\w*]*\*", para, flags=re.IGNORECASE):
-                spoken.append(f"[sfx {sfx_map[word]}]")
+            rx = r"\*" + re.escape(word) + r"[^\w*]*\*"
+            if re.search(rx, para, flags=re.IGNORECASE):
+                sfx_tag, sfx_rx = f"[sfx {sfx_map[word]}]", rx
                 break
+        # L'effetto suona prima della frase che contiene l'onomatopea, non in testa al paragrafo:
+        # se la frase non è la prima, il paragrafo si spezza lì (2026-12-18, la stampante del cap. 16).
+        # Solo per i copioni con `sfx_split: "si"` nel frontmatter, per non toccare gli episodi già pubblicati.
+        if sfx_tag and sfx_split:
+            sents = split_sentences(" ".join(l.strip() for l in lines)) if len(lines) == 1 else None
+            hit = next((i for i, x in enumerate(sents or []) if re.search(sfx_rx, x, flags=re.IGNORECASE)), 0)
+            if sents and hit > 0 and not lines[0].lstrip().startswith((">", "*")):
+                out.append(spoken_line(" ".join(sents[:hit])))
+                lines = [" ".join(sents[hit:])]
+        if sfx_tag:
+            spoken.append(sfx_tag)
         for l in lines:
             s = l.strip()
             if re.fullmatch(r"\*?[.\-– /]+\*?", s):                       # dots and dashes
@@ -1502,8 +1515,9 @@ def render_script(project_dir, chapter, existing_meta=None):
         "teaser": old.get("teaser", ""),
         "sfx_open": old.get("sfx_open", ""),
         "audio": old.get("audio", ""),
+        "sfx_split": old.get("sfx_split", ""),
     }
-    head = "---\n" + "\n".join(f'{k}: "{v}"' if k not in ("episode", "source") else f"{k}: {v}" for k, v in fm.items() if not (k in ("sfx_open", "audio") and not v)) + "\n---\n"
+    head = "---\n" + "\n".join(f'{k}: "{v}"' if k not in ("episode", "source") else f"{k}: {v}" for k, v in fm.items() if not (k in ("sfx_open", "audio", "sfx_split") and not v)) + "\n---\n"
     parts = [f"{book} Episodio {italian_number(n)}."]
     if fm["recap"]:
         parts.append(fm["recap"] if fm["recap"].startswith("Nell'episodio precedente") else "Nell'episodio precedente, " + fm["recap"])
@@ -1513,7 +1527,7 @@ def render_script(project_dir, chapter, existing_meta=None):
         parts.append(f"[sfx {fm['sfx_open']} under]")
     pov = (meta.get("pov") or "").strip().lower()
     tom_pov = pov.startswith("tom") if pov else not re.search(r"\bEmma\b", body[:1500])   # fallback: Emma nelle prime righe → POV Emma
-    parts.append(adapt_chapter_body(body, podcast_settings(config).get("sfx_map"), morse_pov=tom_pov))
+    parts.append(adapt_chapter_body(body, podcast_settings(config).get("sfx_map"), morse_pov=tom_pov, sfx_split=bool(fm["sfx_split"])))
     parts.append("[pause 1.5]")
     if fm["teaser"]:
         parts.append(fm["teaser"] if fm["teaser"].startswith("Nel prossimo episodio") else "Nel prossimo episodio, " + fm["teaser"])

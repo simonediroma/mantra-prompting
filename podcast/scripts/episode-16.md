@@ -7,6 +7,7 @@ status: "approved"
 recap: "sotto il bazar, con un visore in testa, Tom ha incontrato Emma alla Mela Morsicata. Lei gli ha detto chi è e gli ha chiesto aiuto, lui ha risposto che era venuto per questo. Adesso ha una notte per decidere."
 teaser: ""
 audio: "alta"
+sfx_split: "si"
 ---
 Mantra Prompting. Incontrando Emma. Episodio sedici.
 
@@ -60,23 +61,19 @@ La rilesse due volte, con la stessa cura con cui al liceo sceglieva l'armadietto
 
 Inviata, A: Segnalazioni urgenti, Ispettori interni, martedì, zero e quarantuno.
 
-Solo guardando l'orario si ricordò della regola. Una mail fuori orario faceva partire un avviso al supervisore di chi la riceveva, ma anche a quello di chi la mandava. Pete restò a guardare lo schermo finché non si spense da solo.
-
 [pause 2]
 
-La mail arrivò a mezzanotte e quarantuno. Un minuto dopo era già stata letta.
+Sul comodino di Pankow il telefono si illuminò con la notifica di una mail fuori orario. Pankow sorrise appena, come si sorride a un cane che porta in casa un uccellino morto. La casella delle segnalazioni urgenti era sua, come erano suoi il corpo degli ispettori interni, la tabella delle sanzioni e i sette scatti a meeting.
 
-La casella delle segnalazioni urgenti degli ispettori interni, di notte, non la leggeva un ispettore di turno, perché gli ispettori, come tutti i Meridians, di notte dormivano, nel rispetto del codice di condotta. La leggeva un uomo solo, che il codice di condotta l'aveva scritto. Era Pankow. Era stato lui a inventare il corpo degli ispettori interni, la tabella delle sanzioni, il divieto di scrivere mail fuori orario e i sette scatti a meeting.
-
-Lesse l'oggetto come leggeva ogni notte decine di segnalazioni di supervisori che avevano scambiato una stampante inceppata per un complotto. Poi lesse la seconda riga e si tirò su a sedere.
+Lesse l'oggetto senza aspettarsi niente, come si legge l'ennesimo supervisore che ha scambiato una stampante inceppata per un complotto. Poi lesse la seconda riga e si tirò su a sedere.
 
 *elab@meridian.com*
 
-Per lui quell'indirizzo era morto insieme al laboratorio, cinque anni prima, il giorno in cui aveva firmato la lettera di chiusura. In fondo alla segnalazione c'era l'avviso automatico della mail partita fuori orario, quello che aveva inventato lui. Sorrise appena, come si sorride a un cane che porta in casa un uccellino morto, poi cercò Elab nell'archivio dei dipendenti.
+Per lui quell'indirizzo era morto insieme al laboratorio, cinque anni prima, il giorno in cui aveva firmato la lettera di chiusura. Cercò Elab nell'archivio dei dipendenti.
 
-Elab aveva una dipendente sola, Emma, con un contratto regolare e cinque anni senza una timbratura, senza una sanzione, senza un battito registrato da un eWatch. Chiudendo il laboratorio, a Bob aveva lasciato l'hardware del progetto in uno stanzino vicino al suo ufficio, attaccato alla rete dell'amministratore delegato, l'unica che nessuno controllava, come si lascia a un bambino il giocattolo rotto. Emma era il nome di quel giocattolo. Una mail che dopo cinque anni scriveva come se dietro ci fosse qualcuno poteva essere soltanto un esperimento di Bob. Il problema era che il gioco fosse uscito dalla stanza e avesse trovato un tecnico con un nome e una matricola.
+Elab aveva una dipendente sola, Emma, con un contratto regolare e cinque anni senza una timbratura, senza una sanzione, senza un battito registrato da un eWatch. Chiudendo il laboratorio, a Bob aveva lasciato l'hardware del progetto in uno stanzino vicino al suo ufficio, attaccato alla rete dell'amministratore delegato, l'unica che nessuno controllava. Era una valvola di sfogo. Adesso sei l'amministratore delegato, gli aveva detto senza dirglielo, ma se apri quella porta puoi tornare il vecchio Bob. Una mail che dopo cinque anni scriveva come se dietro ci fosse qualcuno poteva essere soltanto un esperimento di Bob. Il problema era che quello che stava in quella stanza ne fosse uscito e avesse trovato un tecnico con un nome e una matricola.
 
-Poi rilesse *Ganesh Bazar*. Quel bazar lo conosceva meglio di chi l'aveva segnalato. Chi ci entrava e non ne usciva era sceso. Da sotto si risaliva soltanto dalla lavanderia due isolati più in là. La Mela Morsicata l'aveva messa in piedi lui, anni prima, senza dirlo a nessuno tranne Maurice. Niente regole, niente registri, nemmeno per chi l'aveva costruita. Pankow non voleva sorvegliare nessuno, voleva attirare, sicuro che prima o poi in un posto così sarebbe successo qualcosa di rilevanza storica e che qualcuno, da fuori, gliel'avrebbe segnalato. Quella notte era stato un supervisore con una mail fuori orario.
+Poi rilesse *Ganesh Bazar*. Quel bazar lo conosceva meglio di chi l'aveva segnalato. Chi ci entrava e non ne usciva era sceso. Da sotto si risaliva soltanto dalla lavanderia due isolati più in là. La Mela Morsicata l'aveva messa in piedi lui, anni prima, senza dirlo a nessuno tranne Maurice. Niente regole, niente registri, nemmeno per chi l'aveva costruita. Pankow non voleva sorvegliare nessuno, voleva attirare, sicuro che prima o poi in un posto così sarebbe successo qualcosa di rilevanza storica e che qualcuno, da fuori, gliel'avrebbe segnalato. Quella notte era stato un supervisore.
 
 Prese il telefono personale, quello che non stava in nessun registro, poi chiamò Maurice. Maurice aveva fatto in modo che ogni telecamera di ogni questura e di ogni camera di sicurezza girasse su un chip Meridian. Nessuno l'aveva trovato strano, perché nessuno ricordava più che Maurice era stato uno dei fondatori di Meridian.
 
@@ -84,11 +81,11 @@ Prese il telefono personale, quello che non stava in nessun registro, poi chiam�
 
 «Credevo che l'avessi seppellito tu.»
 
-«Anch'io. Ha una dipendente che non esiste e da un paio di settimane scrive a un tecnico dell'assistenza, che stasera è sceso nel mio ristorante ed è risalito dalla lavanderia con i vestiti cambiati. Me l'ha segnalato il suo supervisore, a mezzanotte passata. Fuori orario.»
+«Anch'io. Ha una dipendente che non esiste e da un paio di settimane scrive a un tecnico dell'assistenza, che stasera è sceso nel mio ristorante ed è risalito dalla lavanderia con i vestiti cambiati. Me l'ha segnalato il suo supervisore.»
 
-Maurice rise. «Le tue regole.»
+«E Bob?»
 
-«Le mie regole. Non so cosa abbia in testa Bob, non lo sa mai nemmeno lui. Ma se sta portando fuori qualcosa, lo sta portando fuori con quel tecnico. Quando torna giù, prendetelo all'uscita della lavanderia e fategli il trattamento che riserviamo a chi va reso innocuo. A Bob ci penso io.»
+«Non so cosa abbia in testa Bob, non lo sa mai nemmeno lui. Ma se sta portando fuori qualcosa, lo sta portando fuori con quel tecnico. Quando torna giù, prendetelo all'uscita della lavanderia e fategli il trattamento che riserviamo a chi va reso innocuo. A Bob ci penso io.»
 
 «Va bene» disse Maurice. Poi, quasi affettuoso: «Sai che non te l'ho mai detto? La Mela Morsicata è stata un'idea geniale. Tutti quelli che vogliono sparire vanno a sparire nello stesso posto, il tuo, e ci vanno contenti.»
 
@@ -165,7 +162,7 @@ Prima di uscire prese, dietro i sottaceti, gli onion rings in busta della stessa
 
 Il sollecito arrivò dove era arrivata la prima mail. Pankow lesse *senza giustificazione, per la prima volta in dodici anni* e *simulando di recarsi al lavoro*, poi sorrise. Archiviò anche quella e mandò a Maurice due parole. *È tornato.*
 
-Due agenti in borghese arrivarono davanti alla lavanderia a metà mattina, in una macchina grigia. Parcheggiarono dall'altra parte della strada e spensero il motore. Uno dei due aprì il primo thermos di caffè della giornata.
+Due agenti in borghese arrivarono davanti alla lavanderia a metà mattina, in una macchina grigia. Parcheggiarono dall'altra parte della strada e spensero il motore. Erano lì per restarci, fino a sera se fosse servito. Uno dei due svitò il primo thermos, pieno fino all'orlo perché doveva bastare per tutta la giornata, e riempì di caffè la tazza che gli faceva da tappo.
 
 [pause 2]
 
@@ -173,7 +170,7 @@ Tom si alzò dalla sedia che erano passate le nove di sera. Di sotto il tempo lo
 
 In lavanderia l'inserviente guardò la mela sul bavero, poi si girò verso gli scaffali. Tom si sfilò i jeans neri e li posò sul bancone con il bigliettino del numero. L'inserviente gli diede in cambio i suoi, lavati e piegati con una cura che Tom non aveva mai avuto per un paio di jeans in vita sua. Se li infilò appoggiato al muro, senza mettere le mani in tasca, perché le mani gli servivano per stare in piedi.
 
-Fuori fece una decina di passi. Le portiere della macchina grigia si aprirono, uno dei due uomini gli si mise davanti, guardò la mela a strisce sul bavero, mentre l'altro gli arrivava alle spalle. Prima che Tom capisse cosa stesse succedendo si ritrovò con la faccia contro la vetrina di un negozio chiuso, una mano aperta tra le scapole che lo teneva lì.
+Fuori fece una decina di passi. Le portiere della macchina grigia si aprirono, uno dei due uomini gli si mise davanti, guardò la mela a strisce sul bavero, mentre l'altro gli arrivava alle spalle. Prima che Tom capisse cosa stesse succedendo si ritrovò con la faccia contro la vetrina di un negozio chiuso, una mano aperta tra le scapole che lo teneva lì. Tom sentì un dolore acuto estendersi fino alle natiche, strinse i denti e non disse nulla.
 
 «Polizia» disse quello davanti, sbattendogli sotto gli occhi un distintivo che si richiuse prima che Tom riuscisse a leggerlo. «Svuota le tasche.»
 

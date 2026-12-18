@@ -62,6 +62,7 @@ Tutte le grafie fonetiche stanno in `PRONUNCIATION` di `export_podcast.py` (chia
 ## Suoni d'ambiente e Morse (2026-11-01)
 
 - **Onomatopee**: nel testo in corsivo (*clac*, *bzz bzz*, *driin*…), una o due per capitolo, sempre una macchina o l'edificio. Il generatore dei copioni le converte in `[sfx nome]`: la voce le legge e il suono vero suona (palette sintetizzata in `podcast/sfx/`, sostituibile con wav propri; livelli `sfx_level`, `sfx_bed_level`, `sfx_bed_seconds` nel config). `sfx_open` nel frontmatter del copione mette un sottofondo sotto l'apertura.
+- **`sfx_split: "si"`** (2026-12-18) nel frontmatter di un copione: l'effetto suona prima della frase che contiene l'onomatopea e il paragrafo si spezza lì, invece di suonare in testa al paragrafo. Attivo solo sull'ep. 16 (la stampante dopo la barra della chiavetta), per non cambiare gli episodi già pubblicati.
 - **Morse**: nei capitoli dal POV di Tom le trascrizioni suonano come punti e linee autentici, timbro di vecchia radio a valvole, prima della lettura a scatti ("Io. Sono. Qui."). È l'eco nella testa di Tom, che ha imparato il Morse con le radio: traduce la luce in suono (cap. 1). Messaggi oltre tre parole vanno sotto la frase letta, non prima. Mai nei capitoli di Emma, che non traduce niente. Livello `sfx_morse_level` (default 0,28).
 
 ## Annunci di apertura e chiusura
