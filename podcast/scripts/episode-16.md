@@ -54,7 +54,7 @@ Nella serata di ieri, fuori dall'orario di lavoro, il dipendente è entrato nell
 .
 Pete, Supervisore, Divisione Assistenza Tecnica.
 
-La rilesse due volte, con il cuore che gli batteva come davanti all'armadietto di un nerd al liceo. Tolse un aggettivo, *sospetto*, poi premette invio.
+La rilesse due volte, con la stessa cura con cui al liceo sceglieva l'armadietto di un nerd da svuotare. Tolse un aggettivo, *sospetto*, poi premette invio.
 
 Inviata, A: Segnalazioni urgenti, Ispettori interni, martedì, zero e quarantuno.
 
