@@ -206,7 +206,7 @@ Qualche isolato più in là, sul gradino della ferramenta, davanti a un portone 
 
 [pause 2]
 
-Lo portarono dritto alle camere di sicurezza, quella notte stessa, senza passare da nessuna scrivania. La stanza della perquisizione aveva le piastrelle bianche fino a metà muro, una panca di metallo avvitata al pavimento e, nell'angolo in alto, sopra la porta, una telecamera con il LED rosso acceso. Il secondino era un uomo stanco, con la camicia azzurra stirata male e un registro sotto il braccio. I due agenti erano rimasti sulla porta, appoggiati allo stipite. Sulla panca, piegata, c'era una tuta arancione, di quelle che nei telegiornali mettono addosso ai terroristi.
+Lo portarono dritto alle camere di sicurezza, quella notte stessa, senza passare da nessuna scrivania. La stanza della perquisizione aveva le piastrelle bianche fino a metà muro, una panca di metallo avvitata al pavimento e, nell'angolo in alto, sopra la porta, una telecamera con il LED rosso acceso. Il secondino era un uomo stanco, con la camicia azzurra stirata male e un registro sotto il braccio. I due agenti erano rimasti sulla porta, appoggiati allo stipite. Sulla panca, piegata, c'era una tuta arancione, di quelle che hanno i terroristi nei telegiornali.
 
 «Spogliati» disse il secondino. «Tutto. I vestiti sulla panca.»
 

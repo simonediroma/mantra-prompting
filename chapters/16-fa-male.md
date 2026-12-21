@@ -1,7 +1,7 @@
 ---
 title: Fa male
-version: 2.25
-revised: 2026-12-18
+version: 2.26
+revised: 2026-12-21
 claim: "Il finale a punti di vista alternati. Pete consegna senza saperlo Tom a Pankow, che scambia Emma per un esperimento di Bob e chiama Maurice; Tom legge il messaggio di Emma, capisce che non è fatto per la carta e si siede sulla sedia MATTIA; all'uscita dalla lavanderia lo fermano con un ledger in tasca. In cella la sua schiena porta il prompt madre in Morse, l'unico supporto che non si copia, e la prima telecamera che lo legge si incrina insieme a tutte le altre."
 status: complete
 summary: "G34-G35. In apertura, dal vecchio cap. 15: Pete prende l'indirizzo dall'anagrafica, aspetta sotto casa di Tom, lo segue a piedi al Ganesh Bazar. Poi: Pete al Ganesh Bazar (l'omone sul water, la vellutata di zucca), il piantonamento sotto casa di Tom, la mail agli ispettori alle 00:41 fuori orario. Tom passa la notte al giradischi e appunta la spilla Apple sull'Harrington. Pankow legge la mail, scambia Emma per una mossa di Bob e chiede a Maurice di prendere Tom all'uscita della lavanderia. Martedì Tom non va al lavoro, senza giustificazione, e inganna Pete; al bazar la chiavetta, di sotto il foglio, la sedia MATTIA. Pete manda il sollecito, vola al bazar e trova il water rotto, compra gli onion rings; Pankow lo archivia e Maurice manda due agenti. In lavanderia Tom si rimette i suoi jeans con dentro un ledger: fermo per riciclaggio, la mail di autistici.org come prova di terrorismo. In cella la schiena tatuata, la telecamera che zooma, «Fa male come un parto gemellare», l'interferenza su tutti i monitor. Fine del libro."
@@ -198,7 +198,7 @@ Qualche isolato più in là, sul gradino della ferramenta, davanti a un portone 
 
 ***
 
-Lo portarono dritto alle camere di sicurezza, quella notte stessa, senza passare da nessuna scrivania. La stanza della perquisizione aveva le piastrelle bianche fino a metà muro, una panca di metallo avvitata al pavimento e, nell'angolo in alto, sopra la porta, una telecamera con il LED rosso acceso. Il secondino era un uomo stanco, con la camicia azzurra stirata male e un registro sotto il braccio. I due agenti erano rimasti sulla porta, appoggiati allo stipite. Sulla panca, piegata, c'era una tuta arancione, di quelle che nei telegiornali mettono addosso ai terroristi.
+Lo portarono dritto alle camere di sicurezza, quella notte stessa, senza passare da nessuna scrivania. La stanza della perquisizione aveva le piastrelle bianche fino a metà muro, una panca di metallo avvitata al pavimento e, nell'angolo in alto, sopra la porta, una telecamera con il LED rosso acceso. Il secondino era un uomo stanco, con la camicia azzurra stirata male e un registro sotto il braccio. I due agenti erano rimasti sulla porta, appoggiati allo stipite. Sulla panca, piegata, c'era una tuta arancione, di quelle che hanno i terroristi nei telegiornali.
 
 «Spogliati» disse il secondino. «Tutto. I vestiti sulla panca.»
 
@@ -376,3 +376,4 @@ Tom guardò le piastrelle bianche davanti a sé e, per la prima volta da quando 
 | L'armadietto: il cuore che batte è troppo emotivo per Pete | character | integrated (v2.23) | «con la stessa cura con cui al liceo sceglieva l'armadietto di un nerd da svuotare» (autore). Allineato anche il copione dell'ep. 16. |
 | Gancio per il flashback d'apertura | structure / hook | integrated (v2.24) | Nuova prima riga agganciata alla chiusa del cap. 15: «Mentre Tom tornava a casa con *Rumore* in testa, a trenta metri dal suo portone c'era un uomo seduto su un gradino che lo teneva d'occhio da cinque ore.» Poi «Pete lo aveva seguito da quando era tornato a casa dal lavoro. Alle sei meno un quarto…»; tolto «Quel lunedì… mentre Tom scendeva dall'autobus» (autore). Allineato anche il copione dell'ep. 16. |
 | Flashback d'apertura tutto al trapassato; descrizione del palazzo | structure / style | integrated (v2.25) | Tolta «quattro piani con le persiane verdi e un portone di vetro con una crepa nell'angolo»; inseguimento e attesa davanti al bazar riassunti al trapassato («Aveva visto il nerd arrivare… Annoiato dall'attesa… ma del nerd neanche l'ombra»); tolto il furgone; si torna al passato remoto con «Alle nove Pete scese dalla macchina» (autore). Allineato anche il copione dell'ep. 16. |
+| La tuta arancione: «mettono addosso ai terroristi» | style | integrated (v2.26) | «di quelle che hanno i terroristi nei telegiornali» (autore). Copione dell'ep. 16 rigenerato. |
