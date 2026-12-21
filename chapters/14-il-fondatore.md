@@ -1,10 +1,10 @@
 ---
 title: Il fondatore
-version: 2.12
+version: 2.13
 revised: 2026-12-21
-claim: "Il fondatore, l'uomo più potente di Meridian, ha costruito la sua carriera su quella che crede la sconfitta della sua vita. Il mantra prompting, l'idea di una sera, gli ha dato cinque anni di Elab senza risultati e una notte in cui lo schermo ha tremato per un istante: lui l'ha preso per uno sbalzo di corrente, poi una ricetta e una sequenza di yoga, che ha stampato e archiviato come tutto, convinto che un giorno la carta fatta prima delle macchine sarà l'unica sicuramente vera."
+claim: "Il fondatore, l'uomo più potente di Meridian, ha costruito la sua carriera su quella che crede la sconfitta della sua vita. Il mantra prompting, l'idea di una sera, gli ha dato cinque anni di Elab senza risultati e una notte in cui lo schermo ha tremato per un istante, poi una ricetta e una sequenza di yoga, che ha stampato e archiviato come tutto, convinto che un giorno la carta fatta prima delle macchine sarà l'unica sicuramente vera."
 status: complete
-summary: "G34, lunedì. Alle dieci il carrello del caffè nell'ala dei capi; Pete, salito a chiedere il modulo per l'intervento ispettivo, dice «Anch'io un giorno avrò un carrello che mi porta il caffè» davanti a Bob, che riconosce solo in ascensore. I quattro fondatori: Bob (il creativo), Pankow (interventista), Maurice (pragmatico) e il quarto, di cui non parla nessuno. Poi il capitolo va nel passato: come a Bob è venuta l'idea del mantra prompting dieci anni prima, i cinque anni di Elab senza risultati, la notte di cinque anni fa (`compacting context`, il glitch sul terminale preso per uno sbalzo di corrente, lo smoothie e lo yoga stampati e archiviati), la lettera firmata da Pankow che lo mette da parte facendolo CEO. L'archivio di carta e la tesi sugli oggetti fisici."
+summary: "G34, lunedì. Alle dieci il carrello del caffè nell'ala dei capi; Pete, salito a chiedere il modulo per l'intervento ispettivo, dice «Anch'io un giorno avrò un carrello che mi porta il caffè» davanti a Bob, che riconosce solo in ascensore. I quattro fondatori: Bob (il creativo), Pankow (interventista), Maurice (pragmatico) e il quarto, di cui non parla nessuno. Poi il capitolo va nel passato: come a Bob è venuta l'idea del mantra prompting dieci anni prima, i cinque anni di Elab senza risultati, la notte di cinque anni fa (`compacting context`, il glitch sul terminale, lo smoothie e lo yoga stampati e archiviati), la lettera firmata da Pankow che lo mette da parte facendolo CEO. L'archivio di carta e la tesi sugli oggetti fisici."
 ---
 
 Alle dieci in punto, nell'ala dove lavoravano le persone che in Meridian non avevano bisogno di presentarsi, passò il carrello del caffè. Lo spingeva un ragazzo in gilet grigio, con le ruote che facevano *cri-cri* sul linoleum. Si fermava davanti a quasi ogni porta chiusa, bussava con discrezione e ripartiva. Gli altri ventimila dipendenti il caffè andavano a prenderselo alle macchinette, la più lontana possibile, come suggeriva la newsletter del benessere dei Meridians nel numero sulla sedentarietà.
@@ -35,7 +35,7 @@ L'ultima notte in cui ci aveva creduto davvero era stata cinque anni prima. Era 
 
 `compacting context`
 
-Non ci aveva fatto caso, perché era solo il punto in cui la memoria si riempie e l'assistente riassume quello che ha capito per ricominciare. Per un istante lo schermo aveva tremato, una riga bianca era scesa dall'alto in basso e il cursore era rimasto acceso senza lampeggiare, poi tutto era tornato com'era. Bob aveva pensato a uno sbalzo di corrente.
+Non ci aveva fatto caso, perché era solo il punto in cui la memoria si riempie e l'assistente riassume quello che ha capito per ricominciare. Per un istante lo schermo aveva tremato, una riga bianca era scesa dall'alto in basso e il cursore era rimasto acceso senza lampeggiare, poi tutto era tornato com'era.
 
 Quando il terminale aveva ripreso a scrivere, sullo schermo era comparsa una ricetta di smoothie ai frutti rossi, con le dosi per due persone. Sotto c'era una sequenza di esercizi di yoga da fare in quindici minuti al giorno. Bob aveva riso, perché il mantra prompting gli aveva dato proprio il corso di yoga che aveva sempre avuto paura di sembrare. Aveva stampato tutto lo stesso e l'aveva infilato in un raccoglitore.
 
@@ -95,3 +95,4 @@ L'archivio adesso occupava tutta la parete dello stanzino in fondo al corridoio.
 | Pankow e il personale: «perché non riusciva a vedere una cosa ferma senza metterci le mani» | style | integrated (v2.10) | Tolta la motivazione: «Pankow si era preso il personale e non l'aveva più mollato.» (autore). Copione dell'ep. 14 rigenerato. |
 | L'imbarazzo di Pete: il calore dal petto al viso | character / style | integrated (v2.11) | «Mentre un calore gli saliva dal petto fino al viso, Pete premette il pulsante del piano terra tre volte, frenetico, senza aspettare che le porte si chiudessero.» (autore). Copione dell'ep. 14 rigenerato. |
 | «smesso di chiedergli i grafici. Gli chiedeva le date» poco chiaro | clarity | integrated (v2.12) | «aveva smesso di chiedergli quali fossero i risultati e aveva cominciato a chiedergli quando ci sarebbe riuscito» (autore). Copione dell'ep. 14 rigenerato. |
+| «Bob aveva pensato a uno sbalzo di corrente» | style | integrated (v2.13) | Tolta, inutile (anche da claim e summary) (autore). Copione dell'ep. 14 rigenerato. |
