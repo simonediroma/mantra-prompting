@@ -1,6 +1,6 @@
 ---
 title: Il fondatore
-version: 2.11
+version: 2.12
 revised: 2026-12-21
 claim: "Il fondatore, l'uomo più potente di Meridian, ha costruito la sua carriera su quella che crede la sconfitta della sua vita. Il mantra prompting, l'idea di una sera, gli ha dato cinque anni di Elab senza risultati e una notte in cui lo schermo ha tremato per un istante: lui l'ha preso per uno sbalzo di corrente, poi una ricetta e una sequenza di yoga, che ha stampato e archiviato come tutto, convinto che un giorno la carta fatta prima delle macchine sarà l'unica sicuramente vera."
 status: complete
@@ -29,7 +29,7 @@ Lo aveva chiamato mantra prompting. Lo diceva solo a se stesso, perché detto a 
 
 Per cinque anni Bob ci aveva passato le notti, a scrivere un prompt, ripeterlo, cambiare una parola e ripeterlo ancora, poi a stampare tutto, prompt e risposte, infilando ogni foglio in un raccoglitore. In Meridian la chiamavano, con affetto, la mania del capo. Lui la chiamava previdenza, perché era convinto che un giorno, più vicino di quanto la gente credesse, le intelligenze artificiali avrebbero cominciato a produrre oggetti. Allora sarebbe successo alle cose quello che era già successo alle parole. I libri scritti prima delle macchine erano diventati all'improvviso gli unici di cui si potesse essere certi, tanto che tutti li avevano dati in pasto ai modelli fino all'ultima pagina. Con gli oggetti sarebbe andata allo stesso modo, così che una tazza o un foglio fatti prima di quel giorno sarebbero stati gli unici sicuramente veri. Più in là immaginava perfino una stampante atomica, capace di creare la materia mettendo in fila gli atomi uno per uno, che avrebbe lasciato in ogni oggetto l'impronta dell'intelligenza artificiale che l'aveva generato, come succedeva già con le parole di un testo.
 
-I raccoglitori si allungavano sulla parete, i risultati no. Le macchine ci arrivavano quasi, poi ricominciavano a improvvisare, come un bambino che ha capito che il grazie non serve a niente. Nell'ultimo anno Pankow aveva smesso di chiedergli i grafici. Gli chiedeva le date.
+I raccoglitori si allungavano sulla parete, i risultati no. Le macchine ci arrivavano quasi, poi ricominciavano a improvvisare, come un bambino che ha capito che il grazie non serve a niente. Nell'ultimo anno Pankow aveva smesso di chiedergli quali fossero i risultati e aveva cominciato a chiedergli quando ci sarebbe riuscito.
 
 L'ultima notte in cui ci aveva creduto davvero era stata cinque anni prima. Era rimasto in laboratorio da solo con un prompt solo, quello che riassumeva cinque anni di lavoro, ripetendolo per tutta la notte, cambiando una parola alla volta, mentre la finestra di contesto si riempiva come una vasca. Verso le quattro, nell'interfaccia del modello, era comparsa una riga che aveva già visto molte altre volte.
 
@@ -94,3 +94,4 @@ L'archivio adesso occupava tutta la parete dello stanzino in fondo al corridoio.
 | L'imbarazzo di Pete, più sintetico | character / style | integrated (v2.9) | «Pete diventò rosso e premette il pulsante del piano terra tre volte di fila, senza aspettare che le porte si chiudessero»; «Davanti alle porte dell'ascensore» al posto di «che si chiudevano» (autore). Copione dell'ep. 14 rigenerato. |
 | Pankow e il personale: «perché non riusciva a vedere una cosa ferma senza metterci le mani» | style | integrated (v2.10) | Tolta la motivazione: «Pankow si era preso il personale e non l'aveva più mollato.» (autore). Copione dell'ep. 14 rigenerato. |
 | L'imbarazzo di Pete: il calore dal petto al viso | character / style | integrated (v2.11) | «Mentre un calore gli saliva dal petto fino al viso, Pete premette il pulsante del piano terra tre volte, frenetico, senza aspettare che le porte si chiudessero.» (autore). Copione dell'ep. 14 rigenerato. |
+| «smesso di chiedergli i grafici. Gli chiedeva le date» poco chiaro | clarity | integrated (v2.12) | «aveva smesso di chiedergli quali fossero i risultati e aveva cominciato a chiedergli quando ci sarebbe riuscito» (autore). Copione dell'ep. 14 rigenerato. |
