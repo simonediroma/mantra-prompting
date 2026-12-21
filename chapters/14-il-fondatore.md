@@ -1,6 +1,6 @@
 ---
 title: Il fondatore
-version: 2.10
+version: 2.11
 revised: 2026-12-21
 claim: "Il fondatore, l'uomo più potente di Meridian, ha costruito la sua carriera su quella che crede la sconfitta della sua vita. Il mantra prompting, l'idea di una sera, gli ha dato cinque anni di Elab senza risultati e una notte in cui lo schermo ha tremato per un istante: lui l'ha preso per uno sbalzo di corrente, poi una ricetta e una sequenza di yoga, che ha stampato e archiviato come tutto, convinto che un giorno la carta fatta prima delle macchine sarà l'unica sicuramente vera."
 status: complete
@@ -17,7 +17,7 @@ Il carrello gli passò davanti senza rallentare. Pete lo seguì con gli occhi co
 
 «Glielo auguro» disse un uomo che usciva in quel momento da una porta, con una tazzina in mano. Aveva i capelli bianchi tagliati corti, una camicia azzurra senza cravatta e le maniche arrotolate, che gli davano un'aria giovanile nonostante i sessant'anni passati. «È l'unica cosa di questo piano che funziona sempre.»
 
-Pete gli fece un cenno con il mento, da agente Smith a un impiegato qualunque, poi tornò verso l'ascensore. Davanti alle porte dell'ascensore si rese conto che quella faccia l'aveva vista in ogni video di benvenuto e in ogni messaggio di fine anno. Era Bob, il fondatore e amministratore delegato. Pete diventò rosso e premette il pulsante del piano terra tre volte di fila, senza aspettare che le porte si chiudessero.
+Pete gli fece un cenno con il mento, da agente Smith a un impiegato qualunque, poi tornò verso l'ascensore. Davanti alle porte dell'ascensore si rese conto che quella faccia l'aveva vista in ogni video di benvenuto e in ogni messaggio di fine anno. Era Bob, il fondatore e amministratore delegato. Mentre un calore gli saliva dal petto fino al viso, Pete premette il pulsante del piano terra tre volte, frenetico, senza aspettare che le porte si chiudessero.
 
 Bob tornò alla scrivania con il caffè. Era stato uno dei quattro che avevano messo in piedi Meridian quando un sistema operativo era ancora un cursore che lampeggiava su uno schermo nero. Dei quattro era quello che le idee le aveva e il meno bravo a venderle, tanto che alle presentazioni restava in fondo alla sala a controllare il proiettore. Lo sapevano in pochi, ma la visione che aveva salvato Meridian dalla bolla dell'intelligenza artificiale era sua. Con Maurice, con l'innominabile e con l'altro Bob, detto Pankow per non sbagliarsi, un soprannome che ormai usavano solo loro, aveva condiviso l'università e la fondazione di Meridian, a conti fatti più di due terzi della sua vita. Pankow si era preso il personale e non l'aveva più mollato. Maurice se n'era andato per primo, perché diceva che i computer gli piacevano di più da sbirro che da programmatore. Aveva fatto carriera nella polizia telematica. Chiamava Bob una volta l'anno, a Natale, con un messaggio di due righe che finiva sempre con *tieniti e tienimi fuori dai guai*. Del quarto non parlava nessuno.
 
@@ -93,3 +93,4 @@ L'archivio adesso occupava tutta la parete dello stanzino in fondo al corridoio.
 | Pete preme tre volte il pulsante dell'ascensore senza motivo emotivo | character | integrated (v2.8) | Imbarazzo: «Sentì le orecchie diventargli calde», «come se l'ascensore potesse portarlo via più in fretta da quel cenno con il mento» (autore). Copione dell'ep. 14 rigenerato. |
 | L'imbarazzo di Pete, più sintetico | character / style | integrated (v2.9) | «Pete diventò rosso e premette il pulsante del piano terra tre volte di fila, senza aspettare che le porte si chiudessero»; «Davanti alle porte dell'ascensore» al posto di «che si chiudevano» (autore). Copione dell'ep. 14 rigenerato. |
 | Pankow e il personale: «perché non riusciva a vedere una cosa ferma senza metterci le mani» | style | integrated (v2.10) | Tolta la motivazione: «Pankow si era preso il personale e non l'aveva più mollato.» (autore). Copione dell'ep. 14 rigenerato. |
+| L'imbarazzo di Pete: il calore dal petto al viso | character / style | integrated (v2.11) | «Mentre un calore gli saliva dal petto fino al viso, Pete premette il pulsante del piano terra tre volte, frenetico, senza aspettare che le porte si chiudessero.» (autore). Copione dell'ep. 14 rigenerato. |
