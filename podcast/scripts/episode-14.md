@@ -45,7 +45,7 @@ L'ultima notte in cui ci aveva creduto davvero era stata cinque anni prima. Era 
 
 compacting context
 
-Non ci aveva fatto caso, perché era solo il punto in cui la memoria si riempie e l'assistente riassume quello che ha capito per ricominciare. Per un istante lo schermo aveva tremato, una riga bianca era scesa dall'alto in basso e il cursore era rimasto acceso senza lampeggiare, poi tutto era tornato com'era. Bob aveva pensato a un condensatore stanco.
+Non ci aveva fatto caso, perché era solo il punto in cui la memoria si riempie e l'assistente riassume quello che ha capito per ricominciare. Per un istante lo schermo aveva tremato, una riga bianca era scesa dall'alto in basso e il cursore era rimasto acceso senza lampeggiare, poi tutto era tornato com'era. Bob aveva pensato a uno sbalzo di corrente.
 
 Quando il terminale aveva ripreso a scrivere, sullo schermo era comparsa una ricetta di smoothie ai frutti rossi, con le dosi per due persone. Sotto c'era una sequenza di esercizi di yoga da fare in quindici minuti al giorno. Bob aveva riso, perché il mantra prompting gli aveva dato proprio il corso di yoga che aveva sempre avuto paura di sembrare. Aveva stampato tutto lo stesso e l'aveva infilato in un raccoglitore.
 
