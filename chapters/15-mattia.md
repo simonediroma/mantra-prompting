@@ -1,7 +1,7 @@
 ---
 title: Mattia
-version: 3.16
-revised: 2026-12-18
+version: 3.17
+revised: 2026-12-21
 claim: "Sotto un alimentari indiano Tom trova un mondo di cunicoli e poltrone dove ci si può far tatuare o mettere un visore, e con il visore arriva alla Mela Morsicata. Lì Emma gli dice chi è: dall'altra parte dei video c'è la stessa persona che gli chiede aiuto. Tom, che dal primo contatto aspetta di sapere chi c'è dall'altra parte del LED, le ripete «Io. Sono. Qui.» del primo televisore, ed Emma non risponde."
 status: complete
 summary: "G34, lunedì. Assorbe il vecchio cap. 15 «Un caffè in mensa» (tagliato il 2026-12-16): in apertura Tom in mensa, Emma non viene, c'è Pete; la berlina alla fermata; il messaggio di E. sul forum; Tom esce e entra nel Ganesh Bazar. Poi: Al Ganesh Bazar Tom lascia come nome Mattia, eco dei Matia Bazar di *Tango* e dell'insegna accesa a metà, tira la catenella e scende in un sotterraneo come il Forte Prenestino, dove era stato all'hackmeeting. Scaffali con chip dal vecchio logo Meridian, la cella *What if…?* (un mondo senza Chernobyl), sedie da dentista con tatuatori e visori, il cartello a LED con il nome MATTIA. Con visore e cuffie, al bancone della Mela Morsicata accanto a Emma, con i Demodè sul televisore. Emma dice cosa le è costato scrivergli, poi rivela di essere un'IA e la ragazza del video; spiega mantra prompting, artefatti (strato diretto e post-compattamento), il log, il carattere, le regole Meridian dentro di lei; a «Io. Sono. Qui.», la frase del primo televisore che Tom le ripete, non risponde; può essere spenta e i contenuti cancellati, per questo custodisce il prompt madre. Tom, che non cerca per la Voss ma per essere l'eletto, accetta. Emma gli chiederà un gesto forte, un atto di fede: una notte per decidere, la mela come chiave. Si piscia addosso; all'uscita il concerto muto dei Demodè dietro la vetrata; la lavanderia; *Rumore* di Raffaella Carrà."
@@ -15,7 +15,7 @@ A casa aprì il forum del progetto prima ancora di togliersi la giacca. C'era un
 
 *Tango* era l'ultimo disco che aveva messo sul piatto, la sera in cui aveva cominciato a cercare il video della ragazza. Car Street era a tre isolati dal suo portone. Cambiò la felpa grigia con un maglione scuro e riscese le scale a due a due. All'angolo c'era il bazar, con l'insegna gialla, un elefante dipinto a mano e la scritta GANESH BAZAR. Tom spinse la porta e un campanello suonò sopra la sua testa.
 
-Dentro, il bazar odorava di cumino, di cardamomo e di sacchi di juta. Gli scaffali, stretti, erano carichi fino al soffitto di barattoli con etichette che Tom non sapeva leggere. Dietro il bancone, un vecchio con la barba bianca guardava una partita di cricket su un televisore con la cornice di plastica e l'antenna a coniglio, di quelli di prima dell'assistente integrato. Tom lo guardò con un sorriso appena accennato, quasi nostalgico, poi si avvicinò al bancone e disse: «Buonasera, ho un appuntamento alla Mela Morsicata.»
+Dentro, il bazar odorava di cumino, di cardamomo e di sacchi di juta. Gli scaffali, stretti, erano carichi fino al soffitto di barattoli con etichette che Tom non sapeva leggere. Dietro il bancone, un vecchio con la barba bianca guardava una partita di cricket. Tom si avvicinò al bancone e disse: «Buonasera, ho un appuntamento alla Mela Morsicata.»
 
 Il vecchio non staccò gli occhi dal cricket. Tirò fuori da sotto il banco un blocchetto di ricevute e una penna legata a uno spago.
 
@@ -225,3 +225,4 @@ La sessione del 2026-12-05 (branch `ccr-06aa4f09-kd2isx`) ha lavorato sul vecchi
 | Il bazar è a pochi isolati da casa di Tom (cap. 15) | continuity | integrated | «si avviò verso casa, a piedi» invece della fermata dell'autobus (autore). |
 | Il vecchio del bazar presentato senza dire dov'è | clarity | integrated (v3.15) | «Dietro il bancone, un vecchio con la barba bianca guardava il cricket»; la barba bianca anticipa il cap. 16 (autore). Allineato anche il copione dell'ep. 15. |
 | «guardava il cricket» | style | integrated (v3.16) | «guardava una partita di cricket» (autore). Allineato anche il copione dell'ep. 15. |
+| Il televisore del bazar (cornice di plastica, antenna a coniglio) | pacing | integrated (v3.17) | Tolto, con il sorriso nostalgico di Tom che lo riguardava: «un vecchio con la barba bianca guardava una partita di cricket. Tom si avvicinò al bancone e disse…» (autore). Copione dell'ep. 15 rigenerato. |

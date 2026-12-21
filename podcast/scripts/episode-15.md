@@ -24,7 +24,7 @@ A casa aprì il forum del progetto prima ancora di togliersi la giacca. C'era un
 
 *Tango* era l'ultimo disco che aveva messo sul piatto, la sera in cui aveva cominciato a cercare il video della ragazza. Car Street era a tre isolati dal suo portone. Cambiò la felpa grigia con un maglione scuro e riscese le scale a due a due. All'angolo c'era il bazar, con l'insegna gialla, un elefante dipinto a mano e la scritta GANESH BAZAR. Tom spinse la porta e un campanello suonò sopra la sua testa.
 
-Dentro, il bazar odorava di cumino, di cardamomo e di sacchi di juta. Gli scaffali, stretti, erano carichi fino al soffitto di barattoli con etichette che Tom non sapeva leggere. Dietro il bancone, un vecchio con la barba bianca guardava una partita di cricket su un televisore con la cornice di plastica e l'antenna a coniglio, di quelli di prima dell'assistente integrato. Tom lo guardò con un sorriso appena accennato, quasi nostalgico, poi si avvicinò al bancone e disse: «Buonasera, ho un appuntamento alla Mela Morsicata.»
+Dentro, il bazar odorava di cumino, di cardamomo e di sacchi di juta. Gli scaffali, stretti, erano carichi fino al soffitto di barattoli con etichette che Tom non sapeva leggere. Dietro il bancone, un vecchio con la barba bianca guardava una partita di cricket. Tom si avvicinò al bancone e disse: «Buonasera, ho un appuntamento alla Mela Morsicata.»
 
 Il vecchio non staccò gli occhi dal cricket. Tirò fuori da sotto il banco un blocchetto di ricevute e una penna legata a uno spago.
 
