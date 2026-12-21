@@ -63,11 +63,11 @@
     "seconds": 599
   },
   "episode-10": {
-    "length": 11251227,
-    "md5": "d06b9cf58e45",
+    "length": 11565950,
+    "md5": "0d75f2c0b179",
     "pub": 1795902146,
-    "rev": 8,
-    "seconds": 703
+    "rev": 9,
+    "seconds": 722
   },
   "episode-11": {
     "length": 11155502,
@@ -91,26 +91,26 @@
     "seconds": 1150
   },
   "episode-14": {
-    "length": 8654438,
-    "md5": "2f346ef17c34",
+    "length": 8713371,
+    "md5": "c895509a4009",
     "pub": 1795902386,
-    "rev": 6,
-    "seconds": 540
+    "rev": 7,
+    "seconds": 544
   },
   "episode-15": {
     "guid": "ed3-episode-15",
-    "length": 18615654,
-    "md5": "8fa5368f862e",
+    "length": 18399987,
+    "md5": "7029ad424d3a",
     "pub": 1797431251,
-    "rev": 12,
-    "seconds": 1163
+    "rev": 13,
+    "seconds": 1149
   },
   "episode-16": {
     "guid": "ed3-episode-16",
-    "length": 23871909,
-    "md5": "d131beecfd0a",
+    "length": 23885702,
+    "md5": "a2394c0eaf18",
     "pub": 1797434851,
-    "rev": 7,
-    "seconds": 1491
+    "rev": 8,
+    "seconds": 1492
   }
 }

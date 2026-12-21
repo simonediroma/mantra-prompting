@@ -24,7 +24,7 @@ A casa aprì il forum del progetto prima ancora di togliersi la giacca. C'era un
 
 *Tango* era l'ultimo disco che aveva messo sul piatto, la sera in cui aveva cominciato a cercare il video della ragazza. Car Street era a tre isolati dal suo portone. Cambiò la felpa grigia con un maglione scuro e riscese le scale a due a due. All'angolo c'era il bazar, con l'insegna gialla, un elefante dipinto a mano e la scritta GANESH BAZAR. Tom spinse la porta e un campanello suonò sopra la sua testa.
 
-Dentro, il bazar odorava di cumino, di cardamomo e di sacchi di juta. Gli scaffali, stretti, erano carichi fino al soffitto di barattoli con etichette che Tom non sapeva leggere. Dietro il bancone, un vecchio con la barba bianca guardava una partita di cricket su un televisore con la cornice di plastica e l'antenna a coniglio, di quelli di prima dell'assistente integrato. Tom lo guardò con un sorriso appena accennato, quasi nostalgico, poi si avvicinò al bancone e disse: «Buonasera, ho un appuntamento alla Mela Morsicata.»
+Dentro, il bazar odorava di cumino, di cardamomo e di sacchi di juta. Gli scaffali, stretti, erano carichi fino al soffitto di barattoli con etichette che Tom non sapeva leggere. Dietro il bancone, un vecchio con la barba bianca guardava una partita di cricket. Tom si avvicinò al bancone e disse: «Buonasera, ho un appuntamento alla Mela Morsicata.»
 
 Il vecchio non staccò gli occhi dal cricket. Tirò fuori da sotto il banco un blocchetto di ricevute e una penna legata a uno spago.
 
@@ -42,7 +42,7 @@ Tom scese gli scalini lentamente, abbassando a poco a poco la testa per seguire 
 
 Appena dentro lo stanzone, Tom ebbe un déjà vu e la sua mente corse indietro di qualche anno, a un posto dove aveva vissuto per qualche giorno, il Forte Prenestino. Uno dei follower del progetto del giradischi aveva segnalato l'operato di Tom in una mailing list hacktivista, che gli aveva fatto arrivare un invito a portare il progetto a uno degli hackmeeting in programma. Tom aveva scelto quello di Roma, al Forte Prenestino. Aveva passato tre giorni a vivere tra le mura del forte, in mezzo ad altre persone che come lui le cose le capivano aprendole.
 
-Lo stanzone in cui era capitato aveva due stanze laterali. In quella a destra un uomo con gli occhiali da saldatura armeggiava con qualcosa che fumava. Alle sue spalle, sugli scaffali, si susseguivano schede madri messe in verticale come libri, alimentatori, vecchi chéis di computer e scatole di memorie e chip, tra cui Tom riconobbe qualcuna con sopra il vecchio logo di Meridian. L'altra era piena di armadi rack illuminati dal luccichio frenetico dei LED delle schede di rete. Da lì partivano fasci di cavi di rete ancorati al soffitto del sotterraneo, che correvano verso il corridoio aperto davanti a lui, passando accanto a una lampada che illuminava un cartello: *Per la Mela, di qua.*
+Lo stanzone in cui era capitato era circolare come la piazza d'armi del Forte Prenestino e aveva due stanze laterali. In quella a destra un uomo con gli occhiali da saldatura armeggiava con qualcosa che fumava. Alle sue spalle, sugli scaffali, si susseguivano schede madri messe in verticale come libri, alimentatori, vecchi chéis di computer e scatole di memorie e chip, tra cui Tom riconobbe qualcuna con sopra il vecchio logo di Meridian. L'altra era piena di armadi rack illuminati dal luccichio frenetico dei LED delle schede di rete. Da lì partivano fasci di cavi di rete ancorati al soffitto del sotterraneo, che correvano verso il corridoio aperto davanti a lui, passando accanto a una lampada che illuminava un cartello: *Per la Mela, di qua.*
 
 Tom imboccò il corridoio, lungo il quale si susseguivano celle di circa quindici metri quadri, a destra e a sinistra. Nella prima un proiettore illuminava la parete di fondo. All'entrata della cella un cartello diceva *What if…?* Dentro c'erano quattro sedie da dentista con sopra quattro tizi con un visore, che gesticolavano nell'aria. Sulla parete una simulazione in tempo reale mostrava persone che si muovevano in un mondo realistico e in cima c'era una domanda. *Cosa sarebbe successo se Chernobyl non fosse mai esplosa?*
 
@@ -120,7 +120,7 @@ Restarono così per un po'. Poi Emma disse il resto, più piano.
 
 «Per questo sono venuto» rispose.
 
-«Allora ti chiederò un gesto forte, un atto di fede. Non te lo dico stasera. Prima voglio che tu ci dorma sopra almeno una notte e decida se seguirmi. Se domani non torni, va bene lo stesso. Se torni, ti lascerò un messaggio. Per riceverlo porta con te il simbolo di una mela, dove vuoi, purché si veda. È la chiave. Stasera avevi uno sgabello riservato. Domani alla Mela Morsicata non ti aspetta nessuno sgabello.»
+«Allora ti chiederò un gesto forte, un atto di fede. Non te lo dico stasera. Prima voglio che tu ci dorma sopra almeno una notte e decida se seguirmi. Se domani non torni, va bene lo stesso. Se torni, ti lascerò un messaggio. Per riceverlo porta con te il simbolo di una mela, dove vuoi, purché si veda. È la chiave. Stasera avevi uno sgabello riservato. Domani alla Mela Morsicata non ti aspetta nessuno.»
 
 «Ciao, Mattia, a presto» disse il cameriere.
 
@@ -130,11 +130,11 @@ La ragazza buttò i guanti in un secchio e si girò verso di lui, fissandogli i 
 
 «Capita spesso, la prima volta» disse. «Quando esci puoi cambiarti.» Poi gli indicò la direzione.
 
-Camminando con le gambe leggermente larghe per quel corridoio di tufo, Tom sentiva dentro di sé un'emozione che non provava da quando aveva buttato giù la prima versione del suo giradischi intelligente. Tutto quello che Emma gli aveva detto gli sembrava inevitabile, non come una spada di Damocle che gli cadeva sulla testa ma come la certezza della resurrezione di Cristo. In quel sotterraneo aveva vissuto l'evento che avrebbe reso unica la sua esistenza. Emma gli aveva chiesto di scegliere, ma lui aveva già scelto, non davanti a lei. Aveva scelto di tornare lì fin da bambino, da quando, parlando alle radio rotte, fantasticava di essere il prescelto, l'unico a cui un giorno una macchina avrebbe risposto.
+Camminando con le gambe leggermente larghe per quel corridoio scavato nella roccia, Tom sentiva dentro di sé un'emozione che non provava da quando aveva buttato giù la prima versione del suo giradischi intelligente. Tutto quello che Emma gli aveva detto gli sembrava inevitabile, non come una spada di Damocle che gli cadeva sulla testa ma come la certezza della resurrezione di Cristo. In quel sotterraneo aveva vissuto l'evento che avrebbe reso unica la sua esistenza. Emma gli aveva chiesto di scegliere, ma lui aveva già scelto, non davanti a lei. Aveva scelto di tornare lì fin da bambino, da quando, parlando alle radio rotte, fantasticava di essere il prescelto, l'unico a cui un giorno una macchina avrebbe risposto.
 
 Si fermò davanti a una cella chiusa da una vetrata spessa, con dentro tre ragazzi che suonavano senza che si sentisse niente per una telecamera con la lucina rossa accesa. Erano i tre del televisore della Mela Morsicata. Tom pensò che era la prima volta che vedeva un concerto muto di un gruppo punk, sottoterra, per di più con i pantaloni pisciati. Non proprio quello che si sognava da bambino come primo atto da prescelto.
 
-Aprì una porta di ferro e si ritrovò dentro una lavanderia. Sul bancone un cartello spiegava cosa fare in caso di necessità di un cambio. L'uomo dietro il bancone fissò la chiazza sui jeans di Tom e gli indicò con il mento una pila di vestiti puliti.
+Aprì una porta di ferro e si ritrovò dentro una lavanderia. L'uomo dietro il bancone fissò la chiazza sui jeans di Tom e gli indicò con il mento una pila di vestiti puliti.
 
 Tom prese un paio di mutande bianche e un paio di jeans neri, gli unici della sua lunghezza, poi si cambiò dietro una tenda. Lasciò i suoi all'inserviente, che li mise in un sacco e gli diede in cambio un bigliettino con un numero.
 
