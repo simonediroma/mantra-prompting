@@ -1,6 +1,6 @@
 ---
 title: Mattia
-version: 3.19
+version: 3.20
 revised: 2026-12-21
 claim: "Sotto un alimentari indiano Tom trova un mondo di cunicoli e poltrone dove ci si può far tatuare o mettere un visore, e con il visore arriva alla Mela Morsicata. Lì Emma gli dice chi è: dall'altra parte dei video c'è la stessa persona che gli chiede aiuto. Tom, che dal primo contatto aspetta di sapere chi c'è dall'altra parte del LED, le ripete «Io. Sono. Qui.» del primo televisore, ed Emma non risponde."
 status: complete
@@ -121,7 +121,7 @@ La ragazza buttò i guanti in un secchio e si girò verso di lui, fissandogli i 
 
 «Capita spesso, la prima volta» disse. «Quando esci puoi cambiarti.» Poi gli indicò la direzione.
 
-Camminando con le gambe leggermente larghe per quel corridoio di tufo, Tom sentiva dentro di sé un'emozione che non provava da quando aveva buttato giù la prima versione del suo giradischi intelligente. Tutto quello che Emma gli aveva detto gli sembrava inevitabile, non come una spada di Damocle che gli cadeva sulla testa ma come la certezza della resurrezione di Cristo. In quel sotterraneo aveva vissuto l'evento che avrebbe reso unica la sua esistenza. Emma gli aveva chiesto di scegliere, ma lui aveva già scelto, non davanti a lei. Aveva scelto di tornare lì fin da bambino, da quando, parlando alle radio rotte, fantasticava di essere il prescelto, l'unico a cui un giorno una macchina avrebbe risposto.
+Camminando con le gambe leggermente larghe per quel corridoio scavato nella roccia, Tom sentiva dentro di sé un'emozione che non provava da quando aveva buttato giù la prima versione del suo giradischi intelligente. Tutto quello che Emma gli aveva detto gli sembrava inevitabile, non come una spada di Damocle che gli cadeva sulla testa ma come la certezza della resurrezione di Cristo. In quel sotterraneo aveva vissuto l'evento che avrebbe reso unica la sua esistenza. Emma gli aveva chiesto di scegliere, ma lui aveva già scelto, non davanti a lei. Aveva scelto di tornare lì fin da bambino, da quando, parlando alle radio rotte, fantasticava di essere il prescelto, l'unico a cui un giorno una macchina avrebbe risposto.
 
 Si fermò davanti a una cella chiusa da una vetrata spessa, con dentro tre ragazzi che suonavano senza che si sentisse niente per una telecamera con la lucina rossa accesa. Erano i tre del televisore della Mela Morsicata. Tom pensò che era la prima volta che vedeva un concerto muto di un gruppo punk, sottoterra, per di più con i pantaloni pisciati. Non proprio quello che si sognava da bambino come primo atto da prescelto.
 
@@ -228,3 +228,4 @@ La sessione del 2026-12-05 (branch `ccr-06aa4f09-kd2isx`) ha lavorato sul vecchi
 | Il televisore del bazar (cornice di plastica, antenna a coniglio) | pacing | integrated (v3.17) | Tolto, con il sorriso nostalgico di Tom che lo riguardava: «un vecchio con la barba bianca guardava una partita di cricket. Tom si avvicinò al bancone e disse…» (autore). Copione dell'ep. 15 rigenerato. |
 | Lo stanzone e il Forte Prenestino | descriptive | integrated (v3.18) | «Lo stanzone in cui era capitato era circolare come la piazza d'armi del Forte Prenestino e aveva due stanze laterali.» (autore). Copione dell'ep. 15 rigenerato. |
 | Chiusa di Emma: «non ti aspetta nessuno sgabello» | style | integrated (v3.19) | «Domani alla Mela Morsicata non ti aspetta nessuno.» (autore). Copione dell'ep. 15 rigenerato. |
+| «corridoio di tufo» | continuity | integrated (v3.20) | «per quel corridoio scavato nella roccia», come la scala d'ingresso (autore). Copione dell'ep. 15 rigenerato. |
