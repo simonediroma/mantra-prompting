@@ -134,7 +134,7 @@ Camminando con le gambe leggermente larghe per quel corridoio scavato nella rocc
 
 Si fermò davanti a una cella chiusa da una vetrata spessa, con dentro tre ragazzi che suonavano senza che si sentisse niente per una telecamera con la lucina rossa accesa. Erano i tre del televisore della Mela Morsicata. Tom pensò che era la prima volta che vedeva un concerto muto di un gruppo punk, sottoterra, per di più con i pantaloni pisciati. Non proprio quello che si sognava da bambino come primo atto da prescelto.
 
-Aprì una porta di ferro e si ritrovò dentro una lavanderia. Sul bancone un cartello spiegava cosa fare in caso di necessità di un cambio. L'uomo dietro il bancone fissò la chiazza sui jeans di Tom e gli indicò con il mento una pila di vestiti puliti.
+Aprì una porta di ferro e si ritrovò dentro una lavanderia. L'uomo dietro il bancone fissò la chiazza sui jeans di Tom e gli indicò con il mento una pila di vestiti puliti.
 
 Tom prese un paio di mutande bianche e un paio di jeans neri, gli unici della sua lunghezza, poi si cambiò dietro una tenda. Lasciò i suoi all'inserviente, che li mise in un sacco e gli diede in cambio un bigliettino con un numero.
 
