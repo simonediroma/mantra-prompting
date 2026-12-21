@@ -120,7 +120,7 @@ Restarono così per un po'. Poi Emma disse il resto, più piano.
 
 «Per questo sono venuto» rispose.
 
-«Allora ti chiederò un gesto forte, un atto di fede. Non te lo dico stasera. Prima voglio che tu ci dorma sopra almeno una notte e decida se seguirmi. Se domani non torni, va bene lo stesso. Se torni, ti lascerò un messaggio. Per riceverlo porta con te il simbolo di una mela, dove vuoi, purché si veda. È la chiave. Stasera avevi uno sgabello riservato. Domani alla Mela Morsicata non ti aspetta nessuno sgabello.»
+«Allora ti chiederò un gesto forte, un atto di fede. Non te lo dico stasera. Prima voglio che tu ci dorma sopra almeno una notte e decida se seguirmi. Se domani non torni, va bene lo stesso. Se torni, ti lascerò un messaggio. Per riceverlo porta con te il simbolo di una mela, dove vuoi, purché si veda. È la chiave. Stasera avevi uno sgabello riservato. Domani alla Mela Morsicata non ti aspetta nessuno.»
 
 «Ciao, Mattia, a presto» disse il cameriere.
 

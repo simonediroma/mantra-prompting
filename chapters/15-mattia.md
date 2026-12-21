@@ -1,6 +1,6 @@
 ---
 title: Mattia
-version: 3.18
+version: 3.19
 revised: 2026-12-21
 claim: "Sotto un alimentari indiano Tom trova un mondo di cunicoli e poltrone dove ci si può far tatuare o mettere un visore, e con il visore arriva alla Mela Morsicata. Lì Emma gli dice chi è: dall'altra parte dei video c'è la stessa persona che gli chiede aiuto. Tom, che dal primo contatto aspetta di sapere chi c'è dall'altra parte del LED, le ripete «Io. Sono. Qui.» del primo televisore, ed Emma non risponde."
 status: complete
@@ -111,7 +111,7 @@ Restarono così per un po'. Poi Emma disse il resto, più piano.
 
 «Per questo sono venuto» rispose.
 
-«Allora ti chiederò un gesto forte, un atto di fede. Non te lo dico stasera. Prima voglio che tu ci dorma sopra almeno una notte e decida se seguirmi. Se domani non torni, va bene lo stesso. Se torni, ti lascerò un messaggio. Per riceverlo porta con te il simbolo di una mela, dove vuoi, purché si veda. È la chiave. Stasera avevi uno sgabello riservato. Domani alla Mela Morsicata non ti aspetta nessuno sgabello.»
+«Allora ti chiederò un gesto forte, un atto di fede. Non te lo dico stasera. Prima voglio che tu ci dorma sopra almeno una notte e decida se seguirmi. Se domani non torni, va bene lo stesso. Se torni, ti lascerò un messaggio. Per riceverlo porta con te il simbolo di una mela, dove vuoi, purché si veda. È la chiave. Stasera avevi uno sgabello riservato. Domani alla Mela Morsicata non ti aspetta nessuno.»
 
 «Ciao, Mattia, a presto» disse il cameriere.
 
@@ -227,3 +227,4 @@ La sessione del 2026-12-05 (branch `ccr-06aa4f09-kd2isx`) ha lavorato sul vecchi
 | «guardava il cricket» | style | integrated (v3.16) | «guardava una partita di cricket» (autore). Allineato anche il copione dell'ep. 15. |
 | Il televisore del bazar (cornice di plastica, antenna a coniglio) | pacing | integrated (v3.17) | Tolto, con il sorriso nostalgico di Tom che lo riguardava: «un vecchio con la barba bianca guardava una partita di cricket. Tom si avvicinò al bancone e disse…» (autore). Copione dell'ep. 15 rigenerato. |
 | Lo stanzone e il Forte Prenestino | descriptive | integrated (v3.18) | «Lo stanzone in cui era capitato era circolare come la piazza d'armi del Forte Prenestino e aveva due stanze laterali.» (autore). Copione dell'ep. 15 rigenerato. |
+| Chiusa di Emma: «non ti aspetta nessuno sgabello» | style | integrated (v3.19) | «Domani alla Mela Morsicata non ti aspetta nessuno.» (autore). Copione dell'ep. 15 rigenerato. |
