@@ -1,6 +1,6 @@
 ---
 title: Mattia
-version: 3.17
+version: 3.18
 revised: 2026-12-21
 claim: "Sotto un alimentari indiano Tom trova un mondo di cunicoli e poltrone dove ci si può far tatuare o mettere un visore, e con il visore arriva alla Mela Morsicata. Lì Emma gli dice chi è: dall'altra parte dei video c'è la stessa persona che gli chiede aiuto. Tom, che dal primo contatto aspetta di sapere chi c'è dall'altra parte del LED, le ripete «Io. Sono. Qui.» del primo televisore, ed Emma non risponde."
 status: complete
@@ -33,7 +33,7 @@ Tom scese gli scalini lentamente, abbassando a poco a poco la testa per seguire 
 
 Appena dentro lo stanzone, Tom ebbe un déjà vu e la sua mente corse indietro di qualche anno, a un posto dove aveva vissuto per qualche giorno, il Forte Prenestino. Uno dei follower del progetto del giradischi aveva segnalato l'operato di Tom in una mailing list hacktivista, che gli aveva fatto arrivare un invito a portare il progetto a uno degli hackmeeting in programma. Tom aveva scelto quello di Roma, al Forte Prenestino. Aveva passato tre giorni a vivere tra le mura del forte, in mezzo ad altre persone che come lui le cose le capivano aprendole.
 
-Lo stanzone in cui era capitato aveva due stanze laterali. In quella a destra un uomo con gli occhiali da saldatura armeggiava con qualcosa che fumava. Alle sue spalle, sugli scaffali, si susseguivano schede madri messe in verticale come libri, alimentatori, vecchi case di computer e scatole di memorie e chip, tra cui Tom riconobbe qualcuna con sopra il vecchio logo di Meridian. L'altra era piena di armadi rack illuminati dal luccichio frenetico dei LED delle schede di rete. Da lì partivano fasci di cavi di rete ancorati al soffitto del sotterraneo, che correvano verso il corridoio aperto davanti a lui, passando accanto a una lampada che illuminava un cartello: *Per la Mela, di qua.*
+Lo stanzone in cui era capitato era circolare come la piazza d'armi del Forte Prenestino e aveva due stanze laterali. In quella a destra un uomo con gli occhiali da saldatura armeggiava con qualcosa che fumava. Alle sue spalle, sugli scaffali, si susseguivano schede madri messe in verticale come libri, alimentatori, vecchi case di computer e scatole di memorie e chip, tra cui Tom riconobbe qualcuna con sopra il vecchio logo di Meridian. L'altra era piena di armadi rack illuminati dal luccichio frenetico dei LED delle schede di rete. Da lì partivano fasci di cavi di rete ancorati al soffitto del sotterraneo, che correvano verso il corridoio aperto davanti a lui, passando accanto a una lampada che illuminava un cartello: *Per la Mela, di qua.*
 
 Tom imboccò il corridoio, lungo il quale si susseguivano celle di circa quindici metri quadri, a destra e a sinistra. Nella prima un proiettore illuminava la parete di fondo. All'entrata della cella un cartello diceva *What if…?* Dentro c'erano quattro sedie da dentista con sopra quattro tizi con un visore, che gesticolavano nell'aria. Sulla parete una simulazione in tempo reale mostrava persone che si muovevano in un mondo realistico e in cima c'era una domanda. *Cosa sarebbe successo se Chernobyl non fosse mai esplosa?*
 
@@ -226,3 +226,4 @@ La sessione del 2026-12-05 (branch `ccr-06aa4f09-kd2isx`) ha lavorato sul vecchi
 | Il vecchio del bazar presentato senza dire dov'è | clarity | integrated (v3.15) | «Dietro il bancone, un vecchio con la barba bianca guardava il cricket»; la barba bianca anticipa il cap. 16 (autore). Allineato anche il copione dell'ep. 15. |
 | «guardava il cricket» | style | integrated (v3.16) | «guardava una partita di cricket» (autore). Allineato anche il copione dell'ep. 15. |
 | Il televisore del bazar (cornice di plastica, antenna a coniglio) | pacing | integrated (v3.17) | Tolto, con il sorriso nostalgico di Tom che lo riguardava: «un vecchio con la barba bianca guardava una partita di cricket. Tom si avvicinò al bancone e disse…» (autore). Copione dell'ep. 15 rigenerato. |
+| Lo stanzone e il Forte Prenestino | descriptive | integrated (v3.18) | «Lo stanzone in cui era capitato era circolare come la piazza d'armi del Forte Prenestino e aveva due stanze laterali.» (autore). Copione dell'ep. 15 rigenerato. |
