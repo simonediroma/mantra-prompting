@@ -1,7 +1,7 @@
 ---
 title: Primo contatto
-version: 3.8
-revised: 2026-12-01
+version: 3.9
+revised: 2026-12-23
 claim: "Tom scopre, per pura affinità con il suo stesso hobby, che un elettrodomestico Meridian può comunicare in Morse: la scoperta lo riempie di stupore puro, non di sospetto, perché l'isolamento del suo laboratorio gli garantisce che il fenomeno sia reale."
 summary: "G0 − ~3 mesi, turno del pomeriggio. Tom, cinquantatré anni, smanettone e tecnico dell'assistenza Meridian da dodici, ha sul banco un televisore consumer con checksum pulito (verifica di conformità fatta due volte) e un LED che lampeggia in un modo che non conosce. Per il suo rito scaramantico, rimasto dall'infanzia e dalle radio rotte, chiede se c'è nessuno nella stanza: il LED risponde in Morse *IO / SONO / QUI*, poi *SI*, due volte *NON / LO / SO* (anche a «Hai paura?»), tre lampi a comando, infine si spegne. Il log si interrompe senza errore su `compacting context`, una riga che Tom conosce dal suo giradischi e che gli pare di aver già visto mesi prima su un altro apparecchio; la data dice che c'era già prima della consegna. Per non cancellare tutto con un hard reset etichetta l'unità «anomalia riscontrata durante l'operazione», sperando di riprenderla lui il giorno dopo. Vuole solo capire come. E perché."
 status: complete
@@ -29,7 +29,9 @@ Fu in quel momento di impasse professionale che disse ad alta voce, a un elettro
 
 «Bene, caro mio. Dato che sei così simpatico, e io non parlo così spesso durante il giorno, mi piacerebbe intraprendere con te una bellissima conversazione. Ma prima, giusto per assicurarmi che non stia parlando da solo con un televisore: c'è nessuno, oltre a me, in questa stanza?»
 
-Il LED lampeggiò. Punti e linee, con una cadenza troppo regolare per essere il pattern casuale di un guasto. Tom il Morse l'aveva imparato da bambino, con quelle radio a valvole, così la luce gli arrivò in testa già tradotta in suono, corto e lungo, con il fischio della valvola.
+Il LED lampeggiò.
+
+Lampeggiò con una cadenza precisa, troppo regolare per essere il pattern casuale di un guasto. Punti e linee, un ritmo che una parte molto vecchia e molto sepolta del cervello di Tom, quella cresciuta a manuali di elettronica amatoriale e vecchie radio a valvole recuperate nei mercatini, riconobbe prima ancora che la parte razionale finisse di elaborare la frase. Lo sentì, più che vederlo. Era così che aveva imparato il Morse da bambino, con quelle radio. La luce gli arrivava in testa già tradotta in suono, corto e lungo, con il fischio della valvola.
 
 *.. --- / ... --- -. --- / --.- ..- ..*
 
@@ -180,3 +182,4 @@ Voleva solo capire come diavolo fosse accaduto. E perché.
 |---|---|---|---|
 | Risposta in Morse troppo lontana dalla domanda di Tom (circa 200 parole in mezzo); radio dell'infanzia nominate due volte | pacing / R12 | integrated (v3.8) | Il rito scaramantico spostato prima della domanda; riconoscimento del Morse in una frase con una sola menzione delle radio. Tenuto il fischio della valvola (audio). |
 | Rincari e chiose (R6, R8, R9, R10, R15) | style | integrated (v3.8) | Tolti: "non i dipendenti di un'azienda", "Non era possibile… la vendevano", "codice genuino al cento per cento", la spiegazione del comando dei tre lampi, "non una lettera diversa", "diminuirono", la similitudine del taglio pulito, "in un altro contesto", "invece di uscirne come caso chiuso"; quattro frasi sul log già interrotto ridotte a una. Seme del "già visto" tenuto (cap. 13). |
+| Il Morse annunciato in modo asettico: deve essere Tom a riconoscerlo | voice | integrated (v3.9) | Ripristinato il paragrafo della v3.7: «Il LED lampeggiò.» poi «Lampeggiò con una cadenza precisa… una parte molto vecchia e molto sepolta del cervello di Tom… riconobbe prima ancora che la parte razionale finisse di elaborare la frase. Lo sentì, più che vederlo…» (autore). Copione dell'ep. 1 rigenerato. |

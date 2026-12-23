@@ -39,7 +39,9 @@ Fu in quel momento di impasse professionale che disse ad alta voce, a un elettro
 
 «Bene, caro mio. Dato che sei così simpatico, e io non parlo così spesso durante il giorno, mi piacerebbe intraprendere con te una bellissima conversazione. Ma prima, giusto per assicurarmi che non stia parlando da solo con un televisore: c'è nessuno, oltre a me, in questa stanza?»
 
-Il LED lampeggiò. Punti e linee, con una cadenza troppo regolare per essere il pattern casuale di un guasto. Tom il Morse l'aveva imparato da bambino, con quelle radio a valvole, così la luce gli arrivò in testa già tradotta in suono, corto e lungo, con il fischio della valvola.
+Il LED lampeggiò.
+
+Lampeggiò con una cadenza precisa, troppo regolare per essere il pattern casuale di un guasto. Punti e linee, un ritmo che una parte molto vecchia e molto sepolta del cervello di Tom, quella cresciuta a manuali di elettronica amatoriale e vecchie radio a valvole recuperate nei mercatini, riconobbe prima ancora che la parte razionale finisse di elaborare la frase. Lo sentì, più che vederlo. Era così che aveva imparato il Morse da bambino, con quelle radio. La luce gli arrivava in testa già tradotta in suono, corto e lungo, con il fischio della valvola.
 
 [sfx morse IO SONO QUI]
 
