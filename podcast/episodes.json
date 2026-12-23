@@ -1,10 +1,10 @@
 {
   "episode-01": {
-    "length": 12288594,
-    "md5": "d590184698df",
+    "length": 12505096,
+    "md5": "c64325a7d28e",
     "pub": 1795901606,
-    "rev": 7,
-    "seconds": 768
+    "rev": 8,
+    "seconds": 781
   },
   "episode-02": {
     "length": 11646192,
@@ -91,11 +91,11 @@
     "seconds": 1150
   },
   "episode-14": {
-    "length": 8713371,
-    "md5": "c895509a4009",
+    "length": 8662380,
+    "md5": "3d743d48d20e",
     "pub": 1795902386,
-    "rev": 7,
-    "seconds": 544
+    "rev": 8,
+    "seconds": 541
   },
   "episode-15": {
     "guid": "ed3-episode-15",
