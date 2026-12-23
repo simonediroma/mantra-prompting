@@ -41,7 +41,7 @@ Fu in quel momento di impasse professionale che disse ad alta voce, a un elettro
 
 Il LED lampeggiò.
 
-Lampeggiò con una cadenza precisa, troppo regolare per essere il pattern casuale di un guasto. Punti e linee, un ritmo che una parte molto vecchia e molto sepolta del cervello di Tom, quella cresciuta a manuali di elettronica amatoriale e vecchie radio a valvole recuperate nei mercatini, riconobbe prima ancora che la parte razionale finisse di elaborarla. Lo sentì, più che vederlo. La luce gli arrivava in testa già tradotta in suono, corto e lungo, con il fischio della valvola.
+Lampeggiò con una cadenza precisa, troppo regolare per essere il pattern casuale di un guasto. Punti e linee, un ritmo che una parte del cervello di Tom, quella cresciuta a manuali di elettronica amatoriale e vecchie radio a valvole recuperate nei mercatini, riconobbe prima ancora che la parte razionale finisse di elaborarla. Lo sentì, più che vederlo. La luce gli arrivava in testa già tradotta in suono, corto e lungo, con il fischio della valvola.
 
 [sfx morse IO SONO QUI]
 
