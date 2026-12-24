@@ -311,7 +311,7 @@ Tra parentesi quadre la parte in discussione; «…» accorcia solo la citazione
 | Tom ha taciuto la morte | 10:13, 10:37, 11:20, 12:16, 12:48 | Tenere 10:13 (la scoperta), 11:20 e la prima frase di 12:48 (Pete la nota) |
 | Guardare o fare qualcosa «più del necessario / del previsto» | 2:43, 2:75, 3:85, 7:17, 8:15, 9:21 | Tenerne due |
 | «Non era una prova» | 4:55, 4:57, 9:27 | Tenere quella del cap. 9, dove la deduzione pesa di più |
-| «In dodici anni» | undici volte, dal cap. 2 al 16 | È quasi un ritornello. Vale dove il gesto è davvero una prima volta (3:55, 9:9, 15:10); altrove si può alleggerire |
+| «Dodici anni» | undici volte, dal cap. 1 al 16 | È quasi un ritornello. Vale dove il gesto è davvero una prima volta (3:55, 9:9, 15:10); altrove si può alleggerire |
 | Le regole seguite «senza che le piacessero o le pesassero» | 6:17, 10:35 | Eco voluta oppure doppione: da decidere |
 | «Decise che doveva…» | 4:35, 4:65 | Via entrambe |
 
