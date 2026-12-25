@@ -7,9 +7,11 @@ Piper (free, offline neural TTS) or ElevenLabs (paid API) + ffmpeg.
 Usage:
   python3 export_podcast.py voices [lang]          # list voices (Piper catalog, or your ElevenLabs voices)
   python3 export_podcast.py sample VOICE [...]     # download voice(s), render a short sample
-  python3 export_podcast.py scripts [NN...]        # rebuild podcast/scripts/ from chapters/ (keeps
-                                                   # description/recap/teaser/status of each script)
-  python3 export_podcast.py check                  # exit 1 if a script is out of sync with its chapter
+  python3 export_podcast.py scripts [NN...]        # create the missing scripts from chapters/; existing
+                                                   # scripts are independent and never touched
+  python3 export_podcast.py scripts NN... --force  # rebuild those scripts from the chapter, LOSING their edits
+  python3 export_podcast.py check                  # list scripts that differ from their chapter (info only;
+                                                   # exit 1 only if a script is missing)
   python3 export_podcast.py sfx [names...]         # render the sound-effect palette to podcast/sfx/ (+ palette.mp3)
   python3 export_podcast.py cost [scripts...]      # characters build would send to ElevenLabs, net of the cache
   python3 export_podcast.py build [scripts...]     # render episodes (default: all scripts)
@@ -1301,10 +1303,11 @@ def cost(project_dir, names):
 
 
 # ─── Scripts from chapters ────────────────────────────────────────────────────
-# `scripts` rebuilds podcast/scripts/episode-NN.md from chapters/NN-*.md with the
-# adaptation rules of this project (Morse, system boxes, numbers), keeping the
-# per-episode fields written by the author in the script frontmatter
-# (description, recap, teaser, status). `check` reports scripts out of sync.
+# Scripts and chapters are independent: a script is edited on its own and a change
+# in a chapter never reaches it. `scripts` only creates podcast/scripts/episode-NN.md
+# when it is missing, from chapters/NN-*.md with the adaptation rules of this project
+# (Morse, system boxes, numbers). `scripts NN --force` rebuilds an existing one, keeping
+# only the frontmatter fields (description, recap, teaser, status). `check` is informative.
 
 _UNITS = ["zero", "uno", "due", "tre", "quattro", "cinque", "sei", "sette", "otto", "nove", "dieci",
           "undici", "dodici", "tredici", "quattordici", "quindici", "sedici", "diciassette", "diciotto", "diciannove"]
@@ -1533,11 +1536,15 @@ def render_script(project_dir, chapter, existing_meta=None):
         parts.append(fm["teaser"] if fm["teaser"].startswith("Nel prossimo episodio") else "Nel prossimo episodio, " + fm["teaser"])
     return head + "\n\n".join(parts) + "\n"
 
-def scripts(project_dir, names):
+def scripts(project_dir, names, force=False):
+    if force and not names:
+        sys.exit("❌ --force vuole i numeri degli episodi (es. `scripts 03 --force`): rifà il copione dal capitolo e perde le modifiche fatte a mano.")
     scripts_dir = Path(project_dir) / "podcast" / "scripts"
     scripts_dir.mkdir(parents=True, exist_ok=True)
     for chapter in chapter_files(project_dir, names):
         target = scripts_dir / f"episode-{chapter.stem[:2]}.md"
+        if target.exists() and not force:
+            print(f"⏭️  {target.name} esiste già, non toccato"); continue
         old_meta = split_frontmatter(target.read_text(encoding="utf-8"))[0] if target.exists() else {}
         new = render_script(project_dir, chapter, old_meta)
         changed = (not target.exists()) or target.read_text(encoding="utf-8") != new
@@ -1547,18 +1554,18 @@ def scripts(project_dir, names):
 
 def check(project_dir):
     scripts_dir = Path(project_dir) / "podcast" / "scripts"
-    drift = 0
+    missing = 0
     for chapter in chapter_files(project_dir):
         target = scripts_dir / f"episode-{chapter.stem[:2]}.md"
         if not target.exists():
-            print(f"❌ {target.name} manca (capitolo {chapter.name})"); drift += 1; continue
+            print(f"❌ {target.name} manca (capitolo {chapter.name}): lancia `scripts`"); missing += 1; continue
         old_meta, old_body = split_frontmatter(target.read_text(encoding="utf-8"))
         new_body = split_frontmatter(render_script(project_dir, chapter, old_meta))[1]
         if old_body != new_body:
-            print(f"⚠️  {target.name} non allineato a {chapter.name}: rilancia `scripts`"); drift += 1
+            print(f"✂️  {target.name} diverso da {chapter.name} (ammesso: copione indipendente)")
         else:
-            print(f"✅ {target.name} allineato")
-    sys.exit(1 if drift else 0)
+            print(f"✅ {target.name} uguale al capitolo")
+    sys.exit(1 if missing else 0)
 
 
 if __name__ == "__main__":
@@ -1576,7 +1583,7 @@ if __name__ == "__main__":
             text, rest = rest[i + 1], rest[:i] + rest[i + 2:]
         sample(".", rest or [podcast_settings(load_config("."))["voice"]], text)
     elif cmd == "scripts":
-        scripts(".", rest)
+        scripts(".", [a for a in rest if a != "--force"], force="--force" in rest)
     elif cmd == "sfx":
         sfx(".", rest)
     elif cmd == "cost":

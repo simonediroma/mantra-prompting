@@ -57,14 +57,14 @@ La procedura completa è nella skill `.claude/skills/podcast/SKILL.md` (comando 
 
 8. **Feed** (facoltativo, skill step 5): `python3 export_podcast.py feed` dopo aver chiesto `base_url`.
 
-## Copioni dai capitoli (aggiunto il 2026-10-31)
+## Copioni e capitoli sono svincolati (autore, 2026-12-25)
 
-- `python3 export_podcast.py scripts [NN...]` rigenera i copioni dai capitoli con le regole di adattamento del progetto, conservando `description`, `recap`, `teaser` e `status` del frontmatter di ogni copione.
-- `python3 export_podcast.py check` fallisce se un copione non è allineato al suo capitolo: lanciarlo prima di ogni `build` e prima di assemblare il libro.
-- **Copioni che si staccano dai capitoli (autore, 2026-12-25)**: i tagli dei rincari e delle giunture (`analisi-rincari-giunture-2026-12-24.md`) si fanno **solo nei copioni**, in `podcast/scripts/`. Il libro cartaceo resta com'è e semmai si rivede dopo. Quindi:
-  - **non lanciare `scripts` sugli episodi già rivisti**: rimetterebbe le frasi tolte;
-  - per quegli episodi `check` segnala un disallineamento, ed è atteso.
-  - Episodi rivisti finora: 1.
+I copioni in `podcast/scripts/` si modificano per conto loro. Una modifica al copione non passa al capitolo e una modifica al capitolo non passa al copione: se serve in tutti e due, si fa due volte, e solo se l'autore lo chiede.
+
+- I tagli dei rincari e delle giunture (`analisi-rincari-giunture-2026-12-24.md`) si fanno **solo nei copioni**. Il libro cartaceo resta com'è e semmai si rivede dopo.
+- `python3 export_podcast.py scripts [NN...]` crea solo i copioni che mancano. Quelli esistenti non li tocca.
+- `python3 export_podcast.py scripts NN --force` rifà un copione dal capitolo e **perde le modifiche fatte a mano** (restano `description`, `recap`, `teaser` e `status`): solo se l'autore lo chiede.
+- `python3 export_podcast.py check` elenca i copioni diversi dal loro capitolo, a titolo informativo. Fallisce solo se un copione manca.
 - Gli annunci di chiusura non citano il titolo del capitolo successivo.
 
 ## Regole

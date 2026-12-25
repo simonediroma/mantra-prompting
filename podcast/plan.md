@@ -1,7 +1,7 @@
 # Piano podcast — Mantra Prompting: Incontrando Emma
 
 Formato: narrato, una voce. Motore: ElevenLabs (`eleven_v4`), voce Dimitri (`irpmjMzI7WEB83hTpOZA`), speed 1.0. Intro: `podcast/music/mantra-prompting-loop.wav`. Nessuna outro.
-Fonte: `chapters/` (tutti `complete`). I copioni si rigenerano dai capitoli con `python3 export_podcast.py scripts` (regole: Morse letto a scatti, box di sistema e pannelli letti come frasi, numeri in lettere, Demolition Log escluso); `python3 export_podcast.py check` segnala i copioni non allineati. Descrizione, riassunto iniziale (`recap`) e annuncio finale (`teaser`) di ogni episodio vivono nel frontmatter del copione e sopravvivono alla rigenerazione.
+Fonte: `chapters/` (tutti `complete`). I copioni sono nati dai capitoli (regole: Morse letto a scatti, box di sistema e pannelli letti come frasi, numeri in lettere, Demolition Log escluso) ma dal 2026-12-25 sono svincolati: si modificano da soli e `python3 export_podcast.py scripts` crea solo quelli mancanti (vedi `ISTRUZIONI-CLAUDE.md`). `python3 export_podcast.py check` elenca, a titolo informativo, quelli diversi dal capitolo. Descrizione, riassunto iniziale (`recap`) e annuncio finale (`teaser`) di ogni episodio vivono nel frontmatter del copione e sopravvivono alla rigenerazione.
 
 | Ep | Capitolo | Parole | Caratteri | Durata | Stato |
 |---|---|---|---|---|---|
