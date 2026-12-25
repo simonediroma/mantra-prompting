@@ -27,7 +27,8 @@
 |---|---|---|
 | 1 | 44 (solo «Solo che la verifica di conformità, fatta due volte, lo aveva già escluso.»), 44 («Qualcosa, dentro quella scatola…»), 46, 72, 86, 90, 98 | 16, 26, 84, resto della prima voce di 44 (con «Solo che» al posto di «E poi») |
 | 2 | 29, 43, 47, 59 (tutte e due), 73, 75 («ma questa volta non fu lo stupore…») | 19, 41, 53, 63, 75 («Ma la frase gli restò…»), 81 |
-| 3 | 15, 25, 31, 45, 59, 67, 71 («Il primo pensiero coerente…»), 85. **Giuntura 1 sistemata**: «Il video arrivò a metà turno. Tom non lo aprì.» prima di «A casa aspettò ancora» | 21, 71 («Non era un rifiuto.»), 75, 77 |
+| 3 | 15 (resta «Mai chiedere direttamente quello che vuoi sapere.»), 25, 31, 45, 59, 67, 71 («Il primo pensiero coerente…»), 85. **Giuntura 1 sistemata**: «Il video arrivò a metà turno. Tom non lo aprì.» prima di «A casa aspettò ancora» | 21, 71 («Non era un rifiuto.»), 75, 77 |
+| 4 | 13, 21, 29, 31, 33 («Aveva solo due fatti…»), 35, 37, 57, 65. **Giunture 5 e 6 sistemate**: una sola ricerca su YouTube, dal computer, dopo il disco; il paragrafo «Nelle settimane precedenti…» spostato dopo «Coincideva.» | 15, 27, 33 («come un mantra»), 47, 53, 55, 59, 63 |
 
 ## 1. Censimento dei rincari
 
