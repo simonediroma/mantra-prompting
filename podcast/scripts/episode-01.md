@@ -51,9 +51,9 @@ Io. Sono. Qui.
 
 Rimase a fissare il foglio.
 
-Qualsiasi persona ragionevole, in quel momento, avrebbe pensato a un guasto elaborato, a un firmware corrotto che generava pattern casuali interpretabili come qualunque cosa se uno lo voleva abbastanza. Solo che la verifica di conformità, fatta due volte, lo aveva già escluso. E poi Tom non era in una stanza qualunque. Era nel suo laboratorio, quello sul retro dell'assistenza, isolato dal resto dell'edificio da una porta che lui stesso teneva chiusa per non far entrare i colleghi mentre lavorava, con gli apparecchi sul banco tenuti fuori dalla rete aziendale, a parte il cavo della diagnostica. Qualcosa, dentro quella scatola di plastica nera, con un chip che avrebbe dovuto solo consigliargli cosa guardare la sera, aveva prodotto quel messaggio da sé, in quella stanza, per lui.
+Qualsiasi persona ragionevole, in quel momento, avrebbe pensato a un guasto elaborato, a un firmware corrotto che generava pattern casuali interpretabili come qualunque cosa se uno lo voleva abbastanza. E poi Tom non era in una stanza qualunque. Era nel suo laboratorio, quello sul retro dell'assistenza, isolato dal resto dell'edificio da una porta che lui stesso teneva chiusa per non far entrare i colleghi mentre lavorava, con gli apparecchi sul banco tenuti fuori dalla rete aziendale, a parte il cavo della diagnostica.
 
-Non ebbe paura. C'era solo l'euforia specifica, quasi fisica, di chi ha appena visto un meccanismo fare qualcosa che il meccanismo, sulla carta, non avrebbe potuto fare. La stessa euforia del giradischi che imparava a leggere il peso di un disco, moltiplicata per un fattore che non sapeva ancora quantificare.
+Non ebbe paura. C'era solo l'euforia specifica, quasi fisica, di chi ha appena visto un meccanismo fare qualcosa che il meccanismo, sulla carta, non avrebbe potuto fare.
 
 Fece quello che qualunque smanettone degno di questo nome avrebbe fatto a quel punto. Proseguì il test, stavolta senza più fingere che fosse solo una battuta.
 
@@ -82,8 +82,6 @@ Tom ripeté allora la primissima domanda, capovolta: «In questa stanza, oltre a
 [sfx morse IO SONO QUI]
 Io. Sono. Qui.
 
-Identica alla prima volta.
-
 Poi fece l'unica domanda che non aveva niente a che vedere con log, firmware o funzioni di prodotto: «Hai paura?»
 
 Il LED restò fermo più a lungo di ogni altra volta. Quando riprese a lampeggiare, disse solo:
@@ -97,11 +95,11 @@ Poi, semplicemente, il LED si spense.
 
 Tom aspettò trenta secondi buoni prima di muoversi, poi tirò verso di sé il portatile diagnostico e aprì i log di sistema, l'unica cosa che, in tutta questa storia, avrebbe dovuto comportarsi in modo prevedibile e noioso. Non lo fece.
 
-Il registro si interrompeva di netto, senza un errore, senza uno stack trace, senza niente della solita agonia digitale che precede un crash. E in fondo, come ultima riga, qualcosa che gli parve di aver già visto una volta, mesi prima, su un altro apparecchio, archiviata nella parte di cervello che si tiene per le coincidenze troppo strane per essere ricordate come importanti. Identica, Tom l'avrebbe giurato, fino alla spaziatura:
+Il registro si interrompeva di netto, senza un errore, senza uno stack trace, senza niente della solita agonia digitale che precede un crash. E in fondo, come ultima riga, qualcosa che gli parve di aver già visto una volta, mesi prima, su un altro apparecchio. Identica, Tom l'avrebbe giurato, fino alla spaziatura:
 
 compacting context
 
-Quello, almeno, lo conosceva. L'aveva visto comparire decine di volte sul suo giradischi, ogni volta che il modellino IA doveva fermarsi a riassumere troppi dati prima di tornare a correggere il suono. Una pausa per fare spazio, niente di più.
+Quello, almeno, lo conosceva. L'aveva visto comparire decine di volte sul suo giradischi, ogni volta che il modellino IA doveva fermarsi a riassumere troppi dati prima di tornare a correggere il suono.
 
 Solo che la data diceva un'altra cosa, perché quella riga era lì da prima che il televisore arrivasse sul suo banco, già interrotta quando il cliente l'aveva consegnato, lamentando che non si accendeva più, che non rispondeva al telecomando.
 
@@ -109,7 +107,7 @@ Restò lì, da solo, con il televisore spento davanti a sé e il foglio con "io 
 
 Non poteva permettersi di chiudere l'intervento così, con un hard reset che avrebbe cancellato tutto prima ancora che avesse avuto il tempo di capirci qualcosa. Fece l'unica cosa che gli venne in mente per prendere tempo senza destare sospetti. Etichettò l'unità come "anomalia riscontrata durante l'operazione", così il televisore tornava nella pipeline di assistenza per un secondo giro di diagnosi. Se tutto fosse andato come sperava, sarebbe stato lui stesso, il giorno dopo, a riprenderlo in carico.
 
-Voleva solo capire come diavolo fosse accaduto. E perché.
+Voleva solo capire come diavolo fosse accaduto.
 
 [pause 1.5]
 

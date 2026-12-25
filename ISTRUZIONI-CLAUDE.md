@@ -61,6 +61,10 @@ La procedura completa è nella skill `.claude/skills/podcast/SKILL.md` (comando 
 
 - `python3 export_podcast.py scripts [NN...]` rigenera i copioni dai capitoli con le regole di adattamento del progetto, conservando `description`, `recap`, `teaser` e `status` del frontmatter di ogni copione.
 - `python3 export_podcast.py check` fallisce se un copione non è allineato al suo capitolo: lanciarlo prima di ogni `build` e prima di assemblare il libro.
+- **Copioni che si staccano dai capitoli (autore, 2026-12-25)**: i tagli dei rincari e delle giunture (`analisi-rincari-giunture-2026-12-24.md`) si fanno **solo nei copioni**, in `podcast/scripts/`. Il libro cartaceo resta com'è e semmai si rivede dopo. Quindi:
+  - **non lanciare `scripts` sugli episodi già rivisti**: rimetterebbe le frasi tolte;
+  - per quegli episodi `check` segnala un disallineamento, ed è atteso.
+  - Episodi rivisti finora: 1.
 - Gli annunci di chiusura non citano il titolo del capitolo successivo.
 
 ## Regole

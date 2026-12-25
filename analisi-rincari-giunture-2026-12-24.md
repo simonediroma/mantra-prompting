@@ -19,6 +19,14 @@
 4. Cap. 13, riga 59: ripete il cartello SALVARLA.
 5. Cap. 3, riga 85: la chiusa sui quindici minuti, dopo lo squillo a vuoto.
 
+## Decisioni dell'autore
+
+**Dove si applicano (2026-12-25):** solo nei copioni del podcast (`podcast/scripts/`). Il libro cartaceo (`chapters/`) per ora resta com'è; semmai si rivede dopo.
+
+| Cap. | Tolte nel copione | Lasciate |
+|---|---|---|
+| 1 | 44 (solo «Solo che la verifica di conformità, fatta due volte, lo aveva già escluso.»), 44 («Qualcosa, dentro quella scatola…»), 46, 72, 86, 90, 98 | 16, 26, 84, resto della prima voce di 44 |
+
 ## 1. Censimento dei rincari
 
 Tra parentesi quadre la parte in discussione; «…» accorcia solo la citazione. «Riga» è la riga del file in `chapters/`. «Muse» dice se anche il suo censimento segnala quel punto.
