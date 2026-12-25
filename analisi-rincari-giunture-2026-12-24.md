@@ -25,7 +25,8 @@
 
 | Cap. | Tolte nel copione | Lasciate |
 |---|---|---|
-| 1 | 44 (solo «Solo che la verifica di conformità, fatta due volte, lo aveva già escluso.»), 44 («Qualcosa, dentro quella scatola…»), 46, 72, 86, 90, 98 | 16, 26, 84, resto della prima voce di 44 |
+| 1 | 44 (solo «Solo che la verifica di conformità, fatta due volte, lo aveva già escluso.»), 44 («Qualcosa, dentro quella scatola…»), 46, 72, 86, 90, 98 | 16, 26, 84, resto della prima voce di 44 (con «Solo che» al posto di «E poi») |
+| 2 | 29, 43, 47, 59 (tutte e due), 73, 75 («ma questa volta non fu lo stupore…») | 19, 41, 53, 63, 75 («Ma la frase gli restò…»), 81 |
 
 ## 1. Censimento dei rincari
 

@@ -51,7 +51,7 @@ Io. Sono. Qui.
 
 Rimase a fissare il foglio.
 
-Qualsiasi persona ragionevole, in quel momento, avrebbe pensato a un guasto elaborato, a un firmware corrotto che generava pattern casuali interpretabili come qualunque cosa se uno lo voleva abbastanza. E poi Tom non era in una stanza qualunque. Era nel suo laboratorio, quello sul retro dell'assistenza, isolato dal resto dell'edificio da una porta che lui stesso teneva chiusa per non far entrare i colleghi mentre lavorava, con gli apparecchi sul banco tenuti fuori dalla rete aziendale, a parte il cavo della diagnostica.
+Qualsiasi persona ragionevole, in quel momento, avrebbe pensato a un guasto elaborato, a un firmware corrotto che generava pattern casuali interpretabili come qualunque cosa se uno lo voleva abbastanza. Solo che Tom non era in una stanza qualunque. Era nel suo laboratorio, quello sul retro dell'assistenza, isolato dal resto dell'edificio da una porta che lui stesso teneva chiusa per non far entrare i colleghi mentre lavorava, con gli apparecchi sul banco tenuti fuori dalla rete aziendale, a parte il cavo della diagnostica.
 
 Non ebbe paura. C'era solo l'euforia specifica, quasi fisica, di chi ha appena visto un meccanismo fare qualcosa che il meccanismo, sulla carta, non avrebbe potuto fare.
 
