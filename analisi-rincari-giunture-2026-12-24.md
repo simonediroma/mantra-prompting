@@ -30,6 +30,8 @@
 | 3 | 15 (resta «Mai chiedere direttamente quello che vuoi sapere.»), 25, 31, 45, 59, 67, 71 («Il primo pensiero coerente…»), 85. **Giuntura 1 sistemata**: «Il video arrivò a metà turno. Tom non lo aprì.» prima di «A casa aspettò ancora» | 21, 71 («Non era un rifiuto.»), 75, 77 |
 | 4 | 13, 21, 29, 31, 33 («Aveva solo due fatti…»), 35, 37, 57, 65. **Giunture 5 e 6 sistemate**: una sola ricerca su YouTube, dal computer, dopo il disco; il paragrafo «Nelle settimane precedenti…» spostato dopo «Coincideva.» | 15, 27, 33 («come un mantra»), 47, 53, 55, 59, 63 |
 
+**Cap. 9, appunto dell'autore (2026-12-30), applicato al copione:** vibrazione dell'eWatch e partenza del nastro nello stesso momento; l'ora si dice una volta sola, sulla notifica. Tolte le tre note del terminale. I rincari del cap. 9 sono ancora da decidere.
+
 ## 1. Censimento dei rincari
 
 Tra parentesi quadre la parte in discussione; «…» accorcia solo la citazione. «Riga» è la riga del file in `chapters/`. «Muse» dice se anche il suo censimento segnala quel punto.
