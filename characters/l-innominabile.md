@@ -34,7 +34,7 @@ version: 0.1
 
 ## La cacciata di facciata (autore, 2026-12-31)
 
-Pankow lo ha cacciato, ma solo come facciata: poi lo ha messo a capo di uno **spin-off aziendale**, una sorta di laboratorio sperimentale segreto. A Bob e a Maurice non ha detto nulla.
+Pankow lo ha cacciato, ma solo come facciata: poi lo ha messo a capo di uno **spin-off aziendale**, **Vibelife** (nome dell'autore, 2026-12-31), una sorta di laboratorio sperimentale segreto. A Bob e a Maurice non ha detto nulla.
 
 **L'ordine delle ricerche** (confermato dall'autore, 2026-12-31): prima gli impianti sottopelle, in Meridian, fino allo scandalo; poi i sensori esterni con trasmissione Bluetooth, nello spin-off.
 
@@ -52,7 +52,7 @@ Pankow lo ha cacciato, ma solo come facciata: poi lo ha messo a capo di uno **sp
 - Quando è uscito: gli assistenti chatbot dovevano essere già in uso.
 - Quanto sanno dello scandalo Bob e Maurice, e se è mai diventato pubblico o è stato insabbiato.
 - Chi erano le persone usate negli esperimenti (dipendenti, volontari, ignari) e che fine hanno fatto.
-- Se lo spin-off è ancora attivo, e come si chiama.
+- Se Vibelife è ancora attiva, e che cosa fa ufficialmente.
 - Se ha risolto il passaggio dei dati.
 
 ## Possibili agganci (proposte, non decise dall'autore)
