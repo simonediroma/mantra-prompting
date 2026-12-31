@@ -44,4 +44,4 @@ Introdotto nel cap. 16 (autore, 2026-11-22).
 
 ## Appunto futuro: il segreto sull'innominabile (autore, 2026-12-31)
 
-Dopo lo scandalo degli esperimenti su umani ha sacrificato il quarto fondatore, cacciandolo solo di facciata; poi gli ha finanziato la startup, Vibelife, di fatto uno spin-off non dichiarato: una sorta di laboratorio sperimentale segreto. Bob e Maurice conoscono Vibelife solo come azienda di benessere: non sanno che dietro c'è lui. Non è nel testo: non anticipare. Vedi `characters/l-innominabile.md`.
+Dopo lo scandalo degli esperimenti su umani ha sacrificato il quarto fondatore, cacciandolo solo di facciata; poi gli ha finanziato la startup, Vibelife, di fatto uno spin-off non dichiarato: una sorta di laboratorio sperimentale segreto. Bob e Maurice conoscono Vibelife solo come azienda di benessere: non sanno che dietro c'è lui. Dopo lo scandalo ha sfruttato l'idea di Bob, Elab, per provare a ripulire Meridian sul piano accademico; senza risultati, ha abbandonato il tentativo e l'ha chiuso. A Bob non ha detto tutto. Non è nel testo: non anticipare. Vedi `characters/l-innominabile.md`.

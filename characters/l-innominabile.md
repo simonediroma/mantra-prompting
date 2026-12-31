@@ -36,6 +36,9 @@ version: 0.1
 
 Tutto accade **prima di Elab**, quindi più di dieci anni prima degli eventi narrati. Elab doveva **riaccreditare Meridian** dopo lo scandalo, anche nella parte più rigorosa e accademica.
 
+- **Pankow** sfrutta l'idea di Bob per provare a ripulire Meridian sul piano accademico. Non avendo risultati, abbandona il tentativo e chiude Elab.
+- **Bob** non sapeva tutto: sapeva solo che Elab era un progetto di punta per tutta Meridian.
+
 ## La cacciata di facciata (autore, 2026-12-31)
 
 Pankow lo ha cacciato, ma solo come facciata: poi lo ha messo a capo di uno **spin-off aziendale**, **Vibelife** (nome dell'autore, 2026-12-31), una sorta di laboratorio sperimentale segreto. A Bob e a Maurice non ha detto nulla.
@@ -65,7 +68,6 @@ Pankow lo ha cacciato, ma solo come facciata: poi lo ha messo a capo di uno **sp
 ## Da decidere
 
 - Quanto prima di Elab. Gli assistenti chatbot devono essere già in uso più di dieci anni prima degli eventi.
-- Se Bob sa che Elab serviva a ripulire il nome di Meridian, o crede che Pankow lo abbia finanziato solo per la sua idea.
 - Quanto sanno dello scandalo Bob e Maurice, e se è mai diventato pubblico o è stato insabbiato.
 - Chi erano le persone usate negli esperimenti (dipendenti, volontari, ignari) e che fine hanno fatto.
 - Che cosa rileva di nascosto l'eWatch, e come: il polso è lontano dal cervello. Va conciliato con la regola del 2026-10-31, per cui misura il battito e non «sa» niente (`meridian-technologies.md`).
