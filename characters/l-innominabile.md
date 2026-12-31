@@ -7,7 +7,7 @@ version: 0.1
 
 # L'innominabile, il quarto fondatore
 
-> Appunto per il futuro (autore, 2026-12-31). Niente di questa scheda è nel testo: nei 16 capitoli il personaggio resta un gancio aperto (c14:22). Non anticipare. Prima di scriverlo in scena, eseguire `/ghost-writer:character-interview`.
+> Appunto per il futuro (autore, 2026-12-31). Niente di questa scheda è nel testo: nei 16 capitoli il personaggio resta un gancio aperto (c14:22). L'idea dei sensori è per un libro futuro (autore, 2026-12-31). Non anticipare. Prima di scriverlo in scena, eseguire `/ghost-writer:character-interview`.
 
 ## Perché è uscito da Meridian (autore, 2026-12-31)
 
@@ -60,7 +60,7 @@ Pankow lo ha cacciato, ma solo come facciata: poi lo ha messo a capo di uno **sp
 - Quanto sanno dello scandalo Bob e Maurice, e se è mai diventato pubblico o è stato insabbiato.
 - Chi erano le persone usate negli esperimenti (dipendenti, volontari, ignari) e che fine hanno fatto.
 - Che cosa rileva di nascosto l'eWatch, e come: il polso è lontano dal cervello. Va conciliato con la regola del 2026-10-31, per cui misura il battito e non «sa» niente (`meridian-technologies.md`).
-- Se l'esperimento riguarda anche chi l'eWatch lo compra in negozio, come la signora Voss.
+- Se l'esperimento riguarda anche chi l'eWatch lo compra in negozio. Orientamento dell'autore (2026-12-31): no, solo i dipendenti. In ogni caso la signora Voss resta fuori: la sua storia si chiude in questo libro.
 - Se Bob e Maurice conoscono Vibelife come azienda di benessere, senza sapere chi la dirige.
 - Se ha risolto il passaggio dei dati.
 
