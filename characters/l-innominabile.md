@@ -36,6 +36,8 @@ version: 0.1
 
 Pankow lo ha cacciato, ma solo come facciata: poi lo ha messo a capo di uno **spin-off aziendale**, **Vibelife** (nome dell'autore, 2026-12-31), una sorta di laboratorio sperimentale segreto. A Bob e a Maurice non ha detto nulla.
 
+**Come nasce Vibelife** (precisato dall'autore, 2026-12-31): è uno spin-off **non dichiarato**. L'innominabile esce cacciato dall'azienda; poi Pankow gli finanzia la startup. All'esterno niente la collega a Pankow.
+
 **L'ordine delle ricerche** (confermato dall'autore, 2026-12-31): prima gli impianti sottopelle, in Meridian, fino allo scandalo; poi i sensori esterni con trasmissione Bluetooth, nello spin-off.
 
 ## Vibelife: la copertura e l'eWatch (deciso dall'autore, 2026-12-31)
@@ -62,6 +64,7 @@ Pankow lo ha cacciato, ma solo come facciata: poi lo ha messo a capo di uno **sp
 - Chi erano le persone usate negli esperimenti (dipendenti, volontari, ignari) e che fine hanno fatto.
 - Che cosa rileva di nascosto l'eWatch, e come: il polso è lontano dal cervello. Va conciliato con la regola del 2026-10-31, per cui misura il battito e non «sa» niente (`meridian-technologies.md`).
 - Se l'esperimento riguarda anche chi l'eWatch lo compra in negozio. Orientamento dell'autore (2026-12-31): no, solo i dipendenti. In ogni caso la signora Voss resta fuori: la sua storia si chiude in questo libro.
+- Con quali soldi Pankow ha finanziato la startup: suoi, o di Meridian all'insaputa di Bob.
 - Se ha risolto il passaggio dei dati.
 
 ## Possibili agganci (proposte, non decise dall'autore)
