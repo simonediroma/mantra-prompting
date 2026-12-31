@@ -32,6 +32,10 @@ version: 0.1
 - Aveva provato **impianti sottopelle** direttamente su esseri umani, senza passare dal trial canonico.
 - Somministrava **droghe a base di psichedelici** per amplificare il segnale cerebrale.
 
+## Quando: prima di Elab (autore, 2026-12-31)
+
+Tutto accade **prima di Elab**, quindi più di dieci anni prima degli eventi narrati. Elab doveva **riaccreditare Meridian** dopo lo scandalo, anche nella parte più rigorosa e accademica.
+
 ## La cacciata di facciata (autore, 2026-12-31)
 
 Pankow lo ha cacciato, ma solo come facciata: poi lo ha messo a capo di uno **spin-off aziendale**, **Vibelife** (nome dell'autore, 2026-12-31), una sorta di laboratorio sperimentale segreto. A Bob e a Maurice non ha detto nulla.
@@ -55,11 +59,13 @@ Pankow lo ha cacciato, ma solo come facciata: poi lo ha messo a capo di uno **sp
 | Nome | Mai detto; per Bob è «l'innominabile» | c14:22 |
 | Silenzio | «Del quarto non parlava nessuno» | c14:22 |
 | eWatch | In vendita nei negozi «da anni», poi regalato ai dipendenti e reso obbligatorio: Vibelife deve esistere da prima | c2:50; c4:30 |
+| Elab | Nasce circa dieci anni prima, dall'idea di Bob; Pankow gli dà «un piano, un budget e una targhetta» | c14:26-28 |
 | Uscita | Maurice «se n'era andato per primo»: l'innominabile è uscito dopo di lui | c14:22 |
 
 ## Da decidere
 
-- Quando è uscito: gli assistenti chatbot dovevano essere già in uso.
+- Quanto prima di Elab. Gli assistenti chatbot devono essere già in uso più di dieci anni prima degli eventi.
+- Se Bob sa che Elab serviva a ripulire il nome di Meridian, o crede che Pankow lo abbia finanziato solo per la sua idea.
 - Quanto sanno dello scandalo Bob e Maurice, e se è mai diventato pubblico o è stato insabbiato.
 - Chi erano le persone usate negli esperimenti (dipendenti, volontari, ignari) e che fine hanno fatto.
 - Che cosa rileva di nascosto l'eWatch, e come: il polso è lontano dal cervello. Va conciliato con la regola del 2026-10-31, per cui misura il battito e non «sa» niente (`meridian-technologies.md`).
