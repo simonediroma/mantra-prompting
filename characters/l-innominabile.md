@@ -43,6 +43,7 @@ Pankow lo ha cacciato, ma solo come facciata: poi lo ha messo a capo di uno **sp
 - **Copertura**: ufficialmente Vibelife si occupa di benessere; in segreto porta avanti le ricerche sull'interfaccia cerebrale.
 - **eWatch**: è un prodotto di Vibelife, venduto con il marchio Meridian. La formula «per il monitoraggio del benessere del dipendente» viene da qui.
 - **Esperimento di massa**: l'eWatch, obbligatorio al polso di tutti i dipendenti, è la nuova sperimentazione dell'innominabile, di nuovo senza consenso.
+- **Che cosa sanno Bob e Maurice** (autore, 2026-12-31): conoscono Vibelife solo come azienda di benessere. Non sanno chi la dirige né che cosa fa davvero.
 
 ## Vincoli dal testo
 
@@ -61,7 +62,6 @@ Pankow lo ha cacciato, ma solo come facciata: poi lo ha messo a capo di uno **sp
 - Chi erano le persone usate negli esperimenti (dipendenti, volontari, ignari) e che fine hanno fatto.
 - Che cosa rileva di nascosto l'eWatch, e come: il polso è lontano dal cervello. Va conciliato con la regola del 2026-10-31, per cui misura il battito e non «sa» niente (`meridian-technologies.md`).
 - Se l'esperimento riguarda anche chi l'eWatch lo compra in negozio. Orientamento dell'autore (2026-12-31): no, solo i dipendenti. In ogni caso la signora Voss resta fuori: la sua storia si chiude in questo libro.
-- Se Bob e Maurice conoscono Vibelife come azienda di benessere, senza sapere chi la dirige.
 - Se ha risolto il passaggio dei dati.
 
 ## Possibili agganci (proposte, non decise dall'autore)
