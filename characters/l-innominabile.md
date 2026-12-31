@@ -38,6 +38,11 @@ Pankow lo ha cacciato, ma solo come facciata: poi lo ha messo a capo di uno **sp
 
 **L'ordine delle ricerche** (confermato dall'autore, 2026-12-31): prima gli impianti sottopelle, in Meridian, fino allo scandalo; poi i sensori esterni con trasmissione Bluetooth, nello spin-off.
 
+## Vibelife: la copertura e l'eWatch (deciso dall'autore, 2026-12-31)
+
+- **Copertura**: ufficialmente Vibelife si occupa di benessere; in segreto porta avanti le ricerche sull'interfaccia cerebrale.
+- **eWatch**: è un prodotto di Vibelife, venduto con il marchio Meridian. La formula «per il monitoraggio del benessere del dipendente» viene da qui.
+
 ## Vincoli dal testo
 
 | Dettaglio | Valore | Fonte |
@@ -45,6 +50,7 @@ Pankow lo ha cacciato, ma solo come facciata: poi lo ha messo a capo di uno **sp
 | Ruolo | Uno dei quattro fondatori, con Bob, Pankow e Maurice; università in comune | c14:22 |
 | Nome | Mai detto; per Bob è «l'innominabile» | c14:22 |
 | Silenzio | «Del quarto non parlava nessuno» | c14:22 |
+| eWatch | In vendita nei negozi «da anni», poi regalato ai dipendenti e reso obbligatorio: Vibelife deve esistere da prima | c2:50; c4:30 |
 | Uscita | Maurice «se n'era andato per primo»: l'innominabile è uscito dopo di lui | c14:22 |
 
 ## Da decidere
@@ -52,11 +58,12 @@ Pankow lo ha cacciato, ma solo come facciata: poi lo ha messo a capo di uno **sp
 - Quando è uscito: gli assistenti chatbot dovevano essere già in uso.
 - Quanto sanno dello scandalo Bob e Maurice, e se è mai diventato pubblico o è stato insabbiato.
 - Chi erano le persone usate negli esperimenti (dipendenti, volontari, ignari) e che fine hanno fatto.
-- Se Vibelife è ancora attiva, e che cosa fa ufficialmente.
+- Se l'eWatch raccoglie già di nascosto dati per l'interfaccia, e quali. Per ora vale la regola fissata il 2026-10-31: misura il battito e non «sa» niente (`meridian-technologies.md`). Un sensore al polso è lontano dal cervello: serve una spiegazione.
+- Se Bob e Maurice conoscono Vibelife come azienda di benessere, senza sapere chi la dirige.
 - Se ha risolto il passaggio dei dati.
 
 ## Possibili agganci (proposte, non decise dall'autore)
 
 - **Specchio di Bob**: per Bob la ripetizione cambia l'IA (mantra prompting); per l'innominabile l'uso ripetuto cambia il cervello umano. È la stessa idea vista dai due lati.
-- **eWatch**: Meridian ha già un sensore al polso di tutti i dipendenti, obbligatorio in orario di lavoro. Potrebbe derivare dalle sue ricerche.
+- **eWatch come esperimento su larga scala**: l'orologio obbligatorio al polso di tutti i dipendenti sarebbe la sua nuova sperimentazione, di nuovo senza consenso.
 - **Le due chiusure di Pankow**: a Bob chiude Elab e lo promuove amministratore delegato (c14:42); all'innominabile toglie il posto e dà un laboratorio segreto. Bob ha il titolo senza la ricerca, l'altro la ricerca senza il nome.
