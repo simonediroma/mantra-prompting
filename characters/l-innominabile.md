@@ -42,6 +42,7 @@ Pankow lo ha cacciato, ma solo come facciata: poi lo ha messo a capo di uno **sp
 
 - **Copertura**: ufficialmente Vibelife si occupa di benessere; in segreto porta avanti le ricerche sull'interfaccia cerebrale.
 - **eWatch**: è un prodotto di Vibelife, venduto con il marchio Meridian. La formula «per il monitoraggio del benessere del dipendente» viene da qui.
+- **Esperimento di massa**: l'eWatch, obbligatorio al polso di tutti i dipendenti, è la nuova sperimentazione dell'innominabile, di nuovo senza consenso.
 
 ## Vincoli dal testo
 
@@ -58,12 +59,12 @@ Pankow lo ha cacciato, ma solo come facciata: poi lo ha messo a capo di uno **sp
 - Quando è uscito: gli assistenti chatbot dovevano essere già in uso.
 - Quanto sanno dello scandalo Bob e Maurice, e se è mai diventato pubblico o è stato insabbiato.
 - Chi erano le persone usate negli esperimenti (dipendenti, volontari, ignari) e che fine hanno fatto.
-- Se l'eWatch raccoglie già di nascosto dati per l'interfaccia, e quali. Per ora vale la regola fissata il 2026-10-31: misura il battito e non «sa» niente (`meridian-technologies.md`). Un sensore al polso è lontano dal cervello: serve una spiegazione.
+- Che cosa rileva di nascosto l'eWatch, e come: il polso è lontano dal cervello. Va conciliato con la regola del 2026-10-31, per cui misura il battito e non «sa» niente (`meridian-technologies.md`).
+- Se l'esperimento riguarda anche chi l'eWatch lo compra in negozio, come la signora Voss.
 - Se Bob e Maurice conoscono Vibelife come azienda di benessere, senza sapere chi la dirige.
 - Se ha risolto il passaggio dei dati.
 
 ## Possibili agganci (proposte, non decise dall'autore)
 
 - **Specchio di Bob**: per Bob la ripetizione cambia l'IA (mantra prompting); per l'innominabile l'uso ripetuto cambia il cervello umano. È la stessa idea vista dai due lati.
-- **eWatch come esperimento su larga scala**: l'orologio obbligatorio al polso di tutti i dipendenti sarebbe la sua nuova sperimentazione, di nuovo senza consenso.
 - **Le due chiusure di Pankow**: a Bob chiude Elab e lo promuove amministratore delegato (c14:42); all'innominabile toglie il posto e dà un laboratorio segreto. Bob ha il titolo senza la ricerca, l'altro la ricerca senza il nome.
