@@ -43,7 +43,7 @@ Pankow lo ha cacciato, ma solo come facciata: poi lo ha messo a capo di uno **sp
 - **Copertura**: ufficialmente Vibelife si occupa di benessere; in segreto porta avanti le ricerche sull'interfaccia cerebrale.
 - **eWatch**: è un prodotto di Vibelife, venduto con il marchio Meridian. La formula «per il monitoraggio del benessere del dipendente» viene da qui.
 - **Esperimento di massa**: l'eWatch, obbligatorio al polso di tutti i dipendenti, è la nuova sperimentazione dell'innominabile, di nuovo senza consenso.
-- **Che cosa sanno Bob e Maurice** (autore, 2026-12-31): conoscono Vibelife solo come azienda di benessere. Non sanno chi la dirige né che cosa fa davvero.
+- **Che cosa sanno Bob e Maurice** (autore, 2026-12-31): conoscono Vibelife solo come azienda di benessere. Non sanno che dietro c'è Pankow, né chi la dirige, né che cosa fa davvero.
 
 ## Vincoli dal testo
 
