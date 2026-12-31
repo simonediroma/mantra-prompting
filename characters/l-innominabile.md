@@ -25,6 +25,10 @@ version: 0.1
 
 **Lo scopo.** Interagire con le IA senza tastiera, senza PC e senza voce.
 
+## La cacciata di facciata (autore, 2026-12-31)
+
+Pankow lo ha cacciato, ma solo come facciata: poi lo ha messo a capo di uno **spin-off aziendale**, una sorta di laboratorio sperimentale segreto. A Bob e a Maurice non ha detto nulla.
+
 ## Vincoli dal testo
 
 | Dettaglio | Valore | Fonte |
@@ -37,11 +41,12 @@ version: 0.1
 ## Da decidere
 
 - Quando è uscito: gli assistenti chatbot dovevano essere già in uso.
-- Se se n'è andato da solo o è stato cacciato, e da chi.
-- Perché non lo si nomina: gli esperimenti da soli non lo spiegano ancora.
-- Se ha risolto il passaggio dei dati, e dove si trova oggi.
+- Il motivo ufficiale della cacciata, quello che conoscono Bob e Maurice: deve bastare a spiegare perché nessuno lo nomina.
+- Se lo spin-off è ancora attivo, e come si chiama.
+- Se ha risolto il passaggio dei dati.
 
 ## Possibili agganci (proposte, non decise dall'autore)
 
 - **Specchio di Bob**: per Bob la ripetizione cambia l'IA (mantra prompting); per l'innominabile l'uso ripetuto cambia il cervello umano. È la stessa idea vista dai due lati.
 - **eWatch**: Meridian ha già un sensore al polso di tutti i dipendenti, obbligatorio in orario di lavoro. Potrebbe derivare dalle sue ricerche.
+- **Le due chiusure di Pankow**: a Bob chiude Elab e lo promuove amministratore delegato (c14:42); all'innominabile toglie il posto e dà un laboratorio segreto. Bob ha il titolo senza la ricerca, l'altro la ricerca senza il nome.

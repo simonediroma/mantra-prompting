@@ -41,3 +41,7 @@ Introdotto nel cap. 16 (autore, 2026-11-22).
 | Notte del `G35` | Legge la segnalazione alle 00:42 (arrivata alle 00:41); chiama Maurice dal telefono personale «che non stava in nessun registro»; dopo il sollecito manda a Maurice «È tornato» | c16:69; c16:83; c16:165 |
 | Maurice | Fondatore, il primo ad andarsene; carriera nella polizia telematica; chiama Bob a Natale; chip Meridian in ogni telecamera di questure e camere di sicurezza | c14:22; c16:83 |
 | Aspetto ed età | Non detti | — |
+
+## Appunto futuro: il segreto sull'innominabile (autore, 2026-12-31)
+
+Ha cacciato il quarto fondatore solo di facciata, poi lo ha messo a capo di uno spin-off aziendale, una sorta di laboratorio sperimentale segreto. Bob e Maurice non ne sanno nulla. Non è nel testo: non anticipare. Vedi `characters/l-innominabile.md`.
