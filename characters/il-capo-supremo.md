@@ -44,4 +44,4 @@ Introdotto nel cap. 16 (autore, 2026-11-22).
 
 ## Appunto futuro: il segreto sull'innominabile (autore, 2026-12-31)
 
-Ha cacciato il quarto fondatore solo di facciata, poi lo ha messo a capo di uno spin-off aziendale, una sorta di laboratorio sperimentale segreto. Bob e Maurice non ne sanno nulla. Non è nel testo: non anticipare. Vedi `characters/l-innominabile.md`.
+Dopo lo scandalo degli esperimenti su umani ha sacrificato il quarto fondatore, cacciandolo solo di facciata; poi lo ha messo a capo di uno spin-off aziendale, una sorta di laboratorio sperimentale segreto. Bob e Maurice non ne sanno nulla. Non è nel testo: non anticipare. Vedi `characters/l-innominabile.md`.

@@ -25,6 +25,13 @@ version: 0.1
 
 **Lo scopo.** Interagire con le IA senza tastiera, senza PC e senza voce.
 
+## Lo scandalo (autore, 2026-12-31)
+
+È stato sacrificato in conseguenza di uno scandalo: pratiche non ortodosse durante gli esperimenti.
+
+- Aveva provato **impianti sottopelle** direttamente su esseri umani, senza passare dal trial canonico.
+- Somministrava **droghe a base di psichedelici** per amplificare il segnale cerebrale.
+
 ## La cacciata di facciata (autore, 2026-12-31)
 
 Pankow lo ha cacciato, ma solo come facciata: poi lo ha messo a capo di uno **spin-off aziendale**, una sorta di laboratorio sperimentale segreto. A Bob e a Maurice non ha detto nulla.
@@ -41,7 +48,9 @@ Pankow lo ha cacciato, ma solo come facciata: poi lo ha messo a capo di uno **sp
 ## Da decidere
 
 - Quando è uscito: gli assistenti chatbot dovevano essere già in uso.
-- Il motivo ufficiale della cacciata, quello che conoscono Bob e Maurice: deve bastare a spiegare perché nessuno lo nomina.
+- Quanto sanno dello scandalo Bob e Maurice, e se è mai diventato pubblico o è stato insabbiato.
+- Chi erano le persone usate negli esperimenti (dipendenti, volontari, ignari) e che fine hanno fatto.
+- Come si passa dagli impianti ai sensori esterni con Bluetooth: quale dei due viene prima.
 - Se lo spin-off è ancora attivo, e come si chiama.
 - Se ha risolto il passaggio dei dati.
 
