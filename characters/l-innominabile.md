@@ -38,6 +38,7 @@ Tutto accade **prima di Elab**, quindi più di dieci anni prima degli eventi nar
 
 - **Pankow** sfrutta l'idea di Bob per provare a ripulire Meridian sul piano accademico. Non avendo risultati, abbandona il tentativo e chiude Elab.
 - **Bob** non sapeva tutto: sapeva solo che Elab era un progetto di punta per tutta Meridian.
+- **L'ironia** (approvata dall'autore, 2026-12-31): Elab in realtà era riuscito, con Emma. Pankow ha chiuso l'unica cosa che avrebbe davvero riabilitato Meridian e ha continuato a finanziare quella che l'aveva screditata.
 
 ## La cacciata di facciata (autore, 2026-12-31)
 
